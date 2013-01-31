@@ -1,4 +1,3 @@
+## Motivation
 
-# Motivation
-
-# Possible entities
+## Possible entities
