@@ -18,3 +18,5 @@ Other things which could be possibly be exposed are:
   * message coalescing, buffering policies, routing policies (this could be action specific)
 
 ## Possible entities
+
+  * NUMA awareness: while it is possibleto allocate memory on a particular NUMA domain, HPX has currently no means to force executing code working on that memory right next to it.
