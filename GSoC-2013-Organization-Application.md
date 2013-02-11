@@ -4,13 +4,11 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 
 1. Describe your organization.
 
-  The STE||AR group (*S*ystems Technologies, EmergentParallelism, and Algorithms Research) 
-
-  HPX is a general purpose C++ runtime system for parallel and distributed applications of any scale.
+  The STE||AR group (**S**ystems **T**echnologies, **E**mergent Para**ll**elism, and **A**lgorithms **R**esearch) is an umbrella organization focussing on developing HPX (High Performance ParalleX), a general purpose C++ runtime system for parallel and distributed applications of any scale.
 
   The goal for HPX is to create a high quality, freely available, open source implementation of the ParalleX model for conventional systems, such as classic Linux based Beowulf clusters or multi-socket highly parallel SMP nodes. At the same time, we want to have a very modular and well designed runtime system architecture which would allow us to port our implementation onto new computer system architectures. We use real world applications to drive the development of the runtime system, coining out required functionalities and converging onto an stable API which will provide a smooth migration path for developers. The API exposed by HPX is modelled after the interfaces defined by the C++11 ISO standard and adheres to the programming guidelines used by the Boost collection of C++ libraries.
 
-  HPX has a large, active development team that has increased non-stop since 2007 (ref: http://www.ohloh.net/p/stellar-hpx) thanks to a modular design that enables features to be added easily.
+  HPX has an active development team that has increased non-stop since 2007 (ref: http://www.ohloh.net/p/stellar-hpx) thanks to a modular design that enables features to be added easily.
 
 2. Why is your organization applying to participate in Google Summer of Code 2013? What do you hope to gain by participating?
 
@@ -27,9 +25,15 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 
   [Boost Software License (BSL)](http://www.boost.org/users/license.html)
 
-7. What is the URL for your Ideas list? **This is the most important part of your proposal. Please make sure we can access it and it is complete when you submit this proposal. “Placeholder” or inaccessible ideas pages will be grounds for an automatic rejection for participation in Google Summer of Code 2013.**
+7. What is the URL for your Ideas list? 
+
+  [Ideas list](https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-2013-Project-Ideas)
+   
 8. What is the main development mailing list for your organization?
 9. What is the main IRC channel for your organization?
+
+  #ste||ar at freenode.org
+
 10. Who will be your backup organization administrator?
 11. What criteria did you use to select the mentors? Please be as specific as possible.
 12. What is your plan for dealing with disappearing students? Please be as specific as possible.
