@@ -32,7 +32,7 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 8. What is the main development mailing list for your organization?
 9. What is the main IRC channel for your organization?
 
-  #ste||ar at freenode.org
+  \#ste||ar at freenode.org
 
 10. Who will be your backup organization administrator?
 11. What criteria did you use to select the mentors? Please be as specific as possible.
