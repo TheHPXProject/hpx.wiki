@@ -1,5 +1,18 @@
 This page is used to collect project ideas for the Google Summer of Code 2013. [The STE||AR Group](http://stellar.cct.lsu.edu) will apply as an organization and our goal is to get at least one student funded.
 
+Welcome to the HPX home page for Google Summer of Code (GSoc). This page provides information about student projects, proposal submission templates, advice on writing good proposals, and links to information on getting started writing with Boost.
+ 
+We are looking to fund work on a number of different kinds of proposals:
+* extensions to existing library features, 
+* new distributed data structures and algorithms, and 
+* multiple competing proposals for the same project. 
+
+## Requirements
+
+Students must submit a proposal. A template for the proposal can be found [here](https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-Submission-Template). Hints for writing a good proposal can be found [here](https://github.com/STEllAR-GROUP/hpx/wiki/Hints-for-Successful-Proposals).
+ 
+We strongly suggest that students interested in developing a proposal for Boost discuss their ideas on the mailing list in order to help refine the requirements and goals. Students who actively discuss projects on the mailing list are also ranked before those that do not.
+
 If the descriptions of these projects seem a little vague... Well, that's intentional We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community on the HPX mailing list (gopx@cct.lsu.edu) to help identify expectations. 
 
 # Project Ideas
