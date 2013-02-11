@@ -15,7 +15,7 @@ We strongly suggest that students interested in developing a proposal for Boost 
 
 If the descriptions of these projects seem a little vague... Well, that's intentional We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community on the HPX mailing list (gopx@cct.lsu.edu) to help identify expectations. 
 
-# Project Ideas
+## Project Ideas
 
 * Create a backend for the [Intel ISPC (SPMD) compiler](http://ispc.github.com/). ISPC is a compiler for a variant of the C programming language, with extensions for "single program, multiple data" (SPMD) programming. It provides an API allowing to tie in arbitrary tasking implementations. Using HPX for this looks like a promising target. Moreover, we'd be interested in utilizing HPX's capabilities for distributed applications.
 * Create a backend for the [Thrust parallel algorithms library](http://thrust.github.com/). Thrust is a library resembling the C++ Standard Template Library (STL). It provides an abstraction of C++ containers and arallel algorithms over different backend implementations (such as CUDA, OpenMP, and CPU). HPX sorely misses a parallel and distrbuted container and algorithm module. This project should use Thrust to implement such a module on top of HPX. 
