@@ -1,1 +1,6 @@
 This page is used to collect project ideas for the Google Summer of Code 2013. The STE||AR group will apply as an organization and we will try to get at least one student funded.
+
+If the descriptions of these projects seem a little vague... Well, that's intentional We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community on the [HPX mailing list](mail:gopx@cct.lsu.edu) to help identify expectations. 
+
+* Create a backend for the [Intel ISPC (SPMD) compiler](http://ispc.github.com/)
+* Create a backend for the [Thrust parallel algorithms library](http://thrust.github.com/)
