@@ -1,4 +1,4 @@
-Students who will have the best chances to get awarded engage the community - participate on the mailing list (gopx@cct.lsu.edu), or the STE||AR IRC channel (#stellar at Freenode) - prior to submitting an application and write good proposals.
+Students who will have the best chances to get awarded engage the community - participate on the mailing list (gopx@cct.lsu.edu), or the STE||AR IRC channel (#stellar at Freenode) - prior to submitting an application, and write good proposals.
  
 ## Engage the Community
  
