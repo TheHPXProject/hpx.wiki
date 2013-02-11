@@ -1,4 +1,4 @@
-This page is used to collect project ideas for the Google Summer of Code 2013. [The STE||AR Group](stellar.cct.lsu.edu) will apply as an organization and our goal is to get at least one student funded.
+This page is used to collect project ideas for the Google Summer of Code 2013. [The STE||AR Group](http://stellar.cct.lsu.edu) will apply as an organization and our goal is to get at least one student funded.
 
 If the descriptions of these projects seem a little vague... Well, that's intentional We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community on the [HPX mailing list](mail:gopx@cct.lsu.edu) to help identify expectations. 
 
