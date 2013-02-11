@@ -1,0 +1,1 @@
+This page is used to collect project ideas for the Google Summer of Code 2013. The STE||AR group will apply as an organization and we will try to get at least one student funded.
