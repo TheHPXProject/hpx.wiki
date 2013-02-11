@@ -12,7 +12,7 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 
 ### Why is your organization applying to participate in Google Summer of Code 2013? What do you hope to gain by participating?
 
-  From previous experiences with the Google Summer of Code program (we have several mentors and students participating in earlier years with the Boost organizatoin), we've found that this is an effective way to get students involved in the project, by coding on a specific task with a finite timeline.
+  From previous experiences with the Google Summer of Code program (we have several mentors and students participating in earlier years with the Boost organization), we've found that this is an effective way to get students involved in the project, by coding on a specific task with a finite timeline.
 
   We hope it to be beneficial for the project, as we expect it to give a huge boost to the project. Additionally it will be beneficial for the students, who will get the chance to write code for an open source project (and get paid for it). We intend to involve students actively, encouraging them to stay after GSoC. 
 
