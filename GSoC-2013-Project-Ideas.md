@@ -8,4 +8,4 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * Create a backend for the [Thrust parallel algorithms library](http://thrust.github.com/). Thrust is a library resembling the C++ Standard Template Library (STL). It provides an abstraction of C++ containers and arallel algorithms over different backend implementations (such as CUDA, OpenMP, and CPU). HPX sorely misses a parallel and distrbuted container and algorithm module. This project should use Thrust to implement such a module on top of HPX. 
 
 
-I addition to that, there are several active tickets listed in our [issue tracker](https://github.com/STEllAR-GROUP/hpx/issues) which are worth tackling as a separate project. Feel free to talk to use if you find something interesting to you.
+I addition to that, there are several active tickets listed in our [issue tracker](https://github.com/STEllAR-GROUP/hpx/issues) which are worth tackling as a separate project. Feel free to talk to us if you find something which is interesting to you.
