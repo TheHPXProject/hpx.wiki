@@ -16,8 +16,6 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 
   We hope it to be beneficial for the project, as we expect it to give a huge boost to the project. Additionally it will be beneficial for the students, who will get the chance to write code for an open source project (and get paid for it). We intend to involve students actively, encouraging them to stay after GSoC. 
 
-Before last year, SymPy had participated in GSoC under the umbrella of the Python Software Foundation, the Space Telescope Science Institute, and Portland State University. However, there is more competition for students applying under an umbrella organization, meaning that SymPy might not get as many students accepted as we would like or could handle. Also, umbrella mentoring organizations may limit what applications are accepted to work on SymPy based on what they see as being beneficial to their own organization, instead of directly to SymPy.
-
 ### Has your organization participated in past Google Summer of Codes? (yes/no)
 
   no
@@ -29,6 +27,10 @@ Before last year, SymPy had participated in GSoC under the umbrella of the Pytho
 ### If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?
 
   no
+
+### Does your organization have an application template you would like to see students use? If so, please provide it now.
+
+  Please see https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-Submission-Template.
 
 ### What Open Source Initiative approved license(s) does your project use?
 
