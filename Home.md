@@ -1,6 +1,6 @@
 ## Content
 * [Improvement of the HPX core runtime](https://github.com/STEllAR-GROUP/hpx/wiki/Improvement-of-the-HPX-core-runtime)
-* [How to get involved developing HPX](https://github.com/STEllAR-GROUP/hpx/wiki/How-to-get-involved-developing-HPX)
+* [How to Get Involved in Developing HPX](https://github.com/STEllAR-GROUP/hpx/wiki/How-to-get-involved-developing-HPX)
 * [How to Report Bugs in HPX](https://github.com/STEllAR-GROUP/hpx/wiki/How-to-Report-Bugs-in-HPX)
 * Google Summer of Code 2013
   * [Mentoring Organization Questionair](https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-2013-Organization-Application)
