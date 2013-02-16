@@ -83,4 +83,9 @@ Background: please see:
 on how to bisect regressions in HPX with prebuild installations. Doing so helps developers quickly fix issues that were introduced with a new version of HPX.
  
 Skills: testing, git
+
+More stuff here: 
+  https://wiki.documentfoundation.org/Development/Easy_Hacks
+  https://wiki.documentfoundation.org/BugReport
+
 -->
