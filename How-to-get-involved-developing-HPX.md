@@ -62,3 +62,25 @@ Skills: git grep
  5. If the problem is _still_ there, add a comment about this and ask the developer about a clarification. If the developer does not reply after a week, reopen the ticket to get this to the attention of the developer.
  
 Skills: Installing a daily build
+
+
+<!---
+#### Provide stacktraces for crashes in existing bug reports
+
+   Add link to: How to get a backtrace on linux
+The above link describes how to get a stacktrace for a crasher. 
+ 
+If you can reproduce the crash of an existing bug and it is missing a stacktrace, it is of great help to add the stacktrace to the ticket.
+ 
+Skills: Using a debugger, creating a build
+
+
+#### Bisect regressions
+ 
+Background: please see:
+ http://wiki.documentfoundation.org/QA/HowToBibisect
+ 
+on how to bisect regressions in HPX with prebuild installations. Doing so helps developers quickly fix issues that were introduced with a new version of HPX.
+ 
+Skills: testing, git
+-->
