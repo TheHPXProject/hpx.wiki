@@ -34,6 +34,6 @@ All new and old bugs in HPX can be found in [our ticket system](https://github.c
  
 Some but not all tasks require you to have built HPX. Even if that is not required, your feedback can be helpful to us - so - please try. The master build instructions are [here](http://stellar.cct.lsu.edu/files/hpx_0.9.5/html/hpx/tutorial/getting_started.html) with more stuff under development.
  
-Hacking help
+### Hacking help
  
 If you need to search constructs in the code, there is a code search engine at the [Ohloh HPX page](http://code.ohloh.net/project?pid=&ipid=309791).
