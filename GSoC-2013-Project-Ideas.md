@@ -11,7 +11,7 @@ Students must submit a proposal. A template for the proposal can be found [here]
  
 We strongly suggest that students interested in developing a proposal for HPX discuss their ideas on the mailing list in order to help refine the requirements and goals. Students who actively discuss projects on the mailing list are also ranked before those that do not.
 
-If the descriptions of these projects seem a little vague... Well, that's intentional We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community on the HPX mailing list (gopx@cct.lsu.edu) to help identify expectations. 
+If the descriptions of these projects seem a little vague... Well, that's intentional. We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community on the HPX mailing list (gopx@cct.lsu.edu) to help identify expectations. 
 
 ## Project Ideas
 
