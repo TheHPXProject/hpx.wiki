@@ -12,6 +12,7 @@ All Google Summer of Code Submissions should include the following information. 
   * How much time do you plan to spend on your GSoC? 
   * What are your intended start and end dates? 
   * What other factors affect your availability (exams, courses, moving, work, etc.)?
+* Please provide your email address, home mailing address, and phone number. This is a requirement and provides for accountability on both your side and ours. 
  
 ## Background Information
  
