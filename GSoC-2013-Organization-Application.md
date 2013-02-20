@@ -56,6 +56,13 @@ If a scheduled meeting is missed, we will begin daily attempts to reach them thr
 We have available backup mentors so that students will never be without mentorship, even if the original mentor disappears. We will pursue the same communication methods as with students, and failures will be dealt with by blocking them from any future mentoring. 
 
 ### What steps will you take to encourage students to interact with your project's community before, during and after the program?
+
+We will strongly encourage applicants to interact with the community using our standard communication methods (mailing lists and IRC) before and during the application and evaluation periods. In fact, this is part of our [custom application template](https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-Submission-Template). If a student does not learn to do it during application and evaluation period, we can't expect that they will learn to do so during the next few months. That will count against them in the ranking of their application. Since communication will be one of the requirements for a successful application, we expect that problems during and after the program will be much rarer. 
+
+We will treat students in the same way we treat other new members of our community, a significant portion of whom are college students just like the applicants. By encouraging students to communicate directly with the community instead of privately with their mentors, we will infuse them with the process of open-source development. 
+
+In the past, we've discovered that a major key to sticky contributors is close personal ties with the community. Requiring students to become full members of the development community instead of segregating them with their mentors as conduits to the community will naturally result in a higher stickiness. 
+
 ### Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
 ### Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
 
