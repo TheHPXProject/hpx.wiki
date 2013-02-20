@@ -48,7 +48,13 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 ### Who will be your backup organization administrator?
 ### What criteria did you use to select the mentors? Please be as specific as possible.
 ### What is your plan for dealing with disappearing students? Please be as specific as possible.
+
+If a scheduled meeting is missed, we will begin daily attempts to reach them through multiple forms of communication. We will require a physical address and phone number, and we will confirm the phone number at the start of the program. If we cannot get in touch for 1 week without any advance notice from the student, they will be sent a final warning. If we hear nothing by the following day, they will be failed. Students will be informed of this policy when the program starts and will agree to follow it. 
+
 ### What is your plan for dealing with disappearing mentors? Please be as specific as possible.
+
+We have available backup mentors so that students will never be without mentorship, even if the original mentor disappears. We will pursue the same communication methods as with students, and failures will be dealt with by blocking them from any future mentoring. 
+
 ### What steps will you take to encourage students to interact with your project's community before, during and after the program?
 ### Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
 ### Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
