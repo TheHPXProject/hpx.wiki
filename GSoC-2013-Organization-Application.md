@@ -47,6 +47,9 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 
 ### Who will be your backup organization administrator?
 ### What criteria did you use to select the mentors? Please be as specific as possible.
+
+Previous GSoC experience or new hackers mentoring is an important factor. Otherwise, the mentors are selected according to their involvement in the community and technical skills. We will assign two mentors to each student. This ensures the student to always have someone to guide him even when a mentor is on holidays.
+
 ### What is your plan for dealing with disappearing students? Please be as specific as possible.
 
 If a scheduled meeting is missed, we will begin daily attempts to reach them through multiple forms of communication. We will require a physical address and phone number, and we will confirm the phone number at the start of the program. If we cannot get in touch for 1 week without any advance notice from the student, they will be sent a final warning. If we hear nothing by the following day, they will be failed. Students will be informed of this policy when the program starts and will agree to follow it. 
