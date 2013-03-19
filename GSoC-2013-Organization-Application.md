@@ -41,6 +41,9 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
   Please see https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-2013-Project-Ideas
    
 ### What is the main development mailing list for your organization?
+
+   mailto:gopx@cct.lsu.edu
+
 ### What is the main IRC channel for your organization?
 
   \#ste||ar at freenode.org
