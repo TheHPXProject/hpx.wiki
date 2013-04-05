@@ -45,7 +45,7 @@ If you need to search constructs in the code, there is a code search engine at t
 #### Fix spelling errors in binaries found by lintian 
 
 http://lintian.debian.org/ looks for suspicious mispellings in binaries. To help here:
- 1. Checkout the LibreOffice source code
+ 1. Checkout the HPX source code
  2. git grep for the wrong spelling found by lintian
  3. if found, correct the spelling
  4. if not found, it might be just a false positive (e.g. something binary looking like text but not being one). Don't bother to much about it, but leave a comment on the bug, so that others do not search again for the string.
@@ -55,7 +55,7 @@ Skills: git grep
 
 #### Verify a Bugfix
  
- 1. Download and install a HPX Daily build at 
+ 1. Download and install a HPX daily build at ...
  2. Open the page listing the [closed tickets](https://github.com/STEllAR-GROUP/hpx/issues?page=1&sort=updated&state=closed)
  3. Select one ticket, read the description and check if the problem is gone in the daily build now (it should be)
  4. If the problem is gone, add a quick comment on what you tested
