@@ -1,2 +1,49 @@
-# Compiling
-# Running
+
+## Available Software
+
+Hermione comes with a set of already preinstalled Software to be used with HPX. Most notably Boost and hwloc.
+You will find the installed libraries and headers under `/opt`.
+
+## Running
+
+In order to manage multiple users, Hermione comes with the [SLURM](https://computing.llnl.gov/linux/slurm/) batch scheduler. Hermione is a heterogeneous cluster with a total of 39 compute nodes. In order to give convenient access to the different nodes, the following partitions exist:
+
+  * **primary**: All compute nodes
+  * **tycho**: Special purpose node with a K20 and Intel Xeon Phi accelerator
+  * **ariel**: Two nodes with two Intel Xeon CPU E5-2690 (16 cores in total) with 64 GB of RAM each
+  * **beowulf**: 16 nodes with two Intel Xeon CPU X3430 (4 cores in total) with 12 GB of RAM each
+  * **lyra**: Two nodes with 8 Six-Core AMD Opteron Processor 8431 (48 cores in total) with 96 GB of RAM each
+  * **marvin**: 16 nodes with two Intel Xeon CPU E5-2450 (16 cores in total) with 48 GB of RAM each
+  * **trillian**: two nodes with four AMD Opteron Processor 6272  (64 cores in total) with 132 GB of RAM each
+
+### Running HPX applications on the compute nodes
+
+Running HPX applications on Hermione can be done by using the [srun](https://computing.llnl.gov/linux/slurm/srun.html) command. In order to run a HPX application you can use the following command:
+
+    $ srun -p <node-type> -N <number-of-nodes> hpx-application
+
+Where <node-type> is one of the above mentioned partitions and <number-of-nodes> is the number of compute nodes you want to use. By default, the HPX application is started with one locality per node and uses all available cores on a node. You can change the number of localities started per node (for example to account for NUMA effects) by specifying the `-n` option of srun. The number of cores per locality can be set by `-c`.
+
+
+#### Examples:
+
+The following examples assume that you successfully built HPX on Hermione and the your current working directory is the HPX install directory.
+
+Running `hello_world` on one of trillian nodes on all cores:
+    $ srun -p trillian -N 1 ./bin/hello_world
+
+Running `hello_world` on two marvin nodes on all cores:
+    $ srun -p marvin -N 2 ./bin/hello_world
+
+Running `hello_world` on two marvin nodes, using one locality per NUMA domain:
+    $ srun -p marvin -N 2 -n 4 -c 8 ./bin/hello_world
+
+### Interactive Shells
+
+To get an interactive development shell on one of the nodes you can issue the following command:
+
+    $ srun -p <node-type> -N <number-of-nodes> --pty /bin/bash -l
+
+After the shell has been acquired, you can run your HPX application. By default, it uses all available cores. Note that if you requested one node, you don't need to do `srun` again. However, if you requested more than one nodes, and want to run your distributed application, you can use `srun` again to start up the distributed HPX application. It will use the resources that have been requested for the interactive shell.
+
+### Scheduling Batch Jobs
