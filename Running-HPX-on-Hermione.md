@@ -1,4 +1,3 @@
-
 ## Available Software
 
 Hermione comes with a set of already preinstalled Software to be used with HPX. Most notably Boost and hwloc.
@@ -30,12 +29,15 @@ Where <node-type> is one of the above mentioned partitions and <number-of-nodes>
 The following examples assume that you successfully built HPX on Hermione and the your current working directory is the HPX install directory.
 
 Running `hello_world` on one of trillian nodes on all cores:
+
     $ srun -p trillian -N 1 ./bin/hello_world
 
 Running `hello_world` on two marvin nodes on all cores:
+
     $ srun -p marvin -N 2 ./bin/hello_world
 
 Running `hello_world` on two marvin nodes, using one locality per NUMA domain:
+
     $ srun -p marvin -N 2 -n 4 -c 8 ./bin/hello_world
 
 ### Interactive Shells
