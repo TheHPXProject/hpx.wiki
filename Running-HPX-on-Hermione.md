@@ -15,6 +15,8 @@ In order to manage multiple users, Hermione comes with the [SLURM](https://compu
   * **marvin**: 16 nodes with two Intel Xeon CPU E5-2450 (16 cores in total) with 48 GB of RAM each
   * **trillian**: two nodes with four AMD Opteron Processor 6272  (64 cores in total) with 132 GB of RAM each
 
+For more information about the various node types, please see visit http://stellar.cct.lsu.edu/resources/hermione-cluster/
+
 ### Running HPX applications on the compute nodes
 
 Running HPX applications on Hermione can be done by using the [srun](https://computing.llnl.gov/linux/slurm/srun.html) command. In order to run a HPX application you can use the following command:
