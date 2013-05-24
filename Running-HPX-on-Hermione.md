@@ -1,7 +1,7 @@
 ## Available Software
 
-Hermione comes with a set of already preinstalled Software to be used with HPX. Most notably Boost and hwloc.
-You will find the installed libraries and headers under `/opt`.
+Hermione comes with a set of already preinstalled software to be used with HPX. Most notably Boost and hwloc.
+You will find the installed libraries and headers in the default system directories or under `/opt`.
 
 ## Running
 
