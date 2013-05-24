@@ -23,7 +23,7 @@ Running HPX applications on Hermione can be done by using the [srun](https://com
 
     $ srun -p <node-type> -N <number-of-nodes> hpx-application
 
-Where `<node-type>` is one of the above mentioned partitions and `<number-of-nodes>` is the number of compute nodes you want to use. By default, the HPX application is started with one locality per node and uses all available cores on a node. You can change the number of localities started per node (for example to account for NUMA effects) by specifying the `-n` option of srun. The number of cores per locality can be set by `-c`.
+Where `<node-type>` is one of the above mentioned partitions and `<number-of-nodes>` is the number of compute nodes you want to use. By default, the HPX application is started with one locality per node and uses all available cores on a node. You can change the number of localities started per node (for example to account for NUMA effects) by specifying the `-n` option of srun. We suggest to always supply `-n <number-of-instances>`, even if the number of instances is equal to one (`1`). The number of cores per locality can be set by `-c`.
 
 
 #### Examples:
