@@ -9,3 +9,5 @@
 * Google Summer of Code 2013
   * [Mentoring Organization Questionair](https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-2013-Organization-Application)
   * [GSoC 2013 - Project Ideas](https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-2013-Project-Ideas)
+* Documentation Projects
+  * [Numa Awareness in Performance Test] (https://github.com/STEllAR-GROUP/hpx/wiki/Numa-Awareness-in-Performance-Test)
