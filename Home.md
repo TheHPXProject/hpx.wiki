@@ -11,3 +11,4 @@
   * [GSoC 2013 - Project Ideas](https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-2013-Project-Ideas)
 * Documentation Projects
   * [Numa Awareness in Performance Test] (https://github.com/STEllAR-GROUP/hpx/wiki/Numa-Awareness-in-Performance-Test)
+  * [Setting Up the HPX Documentation Chain] (https://github.com/STEllAR-GROUP/hpx/wiki/Setting-Up-the-HPX-Documentation-Chain)
