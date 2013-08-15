@@ -68,7 +68,7 @@ These are other places that may be of interest to you, listed from least scary t
 * `hpx/runtime/threads/topology.hpp` - NUMA/CPU affinity code.
 * `hpx/runtime/threads/topology.cpp` - NUMA/CPU affinity code.
 * `hpx/hpx_fwd.hpp` - new thread schedulers need to be forward declared in this file. 
-* `src/runtime_impl.cpp` - new thread schedulers currently need to be manually instantiated in this file (see the last few lines, it's self explainatory).
+* `src/runtime_impl.cpp` - new thread schedulers currently need to be manually instantiated in this file (see the last few lines, it's self explanatory).
 * `src/hpx_init.cpp` - new thread schedulers need to be added to the command line options here.
 * `CMakeLists.txt` - new thread schedulers need to be added to the CMakeLists.txt file.
 * `hpx/util/coroutine` - low-level threading implementation.
