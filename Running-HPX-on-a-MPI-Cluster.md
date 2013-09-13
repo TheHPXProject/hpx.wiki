@@ -6,4 +6,5 @@ In order to compile HPX with the MPI Parcelport enabled, simply call cmake with 
 
 ## Running
 
-Run your application with ```mpirun <mpi parameters> /path/to/hpx/application <application parameters> -Ihpx.parcel.mpi.enable=1```. Or set the ```HPX_HAVE_PARCELPORT_MPI``` environment variable to 1.
+Run your application with ```mpirun <mpi parameters> /path/to/hpx/application <application parameters>```.
+HPX automatically detects if it has been started in an MPI environment.
