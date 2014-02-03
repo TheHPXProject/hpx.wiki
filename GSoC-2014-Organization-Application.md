@@ -42,13 +42,16 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
    
 ### What is the main development mailing list for your organization?
 
-   mailto:gopx@cct.lsu.edu
+   mailto:hpx-devel@stellar.cct.lsu.edu
 
 ### What is the main IRC channel for your organization?
 
   \#ste||ar at freenode.org
 
 ### Who will be your backup organization administrator?
+
+  Thomas Heller (username: sithhell)
+
 ### What criteria did you use to select the mentors? Please be as specific as possible.
 
 Previous GSoC experience or new hackers mentoring is an important factor. Otherwise, the mentors are selected according to their involvement in the community and technical skills. We will assign two mentors to each student. This ensures the student to always have someone to guide him even when a mentor is on holidays.
