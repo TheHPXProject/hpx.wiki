@@ -10,7 +10,7 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 
   HPX has an active development team that has increased non-stop since 2007 (ref: http://www.ohloh.net/p/stellar-hpx) thanks to a modular design that enables features to be added easily.
 
-### Why is your organization applying to participate in Google Summer of Code 2013? What do you hope to gain by participating?
+### Why is your organization applying to participate in Google Summer of Code 2014? What do you hope to gain by participating?
 
   From previous experiences with the Google Summer of Code program (we have several mentors and students participating in earlier years with the Boost organization), we've found that this is an effective way to get students involved in the project, by coding on a specific task with a finite timeline.
 
@@ -38,7 +38,7 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 
 ### What is the URL for your Ideas list? 
 
-  Please see https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-2013-Project-Ideas
+  Please see https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-2014-Project-Ideas
    
 ### What is the main development mailing list for your organization?
 
