@@ -79,3 +79,4 @@ In the past, we've discovered that a major key to sticky contributors is close p
 
 ### What will you do to encourage that your accepted students stick with the project after Google Summer of Code concludes?
 
+By encouraging ongoing community engagement during the student-mentor period we hope to knit the student into the project over the summer, to avoid the situation of having the student-mentor interaction happening in private and the code branch languishing without buy-in from the greater developer community. 
