@@ -61,6 +61,13 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Knowledge Prerequisite:** C++, CUDA or STL
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
+### Create a backend for OpenMP
+* **Abstract:** Create a backend for Intels OpenMP clang library
+* **Difficulty:** Medium-Hard
+* **Expected result:** A proof of concept backend for OpenMP with benchmark results
+* **Knowledge Prerequisite:** C++, preferrably some knowledge about OpenMP
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
+
 ### Implement a Map/Reduce Framework
 * **Abstract:** [Map/Reduce](http://en.wikipedia.org/wiki/MapReduce) frameworks are getting more and more popular for big data processing (for example [Hadoop](http://hadoop.apache.org/)). By utilizing the unified and standards conforming API of the HPX runtime system, we believe to be able to perfectly repesent the Map/Reduce programming model. Many applications would benefit from direct support in HPX. This might include adding [Hypertable](http://hypertable.org/) or similar libraries to the mix to handle the large data sets Map/Reduce is usually used with.
 * **Difficulty:** Medium-Hard
@@ -74,6 +81,13 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Expected result:**
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Bryce Lelbach and Patricia Grubel
+
+### Create pareclport based on websockets
+* **Abstract:** Create a new parcelport which is based on websockets. The [Websockets++](http://www.zaphoyd.com/websocketpp) library seems to be a perfect starting point to avoid having to dig into the websocket protocol too deeply.
+* **Difficulty:** Medium-Hard
+* **Expected result:** A proof of concept parcelport based on websockets with benchmark results
+* **Knowledge Prerequisite:** C++
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
 ### Script language bindings
 * **Abstract:** Design and implement Python bindings for HPX exposing all or parts of the HPX functionality with a 'Pythonic' API. This should be possible as Python has a much more dynamic type system than C++. Using [Boost.Python](http://www.boost.org/doc/libs/1_55_0/libs/python/doc/) seems to be a good choice for this. A similar thing could be done for [Lua](http://www.lua.org/). We'd suggest to base the Lua bindings on [LuaBind](https://github.com/luabind/luabind.git), which is very similar to Boost.Python.
