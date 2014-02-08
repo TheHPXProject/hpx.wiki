@@ -15,6 +15,15 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 ## Project Ideas
 
+Project Template:
+### Project: 
+* **Abstract:**
+* **Difficulty:**
+* **Expected result:**
+* **Knowledge Prerequisite:**
+* **Mentor:**
+
+### Old list of ideas, please migrate to the template above
 * Create a backend for the [Intel ISPC (SPMD) compiler](http://ispc.github.com/). ISPC is a compiler for a variant of the C programming language, with extensions for "single program, multiple data" (SPMD) programming. It provides an API allowing to tie in arbitrary tasking implementations. Using HPX for this looks like a promising target. Moreover, we'd be interested in utilizing HPX's capabilities for distributed applications.
 * Create a backend for the [Thrust parallel algorithms library](http://thrust.github.com/). Thrust is a library resembling the C++ Standard Template Library (STL). It provides an abstraction of C++ containers and parallel algorithms over different backend implementations (such as CUDA, OpenMP, and CPU). HPX sorely misses a parallel and distrbuted container and algorithm module. This project should use Thrust to implement such a module on top of HPX. 
 * Build a [Map/Reduce](http://en.wikipedia.org/wiki/MapReduce) application framework on top of HPX. MapReduce is a programming model for processing large data sets. Many applications would benefit from direct support in HPX. This might include adding [Hypertable](http://hypertable.org/) or similar libraries to the mix to handle the large data sets Map/Reduce is usually used with.
