@@ -5,7 +5,7 @@
 3. ***[Project Ideas](#project-ideas)***
  * [HPX Backend for the ISPC Compiler](#hpx-backend-for-the-ispc-compiler)
  * [Create a backend for Thrust](#create-a-backend-for-thrust)
- * [Implement Map/Reduce](#implement-mapreduce]
+ * [Implement Map/Reduce](#implement-mapreduce)
  * [Project Template](#project-template)
 
 ## Introduction
@@ -28,7 +28,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 * [HPX Backend for the ISPC Compiler](#hpx-backend-for-the-ispc-compiler)
 * [Create a backend for Thrust](#create-a-backend-for-thrust)
-* [Implement Map/Reduce](#implement-mapreduce]
+* [Implement Map/Reduce](#implement-mapreduce)
 * [Project Template](#project-template)
 
 ### HPX Backend for the ISPC Compiler
