@@ -36,8 +36,10 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 * [HPX Backend for the ISPC Compiler](#hpx-backend-for-the-ispc-compiler)
 * [Create a backend for Thrust](#create-a-backend-for-thrust)
+* [Create a backend for OpenMP](#create-a-backend-for-openmp)
 * [Implement a Map/Reduce Framework](#implement-a-mapreduce-framework)
 * [Implement a Plugin Mechanism for Thread schedulers](#implement-a-plugin-mechanism-for-thread-schedulers)
+* [Create parcelport based on websockets](#create-parcelport-based-on-websockets)
 * [Script language bindings](#script-language-bindings)
 * [All to All Communications](#all-to-all-communications)
 * [Distributed Component Placement](#distributed-component-placement)
@@ -82,7 +84,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Bryce Lelbach and Patricia Grubel
 
-### Create pareclport based on websockets
+### Create parcelport based on websockets
 * **Abstract:** Create a new parcelport which is based on websockets. The [Websockets++](http://www.zaphoyd.com/websocketpp) library seems to be a perfect starting point to avoid having to dig into the websocket protocol too deeply.
 * **Difficulty:** Medium-Hard
 * **Expected result:** A proof of concept parcelport based on websockets with benchmark results
