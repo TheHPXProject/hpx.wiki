@@ -5,6 +5,7 @@
 3. ***[Project Ideas](#project-ideas)***
  * [HPX Backend for the ISPC Compiler](#hpx-backend-for-the-ispc-compiler)
  * [Create a backend for Thrust](#create-a-backend-for-thrust)
+ * [Implement Map/Reduce](#implement-mapreduce]
  * [Project Template](#project-template)
 
 ## Introduction
@@ -27,6 +28,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 * [HPX Backend for the ISPC Compiler](#hpx-backend-for-the-ispc-compiler)
 * [Create a backend for Thrust](#create-a-backend-for-thrust)
+* [Implement Map/Reduce](#implement-mapreduce]
 * [Project Template](#project-template)
 
 ### HPX Backend for the ISPC Compiler
@@ -34,13 +36,20 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Difficulty:** Easy-Medium
 * **Expected result:** The minimal expectations for that project is to have a functional HPX backend for ISPC. Benchmark results need to be presented showing the impact of the proposed backend.
 * **Knowledge Prerequisite:** C++
-* **Mentor:** Thomas Heller (thom.heller at gmail.com)
+* **Mentor:** Thomas Heller (thom.heller at gmail.com) and Hartmut Kaiser (hartmut.kaiser at gmail.com)
 
 ### Create a backend for Thrust
 * **Abstract:** [Thrust](http://thrust.github.com/) is a library resembling the C++ Standard Template Library (STL). It provides an abstraction of C++ containers and parallel algorithms over different backend implementations (such as CUDA, OpenMP, and CPU). HPX sorely misses a parallel and distrbuted container and algorithm module. This project should use Thrust to implement such a module on top of HPX. 
 * **Difficulty:** Medium-Hard
-* **Expected result:**
+* **Expected result:** A proof of concept backend for Thrust with benchmark results
 * **Knowledge Prerequisite:** C++, CUDA or STL
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
+
+### Implement Map/Reduce
+* **Abstract:** Build a [Map/Reduce](http://en.wikipedia.org/wiki/MapReduce) application framework on top of HPX. MapReduce is a programming model for processing large data sets. Many applications would benefit from direct support in HPX. This might include adding [Hypertable](http://hypertable.org/) or similar libraries to the mix to handle the large data sets Map/Reduce is usually used with.
+* **Difficulty:**
+* **Expected result:**
+* **Knowledge Prerequisite:**
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
 ### Project: Template
@@ -52,7 +61,6 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 ### Old list of ideas, please migrate to the template above
 
-* Build a [Map/Reduce](http://en.wikipedia.org/wiki/MapReduce) application framework on top of HPX. MapReduce is a programming model for processing large data sets. Many applications would benefit from direct support in HPX. This might include adding [Hypertable](http://hypertable.org/) or similar libraries to the mix to handle the large data sets Map/Reduce is usually used with.
 * Revise the thread scheduling subsystem of HPX such that it is more pluggable and allows for more fine grain control over what scheduler to use for the execution of a particular section of the user code. The proposal to the C++ Standards committee proposing work executors (see [N3562](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3562.pdf)) seems to provide a good starting point for a possible interface. Also, some initial work has been done on the [executors](https://github.com/STEllAR-GROUP/hpx/tree/executors) branch.
 * Design and implement Python bindings for HPX exposing all or parts of the HPX functionality with a 'Pythonic' API. This should be possible as Python has a much more dynamic type system than C++. Using [Boost.Python](http://www.boost.org/doc/libs/1_55_0/libs/python/doc/) seems to be a good choice for this. A similar thing could be done for [Lua](http://www.lua.org/).
 * Design and implement efficient all-to-all communication LCOs. While MPI provides mechanisms for [broadcasting](http://www.mpi-forum.org/docs/mpi22-report/node93.htm#Node93), [scattering](http://www.mpi-forum.org/docs/mpi22-report/node97.htm#Node97) and [gathering](http://www.mpi-forum.org/docs/mpi22-report/node95.htm#Node95) with all MPI processes inside a communicator, HPX currently misses this feature. It should be possible to exploit the Active Global Address Space to mimic global all-to-all communications without the need to actually communicate with every participating locality. Different strategies should be implemented and tested.
