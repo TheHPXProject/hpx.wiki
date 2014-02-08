@@ -76,11 +76,11 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Mentor:** Bryce Lelbach and Patricia Grubel
 
 ### Script language bindings
-* **Abstract:** Design and implement Python bindings for HPX exposing all or parts of the HPX functionality with a 'Pythonic' API. This should be possible as Python has a much more dynamic type system than C++. Using [Boost.Python](http://www.boost.org/doc/libs/1_55_0/libs/python/doc/) seems to be a good choice for this. A similar thing could be done for [Lua](http://www.lua.org/).
-* **Difficulty:**
-* **Expected result:**
-* **Knowledge Prerequisite:**
-* **Mentor:**
+* **Abstract:** Design and implement Python bindings for HPX exposing all or parts of the HPX functionality with a 'Pythonic' API. This should be possible as Python has a much more dynamic type system than C++. Using [Boost.Python](http://www.boost.org/doc/libs/1_55_0/libs/python/doc/) seems to be a good choice for this. A similar thing could be done for [Lua](http://www.lua.org/). We'd suggest to base the Lua bindings on [LuaBind](https://github.com/luabind/luabind.git), which is very similar to Boost.Python.
+* **Difficulty:** Medium
+* **Expected result:** Demonstrate functioning bindings by implementing small example scripts for different simple use cases
+* **Knowledge Prerequisite:** C++, Python or Lua
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser @gmail.com)
 
 ### All to All Communications
 * **Abstract:** Design and implement efficient all-to-all communication LCOs. While MPI provides mechanisms for [broadcasting](http://www.mpi-forum.org/docs/mpi22-report/node93.htm#Node93), [scattering](http://www.mpi-forum.org/docs/mpi22-report/node97.htm#Node97) and [gathering](http://www.mpi-forum.org/docs/mpi22-report/node95.htm#Node95) with all MPI processes inside a communicator, HPX currently misses this feature. It should be possible to exploit the Active Global Address Space to mimic global all-to-all communications without the need to actually communicate with every participating locality. Different strategies should be implemented and tested.
@@ -105,10 +105,10 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 ### A Free Resumable functions implementation
 * **Abstract:** Implement resumable functions either in g++ or clang. This should be based on the corresponding proposal to the C++ standardization committee (see [N3858](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3858.pdf). While this is not a project which directly related HPX, having resumable functions available and integrated with `hpx::future` would allow to improve the performance and readability of asynchronous code. This project sounds to be huge - but it actually shouldn't be too difficult to realize.
-* **Difficulty:**
-* **Expected result:**
-* **Knowledge Prerequisite:**
-* **Mentor:**
+* **Difficulty:** Medium-Hard
+* **Expected result:** Demonstrating the `__resumable`/`__await` functionality with appropriate tests
+* **Knowledge Prerequisite:** C++, knowledge of how to extend clang or gcc is clearly advantageous
+* **Mentor:** Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu)
 
 ### Coroutine like Interface
 * **Abstract:** Implement a generator/yield constructor allowing to easily implement coroutines-like generator constructs in HPX.
