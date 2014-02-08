@@ -36,7 +36,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Difficulty:** Easy-Medium
 * **Expected result:** The minimal expectations for that project is to have a functional HPX backend for ISPC. Benchmark results need to be presented showing the impact of the proposed backend.
 * **Knowledge Prerequisite:** C++
-* **Mentor:** Thomas Heller (thom.heller at gmail.com) and Hartmut Kaiser (hartmut.kaiser at gmail.com)
+* **Mentor:** Thomas Heller (thom.heller at gmail.com)
 
 ### Create a backend for Thrust
 * **Abstract:** [Thrust](http://thrust.github.com/) is a library resembling the C++ Standard Template Library (STL). It provides an abstraction of C++ containers and parallel algorithms over different backend implementations (such as CUDA, OpenMP, and CPU). HPX sorely misses a parallel and distrbuted container and algorithm module. This project should use Thrust to implement such a module on top of HPX. 
