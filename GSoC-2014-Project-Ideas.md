@@ -28,13 +28,11 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Project Template](#project-template)
 
 ### HPX Backend for the ISPC Compiler
-* **Abstract:*** The [Intel ISPC (SPMD) compiler](http://ispc.github.com/) is a compiler for a variant of the C programming language with extensions for "single program, multiple data" (SPMD) programming. The language follows a similar programming model than CUDA or OpenCL but is solely targeted at SIMD capable CPUs. It uses clang as a frontend and therefore LLVM as the backend to generate code. One important feature of the language is the availability to spawn asynchronous tasks. Those asynchronous tasks align very well with the HPX programming model. Fortunately, the API that ISPC uses to invoke new asynchronous tasks is well documented (more information here: ....).
-
-Create a backend for the [Intel ISPC (SPMD) compiler](http://ispc.github.com/). ISPC is a compiler for a variant of the C programming language, with extensions for "single program, multiple data" (SPMD) programming. It provides an API allowing to tie in arbitrary tasking implementations. Using HPX for this looks like a promising target. Moreover, we'd be interested in utilizing HPX's capabilities for distributed applications.
-* **Difficulty:**
-* **Expected result:**
-* **Knowledge Prerequisite:**
-* **Mentor:**
+* **Abstract:** The [Intel ISPC (SPMD) compiler](http://ispc.github.com/) is a compiler for a variant of the C programming language with extensions for "single program, multiple data" (SPMD) programming. The language follows a similar programming model than CUDA or OpenCL but is solely targeted at SIMD capable CPUs. It uses clang as a frontend and therefore LLVM as the backend to generate code. One important feature of the language is the availability to spawn asynchronous tasks. Those asynchronous tasks align very well with the HPX programming model. Fortunately, the API that ISPC uses to invoke new asynchronous tasks is well documented (more information here: ....). To leverage the possiblities provided by this compiler, the purpose of this project is to provide an implementation of that API using HPX functionalities. Moreover, we'd be interested in utilizing HPX's capabilities for distributed applications.
+* **Difficulty:** Easy-Medium
+* **Expected result:** The minimal expectations for that project is to have a functional HPX backend for ISPC. Benchmark results need to be presented showing the impact of the proposed backend.
+* **Knowledge Prerequisite:** C++
+* **Mentor:** Thomas Heller (thom.heller at gmail.com)
 
 ### Project: Template
 * **Abstract:**
