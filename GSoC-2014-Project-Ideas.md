@@ -12,7 +12,7 @@
  * [Distributed Component Placement](#distribute-component-placement)
  * [A C++ Runtime Replacement](#a-c-runtime-replacement)
  * [A Free Resumable functions implementation](#a-free-resumable-functions-implementation)
- * [Coroutinee like Interface](#coroutine-like-interface)
+ * [Coroutine like Interface](#coroutine-like-interface)
  * [Bug Hunter](#bug-hunter)
  * [Project Template](#project-template)
 
@@ -110,7 +110,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Knowledge Prerequisite:**
 * **Mentor:**
 
-### Coroutinee like Interface
+### Coroutine like Interface
 * **Abstract:** Implement a generator/yield constructor allowing to easily implement coroutines-like generator constructs in HPX.
 * **Difficulty:**
 * **Expected result:**
