@@ -26,7 +26,7 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 
 ### If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?
 
-  no
+  Yes, we applied in 2013 but didn't get accepted.
 
 ### Does your organization have an application template you would like to see students use? If so, please provide it now.
 
@@ -73,6 +73,9 @@ We will treat students in the same way we treat other new members of our communi
 In the past, we've discovered that a major key to sticky contributors is close personal ties with the community. Requiring students to become full members of the development community instead of segregating them with their mentors as conduits to the community will naturally result in a higher stickiness. 
 
 ### Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
+
+Boost is going to vouch for us. They are a succesful project being part of GSoC since the beginning.
+
 ### Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
 
   no
