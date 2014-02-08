@@ -3,11 +3,13 @@
 1. ***[Introduction](#introduction)***
 2. ***[Requirements](#requirements)***
 3. ***[Project Ideas](#project-ideas)***
- * [HPX Backend for the ISPC Compiler](#hpx-backend-for-the-ispc-compiler)
- * [Create a backend for Thrust](#create-a-backend-for-thrust)
+ * [Create an HPX backend for the ISPC Compiler](#create-an-hpx-backend-for-the-ispc-compiler)
+ * [Create an HPX  backend for Thrust](#create-an-hpx-backend-for-thrust)
+ * [Create an HPX backend for OpenMP](#create-an-hpx-backend-for-openmp)
  * [Implement a Map/Reduce Framework](#implement-a-mapreduce-framework)
  * [Implement a Plugin Mechanism for Thread schedulers](#implement-a-plugin-mechanism-for-thread-schedulers)
- * [Script language bindings](#script-language-bindings)
+ * [Create parcelport based on websockets](#create-parcelport-based-on-websockets)
+ * [Scripting language bindings](#scripting-language-bindings)
  * [All to All Communications](#all-to-all-communications)
  * [Distributed Component Placement](#distributed-component-placement)
  * [A C++ Runtime Replacement](#a-c-runtime-replacement)
@@ -34,9 +36,9 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 ## Project Ideas
 
-* [HPX Backend for the ISPC Compiler](#hpx-backend-for-the-ispc-compiler)
-* [Create a backend for Thrust](#create-a-backend-for-thrust)
-* [Create a backend for OpenMP](#create-a-backend-for-openmp)
+* [Create an HPX backend for the ISPC Compiler](#create-an-hpx-backend-for-the-ispc-compiler)
+* [Create an HPX backend for Thrust](#create-an-hpx-backend-for-thrust)
+* [Create an HPX backend for OpenMP](#create-an-hpx-backend-for-openmp)
 * [Implement a Map/Reduce Framework](#implement-a-mapreduce-framework)
 * [Implement a Plugin Mechanism for Thread schedulers](#implement-a-plugin-mechanism-for-thread-schedulers)
 * [Create parcelport based on websockets](#create-parcelport-based-on-websockets)
@@ -49,21 +51,21 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Bug Hunter](#bug-hunter)
 * [Project Template](#project-template)
 
-### HPX Backend for the ISPC Compiler
+### Create an HPX backend for the ISPC Compiler
 * **Abstract:** The [Intel ISPC (SPMD) compiler](http://ispc.github.com/) is a compiler for a variant of the C programming language with extensions for "single program, multiple data" (SPMD) programming. The language follows a similar programming model than CUDA or OpenCL but is solely targeted at SIMD capable CPUs. It uses clang as a frontend and therefore LLVM as the backend to generate code. One important feature of the language is the availability to spawn asynchronous tasks. Those asynchronous tasks align very well with the HPX programming model. Fortunately, the API that ISPC uses to invoke new asynchronous tasks is well documented ([more information here](http://ispc.github.io/ispc.html#task-parallelism-runtime-requirements)). To leverage the possiblities provided by this compiler, the purpose of this project is to provide an implementation of that API using HPX functionalities. Moreover, we'd be interested in utilizing HPX's capabilities for distributed applications.
 * **Difficulty:** Easy-Medium
 * **Expected result:** The minimal expectations for that project is to have a functional HPX backend for ISPC. Benchmark results need to be presented showing the impact of the proposed backend.
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Thomas Heller (thom.heller at gmail.com)
 
-### Create a backend for Thrust
+### Create an HPX backend for Thrust
 * **Abstract:** [Thrust](http://thrust.github.com/) is a library resembling the C++ Standard Template Library (STL). It provides an abstraction of C++ containers and parallel algorithms over different backend implementations (such as CUDA, OpenMP, and CPU). HPX sorely misses a parallel and distrbuted container and algorithm module. This project should use Thrust to implement such a module on top of HPX.
 * **Difficulty:** Medium-Hard
 * **Expected result:** A proof of concept backend for Thrust with benchmark results
 * **Knowledge Prerequisite:** C++, CUDA or STL
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
-### Create a backend for OpenMP
+### Create an HPX backend for OpenMP
 * **Abstract:** Create a backend for Intels OpenMP clang library
 * **Difficulty:** Medium-Hard
 * **Expected result:** A proof of concept backend for OpenMP with benchmark results
