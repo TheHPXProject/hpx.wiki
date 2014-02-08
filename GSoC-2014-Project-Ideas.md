@@ -72,7 +72,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Abstract:** Revise the thread scheduling subsystem of HPX such that it is more pluggable and allows for more fine grain control over what scheduler to use for the execution of a particular section of the user code. The proposal to the C++ Standards committee proposing work executors (see [N3562](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3562.pdf)) seems to provide a good starting point for a possible interface. Also, some initial work has been done on the [executors](https://github.com/STEllAR-GROUP/hpx/tree/executors) branch.
 * **Difficulty:**
 * **Expected result:**
-* **Knowledge Prerequisite:**
+* **Knowledge Prerequisite:** C++
 * **Mentor:** Bryce Lelbach and Patricia Grubel
 
 ### Script language bindings
@@ -86,22 +86,22 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Abstract:** Design and implement efficient all-to-all communication LCOs. While MPI provides mechanisms for [broadcasting](http://www.mpi-forum.org/docs/mpi22-report/node93.htm#Node93), [scattering](http://www.mpi-forum.org/docs/mpi22-report/node97.htm#Node97) and [gathering](http://www.mpi-forum.org/docs/mpi22-report/node95.htm#Node95) with all MPI processes inside a communicator, HPX currently misses this feature. It should be possible to exploit the Active Global Address Space to mimic global all-to-all communications without the need to actually communicate with every participating locality. Different strategies should be implemented and tested.
 * **Difficulty:**
 * **Expected result:**
-* **Knowledge Prerequisite:**
-* **Mentor:**
+* **Knowledge Prerequisite:** C++
+* **Mentor:** Thomas Heller (thom.heller at gmail.com)
 
 ### Distributed Component Placement
 * **Abstract:** Implement a EDSL to specify the placement policies for components. This could be done similar to [Chapels Domain Maps] (http://chapel.cray.com/tutorials/SC12/SC12-6-DomainMaps.pdf). In Addition, allocators can be built on top of those domain maps to use with C++ standard library containers.
 * **Difficulty:**
 * **Expected result:**
-* **Knowledge Prerequisite:**
-* **Mentor:**
+* **Knowledge Prerequisite:** C++
+* **Mentor:** Thomas Heller (thom.heller at gmail.com) and Bryce Lelbach
 
 ### A C++ Runtime Replacement
 * **Abstract:** Turn HPX into a replacement for the C++ runtime. We currently need to manually "lift" regular functions to HPX threads in order to have all the information for user-level threading available. This project should research the steps that need to be taken to implement a HPX C++ runtime replacement and provide a first proof of concept implementation for a platform of choice.
 * **Difficulty:**
 * **Expected result:**
-* **Knowledge Prerequisite:**
-* **Mentor:**
+* **Knowledge Prerequisite:** C++
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
 ### A Free Resumable functions implementation
 * **Abstract:** Implement resumable functions either in g++ or clang. This should be based on the corresponding proposal to the C++ standardization committee (see [N3858](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3858.pdf). While this is not a project which directly related HPX, having resumable functions available and integrated with `hpx::future` would allow to improve the performance and readability of asynchronous code. This project sounds to be huge - but it actually shouldn't be too difficult to realize.
@@ -114,15 +114,15 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Abstract:** Implement a generator/yield constructor allowing to easily implement coroutines-like generator constructs in HPX.
 * **Difficulty:**
 * **Expected result:**
-* **Knowledge Prerequisite:**
-* **Mentor:**
+* **Knowledge Prerequisite:** C++
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com)
 
 ### Bug Hunter
 * **Abstract:** In addition to that, there are several active tickets listed in our [issue tracker](https://github.com/STEllAR-GROUP/hpx/issues) which are worth tackling as a separate project. Feel free to talk to us if you find something which is interesting to you.
 * **Difficulty:**
 * **Expected result:**
-* **Knowledge Prerequisite:**
-* **Mentor:**
+* **Knowledge Prerequisite:** C++
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
 ### Project: Template
 * **Abstract:**
