@@ -5,7 +5,7 @@
 3. ***[Project Ideas](#project-ideas)***
  * [HPX Backend for the ISPC Compiler](#hpx-backend-for-the-ispc-compiler)
  * [Create a backend for Thrust](#create-a-backend-for-thrust)
- * [Implement Map/Reduce](#implement-mapreduce)
+ * [Implement a Map/Reduce Framework](#implement-a-mapreduce-framework)
  * [Project Template](#project-template)
 
 ## Introduction
@@ -28,7 +28,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 * [HPX Backend for the ISPC Compiler](#hpx-backend-for-the-ispc-compiler)
 * [Create a backend for Thrust](#create-a-backend-for-thrust)
-* [Implement Map/Reduce](#implement-mapreduce)
+* [Implement a Map/Reduce Framework](#implement-a-mapreduce-framework)
 * [Project Template](#project-template)
 
 ### HPX Backend for the ISPC Compiler
@@ -45,12 +45,12 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Knowledge Prerequisite:** C++, CUDA or STL
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
-### Implement Map/Reduce
-* **Abstract:** Build a [Map/Reduce](http://en.wikipedia.org/wiki/MapReduce) application framework on top of HPX. MapReduce is a programming model for processing large data sets. Many applications would benefit from direct support in HPX. This might include adding [Hypertable](http://hypertable.org/) or similar libraries to the mix to handle the large data sets Map/Reduce is usually used with.
-* **Difficulty:**
-* **Expected result:**
-* **Knowledge Prerequisite:**
-* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
+### Implement a Map/Reduce Framework
+* **Abstract:** [Map/Reduce](http://en.wikipedia.org/wiki/MapReduce) frameworks are getting more and more popular for big data processing (for example [Hadoop](http://hadoop.apache.org/)). By utilizing the unified and standards conforming API of the HPX runtime system, we believe to be able to perfectly repesent the Map/Reduce programming model. Many applications would benefit from direct support in HPX. This might include adding [Hypertable](http://hypertable.org/) or similar libraries to the mix to handle the large data sets Map/Reduce is usually used with.
+* **Difficulty:** Medium-Hard
+* **Expected result:** A propotypical implementation running on an order of 1000 compute nodes
+* **Knowledge Prerequisite:** C++
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com)
 
 ### Project: Template
 * **Abstract:**
