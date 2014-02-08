@@ -1,4 +1,4 @@
-All Google Summer of Code Submissions should include the following information. Submissions without all of the following information may be excluded from review. Hints for more information about writing SoC proposals see [this page](https://github.com/STEllAR-GROUP/hpx/wiki/Hints-for-Successful-Proposals).
+All Google Summer of Code Submissions should include the following information. Submissions without all of the following information may be excluded from review. Hints for more information about writing SoC proposals see [this page](https://github.com/STEllAR-GROUP/hpx/wiki/Hints-for-Successful-Proposals). Another good source for generic information is the [Google Summer of Code student manual](http://en.flossmanuals.net/GSoCStudentGuide/).
  
 ## Personal Details
 
