@@ -1,3 +1,12 @@
+***Table of Contents:***
+
+***[Introduction](#introduction)***
+
+***[Requirements](#requirements)***
+
+***[Project Ideas](#project-ideas)***
+
+## Introduction
 Welcome to the HPX home page for Google Summer of Code (GSoC). This page provides information about student projects, proposal submission templates, advice on writing good proposals, and links to information on getting started writing with HPX. This page is also used to collect project ideas for the Google Summer of Code 2014. [The STE||AR Group](http://stellar.cct.lsu.edu) will apply as an organization and our goal is to get at least two students funded.
  
 We are looking to fund work on a number of different kinds of proposals (for more details about concrete project ideas, see below):
@@ -15,8 +24,19 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 ## Project Ideas
 
-Project Template:
-### Project: 
+* [HPX Backend for the ISPC Compiler](#hpx-backend-for-the-ispc-compiler)
+* [Project Template](#project-template)
+
+### HPX Backend for the ISPC Compiler
+* **Abstract:*** The [Intel ISPC (SPMD) compiler](http://ispc.github.com/) is a compiler for a variant of the C programming language with extensions for "single program, multiple data" (SPMD) programming. The language follows a similar programming model than CUDA or OpenCL but is solely targeted at SIMD capable CPUs. It uses clang as a frontend and therefore LLVM as the backend to generate code. One important feature of the language is the availability to spawn asynchronous tasks. Those asynchronous tasks align very well with the HPX programming model. Fortunately, the API that ISPC uses to invoke new asynchronous tasks is well documented (more information here: ....).
+
+Create a backend for the [Intel ISPC (SPMD) compiler](http://ispc.github.com/). ISPC is a compiler for a variant of the C programming language, with extensions for "single program, multiple data" (SPMD) programming. It provides an API allowing to tie in arbitrary tasking implementations. Using HPX for this looks like a promising target. Moreover, we'd be interested in utilizing HPX's capabilities for distributed applications.
+* **Difficulty:**
+* **Expected result:**
+* **Knowledge Prerequisite:**
+* **Mentor:**
+
+### Project: Template
 * **Abstract:**
 * **Difficulty:**
 * **Expected result:**
@@ -24,7 +44,7 @@ Project Template:
 * **Mentor:**
 
 ### Old list of ideas, please migrate to the template above
-* Create a backend for the [Intel ISPC (SPMD) compiler](http://ispc.github.com/). ISPC is a compiler for a variant of the C programming language, with extensions for "single program, multiple data" (SPMD) programming. It provides an API allowing to tie in arbitrary tasking implementations. Using HPX for this looks like a promising target. Moreover, we'd be interested in utilizing HPX's capabilities for distributed applications.
+
 * Create a backend for the [Thrust parallel algorithms library](http://thrust.github.com/). Thrust is a library resembling the C++ Standard Template Library (STL). It provides an abstraction of C++ containers and parallel algorithms over different backend implementations (such as CUDA, OpenMP, and CPU). HPX sorely misses a parallel and distrbuted container and algorithm module. This project should use Thrust to implement such a module on top of HPX. 
 * Build a [Map/Reduce](http://en.wikipedia.org/wiki/MapReduce) application framework on top of HPX. MapReduce is a programming model for processing large data sets. Many applications would benefit from direct support in HPX. This might include adding [Hypertable](http://hypertable.org/) or similar libraries to the mix to handle the large data sets Map/Reduce is usually used with.
 * Revise the thread scheduling subsystem of HPX such that it is more pluggable and allows for more fine grain control over what scheduler to use for the execution of a particular section of the user code. The proposal to the C++ Standards committee proposing work executors (see [N3562](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3562.pdf)) seems to provide a good starting point for a possible interface. Also, some initial work has been done on the [executors](https://github.com/STEllAR-GROUP/hpx/tree/executors) branch.
