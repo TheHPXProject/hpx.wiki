@@ -38,10 +38,10 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 ### Create a backend for Thrust
 * **Abstract:** [Thrust](http://thrust.github.com/) is a library resembling the C++ Standard Template Library (STL). It provides an abstraction of C++ containers and parallel algorithms over different backend implementations (such as CUDA, OpenMP, and CPU). HPX sorely misses a parallel and distrbuted container and algorithm module. This project should use Thrust to implement such a module on top of HPX. 
-* **Difficulty:**
+* **Difficulty:** Medium-Hard
 * **Expected result:**
 * **Knowledge Prerequisite:** C++, CUDA or STL
-* **Mentor:**
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
 ### Project: Template
 * **Abstract:**
