@@ -148,16 +148,16 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Mentor:** Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu)
 
 ### Coroutine like Interface
-* **Abstract:** Implement a generator/yield constructor allowing to easily implement coroutines-like generator constructs in HPX.
-* **Difficulty:**
-* **Expected result:**
+* **Abstract:** HPX is an excellent runtime system for doing task based parallelism. In its current form however results of tasks can only be expressed in terms of returning from a function. However, there are scenarios where this is not sufficient. One example would be lazy ranges of integers (For example fibonacci, 0 to n, etc.). For those a generator/yield construct would be perfect!
+* **Difficulty:** Easy-Medium
+* **Expected result:** Implement yield and demonstrate on at least one example
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com)
 
 ### Bug Hunter
-* **Abstract:** In addition to that, there are several active tickets listed in our [issue tracker](https://github.com/STEllAR-GROUP/hpx/issues) which are worth tackling as a separate project. Feel free to talk to us if you find something which is interesting to you.
-* **Difficulty:**
-* **Expected result:**
+* **Abstract:** In addition to our extensive ideas list, there are several active tickets listed in our [issue tracker](https://github.com/STEllAR-GROUP/hpx/issues) which are worth tackling as a separate project. Feel free to talk to us if you find something which is interesting to you. A prospective student should pick at least one ticket with medium to hard difficulty and discuss how it could be solved
+* **Difficulty:** Medium-Hard
+* **Expected result:** The selected issues need to be fixed
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
