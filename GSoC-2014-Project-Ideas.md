@@ -6,6 +6,8 @@
  * [Create an HPX backend for the ISPC Compiler](#create-an-hpx-backend-for-the-ispc-compiler)
  * [Create an HPX  backend for Thrust](#create-an-hpx-backend-for-thrust)
  * [Create an HPX backend for OpenMP](#create-an-hpx-backend-for-openmp)
+ * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
+ * [Port HPX to IOS](#port-hpx-to-ios)
  * [Implement a Map/Reduce Framework](#implement-a-mapreduce-framework)
  * [Implement a Plugin Mechanism for Thread schedulers](#implement-a-plugin-mechanism-for-thread-schedulers)
  * [Create parcelport based on websockets](#create-parcelport-based-on-websockets)
@@ -39,6 +41,8 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Create an HPX backend for the ISPC Compiler](#create-an-hpx-backend-for-the-ispc-compiler)
 * [Create an HPX backend for Thrust](#create-an-hpx-backend-for-thrust)
 * [Create an HPX backend for OpenMP](#create-an-hpx-backend-for-openmp)
+* [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
+* [Port HPX to IOS](#port-hpx-to-ios)
 * [Implement a Map/Reduce Framework](#implement-a-mapreduce-framework)
 * [Implement a Plugin Mechanism for Thread schedulers](#implement-a-plugin-mechanism-for-thread-schedulers)
 * [Create parcelport based on websockets](#create-parcelport-based-on-websockets)
@@ -65,11 +69,25 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Knowledge Prerequisite:** C++, CUDA or STL
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
-### Create an HPX backend for OpenMP
-* **Abstract:** Create a backend for Intels OpenMP clang library
+### Create an HPX backend for the Intel OpenMP Runtime library
+* **Abstract:** OpenMP is one of the most important entry level tools to parallelism: It provides an easy to use pragma based API to add parallelism to almost any kind of code. The [Intel OpenMP Runtime Library](https://www.openmprtl.org/) provides a [documented API](https://www.openmprtl.org/sites/default/files/resources/libomp_20131209_manual.pdf) to hook any parallel runtime system (in our case HPX) to the compiler generated parallel code. The runtime library interface is supported by almost any major compiler (Intel Compiler collection, Gnu Compiler Collection and Clang). The goal of this project is to allow HPX users to write OpenMP code without having to leave the comfortzone of the HPX runtime.
 * **Difficulty:** Medium-Hard
 * **Expected result:** A proof of concept backend for OpenMP with benchmark results
 * **Knowledge Prerequisite:** C++, preferrably some knowledge about OpenMP
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
+
+### Optimize the BlueGene/Q port of HPX
+* **Abstract:** The BlueGene/Q (BG/Q) is a supercomputer architecture from IBM which is equipped with an embedded PowerPC CPU (SoC). One of the key features of this architecture is a in-order CPU Design with a total of 64 hardware threads providing fast context switches between threads. In addition, IBM equipped the BG/Q with a network interface on chip which comes with an Active Message library (PAMI). Active Messages and one sided communication are one of the key concepts within HPX. Fast context switches and a networking layer taylored towards the needs of HPX lead to the fact that this system is a perfect match for HPX. In order to fully utilize such a machine, a fast user level context switching as well as a parcelport based on the PAMI library need to be provided. Access to a BG/Q will be provided.
+* **Difficulty:** Medium-Hard
+* **Expected result:** Provide benchmark results which show the benefits of the performance optimizations
+* **Knowledge Prerequisite:** C++, Assembly (preferrably experience with the PowerPC architecture)
+* **Mentor:** Thomas Heller (thom.heller at gmail.com) and Hartmut Kaiser (hartmut.kaiser at gmail.com)
+
+### Port HPX to IOS
+* **Abstract:** HPX has already proven to run efficiently on ARM based systems. This has been demonstrated with an [application written for Android tablet devices](http://www.youtube.com/watch?v=IwCJpzMi1jc). A port to handheld devices running with IOS would be the next logical steps! In order to be able to run HPX efficiently on there, we need to adapt our build system to be able to cross compile for IOS and add a code to interface with the IOS GUI and other system services.
+* **Difficulty:** Easy-Medium
+* **Expected result:** Provide a prototype HPX application running on an iPhone or iPad
+* **Knowledge Prerequisite:** C++, ObjectiveC, IOS
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
 ### Implement a Map/Reduce Framework
@@ -80,11 +98,12 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com)
 
 ### Implement a Plugin Mechanism for Thread schedulers
-* **Abstract:** Revise the thread scheduling subsystem of HPX such that it is more pluggable and allows for more fine grain control over what scheduler to use for the execution of a particular section of the user code. The proposal to the C++ Standards committee proposing work executors (see [N3562](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3562.pdf)) seems to provide a good starting point for a possible interface. Also, some initial work has been done on the [executors](https://github.com/STEllAR-GROUP/hpx/tree/executors) branch.
-* **Difficulty:**
-* **Expected result:**
+* **Abstract:** Revise the thread scheduling subsystem of HPX such that it is more pluggable and allows for more fine grain control over what scheduler to use for the execution of a particular section of the user code. The proposal to the C++ Standards committee proposing work executors (see [N3562](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3562.pdf)) seems to provide a good starting point for a possible interface. Also, some initial work has been done already. However,
+more work needs to be applied to have everything working in an acceptable manner. One of the big advantages of executors is to express locality of where tasks are supposed to run. Examples for this are interactions with GUI libraries like Qt and proper NUMA memory placement.
+* **Difficulty:** Easy-Medium
+* **Expected result:** All existing schedulers need to converted to the plugin system and at least one example code needs to show the advantages of executors.
 * **Knowledge Prerequisite:** C++
-* **Mentor:** Bryce Lelbach and Patricia Grubel
+* **Mentor:** Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu) and Patricia Grubel
 
 ### Create parcelport based on websockets
 * **Abstract:** Create a new parcelport which is based on websockets. The [Websockets++](http://www.zaphoyd.com/websocketpp) library seems to be a perfect starting point to avoid having to dig into the websocket protocol too deeply.
@@ -98,27 +117,28 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Difficulty:** Medium
 * **Expected result:** Demonstrate functioning bindings by implementing small example scripts for different simple use cases
 * **Knowledge Prerequisite:** C++, Python or Lua
-* **Mentor:** Hartmut Kaiser (hartmut.kaiser @gmail.com)
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com)
 
 ### All to All Communications
-* **Abstract:** Design and implement efficient all-to-all communication LCOs. While MPI provides mechanisms for [broadcasting](http://www.mpi-forum.org/docs/mpi22-report/node93.htm#Node93), [scattering](http://www.mpi-forum.org/docs/mpi22-report/node97.htm#Node97) and [gathering](http://www.mpi-forum.org/docs/mpi22-report/node95.htm#Node95) with all MPI processes inside a communicator, HPX currently misses this feature. It should be possible to exploit the Active Global Address Space to mimic global all-to-all communications without the need to actually communicate with every participating locality. Different strategies should be implemented and tested.
-* **Difficulty:**
-* **Expected result:**
+* **Abstract:** Design and implement efficient all-to-all communication LCOs. While MPI provides mechanisms for [broadcasting](http://www.mpi-forum.org/docs/mpi22-report/node93.htm#Node93), [scattering](http://www.mpi-forum.org/docs/mpi22-report/node97.htm#Node97) and [gathering](http://www.mpi-forum.org/docs/mpi22-report/node95.htm#Node95) with all MPI processes inside a communicator, HPX currently misses this feature. It should be possible to exploit the Active Global
+* Address Space to mimic global all-to-all communications without the need to actually communicate with every participating locality. Different strategies should be implemented and tested. A first and very basic [implementation of broadcast](https://github.com/STEllAR-GROUP/hpx/blob/master/hpx/lcos/broadcast.hpp) already exisits which tries to tackle the above described problem, however, more strategies to granularity control and locality exploitation need to be investigated an implemented.
+* **Difficulty:** Medium-Hard
+* **Expected result:** Implement benchmarks and provide performance results for the implemented algorithms
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Thomas Heller (thom.heller at gmail.com)
 
 ### Distributed Component Placement
-* **Abstract:** Implement a EDSL to specify the placement policies for components. This could be done similar to [Chapels Domain Maps] (http://chapel.cray.com/tutorials/SC12/SC12-6-DomainMaps.pdf). In Addition, allocators can be built on top of those domain maps to use with C++ standard library containers.
-* **Difficulty:**
-* **Expected result:**
+* **Abstract:** Implement a EDSL to specify the placement policies for components. This could be done similar to [Chapels Domain Maps] (http://chapel.cray.com/tutorials/SC12/SC12-6-DomainMaps.pdf). In Addition, allocators can be built on top of those domain maps to use with C++ standard library containers. This is one of the key features to allow users to efficiently write parallel algorithms without having them worried to much about the initial placement of their distributed objects in the Global Address space
+* **Difficulty:** Medium-Hard
+* **Expected result:** Provide at least one policy which automatically creates components in the global address space
 * **Knowledge Prerequisite:** C++
-* **Mentor:** Thomas Heller (thom.heller at gmail.com) and Bryce Lelbach
+* **Mentor:** Thomas Heller (thom.heller at gmail.com) and Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu)
 
 ### A C++ Runtime Replacement
 * **Abstract:** Turn HPX into a replacement for the C++ runtime. We currently need to manually "lift" regular functions to HPX threads in order to have all the information for user-level threading available. This project should research the steps that need to be taken to implement a HPX C++ runtime replacement and provide a first proof of concept implementation for a platform of choice.
-* **Difficulty:**
-* **Expected result:**
-* **Knowledge Prerequisite:** C++
+* **Difficulty:** Easy-Medium
+* **Expected result:** A proof of concept implementation and documentation on how to run HPX application without the need of an hpx_main
+* **Knowledge Prerequisite:** C++, Dynamic Linker, Your favorite OSes ABI to start programs/link executables
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
 ### A Free Resumable functions implementation
