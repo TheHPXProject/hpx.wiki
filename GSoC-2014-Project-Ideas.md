@@ -17,6 +17,7 @@
  * [A C++ Runtime Replacement](#a-c-runtime-replacement)
  * [A Free Resumable functions implementation](#a-free-resumable-functions-implementation)
  * [Coroutine like Interface](#coroutine-like-interface)
+ * [Parallel Sparse Matrix Container](#parallel-sparse-matrix-container)
  * [Bug Hunter](#bug-hunter)
  * [Project Template](#project-template)
 
@@ -153,6 +154,13 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Expected result:** Implement yield and demonstrate on at least one example
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com)
+
+### Parallel Sparse Matrix Container
+* **Abstract:** Implement an efficient sparse matrix container. [LibGeoDecomp](http://www.libgeodecomp.org) takes advantage of HPX for parallelizing computer simulations. HPX is extraordinarily well suited for irregular workloads, but LibGeoDecomp's current containers rather address regular, dense models. A suitable algorithm needs to address vectorization on both, multi-cores and accelerators, e.g. [this](http://arxiv.org/abs/1307.6209) one. An implementation would need to add hooks for LibGeoDecomp's domain decomposition infrastructure.
+* **Difficulty:** Medium
+* **Expected result:** A functional object container for sparse matrices, readily usable for LibGeoDecomp+HPX
+* **Knowledge Prerequisite:** C++, basic knowledge of numerical analysis and performance tuning is a plus
+* **Mentor:** Andreas Schäfer (andreas.schaefer at fau.de)
 
 ### Bug Hunter
 * **Abstract:** In addition to our extensive ideas list, there are several active tickets listed in our [issue tracker](https://github.com/STEllAR-GROUP/hpx/issues) which are worth tackling as a separate project. Feel free to talk to us if you find something which is interesting to you. A prospective student should pick at least one ticket with medium to hard difficulty and discuss how it could be solved
