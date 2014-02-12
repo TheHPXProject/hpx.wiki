@@ -16,6 +16,7 @@
  * [Distributed Component Placement](#distributed-component-placement)
  * [A C++ Runtime Replacement](#a-c-runtime-replacement)
  * [A Free Resumable functions implementation](#a-free-resumable-functions-implementation)
+ * [Add a mechanism to integrate C++AMP with HPXCL](#add-a-mechanism=to-integrate-c++amp-with-hpxcl)
  * [Coroutine like Interface](#coroutine-like-interface)
  * [Parallel Sparse Matrix Container](#parallel-sparse-matrix-container)
  * [Bug Hunter](#bug-hunter)
@@ -52,6 +53,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Distributed Component Placement](#distributed-component-placement)
 * [A C++ Runtime Replacement](#a-c-runtime-replacement)
 * [A Free Resumable functions implementation](#a-free-resumable-functions-implementation)
+* [Add a mechanism to integrate C++AMP with HPXCL](#add-a-mechanism=to-integrate-c++amp-with-hpxcl)
 * [Coroutine like Interface](#coroutine-like-interface)
 * [Bug Hunter](#bug-hunter)
 * [Project Template](#project-template)
@@ -147,6 +149,14 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Expected result:** Demonstrating the `__resumable`/`__await` functionality with appropriate tests
 * **Knowledge Prerequisite:** C++, knowledge of how to extend clang or gcc is clearly advantageous
 * **Mentor:** Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu)
+
+### Add a mechanism to integrate C++AMP with HPXCL
+* **Abstract:** The [HPXCL](https://github.com/STEllAR-GROUP/hpxcl) project strives to build an infrastructure integrating GPGPUs (CUDA and OpenCL based) into HPX by allowing to manage those tasks transparently together with 'normal' HPX thread asynchrony. We would like to do the same (or similar) with C++AMP. There are two implementatons of C++AMP itself available, the original Microsoft implementation in Visual C++ and the other one supported by the [HSA Foundation](http://hsafoundation.com) (as announced [here](http://hsafoundation.com/bringing-camp-beyond-windows-via-clang-llvm/))
+* **Difficulty:** medium-hard
+* **Expected result:** Demonstrating a nicely integrated C++AMP kernel with a simple HPX program
+* **Knowledge Prerequisite:** C++, C++AMP, GPGPUs (CUDA or OpenCL experience might be helpful)
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
+
 
 ### Coroutine like Interface
 * **Abstract:** HPX is an excellent runtime system for doing task based parallelism. In its current form however results of tasks can only be expressed in terms of returning from a function. However, there are scenarios where this is not sufficient. One example would be lazy ranges of integers (For example fibonacci, 0 to n, etc.). For those a generator/yield construct would be perfect!
