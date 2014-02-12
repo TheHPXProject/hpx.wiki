@@ -156,8 +156,7 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Difficulty:** medium-hard
 * **Expected result:** Demonstrating a nicely integrated C++AMP kernel with a simple HPX program
 * **Knowledge Prerequisite:** C++, C++AMP, GPGPUs (CUDA or OpenCL experience might be helpful)
-* **Mentor:** Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu) and Thomas Heller (thom.heller at gmail.com)
-
+* **Mentor:** Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu), Thomas Heller (thom.heller at gmail.com), and Artur Laksberg (arturl at microsoft.com)
 
 ### Coroutine like Interface
 * **Abstract:** HPX is an excellent runtime system for doing task based parallelism. In its current form however results of tasks can only be expressed in terms of returning from a function. However, there are scenarios where this is not sufficient. One example would be lazy ranges of integers (For example fibonacci, 0 to n, etc.). For those a generator/yield construct would be perfect!
