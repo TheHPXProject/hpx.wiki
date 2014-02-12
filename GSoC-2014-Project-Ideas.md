@@ -4,14 +4,14 @@
 2. ***[Requirements](#requirements)***
 3. ***[Project Ideas](#project-ideas)***
  * [Create an HPX backend for the ISPC Compiler](#create-an-hpx-backend-for-the-ispc-compiler)
- * [Create an HPX  backend for Thrust](#create-an-hpx-backend-for-thrust)
- * [Create an HPX backend for OpenMP](#create-an-hpx-backend-for-openmp)
+ * [Create an HPX backend for Thrust](#create-an-hpx-backend-for-thrust)
+ * [Create an HPX backend for the Intel OpenMP Runtime library](#create-an-hpx-backend-for-the-intel-openmp-runtime-library)
  * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
  * [Port HPX to IOS](#port-hpx-to-ios)
  * [Implement a Map/Reduce Framework](#implement-a-mapreduce-framework)
  * [Implement a Plugin Mechanism for Thread schedulers](#implement-a-plugin-mechanism-for-thread-schedulers)
  * [Create parcelport based on websockets](#create-parcelport-based-on-websockets)
- * [Scripting language bindings](#scripting-language-bindings)
+ * [Script language bindings](#script-language-bindings)
  * [All to All Communications](#all-to-all-communications)
  * [Distributed Component Placement](#distributed-component-placement)
  * [A C++ Runtime Replacement](#a-c-runtime-replacement)
@@ -42,7 +42,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 * [Create an HPX backend for the ISPC Compiler](#create-an-hpx-backend-for-the-ispc-compiler)
 * [Create an HPX backend for Thrust](#create-an-hpx-backend-for-thrust)
-* [Create an HPX backend for OpenMP](#create-an-hpx-backend-for-openmp)
+* [Create an HPX backend for the Intel OpenMP Runtime library](#create-an-hpx-backend-for-the-intel-openmp-runtime-library)
 * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
 * [Port HPX to IOS](#port-hpx-to-ios)
 * [Implement a Map/Reduce Framework](#implement-a-mapreduce-framework)
@@ -55,6 +55,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [A Free Resumable functions implementation](#a-free-resumable-functions-implementation)
 * [Add a mechanism to integrate C++AMP with HPXCL](#add-a-mechanism-to-integrate-camp-with-hpxcl)
 * [Coroutine like Interface](#coroutine-like-interface)
+* [Parallel Sparse Matrix Container](#parallel-sparse-matrix-container)
 * [Bug Hunter](#bug-hunter)
 * [Project Template](#project-template)
 
