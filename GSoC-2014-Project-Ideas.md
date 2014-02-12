@@ -107,7 +107,7 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Difficulty:** Easy-Medium
 * **Expected result:** All existing schedulers need to converted to the plugin system and at least one example code needs to show the advantages of executors.
 * **Knowledge Prerequisite:** C++
-* **Mentor:** Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu) and Patricia Grubel
+* **Mentor:** Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu) and Patricia Grubel (pagrubel@nmsu.edu)
 
 ### Create parcelport based on websockets
 * **Abstract:** Create a new parcelport which is based on websockets. The [Websockets++](http://www.zaphoyd.com/websocketpp) library seems to be a perfect starting point to avoid having to dig into the websocket protocol too deeply.
