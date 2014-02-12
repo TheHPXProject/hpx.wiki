@@ -112,7 +112,7 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Abstract:** Create a new parcelport which is based on websockets. The [Websockets++](http://www.zaphoyd.com/websocketpp) library seems to be a perfect starting point to avoid having to dig into the websocket protocol too deeply.
 * **Difficulty:** Medium-Hard
 * **Expected result:** A proof of concept parcelport based on websockets with benchmark results
-* **Knowledge Prerequisite:** C++
+* **Knowledge Prerequisite:** C++, knowing websockets is a plus
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
 ### Script language bindings
@@ -155,7 +155,7 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Difficulty:** medium-hard
 * **Expected result:** Demonstrating a nicely integrated C++AMP kernel with a simple HPX program
 * **Knowledge Prerequisite:** C++, C++AMP, GPGPUs (CUDA or OpenCL experience might be helpful)
-* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
+* **Mentor:** Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu) and Thomas Heller (thom.heller at gmail.com)
 
 
 ### Coroutine like Interface
