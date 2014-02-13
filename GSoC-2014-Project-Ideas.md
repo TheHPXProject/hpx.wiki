@@ -78,7 +78,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Difficulty:** Medium-Hard
 * **Expected result:** A proof of concept backend for OpenMP with benchmark results
 * **Knowledge Prerequisite:** C++, preferrably some knowledge about OpenMP
-* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
+* **Mentor:** Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu)
 
 ### Optimize the BlueGene/Q port of HPX
 * **Abstract:** The BlueGene/Q (BG/Q) is a supercomputer architecture from IBM which is equipped with an embedded PowerPC CPU (SoC). One of the key features of this architecture is a in-order CPU Design with a total of 64 hardware threads providing fast context switches between threads. In addition, IBM equipped the BG/Q with a network interface on chip which comes with an Active Message library (PAMI). Active Messages and one sided communication are one of the key concepts within HPX. Fast context switches and a networking layer taylored towards the needs of HPX lead to the fact that this system is a perfect match for HPX. In order to fully utilize such a machine, a fast user level context switching as well as a parcelport based on the PAMI library need to be provided. Access to a BG/Q will be provided.
@@ -163,7 +163,7 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Difficulty:** Easy-Medium
 * **Expected result:** Implement yield and demonstrate on at least one example
 * **Knowledge Prerequisite:** C++
-* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com)
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu)
 
 ### Parallel Sparse Matrix Container
 * **Abstract:** Implement an efficient sparse matrix container. [LibGeoDecomp](http://www.libgeodecomp.org) takes advantage of HPX for parallelizing computer simulations. HPX is extraordinarily well suited for irregular workloads, but LibGeoDecomp's current containers rather address regular, dense models. A suitable algorithm needs to address vectorization on both, multi-cores and accelerators, e.g. [this](http://arxiv.org/abs/1307.6209) one. An implementation would need to add hooks for LibGeoDecomp's domain decomposition infrastructure.
