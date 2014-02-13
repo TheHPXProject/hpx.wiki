@@ -21,7 +21,7 @@
  * [Parallel Sparse Matrix Container](#parallel-sparse-matrix-container)
  * [Bug Hunter](#bug-hunter)
  * [Port Graph500 Benchmark to HPX](#port-graph500)
- * [Port Mantevo Mini App(s)](#port-mantevo)
+ * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
  * [Project Template](#project-template)
 
 ## Introduction
@@ -60,7 +60,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Parallel Sparse Matrix Container](#parallel-sparse-matrix-container)
 * [Bug Hunter](#bug-hunter)
 * [Port Graph500 Benchmark to HPX](#port-graph500)
-* [Port Mantevo Mini App(s)](#port-mantevo)
+* [Port Mantevo Mini App(s) to HPX](#port-mantevo)
 * [Project Template](#project-template)
 
 ### Create an HPX backend for the ISPC Compiler
@@ -184,7 +184,7 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
 ### Port Graph500 Benchmark to HPX
-* **Abstract:** Implement Graph500 using the HPX Runtime System. Graph500 is the benchmark used by HPC industry to model important factors of many modern parallel analytical workloads. The Graph500 list is a performance list of systems on the benchmark and was designed to augment the Top 500 list. The current Graph500 benchmarks are implemented using OpenMP and MPI. HPX is well suited for the fine-grain and irregular workloads of graph applications. Porting Graph500 to HPX would require replacing the inherent barrier synchronization with asynchronous communications of HPX, producing a new benchmark for the HPC community as well as well as the addition to the HPX benchmark suite. See http://www.graph500.org/ for information on the present Graph500. 
+* **Abstract:** Implement Graph500 using the HPX Runtime System. Graph500 is the benchmark used by HPC industry to model important factors of many modern parallel analytical workloads. The Graph500 list is a performance list of systems using the benchmark and was designed to augment the Top 500 list. The current Graph500 benchmarks are implemented using OpenMP and MPI. HPX is well suited for the fine-grain and irregular workloads of graph applications. Porting Graph500 to HPX would require replacing the inherent barrier synchronization with asynchronous communications of HPX, producing a new benchmark for the HPC community as well as an addition to the HPX benchmark suite. See http://www.graph500.org/ for information on the present Graph500. 
 * **Difficulty:** Medium
 * **Expected result:** New implementation of Graph500 benchmark.
 * **Knowledge Prerequisite:** C++
@@ -193,7 +193,7 @@ more work needs to be applied to have everything working in an acceptable manner
 ### Project: Port Mantevo mini App(s) to HPX
 * **Abstract:** Implement a version of one or more mini apps from the Mantevo project (http://mantevo.org/) using HPX Runtime System. We are interested in mini applications ported to HPX that have irregular workloads. Some of these are under development and we will have access to them in addition to those listed on the site. On the site, MiniFE and phdMESH would be a good additions to include in HPX benchmark suites. Porting the mini apps would require porting the apps from C to C++ and replacing the inherent barrier sycnhronization with HPX's asynchronous communication. This project would be a great addition to the HPX benchmark suite and the HPC community. 
 * **Difficulty:** Medium
-* **Expected result:** New implementation of a Mantevo mini app.
+* **Expected result:** New implementation of a Mantevo mini app or apps.
 * **Knowledge Prerequisite:** C, C++
 * **Mentor:** Patricia Grubel (pagrubel@nmsu.edu) and Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu)
 
