@@ -36,7 +36,7 @@ Some but not all tasks require you to have built HPX. Even if that is not requir
  
 ### Hacking help
  
-If you need to search constructs in the code, there is a code search engine at the [Ohloh HPX page](http://code.ohloh.net/project?pid=&ipid=309791).
+If you need to search constructs in the code, there is a code search engine at the [Ohloh HPX page](http://code.ohloh.net/project?pid=&ipid=309791) or simply at the top of this page.
 
 ## A Taster Selection of Tasks
  
