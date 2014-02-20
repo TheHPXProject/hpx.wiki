@@ -2,7 +2,7 @@
 
 This page describes how you can get yourself involved with the development of HPX. Here are some easy things to do.
  
-The basic approach is to find something fun you want to fix, hack it up, and send a `git diff` as a mail attachment to gopx@cct.lsu.edu with a Subject prefixed with 'PATCH', as well as: "made available under the Boost Software License V1" license statement. We also need a real name for the git commit logs if you usually use an alias. Alternatively, you can create a pull request from your HPX repository you cloned on Github (see below). It should be easy!  
+The basic approach is to find something fun you want to fix, hack it up, and send a `git diff` as a mail attachment to hpx-devel@stellar.cct.lsu.edu with a Subject prefixed with 'PATCH', as well as: "made available under the Boost Software License V1" license statement. We also need a real name for the git commit logs if you usually use an alias. Alternatively, you can create a pull request from your HPX repository you cloned on Github (see below). It should be easy!  
 
 If you create new files, please use our License Header:
 
