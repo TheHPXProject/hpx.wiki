@@ -190,7 +190,7 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Patricia Grubel (pagrubel@nmsu.edu) and Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu)
 
-### Project: Port Mantevo mini App(s) to HPX
+### Port Mantevo mini App(s) to HPX
 * **Abstract:** Implement a version of one or more mini apps from the Mantevo project (http://mantevo.org/) using HPX Runtime System. We are interested in mini applications ported to HPX that have irregular workloads. Some of these are under development and we will have access to them in addition to those listed on the site. On the site, MiniFE and phdMESH would be a good additions to include in HPX benchmark suites. Porting the mini apps would require porting the apps from C to C++ and replacing the inherent barrier sycnhronization with HPX's asynchronous communication. This project would be a great addition to the HPX benchmark suite and the HPC community. 
 * **Difficulty:** Medium
 * **Expected result:** New implementation of a Mantevo mini app or apps.
