@@ -13,6 +13,8 @@ The short version of the guidelines:
 
 There is a `.editorconfig` file in the HPX root directory which can be used for almost any widely available editor. Please see http://editorconfig.org to download plugins for your favorite editor.
 
+All of HPX (and we mean _all_ of it) is released under the Boost Software License V1.0 (see: http://www.boost.org/LICENSE_1_0.txt). We insist in all contributions being released under the same license to simplify the life of our users. No sane lawyer will ever agree to use an external piece of software which does not follow a clear licensing policy. Since HPX relies on [Boost](www.boost.org) we decided to keep HPX itself under the Boost license as well.
+
 A few additional ones:
 
 * Use doxygen style comments to document API functions.
