@@ -53,13 +53,13 @@ To get an interactive development shell on one of the nodes you can issue the fo
 
     $ srun -p <node-type> -N <number-of-nodes> --pty /bin/bash -l
 
-Note: Beware of using the above command at least for MPI applications. Instead, if you need to test something use:
+Note: Beware of using the above command at least for MPI applications. Thus, if you need to test something use:
 
     $ salloc -p <node-type> -N <number-of-nodes> bash -l
 
 Or, preferably just run your application directly:
 
-    $ salloc <slurm-args> <application-path>
+    $ salloc <slurm-args> mpirun <application-path>
 
 After the shell has been acquired, you can run your HPX application. By default, it uses all available cores. Note that if you requested one node, you don't need to do `srun` again. However, if you requested more than one nodes, and want to run your distributed application, you can use `srun` again to start up the distributed HPX application. It will use the resources that have been requested for the interactive shell.
 
