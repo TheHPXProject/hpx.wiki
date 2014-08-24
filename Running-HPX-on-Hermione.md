@@ -43,7 +43,7 @@ Running `hello_world` on two marvin nodes, using one locality per NUMA domain:
 
     $ srun -p marvin -N 2 -n 4 -c 8 ./bin/hello_world
 
-Running `hello_world` on four marvin nodes, with MPI, using two localities per NUMA domain:
+Running the MPI version of `hello_world` on four marvin nodes, using two localities per NUMA domain:
 
     $ salloc -p marvin -N 4 -n 8 -c 8 mpirun ./bin/hello_world
 
