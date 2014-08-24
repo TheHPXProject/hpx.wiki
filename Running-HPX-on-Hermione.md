@@ -43,11 +43,15 @@ Running `hello_world` on two marvin nodes, using one locality per NUMA domain:
 
     $ srun -p marvin -N 2 -n 4 -c 8 ./bin/hello_world
 
+Running `hello_world` on four marvin nodes, with MPI, using two localities per NUMA domain:
+
+    $ salloc -p marvin -N 4 -n 8 -c 8 mpirun ./bin/hello_world
+
 ### Interactive Shells
 
 To get an interactive development shell on one of the nodes you can issue the following command:
 
-    $ srun -p <node-type> -N <number-of-nodes> --pty /bin/bash -l
+    $ salloc -p <node-type> -N <number-of-nodes> --pty /bin/bash -l
 
 After the shell has been acquired, you can run your HPX application. By default, it uses all available cores. Note that if you requested one node, you don't need to do `srun` again. However, if you requested more than one nodes, and want to run your distributed application, you can use `srun` again to start up the distributed HPX application. It will use the resources that have been requested for the interactive shell.
 
