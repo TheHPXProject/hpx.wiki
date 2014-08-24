@@ -59,7 +59,10 @@ Note: Beware of using the above command at least for MPI applications. Thus, if 
 
     $ salloc -p <node-type> -N <number-of-nodes> bash -l
 
-Or, preferably just run your application directly with `salloc <slurm-args> mpirun <application-path>` (for MPI applications) or `salloc <slurm-args> srun <application-path>` (for anything else).
+Or, preferably just run your application directly with 
+
+    $ salloc <slurm-args> mpirun <application-path>    # For MPI applications
+    $ salloc <slurm-args> srun <application-path>      # For anything else
 
 ### Scheduling Batch Jobs
 
