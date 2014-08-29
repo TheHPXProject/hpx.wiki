@@ -12,3 +12,4 @@
 * Documentation Projects
   * [Numa Awareness in Performance Test] (https://github.com/STEllAR-GROUP/hpx/wiki/Numa-Awareness-in-Performance-Test)
   * [Setting Up the HPX Documentation Chain] (https://github.com/STEllAR-GROUP/hpx/wiki/Setting-Up-the-HPX-Documentation-Chain)
+  * [HPX Messaging Document] (https://github.com/STEllAR-GROUP/hpx/wiki/HPX-Messaging-Document)
