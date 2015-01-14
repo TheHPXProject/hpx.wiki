@@ -41,9 +41,9 @@ source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2
 
 To get an interactive development shell on one of the nodes you can issue the following command:
 
-    $ qsub -A allocation-id -I -q desired-partition -l nodes=number-of-nodes:ppn=20 -l walltime=wall-time
+    $ qsub -A <allocation-id> -I -q <desired-queue> -l nodes=<number-of-nodes>:ppn=20 -l walltime=wall-time
 
-Where `number-of-nodes` is the number of nodes you would like, `-q desired-partition` is to specify the partition you would want to use, and wall time is the maximum session time in HH:MM:SS format. `ppn=20` cannot be changed, because each node on SuperMIC has 20 cores and the cluster's policy is that you have to specify that number to allocate the whole node. After the shell has been acquired, you can run your HPX application. By default, it uses all available cores. Note that if you requested one node, you don't need to do `mpirun` or `pbsdsh`.
+Where `allocation-id` is your allocation name,  `number-of-nodes` is the number of nodes you would like, `-q desired-partition` is to specify the partition you would want to use, and wall time is the maximum session time in HH:MM:SS format. `ppn=20` cannot be changed, because each node on SuperMIC has 20 cores and the cluster's policy is that you have to specify that number to allocate the whole node. After the shell has been acquired, you can run your HPX application. By default, it uses all available cores. Note that if you requested one node, you don't need to do `mpirun` or `pbsdsh`.
 
 ### Scheduling Batch Jobs
 
