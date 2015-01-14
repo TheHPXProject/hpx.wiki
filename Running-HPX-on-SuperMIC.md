@@ -37,7 +37,7 @@ The official documentation is located at http://www.hpc.lsu.edu/resources/hpc/sy
 
 ### Running TCP-based HPX applications
 
-Running TCP HPX applications on SuperMIC can be done by using the `pbsdsh` command. Since pbsdsh does not pass some of the environment variables, most notably `LD_LIBRARY_PATH`, to the application you need to use a setup script that prepares the environment beforehand. Your script on SuperMIC might look like this:
+Running TCP HPX applications on SuperMIC can be done by using the `pbsdsh` command. Since `pbsdsh` does not pass some of the environment variables, most notably `LD_LIBRARY_PATH`, to the application, you need to use a setup script that prepares the environment before the actual run. Your script on SuperMIC might look like this:
 
 env.sh:
 
@@ -98,6 +98,6 @@ example.pbs:
     mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES ./build/bin/hello_world
 
 
-command to schedule example:
+To schedule the script, run the following:
 
     $ qsub example.pbs
