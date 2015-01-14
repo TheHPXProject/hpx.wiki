@@ -34,7 +34,7 @@ The official documentation is located at http://www.hpc.lsu.edu/resources/hpc/sy
 
 Running TCP HPX applications on SuperMIC can be done by using the `pbsdsh` command. Since pbsdsh does not pass some of the environment variables, most importantly, `LD_LIBRARY_PATH` to the application you need to use a setup script that prepares the environment beforehand. Your script on SuperMIC might look like this:
 
-env.sh
+env.sh:
 
     #!/bin/bash
 
