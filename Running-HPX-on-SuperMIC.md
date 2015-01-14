@@ -36,7 +36,7 @@ source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2
 
 ### HPX prerequisite libraries
 
-* [jemalloc](http://www.canonware.com/jemalloc/), [TCMalloc](https://code.google.com/p/gperftools/), [HWLoc](http://www.open-mpi.org/projects/hwloc/) are not currently available as modules and have to be downloaded and compiled.
+* [jemalloc](http://www.canonware.com/jemalloc/), [TCMalloc](https://code.google.com/p/gperftools/), [hwloc](http://www.open-mpi.org/projects/hwloc/) are not currently available as modules and have to be downloaded and compiled.
 
 ## Running
 
