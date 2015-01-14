@@ -1,0 +1,94 @@
+## Available Software
+
+SuperMIC uses [modules](http://modules.sourceforge.net/) to manage the available software.
+
+You can find the list of available modules by doing a `module avail` or you can also check the cluster's software [documentation](http://www.hpc.lsu.edu/docs/guides/index.php#name).
+
+You can load any module you wish with `module load PACKAGE_NAME_GOES_HERE`
+
+## What's available
+
+Intel 14 compiler is the default compiler.
+
+You can load GCC 4.9 with `module load gcc/4.9.0`, but note that Intel compilers have issues with gcc 4.9's headers, so you will have to unload gcc should you need to use Intel compilers.
+
+CMake `module load cmake/2.8.12/INTEL-14.0.2`
+
+Boost 1.55 `module load boost/1.55.0/INTEL-14.0.2`
+
+Python 2.7.7 `module load python/2.7.7-anaconda`
+
+## What you need to compile
+
+If you need any other version of boost, you need to compile it yourself.
+
+[jemalloc](http://www.canonware.com/jemalloc/), [TCMalloc](https://code.google.com/p/gperftools/), [HWLoc](http://www.open-mpi.org/projects/hwloc/)
+
+## Running
+
+SuperMIC uses Torque as its batch scheduler. SuperMIC "contains a total of 382 nodes, each with two 10-core 2.8GHz Intel Ivy Bridge-EP processors. 380 compute nodes each have 64 GB of memory and 500 GB of local HDD storage. 360 of the compute nodes have 2 Intel Xeon Phi 7120P coprocessors. 20 of the compute nodes have 1 Intel Xeon Phi 7120P coprocessor and 1 NVIDIA Tesla K20X" according to its [documentation](http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC).
+
+The official documentation is located at http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC
+
+### Running TCP-based HPX applications
+
+Running TCP HPX applications on SuperMIC can be done by using the `pbsdsh` command. Since pbsdsh does not pass some of the environment variables, most importantly, `LD_LIBRARY_PATH` to the application you need to use a setup script that prepares the environment beforehand. Your script on SuperMIC might look like this:
+
+    #!/bin/bash
+
+    export LD_LIBRARY_PATH="/usr/local/packages/mvapich2/2.0/INTEL-14.0.2/lib:/usr/local/compilers/Intel/cluster_studio_xe_2013.1.046/composer_xe_2013_sp1.2.144/compiler/lib/intel64:/usr/local/compilers/Intel/cluster_studio_xe_2013.1.046/composer_xe_2013_sp1.2.144/mkl/lib/intel64"
+    "$@"
+
+
+Note that the last line executes whatever parameter passed to the script. To run a TCP application, you can use the following command:
+
+    $ pbsdsh -u setup-script hpx-application --hpx:nodes=`cat $PBS_NODEFILE` --hpx:endnodes hpx-application-arguments
+
+Where `setup-script` is the absolute path to the setup script. To convert your relative path to absolute you can use $PBS_O_WORKDIR variable if you prefer.
+
+#### Example:
+
+    pbsdsh -u $HOME/hpx/env.sh $HOME/hpx/tcp/bin/hello_world --hpx:nodes=`cat $PBS_NODEFILE` --hpx:endnodes
+
+### Running MPI-based HPX applications
+
+Running TCP HPX applications can be run on SuperMIC with `mpirun` command. In order to run a HPX application you can use the following command:
+
+    $ mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES hpx-application
+
+#### Example:
+
+    $ mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES ./build/bin/hello_world
+
+### Interactive Shells
+
+To get an interactive development shell on one of the nodes you can issue the following command:
+
+    $ qsub -A allocation-id -I -q desired-partition -l nodes=number-of-nodes:ppn=20 -l walltime=wall-time
+
+Where `number-of-nodes` is the number of nodes you would like, `-q desired-partition` is to specify the partition you would want to use, and wall time is the maximum session time in HH:MM:SS format. `ppn=20` cannot be changed, because each node on SuperMIC has 20 cores and the cluster's policy is that you have to specify that number to allocate the whole node. After the shell has been acquired, you can run your HPX application. By default, it uses all available cores. Note that if you requested one node, you don't need to do `mpirun` or `pbsdsh`.
+
+### Scheduling Batch Jobs
+
+The above mentioned method of running HPX applications is fine for development purposes. The disadvantage that comes with interactive sessions is that it only returns once the application is finished. This might not be appropriate for longer running applications (for example benchmarks or larger scale simulations). In order to cope with that limitation we use batch jobs.
+
+For a batch job you need to have a script that it can run once the requested resources are available. In order to request resources you need to add `#PBS ` comments in your script or provide the necessary parameters to `qsub` directly. The commands you need to execute are the same you would need to start your application as if you were in an interactive shell.
+
+#### Example batch script:
+
+example.pbs:
+
+    #!/bin/bash
+
+    #PBS -q workq
+    #PBS -l nodes=2:ppn=20
+    #PBS -l walltime=00:05:00
+    #PBS -o example.out
+    #PBS -j oe
+    #PBS -N ExampleJob
+    mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES ./build/bin/hello_world
+
+
+command to schedule example:
+
+    $qsub example.pbs
