@@ -4,12 +4,13 @@ SuperMIC uses Torque as its batch scheduler. SuperMIC contains a total of 382 no
 The official documentation is located at http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC
 
 ## Queues
-|Queue|Walltime|Node|
-|-|-|-|
-|checkpt|72:00:00|360|
-|hybrid|72:00:00|20|
-|priority|168:00:0|128|
-|workq|72:00:00|128|
+
+Queue | Walltime | Nodes
+--- | --- | ---
+checkpt | 72:00:00 | 360
+hybrid | 72:00:00 | 20
+priority | 168:00:00 | 128
+workq | 72:00:00 | 128
 
 ## Available Software
 
