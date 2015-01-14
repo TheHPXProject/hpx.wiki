@@ -5,12 +5,13 @@ The official documentation is located at http://www.hpc.lsu.edu/resources/hpc/sy
 
 ## Queues
 
-Queue | Walltime | Nodes
---- | --- | ---
-checkpt | 72:00:00 | 360
-hybrid | 72:00:00 | 20
-priority | 168:00:00 | 128
-workq | 72:00:00 | 128
+Queue | Walltime | Nodes | Max Allocation Allowed | Comment
+--- | --- | --- | --- | ---
+workq | 72:00:00 | 128 | 128 | Regular Queue
+checkpt | 72:00:00 | 360 | 160 | Regular Queue
+hybrid | 72:00:00 | 20 | - | Xeon Phi 7120P/NVIDIA Tesla K20X
+priority | 168:00:00 | 128 | - | -
+
 
 ## Available Software
 
