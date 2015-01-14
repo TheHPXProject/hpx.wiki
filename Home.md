@@ -5,6 +5,7 @@
 * [How to Report Bugs in HPX](https://github.com/STEllAR-GROUP/hpx/wiki/How-to-Report-Bugs-in-HPX)
 * How to run HPX on various Cluster environments
   * [Running HPX on Hermione](https://github.com/STEllAR-GROUP/hpx/wiki/Running-HPX-on-Hermione)
+  * [Running HPX on SuperMIC](https://github.com/STEllAR-GROUP/hpx/wiki/Running-HPX-on-SuperMIC)
   * [Running HPX on a MPI Cluster](https://github.com/STEllAR-GROUP/hpx/wiki/Running-HPX-on-a-MPI-Cluster)
 * Google Summer of Code 2014
   * [Mentoring Organization Questionair](https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-2014-Organization-Application)
