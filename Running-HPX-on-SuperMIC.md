@@ -3,16 +3,6 @@ SuperMIC uses Torque as its batch scheduler. SuperMIC contains a total of 382 no
 
 The official documentation is located at http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC
 
-## Queues
-
-Queue | Walltime | Nodes | Max Allocation Allowed | Comment
---- | --- | --- | --- | ---
-workq | 72:00:00 | 128 | 128 | Regular Queue
-checkpt | 72:00:00 | 360 | 160 | Regular Queue
-hybrid | 72:00:00 | 20 | - | Xeon Phi 7120P/NVIDIA Tesla K20X
-priority | 168:00:00 | 128 | - | -
-
-
 ## Available Software
 
 SuperMIC uses [modules](http://modules.sourceforge.net/) to manage the available software.
@@ -125,6 +115,15 @@ $ mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES <hpx-application>
 ```bash
 $ mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES ./build/bin/hello_world
 ```
+
+## Queues
+
+Queue | Walltime | Nodes | Max Allocation Allowed | Comment
+--- | --- | --- | --- | ---
+workq | 72:00:00 | 128 | 128 | Regular Queue
+checkpt | 72:00:00 | 360 | 160 | Regular Queue
+hybrid | 72:00:00 | 20 | - | Xeon Phi 7120P/NVIDIA Tesla K20X
+priority | 168:00:00 | 128 | - | -
 
 ## Viewing Queue Information
 
