@@ -8,26 +8,26 @@ You can load any module you wish with `module load PACKAGE_NAME_GOES_HERE`
 
 ## What's available
 
-Intel 14 compiler is the default compiler.
+* Intel 14 compiler is the default compiler.
 
-Intel 15 compiler is also installed on SuperMIC, but is not available as a module yet, thus if you want to use it, run the following or add them to your ~/.bashrc:
+* Intel 15 compiler is also installed on SuperMIC, but is not available as a module yet, thus if you want to use it, run the following or add them to your ~/.bashrc:
 
     source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2015.0.090/bin/compilervars.sh intel64
     source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2015.0.090/bin/debuggervars.sh intel64
 
-You can load GCC 4.9 with `module load gcc/4.9.0`, but note that Intel compilers have issues with gcc 4.9's headers, so you will have to unload GCC should you need to use Intel compilers.
+* You can load GCC 4.9 with `module load gcc/4.9.0`, but note that Intel compilers have issues with GCC 4.9's headers, so you will have to unload GCC should you need to use Intel compilers.
 
-CMake can be loaded with: `module load cmake/2.8.12/INTEL-14.0.2`
+* CMake can be loaded with: `module load cmake/2.8.12/INTEL-14.0.2`
 
-Boost 1.55 can be loaded with: `module load boost/1.55.0/INTEL-14.0.2`
+* Boost 1.55 can be loaded with: `module load boost/1.55.0/INTEL-14.0.2`
 
-Python 2.7.7 can be loaded with: `module load python/2.7.7-anaconda`
+* Python 2.7.7 can be loaded with: `module load python/2.7.7-anaconda`
 
 ## What you need to compile
 
-If you need any other version of boost, you need to download and compile it yourself.
+* If you need any other version of boost, you need to download and compile it yourself.
 
-[jemalloc](http://www.canonware.com/jemalloc/), [TCMalloc](https://code.google.com/p/gperftools/), [HWLoc](http://www.open-mpi.org/projects/hwloc/) have to be downloaded and compiled.
+* [jemalloc](http://www.canonware.com/jemalloc/), [TCMalloc](https://code.google.com/p/gperftools/), [HWLoc](http://www.open-mpi.org/projects/hwloc/) have to be downloaded and compiled.
 
 ## Running
 
