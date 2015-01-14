@@ -86,9 +86,9 @@ env.sh:
 
 Note that the last line executes whatever parameter passed to the script. To run a TCP application, you can use the following command:
 
-    $ pbsdsh -u setup-script hpx-application --hpx:nodes=`cat $PBS_NODEFILE` --hpx:endnodes hpx-application-arguments
+    $ pbsdsh -u <setup-script> <hpx-application> --hpx:nodes=`cat $PBS_NODEFILE` --hpx:endnodes <hpx-application-arguments>
 
-Where `setup-script` is the absolute path to the setup script. To convert your relative path to absolute you can use $PBS_O_WORKDIR variable if you prefer.
+Where `setup-script` is the absolute path to the setup script, `hpx-application` is your application, `hpx-application-arguments` are the arguments you would like to pass to your application. To convert your relative path to absolute you can use $PBS_O_WORKDIR variable if you prefer.
 
 #### Example:
 
@@ -98,8 +98,25 @@ Where `setup-script` is the absolute path to the setup script. To convert your r
 
 Running TCP HPX applications can be run on SuperMIC with `mpirun` command. In order to run a HPX application you can use the following command:
 
-    $ mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES hpx-application
+    $ mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES <hpx-application>
 
 #### Example:
 
     $ mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES ./build/bin/hello_world
+
+# Viewing Queue Information
+
+To see queue information: `qstat -q`
+
+```
+Queue            Memory CPU Time Walltime Node  Run Que Lm  State
+---------------- ------ -------- -------- ----  --- --- --  -----
+admin              --      --    24:00:00   --    0   0 --   E R
+checkpt            --      --    72:00:00   360   1   0 --   E R
+hybrid             --      --    72:00:00    20   0   0 --   E R
+priority           --      --    168:00:0   128   0   0 --   E R
+workq              --      --    72:00:00   128  22   0 --   E R
+preempt            --      --    72:00:00   --    0   0 --   E R
+                                               ----- -----
+                                                  23     0
+```
