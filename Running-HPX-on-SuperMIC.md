@@ -12,8 +12,10 @@ You can load any module you wish with `module load PACKAGE_NAME_GOES_HERE`
 
 * Intel 15 compiler is also installed on SuperMIC, but is not available as a module yet, thus if you want to use it, run the following or add them to your ~/.bashrc:
 
-    source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2015.0.090/bin/compilervars.sh intel64
-    source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2015.0.090/bin/debuggervars.sh intel64
+```
+source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2015.0.090/bin/compilervars.sh intel64
+source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2015.0.090/bin/debuggervars.sh intel64
+```
 
 * You can load GCC 4.9 with `module load gcc/4.9.0`, but note that Intel compilers have issues with GCC 4.9's headers, so you will have to unload GCC should you need to use Intel compilers.
 
