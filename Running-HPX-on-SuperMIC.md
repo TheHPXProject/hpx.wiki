@@ -1,3 +1,7 @@
+## About
+SuperMIC uses Torque as its batch scheduler. SuperMIC "contains a total of 382 nodes, each with two 10-core 2.8GHz Intel Ivy Bridge-EP processors. 380 compute nodes each have 64 GB of memory and 500 GB of local HDD storage. 360 of the compute nodes have 2 Intel Xeon Phi 7120P coprocessors. 20 of the compute nodes have 1 Intel Xeon Phi 7120P coprocessor and 1 NVIDIA Tesla K20X" according to its [documentation](http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC).
+
+The official documentation is located at http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC
 ## Available Software
 
 SuperMIC uses [modules](http://modules.sourceforge.net/) to manage the available software.
@@ -32,10 +36,6 @@ source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2
 * [jemalloc](http://www.canonware.com/jemalloc/), [TCMalloc](https://code.google.com/p/gperftools/), [HWLoc](http://www.open-mpi.org/projects/hwloc/) have to be downloaded and compiled.
 
 ## Running
-
-SuperMIC uses Torque as its batch scheduler. SuperMIC "contains a total of 382 nodes, each with two 10-core 2.8GHz Intel Ivy Bridge-EP processors. 380 compute nodes each have 64 GB of memory and 500 GB of local HDD storage. 360 of the compute nodes have 2 Intel Xeon Phi 7120P coprocessors. 20 of the compute nodes have 1 Intel Xeon Phi 7120P coprocessor and 1 NVIDIA Tesla K20X" according to its [documentation](http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC).
-
-The official documentation is located at http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC
 
 ### Interactive Shells
 
