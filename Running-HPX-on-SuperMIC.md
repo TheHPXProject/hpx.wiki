@@ -131,6 +131,8 @@ priority | 168:00:00 | 128 | - | -
 
 Use `qstat` to check the status of a job. This returns a brief status report of all your jobs that are either queued or running.
 
+To view from a particular user: `qstat -u <user-name>` e.g. To view your own jobs that would be ``qstat -u `whoami` ``
+
 To see queue information: `qstat -q`
 
 ## Cancelling a job
