@@ -86,6 +86,7 @@ example.pbs:
     #PBS -l nodes=2:ppn=20
     #PBS -l walltime=00:05:00
     #PBS -o example.out
+    #PBS -e example.err
     #PBS -j oe
     #PBS -N ExampleJob
 
