@@ -22,7 +22,7 @@ source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2
 source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2015.0.090/bin/debuggervars.sh intel64
 ```
 
-* You can load GCC 4.9 with `module load gcc/4.9.0`, but note that Intel compilers have issues with GCC 4.9's headers, so you will have to unload GCC if it's loaded (ex: `module unload gcc/4.9.0`) should you need to use Intel compilers.
+* You can load GCC 4.9 with `module load gcc/4.9.0`, but note that Intel compilers have issues with GCC 4.9's headers, so you will have to unload GCC if it's loaded (e.g.: `module unload gcc/4.9.0`) should you need to use Intel compilers.
 
 ### Boost
 
