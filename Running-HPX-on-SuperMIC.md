@@ -4,7 +4,7 @@ SuperMIC uses [modules](http://modules.sourceforge.net/) to manage the available
 
 You can find the list of available modules by doing a `module avail` or you can also check the cluster's software [documentation](http://www.hpc.lsu.edu/docs/guides/index.php#name).
 
-You can load any module you wish with `module load PACKAGE_NAME_GOES_HERE`
+You can load any module you wish with `module load package-name`
 
 ## What's available
 
@@ -36,38 +36,6 @@ source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2
 SuperMIC uses Torque as its batch scheduler. SuperMIC "contains a total of 382 nodes, each with two 10-core 2.8GHz Intel Ivy Bridge-EP processors. 380 compute nodes each have 64 GB of memory and 500 GB of local HDD storage. 360 of the compute nodes have 2 Intel Xeon Phi 7120P coprocessors. 20 of the compute nodes have 1 Intel Xeon Phi 7120P coprocessor and 1 NVIDIA Tesla K20X" according to its [documentation](http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC).
 
 The official documentation is located at http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC
-
-### Running TCP-based HPX applications
-
-Running TCP HPX applications on SuperMIC can be done by using the `pbsdsh` command. Since `pbsdsh` does not pass some of the environment variables, most notably `LD_LIBRARY_PATH`, to the application, you need to use a setup script that prepares the environment before the actual run. Your script on SuperMIC might look like this:
-
-env.sh:
-
-    #!/bin/bash
-
-    export LD_LIBRARY_PATH="/usr/local/packages/mvapich2/2.0/INTEL-14.0.2/lib:/usr/local/compilers/Intel/cluster_studio_xe_2013.1.046/composer_xe_2013_sp1.2.144/compiler/lib/intel64:/usr/local/compilers/Intel/cluster_studio_xe_2013.1.046/composer_xe_2013_sp1.2.144/mkl/lib/intel64"
-    "$@"
-
-
-Note that the last line executes whatever parameter passed to the script. To run a TCP application, you can use the following command:
-
-    $ pbsdsh -u setup-script hpx-application --hpx:nodes=`cat $PBS_NODEFILE` --hpx:endnodes hpx-application-arguments
-
-Where `setup-script` is the absolute path to the setup script. To convert your relative path to absolute you can use $PBS_O_WORKDIR variable if you prefer.
-
-#### Example:
-
-    pbsdsh -u $HOME/hpx/env.sh $HOME/hpx/tcp/bin/hello_world --hpx:nodes=`cat $PBS_NODEFILE` --hpx:endnodes
-
-### Running MPI-based HPX applications
-
-Running TCP HPX applications can be run on SuperMIC with `mpirun` command. In order to run a HPX application you can use the following command:
-
-    $ mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES hpx-application
-
-#### Example:
-
-    $ mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES ./build/bin/hello_world
 
 ### Interactive Shells
 
@@ -103,3 +71,35 @@ example.pbs:
 To schedule the script, run the following:
 
     $ qsub example.pbs
+
+### Running TCP-based HPX applications
+
+Running TCP HPX applications on SuperMIC can be done by using the `pbsdsh` command. Since `pbsdsh` does not pass some of the environment variables, most notably `LD_LIBRARY_PATH`, to the application, you need to use a setup script that prepares the environment before the actual run. Your script on SuperMIC might look like this:
+
+env.sh:
+
+    #!/bin/bash
+
+    export LD_LIBRARY_PATH="/usr/local/packages/mvapich2/2.0/INTEL-14.0.2/lib:/usr/local/compilers/Intel/cluster_studio_xe_2013.1.046/composer_xe_2013_sp1.2.144/compiler/lib/intel64:/usr/local/compilers/Intel/cluster_studio_xe_2013.1.046/composer_xe_2013_sp1.2.144/mkl/lib/intel64"
+    "$@"
+
+
+Note that the last line executes whatever parameter passed to the script. To run a TCP application, you can use the following command:
+
+    $ pbsdsh -u setup-script hpx-application --hpx:nodes=`cat $PBS_NODEFILE` --hpx:endnodes hpx-application-arguments
+
+Where `setup-script` is the absolute path to the setup script. To convert your relative path to absolute you can use $PBS_O_WORKDIR variable if you prefer.
+
+#### Example:
+
+    pbsdsh -u $HOME/hpx/env.sh $HOME/hpx/tcp/bin/hello_world --hpx:nodes=`cat $PBS_NODEFILE` --hpx:endnodes
+
+### Running MPI-based HPX applications
+
+Running TCP HPX applications can be run on SuperMIC with `mpirun` command. In order to run a HPX application you can use the following command:
+
+    $ mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES hpx-application
+
+#### Example:
+
+    $ mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES ./build/bin/hello_world
