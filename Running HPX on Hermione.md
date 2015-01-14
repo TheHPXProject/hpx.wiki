@@ -12,7 +12,9 @@ In order to manage multiple users, Hermione comes with the [SLURM](https://compu
   * **ariel**: Two nodes with two Intel Xeon CPU E5-2690s (16 cores in total) with 64 GB of RAM each
   * **beowulf**: 16 nodes with two Intel Xeon CPU X3430s (4 cores in total) with 12 GB of RAM each
   * **lyra**: Two nodes with eight AMD Opteron Processor 8431s (48 cores in total) with 96 GB of RAM each
-  * **marvin**: 16 nodes with two Intel Xeon CPU E5-2450s (16 cores in total) with 48 GB of RAM each
+  * **marvin**: 16 nodes with two Intel Xeon CPU E5-2450s (16 cores in total, 8 hyper-threading and 8 without hyper-threading) with 48 GB of RAM each
+  * **marv_ht**: 8 nodes (same marvin nodes with hyper-threading)
+  * **marv_noht**: 8 nodes (same marvin nodes with hyper-threading turned off)
   * **trillian**: Two nodes with four AMD Opteron Processor 6272s (64 cores in total) with 128 GB of RAM each
   * **carson**, **reno**: Two nodes with two Intel Ivybridge CPUs (20 cores in total) with 128 GB of RAM each, one has a NVidia K40 and a Intel Xeon Phi 7120P, the other has 2 Intel Xeon Phi 7120P accelerators installed
 
