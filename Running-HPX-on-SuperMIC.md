@@ -11,7 +11,7 @@ You can load any module you wish with `module load PACKAGE_NAME_GOES_HERE`
 Intel 14 compiler is the default compiler.
 
 Intel 15 is also installed, but is not available as a module yet, thus if you want to use it, run the following or add it to your .bashrc:
-1. Intel 15 is installed, no available as a loadable module. Add this to bashrc if you need it.
+1. Intel 15 is installed, no available as a loadable module. Add this to bashrc if you need to use it:
 
     source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2015.0.090/bin/compilervars.sh intel64
     source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2015.0.090/bin/debuggervars.sh intel64
