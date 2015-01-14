@@ -2,6 +2,15 @@
 SuperMIC uses Torque as its batch scheduler. SuperMIC contains a total of 382 nodes, each with two 10-core 2.8GHz Intel Ivy Bridge-EP processors. 380 compute nodes each have 64 GB of memory and 500 GB of local HDD storage. 360 of the compute nodes have 2 Intel Xeon Phi 7120P coprocessors. 20 of the compute nodes have 1 Intel Xeon Phi 7120P coprocessor and 1 NVIDIA Tesla K20X.
 
 The official documentation is located at http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC
+
+## Queues
+|Queue|Walltime|Node|
+|-|-|-|
+|checkpt|72:00:00|360|
+|hybrid|72:00:00|20|
+|priority|168:00:0|128|
+|workq|72:00:00|128|
+
 ## Available Software
 
 SuperMIC uses [modules](http://modules.sourceforge.net/) to manage the available software.
@@ -111,19 +120,6 @@ Running TCP HPX applications can be run on SuperMIC with `mpirun` command. In or
 Use `qstat` to check the status of a job. This returns a brief status report of all your jobs that are either queued or running.
 
 To see queue information: `qstat -q`
-
-```
-Queue            Memory CPU Time Walltime Node  Run Que Lm  State
----------------- ------ -------- -------- ----  --- --- --  -----
-admin              --      --    24:00:00   --    0   0 --   E R
-checkpt            --      --    72:00:00   360   1   0 --   E R
-hybrid             --      --    72:00:00    20   0   0 --   E R
-priority           --      --    168:00:0   128   0   0 --   E R
-workq              --      --    72:00:00   128  22   0 --   E R
-preempt            --      --    72:00:00   --    0   0 --   E R
-                                               ----- -----
-                                                  23     0
-```
 
 ## Cancelling a job
 
