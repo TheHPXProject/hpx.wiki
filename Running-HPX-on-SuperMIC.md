@@ -120,6 +120,8 @@ $ mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES ./build/bin/hello_world
 
 ## Queues
 
+The following queues are available on SuperMIC:
+
 Queue | Walltime | Nodes | Max Allocation Allowed | Comment
 --- | --- | --- | --- | ---
 workq | 72:00:00 | 128 | 128 | Regular Queue
@@ -127,7 +129,7 @@ checkpt | 72:00:00 | 360 | 160 | Regular Queue
 hybrid | 72:00:00 | 20 | - | Xeon Phi 7120P/NVIDIA Tesla K20X
 priority | 168:00:00 | 128 | - | -
 
-## Viewing Queue Information
+### Viewing Queue Information
 
 Use `qstat` to check the status of a job. This returns a brief status report of all your jobs that are either queued or running.
 
@@ -135,6 +137,6 @@ To view from a particular user: `qstat -u <user-name>` e.g. To view your own job
 
 To see queue information: `qstat -q`
 
-## Cancelling a job
+### Cancelling a job
 
 To cancel a job do: `qdel <job-id>` where `job-id` is the id of the task
