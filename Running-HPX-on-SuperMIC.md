@@ -9,7 +9,7 @@ SuperMIC uses [modules](http://modules.sourceforge.net/) to manage the available
 
 You can find the list of available modules by doing a `module avail` or you can also check the cluster's software [documentation](http://www.hpc.lsu.edu/docs/guides/index.php#name).
 
-You can load any module you wish with `module load package-name`
+You can load any module you wish with `module load <package-name>`
 
 ### Compilers
 
