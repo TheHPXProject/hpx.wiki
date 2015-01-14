@@ -3,7 +3,7 @@ SuperMIC uses Torque as its batch scheduler. SuperMIC contains a total of 382 no
 
 The official documentation is located at http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC
 
-## Available Software
+## Software
 
 SuperMIC uses [modules](http://modules.sourceforge.net/) to manage the available software.
 
@@ -11,9 +11,9 @@ You can find the list of available modules by doing a `module avail` or you can 
 
 You can load any module you wish with `module load package-name`
 
-## What's available
+### Compilers
 
-* Intel 14 compiler is the default compiler.
+* Intel, PGI and GCC compilers are available on SuperMIC, with Intel 14 being the default compiler.
 
 * Intel 15 compiler is also installed on SuperMIC, but is not available as a module yet, thus if you want to use it, run the following or add them to your ~/.bashrc:
 
@@ -24,15 +24,17 @@ source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2
 
 * You can load GCC 4.9 with `module load gcc/4.9.0`, but note that Intel compilers have issues with GCC 4.9's headers, so you will have to unload GCC should you need to use Intel compilers.
 
-* CMake can be loaded with: `module load cmake/2.8.12/INTEL-14.0.2`
+### Boost
 
 * Boost 1.55 can be loaded with: `module load boost/1.55.0/INTEL-14.0.2`
+* If you need any other version of boost, you need to download and compile it yourself.
 
+### Other software
+
+* CMake can be loaded with: `module load cmake/2.8.12/INTEL-14.0.2`
 * Python 2.7.7 can be loaded with: `module load python/2.7.7-anaconda`
 
-## What you need to compile
-
-* If you need any other version of boost, you need to download and compile it yourself.
+### HPX prerequisite libraries
 
 * [jemalloc](http://www.canonware.com/jemalloc/), [TCMalloc](https://code.google.com/p/gperftools/), [HWLoc](http://www.open-mpi.org/projects/hwloc/) have to be downloaded and compiled.
 
