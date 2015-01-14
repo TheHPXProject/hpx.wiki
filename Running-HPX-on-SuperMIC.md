@@ -53,6 +53,8 @@ For a batch job you need to have a script that it can run once the requested res
 
 #### Example batch script:
 
+The following example script runs `hello_world` on 2 nodes and schedules it in the `workq` queue.
+
 example.pbs:
 
     #!/bin/bash
@@ -104,7 +106,9 @@ Running TCP HPX applications can be run on SuperMIC with `mpirun` command. In or
 
     $ mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES ./build/bin/hello_world
 
-# Viewing Queue Information
+## Viewing Queue Information
+
+Use `qstat` to check the status of a job. This returns a brief status report of all your jobs that are either queued or running.
 
 To see queue information: `qstat -q`
 
@@ -120,3 +124,7 @@ preempt            --      --    72:00:00   --    0   0 --   E R
                                                ----- -----
                                                   23     0
 ```
+
+## Cancelling a job
+
+To cancel a job do: `qdel <job-id>` where `job-id` is the id of the task
