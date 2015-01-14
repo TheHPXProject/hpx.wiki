@@ -26,7 +26,7 @@ You can load any module you wish with `module load package-name`
 
 * Intel 15 compiler is also installed on SuperMIC, but is not available as a module yet, thus if you want to use it, run the following or add them to your ~/.bashrc:
 
-```
+```bash
 source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2015.0.090/bin/compilervars.sh intel64
 source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2015.0.090/bin/debuggervars.sh intel64
 ```
@@ -67,18 +67,19 @@ The following example script runs `hello_world` on 2 nodes and schedules it in t
 
 example.pbs:
 
-    #!/bin/bash
+```bash
+#!/bin/bash
 
-    #PBS -q workq
-    #PBS -l nodes=2:ppn=20
-    #PBS -l walltime=00:05:00
-    #PBS -o example.out
-    #PBS -e example.err
-    #PBS -j oe
-    #PBS -N ExampleJob
+#PBS -q workq
+#PBS -l nodes=2:ppn=20
+#PBS -l walltime=00:05:00
+#PBS -o example.out
+#PBS -e example.err
+#PBS -j oe
+#PBS -N ExampleJob
 
-    mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES ./build/bin/hello_world
-
+mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES ./build/bin/hello_world
+```
 
 To schedule the script, run the following:
 
@@ -89,32 +90,40 @@ To schedule the script, run the following:
 Running TCP HPX applications on SuperMIC can be done by using the `pbsdsh` command. Since `pbsdsh` does not pass some of the environment variables, most notably `LD_LIBRARY_PATH`, to the application, you need to use a setup script that prepares the environment before the actual run. Your script on SuperMIC might look like this:
 
 env.sh:
+```bash
+#!/bin/bash
 
-    #!/bin/bash
-
-    export LD_LIBRARY_PATH="/usr/local/packages/mvapich2/2.0/INTEL-14.0.2/lib:/usr/local/compilers/Intel/cluster_studio_xe_2013.1.046/composer_xe_2013_sp1.2.144/compiler/lib/intel64:/usr/local/compilers/Intel/cluster_studio_xe_2013.1.046/composer_xe_2013_sp1.2.144/mkl/lib/intel64"
-    "$@"
-
+export LD_LIBRARY_PATH="/usr/local/packages/mvapich2/2.0/INTEL-14.0.2/lib:/usr/local/compilers/Intel/cluster_studio_xe_2013.1.046/composer_xe_2013_sp1.2.144/compiler/lib/intel64:/usr/local/compilers/Intel/cluster_studio_xe_2013.1.046/composer_xe_2013_sp1.2.144/mkl/lib/intel64"
+"$@"
+```
 
 Note that the last line executes whatever parameter passed to the script. To run a TCP application, you can use the following command:
 
-    $ pbsdsh -u <setup-script> <hpx-application> --hpx:nodes=`cat $PBS_NODEFILE` --hpx:endnodes <hpx-application-arguments>
+```bash
+$ pbsdsh -u <setup-script> <hpx-application> --hpx:nodes=`cat $PBS_NODEFILE` --hpx:endnodes <hpx-application-arguments>
+```
 
 Where `setup-script` is the absolute path to the setup script, `hpx-application` is your application, `hpx-application-arguments` are the arguments you would like to pass to your application. To convert your relative path to absolute you can use $PBS_O_WORKDIR variable if you prefer.
 
 #### Example:
 
-    pbsdsh -u $HOME/hpx/env.sh $HOME/hpx/tcp/bin/hello_world --hpx:nodes=`cat $PBS_NODEFILE` --hpx:endnodes
+```bash
+pbsdsh -u $HOME/hpx/env.sh $HOME/hpx/tcp/bin/hello_world --hpx:nodes=`cat $PBS_NODEFILE` --hpx:endnodes
+```
 
 ### Running MPI-based HPX applications
 
 Running TCP HPX applications can be run on SuperMIC with `mpirun` command. In order to run a HPX application you can use the following command:
 
-    $ mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES <hpx-application>
+```bash
+$ mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES <hpx-application>
+```
 
 #### Example:
 
-    $ mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES ./build/bin/hello_world
+```bash
+$ mpirun -f $PBS_NODEFILE -n $PBS_NUM_NODES ./build/bin/hello_world
+```
 
 ## Viewing Queue Information
 
