@@ -12,9 +12,9 @@ In order to manage multiple users, Hermione comes with the [SLURM](https://compu
   * **ariel**: Two nodes with two Intel Xeon CPU E5-2690s (16 cores in total) with 64 GB of RAM each
   * **beowulf**: 16 nodes with two Intel Xeon CPU X3430s (4 cores in total) with 12 GB of RAM each
   * **lyra**: Two nodes with eight AMD Opteron Processor 8431s (48 cores in total) with 96 GB of RAM each
-  * **marvin**: 16 nodes with two Intel Xeon CPU E5-2450s (16 cores in total) with 48 GB of RAM each. One half of these nodes have hyper-threading turned on. To select one setup for hyper-threading use the following marv_ht or marv_noht partitions.
-  * **marv_ht**: 8 nodes (same marvin nodes with hyper-threading)
-  * **marv_noht**: 8 nodes (same marvin nodes with hyper-threading turned off)
+  * **marvin**: 16 nodes (marvin00-marvin15) with two Intel Xeon CPU E5-2450s (16 cores in total) with 48 GB of RAM each. One half of these nodes have hyper-threading turned on. To select one setup for hyper-threading use the following marv_ht or marv_noht partitions.
+  * **marv_ht**: 8 of the marvin nodes with hyper-threading on (marvin00-marvin07)
+  * **marv_noht**: 8 of the marvin nodes with hyper-threading off (marvin08-marvin15)
   * **trillian**: Two nodes with four AMD Opteron Processor 6272s (64 cores in total) with 128 GB of RAM each
   * **carson**, **reno**: Two nodes with two Intel Ivybridge CPUs (20 cores in total) with 128 GB of RAM each; reno has a NVidia K40 and an Intel Xeon Phi 7120P: carson has 2 Intel Xeon Phi 7120P accelerators installed. Hyper-threading is on for the reno and off for the carson.
 
