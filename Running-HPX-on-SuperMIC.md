@@ -1,7 +1,7 @@
 ## About
 > SuperMIC contains a total of 382 nodes, each with two 10-core 2.8GHz Intel Ivy Bridge-EP processors. 380 compute nodes each have 64 GB of memory and 500 GB of local HDD storage. 360 of the compute nodes have 2 Intel Xeon Phi 7120P coprocessors. 20 of the compute nodes have 1 Intel Xeon Phi 7120P coprocessor and 1 NVIDIA Tesla K20X.
 
-SuperMIC uses Torque as its batch scheduler. The official documentation is located at http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC
+SuperMIC uses [Torque](http://www.adaptivecomputing.com/products/open-source/torque/) as its batch scheduler. The official documentation for SuperMIC can be viewed at http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC
 
 ## Software
 
@@ -13,7 +13,7 @@ You can load any module you wish with `module load <package-name>`
 
 ### Compilers
 
-* Intel, PGI and GCC compilers are available on SuperMIC, with Intel 14 being the default compiler.
+* [Intel](http://www.hpc.lsu.edu/docs/guides/software.php?software=intel), [PGI](http://www.hpc.lsu.edu/docs/guides/software.php?software=pgi) and [GCC](http://www.hpc.lsu.edu/docs/guides/software.php?software=gcc) compilers are available on SuperMIC, with Intel 14 being the default compiler.
 
 * Intel 15 compiler is also installed on SuperMIC, but is not available as a module yet, thus if you want to use it, run the following or add them to your ~/.bashrc:
 
@@ -24,19 +24,24 @@ source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2
 
 * You can load GCC 4.9 with `module load gcc/4.9.0`, but note that Intel compilers have issues with GCC 4.9's headers, so you will have to unload GCC if it's loaded (e.g.: `module unload gcc/4.9.0`) should you need to use Intel compilers.
 
-### Boost
+### [Boost](http://www.boost.org/)
 
-* Boost 1.55 can be loaded with: `module load boost/1.55.0/INTEL-14.0.2`
-* If you need any other version of boost, you need to download and compile it yourself.
+* [Boost 1.55](http://www.boost.org/users/history/version_1_55_0.html) can be loaded with: `module load boost/1.55.0/INTEL-14.0.2`
+* If you need any other version of boost, you need to [download](http://www.boost.org/users/download/) and [compile it](http://www.boost.org/build/doc/html/) yourself.
 
 ### Other software
 
-* CMake can be loaded with: `module load cmake/2.8.12/INTEL-14.0.2`
-* Python 2.7.7 can be loaded with: `module load python/2.7.7-anaconda`
+* [CMake](http://www.cmake.org/) 2.8.12 is available can be loaded with: `module load cmake/2.8.12/INTEL-14.0.2`
+* [Python](https://www.python.org/) 2.7.7 is available can be loaded with: `module load python/2.7.7-anaconda`. This module is the [Anaconda Python distribution](http://continuum.io/downloads) and comes with many scientific packages. For more information about Anaconda Python, visit http://docs.continuum.io/anaconda/pkg-docs.html.
 
 ### HPX prerequisite libraries
 
-* [jemalloc](http://www.canonware.com/jemalloc/), [TCMalloc](https://code.google.com/p/gperftools/), [hwloc](http://www.open-mpi.org/projects/hwloc/) are not currently available as modules and have to be downloaded and compiled.
+* [HDF 5](http://www.hdfgroup.org/HDF5/) 1.8.12 is available and can be loaded with: `module load hdf5/1.8.12/INTEL-140-MVAPICH2-2.0`
+* [libunwind](http://www.nongnu.org/libunwind/), [jemalloc](http://www.canonware.com/jemalloc/), [gperftools](https://code.google.com/p/gperftools/), and [hwloc](http://www.open-mpi.org/projects/hwloc/) are not currently available as modules and have to be downloaded and compiled from their respective developers web pages.
+
+## Compilation
+
+For information about the compilation process take a look at the [HPX Manual](http://stellar-group.github.io/hpx/docs/html/hpx/manual.html) and [Build recipes](http://stellar-group.github.io/hpx/docs/html/hpx/manual/build_system/building_hpx/build_recipes.html) in [HPX Documentation](http://stellar-group.github.io/hpx/docs/html)
 
 ## Running
 
@@ -140,3 +145,5 @@ To see queue information: `qstat -q`
 ### Cancelling a job
 
 To cancel a job do: `qdel <job-id>` where `job-id` is the id of the task
+
+For more information about job scheduling, take a look at the [How to Use HPX Applications with PBS](http://stellar-group.github.io/hpx/docs/html/hpx/tutorial/getting_started/unix_pbs.html) in [HPX Documentation](http://stellar-group.github.io/hpx/docs/html/) or visit http://www.hpc.lsu.edu/docs/pbs.php and 
