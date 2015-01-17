@@ -36,7 +36,7 @@ source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2
 ### Other software
 
 * [CMake](http://www.cmake.org/) 2.8.12 is available and can be loaded with: `module load cmake/2.8.12/INTEL-14.0.2`
-* [Python](https://www.python.org/) 2.7.7 is available and can be loaded with: `module load python/2.7.7-anaconda`. This module is the [Anaconda Python distribution](http://continuum.io/downloads) and comes with many scientific packages. For more information about Anaconda Python, visit http://docs.continuum.io/anaconda/pkg-docs.html.
+* [Python](https://www.python.org/) 2.7.7 is available and can be loaded with: `module load python/2.7.7-anaconda`. This module is the [Anaconda Python distribution](http://continuum.io/downloads) and comes with [many scientific packages](http://docs.continuum.io/anaconda/pkg-docs.html). For more information about Anaconda Python, visit http://docs.continuum.io/anaconda/index.html.
 
 ### Debugging Tools
 
@@ -111,7 +111,7 @@ Where `setup-script` is the absolute path to the setup script, `hpx-application`
 #### Example:
 
 ```bash
-pbsdsh -u $HOME/hpx/env.sh $HOME/hpx/tcp/bin/hello_world --hpx:nodes=`cat $PBS_NODEFILE` --hpx:endnodes
+$ pbsdsh -u $HOME/hpx/env.sh $HOME/hpx/tcp/bin/hello_world --hpx:nodes=`cat $PBS_NODEFILE` --hpx:endnodes
 ```
 
 ### Running HPX applications with MPI selected as the parcelport
