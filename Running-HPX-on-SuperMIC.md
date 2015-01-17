@@ -26,7 +26,7 @@ source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2
 
 ### [Boost](http://www.boost.org/) libraries
 
-[Boost 1.55](http://www.boost.org/users/history/version_1_55_0.html) can be loaded with: `module load boost/1.55.0/INTEL-14.0.2`. If you need another version of Boost, you need to [download](http://www.boost.org/users/download/) and [compile](http://www.boost.org/build/doc/html/) it yourself.
+[Boost 1.55](http://www.boost.org/users/history/version_1_55_0.html) and can be loaded with: `module load boost/1.55.0/INTEL-14.0.2`. If you need another version of Boost, you need to [download](http://www.boost.org/users/download/) and [compile](http://www.boost.org/build/doc/html/) it yourself.
 
 ### HPX prerequisite libraries
 
@@ -35,14 +35,14 @@ source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2
 
 ### Other software
 
-* [CMake](http://www.cmake.org/) 2.8.12 is available can be loaded with: `module load cmake/2.8.12/INTEL-14.0.2`
-* [Python](https://www.python.org/) 2.7.7 is available can be loaded with: `module load python/2.7.7-anaconda`. This module is the [Anaconda Python distribution](http://continuum.io/downloads) and comes with many scientific packages. For more information about Anaconda Python, visit http://docs.continuum.io/anaconda/pkg-docs.html.
+* [CMake](http://www.cmake.org/) 2.8.12 is available and can be loaded with: `module load cmake/2.8.12/INTEL-14.0.2`
+* [Python](https://www.python.org/) 2.7.7 is available and can be loaded with: `module load python/2.7.7-anaconda`. This module is the [Anaconda Python distribution](http://continuum.io/downloads) and comes with many scientific packages. For more information about Anaconda Python, visit http://docs.continuum.io/anaconda/pkg-docs.html.
 
 ### Debugging Tools
 
-* [Valgrind](http://valgrind.org/) 3.9.0 is available can be loaded with `module load valgrind/3.9.0/GCC-4.9.0`.
-* [DDT](http://www.allinea.com/knowledge-center/tutorials) 4.2.1 is available can be loaded with `module load ddt/4.2.1`.
-* [TotalView](https://computing.llnl.gov/tutorials/totalview/) 8.12.1 is available can be loaded with `module load totalview/8.12.1`.
+* [Valgrind](http://valgrind.org/) 3.9.0 is available and can be loaded with `module load valgrind/3.9.0/GCC-4.9.0`.
+* [DDT](http://www.allinea.com/knowledge-center/tutorials) 4.2.1 is available and can be loaded with `module load ddt/4.2.1`.
+* [TotalView](https://computing.llnl.gov/tutorials/totalview/) 8.12.1 is available and can be loaded with `module load totalview/8.12.1`.
 
 ## Compilation
 
