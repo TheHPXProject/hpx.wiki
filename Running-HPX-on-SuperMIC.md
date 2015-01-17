@@ -146,4 +146,4 @@ To see queue information: `qstat -q`
 
 To cancel a job do: `qdel <job-id>` where `job-id` is the id of the task
 
-For more information about job scheduling, take a look at the [How to Use HPX Applications with PBS](http://stellar-group.github.io/hpx/docs/html/hpx/tutorial/getting_started/unix_pbs.html) in [HPX Documentation](http://stellar-group.github.io/hpx/docs/html/) or visit http://www.hpc.lsu.edu/docs/pbs.php and 
+For more information about job scheduling, take a look at the [How to Use HPX Applications with PBS](http://stellar-group.github.io/hpx/docs/html/hpx/tutorial/getting_started/unix_pbs.html) in [HPX Documentation](http://stellar-group.github.io/hpx/docs/html/) or visit http://www.hpc.lsu.edu/docs/pbs.php .
