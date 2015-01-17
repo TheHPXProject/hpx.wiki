@@ -26,7 +26,7 @@ source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2
 
 ### [Boost](http://www.boost.org/) libraries
 
-[Boost 1.55](http://www.boost.org/users/history/version_1_55_0.html) and can be loaded with: `module load boost/1.55.0/INTEL-14.0.2`. If you need another version of Boost, you need to [download](http://www.boost.org/users/download/) and [compile](http://www.boost.org/build/doc/html/) it yourself.
+[Boost 1.55](http://www.boost.org/users/history/version_1_55_0.html) can be loaded with: `module load boost/1.55.0/INTEL-14.0.2`. If you need another version of Boost, you need to [download](http://www.boost.org/users/download/) and [compile](http://www.boost.org/build/doc/html/) it yourself.
 
 ### HPX prerequisite libraries
 
