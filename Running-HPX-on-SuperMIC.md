@@ -82,7 +82,7 @@ To schedule the script, run the following:
 
     $ qsub example.pbs
 
-### Running HPX applications with TCP parcelports
+### Running HPX applications with TCP parcelport
 
 Running TCP HPX applications on SuperMIC can be done by using the `pbsdsh` command. Since `pbsdsh` does not pass some of the environment variables, most notably `LD_LIBRARY_PATH`, to the application, you need to use a setup script that prepares the environment before the actual run. Your script on SuperMIC might look like this:
 
