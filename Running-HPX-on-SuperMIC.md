@@ -1,7 +1,7 @@
 ## About
 > SuperMIC contains a total of 382 nodes, each with two 10-core 2.8GHz Intel Ivy Bridge-EP processors. 380 compute nodes each have 64 GB of memory and 500 GB of local HDD storage. 360 of the compute nodes have 2 Intel Xeon Phi 7120P coprocessors. 20 of the compute nodes have 1 Intel Xeon Phi 7120P coprocessor and 1 NVIDIA Tesla K20X.
 
-SuperMIC uses [Torque](http://www.adaptivecomputing.com/products/open-source/torque/) as its batch scheduler. The official documentation for SuperMIC can be viewed at http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC.
+SuperMIC uses [Torque](http://www.adaptivecomputing.com/products/open-source/torque/) 3.0.6 as its batch scheduler. The official documentation for SuperMIC can be viewed at http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC.
 
 ## Software
 
@@ -24,19 +24,25 @@ source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2
 
 * You can load GCC 4.9 with `module load gcc/4.9.0`, but note that Intel compilers have issues with GCC 4.9's headers, so you will have to unload GCC if it's loaded (e.g.: `module unload gcc/4.9.0`) should you need to use Intel compilers.
 
-### [Boost](http://www.boost.org/)
+### [Boost](http://www.boost.org/) libraries
 
 [Boost 1.55](http://www.boost.org/users/history/version_1_55_0.html) can be loaded with: `module load boost/1.55.0/INTEL-14.0.2`. If you need another version of Boost, you need to [download](http://www.boost.org/users/download/) and [compile](http://www.boost.org/build/doc/html/) it yourself.
+
+### HPX prerequisite libraries
+
+* [HDF 5](http://www.hdfgroup.org/HDF5/) 1.8.12 is available and can be loaded with: `module load hdf5/1.8.12/INTEL-140-MVAPICH2-2.0`.
+* [libunwind](http://www.nongnu.org/libunwind/), [jemalloc](http://www.canonware.com/jemalloc/), [gperftools](https://code.google.com/p/gperftools/), and [hwloc](http://www.open-mpi.org/projects/hwloc/) are not currently available as modules and have to be downloaded and compiled from their respective developers web pages.
 
 ### Other software
 
 * [CMake](http://www.cmake.org/) 2.8.12 is available can be loaded with: `module load cmake/2.8.12/INTEL-14.0.2`
 * [Python](https://www.python.org/) 2.7.7 is available can be loaded with: `module load python/2.7.7-anaconda`. This module is the [Anaconda Python distribution](http://continuum.io/downloads) and comes with many scientific packages. For more information about Anaconda Python, visit http://docs.continuum.io/anaconda/pkg-docs.html.
 
-### HPX prerequisite libraries
+### Debugging Tools
 
-* [HDF 5](http://www.hdfgroup.org/HDF5/) 1.8.12 is available and can be loaded with: `module load hdf5/1.8.12/INTEL-140-MVAPICH2-2.0`.
-* [libunwind](http://www.nongnu.org/libunwind/), [jemalloc](http://www.canonware.com/jemalloc/), [gperftools](https://code.google.com/p/gperftools/), and [hwloc](http://www.open-mpi.org/projects/hwloc/) are not currently available as modules and have to be downloaded and compiled from their respective developers web pages.
+* [Valgrind](http://valgrind.org/) 3.9.0 is available can be loaded with `module load valgrind/3.9.0/GCC-4.9.0`.
+* [DDT](http://www.allinea.com/knowledge-center/tutorials) 4.2.1 is available can be loaded with `module load ddt/4.2.1`.
+* [TotalView](https://computing.llnl.gov/tutorials/totalview/) 8.12.1 is available can be loaded with `module load totalview/8.12.1`.
 
 ## Compilation
 
