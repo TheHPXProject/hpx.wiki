@@ -1,7 +1,7 @@
 ## About
 > SuperMIC contains a total of 382 nodes, each with two 10-core 2.8GHz Intel Ivy Bridge-EP processors. 380 compute nodes each have 64 GB of memory and 500 GB of local HDD storage. 360 of the compute nodes have 2 Intel Xeon Phi 7120P coprocessors. 20 of the compute nodes have 1 Intel Xeon Phi 7120P coprocessor and 1 NVIDIA Tesla K20X.
 
-SuperMIC uses [Torque](http://www.adaptivecomputing.com/products/open-source/torque/) as its batch scheduler. The official documentation for SuperMIC can be viewed at http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC
+SuperMIC uses [Torque](http://www.adaptivecomputing.com/products/open-source/torque/) as its batch scheduler. The official documentation for SuperMIC can be viewed at http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC.
 
 ## Software
 
@@ -9,7 +9,7 @@ SuperMIC uses [modules](http://modules.sourceforge.net/) to manage the available
 
 You can find the list of available modules by doing a `module avail` or you can also check the cluster's software [documentation](http://www.hpc.lsu.edu/docs/guides/index.php#name).
 
-You can load any module you wish with `module load <package-name>`
+You can load any module you wish with `module load <package-name>`.
 
 ### Compilers
 
@@ -26,8 +26,7 @@ source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2
 
 ### [Boost](http://www.boost.org/)
 
-* [Boost 1.55](http://www.boost.org/users/history/version_1_55_0.html) can be loaded with: `module load boost/1.55.0/INTEL-14.0.2`
-* If you need any other version of boost, you need to [download](http://www.boost.org/users/download/) and [compile it](http://www.boost.org/build/doc/html/) yourself.
+[Boost 1.55](http://www.boost.org/users/history/version_1_55_0.html) can be loaded with: `module load boost/1.55.0/INTEL-14.0.2`. If you need another version of Boost, you need to [download](http://www.boost.org/users/download/) and [compile](http://www.boost.org/build/doc/html/) it yourself.
 
 ### Other software
 
@@ -36,12 +35,12 @@ source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2
 
 ### HPX prerequisite libraries
 
-* [HDF 5](http://www.hdfgroup.org/HDF5/) 1.8.12 is available and can be loaded with: `module load hdf5/1.8.12/INTEL-140-MVAPICH2-2.0`
+* [HDF 5](http://www.hdfgroup.org/HDF5/) 1.8.12 is available and can be loaded with: `module load hdf5/1.8.12/INTEL-140-MVAPICH2-2.0`.
 * [libunwind](http://www.nongnu.org/libunwind/), [jemalloc](http://www.canonware.com/jemalloc/), [gperftools](https://code.google.com/p/gperftools/), and [hwloc](http://www.open-mpi.org/projects/hwloc/) are not currently available as modules and have to be downloaded and compiled from their respective developers web pages.
 
 ## Compilation
 
-For information about the compilation process take a look at the [HPX Manual](http://stellar-group.github.io/hpx/docs/html/hpx/manual.html) and [Build recipes](http://stellar-group.github.io/hpx/docs/html/hpx/manual/build_system/building_hpx/build_recipes.html) in [HPX Documentation](http://stellar-group.github.io/hpx/docs/html)
+For information about the compilation process take a look at the [HPX Manual](http://stellar-group.github.io/hpx/docs/html/hpx/manual.html) and [Build recipes](http://stellar-group.github.io/hpx/docs/html/hpx/manual/build_system/building_hpx/build_recipes.html) in [HPX Documentation](http://stellar-group.github.io/hpx/docs/html).
 
 ## Running
 
@@ -83,7 +82,7 @@ To schedule the script, run the following:
 
     $ qsub example.pbs
 
-### Running TCP-based HPX applications
+### Running HPX applications with TCP parcelports
 
 Running TCP HPX applications on SuperMIC can be done by using the `pbsdsh` command. Since `pbsdsh` does not pass some of the environment variables, most notably `LD_LIBRARY_PATH`, to the application, you need to use a setup script that prepares the environment before the actual run. Your script on SuperMIC might look like this:
 
@@ -109,7 +108,7 @@ Where `setup-script` is the absolute path to the setup script, `hpx-application`
 pbsdsh -u $HOME/hpx/env.sh $HOME/hpx/tcp/bin/hello_world --hpx:nodes=`cat $PBS_NODEFILE` --hpx:endnodes
 ```
 
-### Running MPI-based HPX applications
+### Running HPX applications with MPI parcelport
 
 Running TCP HPX applications can be run on SuperMIC with `mpirun` command. In order to run a HPX application you can use the following command:
 
@@ -138,12 +137,12 @@ priority | 168:00:00 | 128 | - | -
 
 Use `qstat` to check the status of a job. This returns a brief status report of all your jobs that are either queued or running.
 
-To view from a particular user: `qstat -u <user-name>` e.g. To view your own jobs: ``qstat -u `whoami` ``
+To view from a particular user: `qstat -u <user-name>` e.g. To view your own jobs: ``qstat -u `whoami` ``.
 
-To see queue information: `qstat -q`
+To see queue information: `qstat -q`.
 
 ### Cancelling a job
 
-To cancel a job do: `qdel <job-id>` where `job-id` is the id of the task
+To cancel a job do: `qdel <job-id>` where `job-id` is the id of the task.
 
-For more information about job scheduling, take a look at the [How to Use HPX Applications with PBS](http://stellar-group.github.io/hpx/docs/html/hpx/tutorial/getting_started/unix_pbs.html) in [HPX Documentation](http://stellar-group.github.io/hpx/docs/html/) or visit http://www.hpc.lsu.edu/docs/pbs.php .
+For more information about job scheduling, take a look at the [How to Use HPX Applications with PBS](http://stellar-group.github.io/hpx/docs/html/hpx/tutorial/getting_started/unix_pbs.html) in [HPX Documentation](http://stellar-group.github.io/hpx/docs/html/) or visit http://www.hpc.lsu.edu/docs/pbs.php.
