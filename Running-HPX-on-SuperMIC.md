@@ -134,9 +134,9 @@ The following queues are available on SuperMIC:
 
 Queue | Walltime | Nodes | Max Allocation Allowed | Comment
 --- | --- | --- | --- | ---
-workq | 72:00:00 | 128 | 128 | Regular Queue
-checkpt | 72:00:00 | 360 | 160 | Regular Queue
-hybrid | 72:00:00 | 20 | - | Xeon Phi 7120P/NVIDIA Tesla K20X
+workq | 72:00:00 | 128 | 128 | Regular Queue, 2 x Xeon Phi 7120P
+checkpt | 72:00:00 | 360 | 160 | 2 x Xeon Phi 7120P
+hybrid | 72:00:00 | 20 | - | 1 x Xeon Phi 7120P and 1 NVIDIA Tesla K20X
 priority | 168:00:00 | 128 | - | -
 
 ### Viewing Queue Information
