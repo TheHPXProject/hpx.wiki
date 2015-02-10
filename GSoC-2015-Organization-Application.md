@@ -18,15 +18,15 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 
 ### Has your organization participated in past Google Summer of Codes? (yes/no)
 
-  no
+  Yes
 
 ### If you answered “yes” to the question above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
 
-  n/a
+  Last year our team was assigned three students. We were successfully able to mentor two students throughout the summer who were able to produce excellent results. [Elaborate here] One of the students, however, we were unable to reach [insert some specifics here].
 
 ### If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?
 
-  Yes, we applied in 2013 but didn't get accepted.
+  N/a
 
 ### Does your organization have an application template you would like to see students use? If so, please provide it now.
 
@@ -74,7 +74,7 @@ In the past, we've discovered that a major key to sticky contributors is close p
 
 ### Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
 
-Boost is going to vouch for us. They are a succesful project being part of GSoC since the beginning.
+Boost is going to vouch for us. They are a successful project being part of GSoC since the beginning.
 
 ### Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
 
