@@ -191,11 +191,11 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Mentor:** Patricia Grubel (pagrubel@nmsu.edu) and Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu)
 
 ### Create an HPX communicator for Trilinos project Teuchos Subpackage
-* **Abstract:** The trilinos project (http://trilinos.org/) consists of many libraries for HPC applications in several capability areas (http://trilinos.org/capability-areas/). Communication between parallel processes is handled by an abstract communication API (http://trilinos.org/docs/dev/packages/teuchos/doc/html/index.html#TeuchosComm_src) which currently has implementations for MPI and serial only. Extending the implementation with an HPX backend would permit any of the Teuchos enabled Trilinos libraries to run in parallel using HPX in place of MPI. Of particular interest is the mesh partitioning library Zoltan2 (http://trilinos.org/packages/zoltan2/) which would be used as a test case for the new communications interface. Note that some new collective HPX algorithnms may be required to fulfill the API requirements (see All to All Communications project above).
+* **Abstract:** The trilinos project (http://trilinos.org/) consists of many libraries for HPC applications in several capability areas (http://trilinos.org/capability-areas/). Communication between parallel processes is handled by an abstract communication API (http://trilinos.org/docs/dev/packages/teuchos/doc/html/index.html#TeuchosComm_src) which currently has implementations for MPI and serial only. Extending the implementation with an HPX backend would permit any of the Teuchos enabled Trilinos libraries to run in parallel using HPX in place of MPI. Of particular interest is the mesh partitioning library Zoltan2 (http://trilinos.org/packages/zoltan2/) which would be used as a test case for the new communications interface. Note that some new collective HPX algorithms may be required to fulfill the API requirements (see All to All Communications project above).
 * **Difficulty:** Medium-Hard
 * **Expected result:** A demo application for partitioning meshes using HPX and Zoltan.
-* **Knowledge Prerequisite:** C, C++, MPI
-* **Mentor:** John Biddiscombe (biddisco@cscs.ch) 
+* **Knowledge Prerequisite:** C, C++, (MPI)
+* **Mentor:** John Biddiscombe (biddisco at cscs.ch) 
 
 ### Project: Template
 * **Abstract:**
