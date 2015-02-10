@@ -21,6 +21,7 @@
  * [Bug Hunter](#bug-hunter)
  * [Port Graph500 Benchmark to HPX](#port-graph500)
  * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
+ * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
  * [Project Template](#project-template)
 
 ## Introduction
