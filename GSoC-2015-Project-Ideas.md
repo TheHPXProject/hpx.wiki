@@ -195,7 +195,7 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Difficulty:** Medium-Hard
 * **Expected result:** A demo application for partitioning meshes using HPX and Zoltan.
 * **Knowledge Prerequisite:** C, C++, (MPI)
-* **Mentor:** John Biddiscombe (biddisco at cscs.ch) 
+* **Mentor:** John Biddiscombe (biddisco at cscs.ch) and Thomas Heller (thom.heller at gmail.com)
 
 ### Project: Template
 * **Abstract:**
