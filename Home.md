@@ -7,9 +7,10 @@
   * [[Running HPX on Hermione]]
   * [[Running HPX on SuperMIC]]
   * [[Running HPX on an MPI Cluster]]
-* Google Summer of Code 2015
-  * [[GSoC 2015 Organization Application]]
+* Google Summer of Code
   * [[GSoC 2015 Project Ideas]]
+  * [[GSoC 2015 Organization Application]]
+  * [[GSoC Submission Template]]
   * [[GSoC Archive]]
 * Documentation Projects
   * [[Numa Awareness in Performance Test]]
