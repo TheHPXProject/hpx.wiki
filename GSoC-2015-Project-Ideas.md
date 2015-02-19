@@ -192,7 +192,7 @@ more work needs to be applied to have everything working in an acceptable manner
 
 ### Implement a HPX debugger
 * **Abstract:** It is currently unreasonably hard to debug large scale HPX applications. This is mainly due to the fact that debuggers don't understand user-level threads. In addition, extracting useful information out of the current runtime state proves to be incredibly hard with gdb or lldb. In order to remedy this shortcoming, HPX users need to have the ability to 1) easily attach a debugger to a running large scale application on a supercomputer and 2) Implement pretty printers and
-intrinsic runtime capabilities to help debugging running HPX applications. A first implementation of this is available at https://github.com/STEllAR-GROUP/hpx/tree/master/tools/gdb)
+intrinsic runtime capabilities to help debugging running HPX applications. A first implementation of this is available at (https://github.com/STEllAR-GROUP/hpx/tree/master/tools/gdb)
 * **Difficulty:** Easy-Medium
 * **Expected result:** Major improvement of the debugging experience of HPX applications.
 * **Knowledge Prerequisite:** C++, Python, gdb
