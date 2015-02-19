@@ -103,7 +103,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Difficulty:** Medium-Hard
 * **Expected result:** A propotypical implementation running on an order of 1000 compute nodes
 * **Knowledge Prerequisite:** C++
-* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com)
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Andreas Schäfer (andreas.schaefer at fau.de)
 
 ### Implement a Plugin Mechanism for Thread schedulers
 * **Abstract:** Revise the thread scheduling subsystem of HPX such that it is more pluggable and allows for more fine grain control over what scheduler to use for the execution of a particular section of the user code. The proposal to the C++ Standards committee proposing work executors (see [N3562](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3562.pdf)) seems to provide a good starting point for a possible interface. Also, some initial work has been done already. However,
@@ -132,7 +132,7 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Difficulty:** Medium-Hard
 * **Expected result:** Implement benchmarks and provide performance results for the implemented algorithms
 * **Knowledge Prerequisite:** C++
-* **Mentor:** Thomas Heller (thom.heller at gmail.com)
+* **Mentor:** Thomas Heller (thom.heller at gmail.com) and Andreas Schäfer (andreas.schaefer at fau.de)
 
 ### Distributed Component Placement
 * **Abstract:** Implement a EDSL to specify the placement policies for components. This could be done similar to [Chapels Domain Maps] (http://chapel.cray.com/tutorials/SC12/SC12-6-DomainMaps.pdf). In Addition, allocators can be built on top of those domain maps to use with C++ standard library containers. This is one of the key features to allow users to efficiently write parallel algorithms without having them worried to much about the initial placement of their distributed objects in the Global Address space
