@@ -22,6 +22,7 @@
  * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
  * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
  * [Implement a HPX debugger](#implement-a-hpx-debugger)
+ * [SIMD Wrapper for ARM NEON, Intel AVX512 & KNC](#simd-wrapper)
  * [Project Template](#project-template)
 
 ## Introduction
@@ -61,6 +62,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
 * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
 * [Implement a HPX debugger](#implement-a-hpx-debugger)
+* [SIMD Wrapper for ARM NEON, Intel AVX512 & KNC](#simd-wrapper)
 * [Project Template](#project-template)
 
 ### Create an HPX backend for the ISPC Compiler
@@ -197,6 +199,14 @@ intrinsic runtime capabilities to help debugging running HPX applications. A fir
 * **Expected result:** Major improvement of the debugging experience of HPX applications.
 * **Knowledge Prerequisite:** C++, Python, gdb
 * **Mentor:** Thomas Heller (thom.heller at gmail.com) and Zach Byerly (zbyerly at gmail.com)
+
+### SIMD Wrapper for ARM NEON, Intel AVX512 & KNC
+* **Abstract:** Vectorization is imperative for writing highly efficient numerical kernels. The goal this project is to extend the already existing SIMD wrappers in LibFlatArray ( https://github.com/STEllAR-GROUP/libflatarray/blob/master/src/short_vec.hpp ) to further architectures (e.g. ARM NEON, Intel AVX512, Intel IMCI, CUDA etc.) and/or to extend the capabilities of these wrappers.
+
+* **Difficulty:** Easy-Medium
+* **Expected result:** Implementation of short_vec class for ARM NEON and Intel AVX512 and IMCI
+* **Knowledge Prerequisite:** C++, SSE/AVX
+* **Mentor:** Andreas Schäfer (andreas.schaefer at fau.de)
 
 ### Project: Template
 * **Abstract:**
