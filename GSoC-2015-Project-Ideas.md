@@ -5,7 +5,6 @@
 3. ***[Project Ideas](#project-ideas)***
  * [Create an HPX backend for the ISPC Compiler](#create-an-hpx-backend-for-the-ispc-compiler)
  * [Create an HPX backend for Thrust](#create-an-hpx-backend-for-thrust)
- * [Create an HPX backend for the Intel OpenMP Runtime library](#create-an-hpx-backend-for-the-intel-openmp-runtime-library)
  * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
  * [Port HPX to IOS](#port-hpx-to-ios)
  * [Implement a Map/Reduce Framework](#implement-a-mapreduce-framework)
@@ -19,7 +18,7 @@
  * [Add a mechanism to integrate C++AMP with HPXCL](#add-a-mechanism-to-integrate-camp-with-hpxcl)
  * [Coroutine like Interface](#coroutine-like-interface)
  * [Bug Hunter](#bug-hunter)
- * [Port Graph500 Benchmark to HPX](#port-graph500)
+ * [Port the Graph500 Benchmark to HPX](#port-graph500)
  * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
  * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
  * [Project Template](#project-template)
@@ -44,7 +43,6 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 * [Create an HPX backend for the ISPC Compiler](#create-an-hpx-backend-for-the-ispc-compiler)
 * [Create an HPX backend for Thrust](#create-an-hpx-backend-for-thrust)
-* [Create an HPX backend for the Intel OpenMP Runtime library](#create-an-hpx-backend-for-the-intel-openmp-runtime-library)
 * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
 * [Port HPX to IOS](#port-hpx-to-ios)
 * [Implement a Map/Reduce Framework](#implement-a-mapreduce-framework)
@@ -58,7 +56,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Add a mechanism to integrate C++AMP with HPXCL](#add-a-mechanism-to-integrate-camp-with-hpxcl)
 * [Coroutine like Interface](#coroutine-like-interface)
 * [Bug Hunter](#bug-hunter)
-* [Port Graph500 Benchmark to HPX](#port-graph500)
+* [Port the Graph500 Benchmark to HPX](#port-graph500)
 * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
 * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
 * [Project Template](#project-template)
@@ -68,7 +66,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Difficulty:** Easy-Medium
 * **Expected result:** The minimal expectations for that project is to have a functional HPX backend for ISPC. Benchmark results need to be presented showing the impact of the proposed backend.
 * **Knowledge Prerequisite:** C++
-* **Mentor:** Thomas Heller (thom.heller at gmail.com)
+* **Mentor:** Thomas Heller (thom.heller at gmail.com) and Hartmut Kaiser (hartmut.kaiser at gmail.com)
 
 ### Create an HPX backend for Thrust
 * **Abstract:** [Thrust](http://thrust.github.com/) is a library resembling the C++ Standard Template Library (STL). It provides an abstraction of C++ containers and parallel algorithms over different backend implementations (such as CUDA, OpenMP, and CPU). HPX sorely misses a parallel and distrbuted container and algorithm module. This project should use Thrust to implement such a module on top of HPX.
@@ -76,13 +74,6 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Expected result:** A proof of concept backend for Thrust with benchmark results
 * **Knowledge Prerequisite:** C++, CUDA or STL
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
-
-### Create an HPX backend for the Intel OpenMP Runtime library
-* **Abstract:** OpenMP is one of the most important entry level tools to parallelism: It provides an easy to use pragma based API to add parallelism to almost any kind of code. The [Intel OpenMP Runtime Library](https://www.openmprtl.org/) provides a [documented API](https://www.openmprtl.org/sites/default/files/resources/libomp_20131209_manual.pdf) to hook any parallel runtime system (in our case HPX) to the compiler generated parallel code. The runtime library interface is supported by almost any major compiler (Intel Compiler collection, Gnu Compiler Collection and Clang). The goal of this project is to allow HPX users to write OpenMP code without having to leave the comfortzone of the HPX runtime.
-* **Difficulty:** Medium-Hard
-* **Expected result:** A proof of concept backend for OpenMP with benchmark results
-* **Knowledge Prerequisite:** C++, preferrably some knowledge about OpenMP
-* **Mentor:** Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu)
 
 ### Optimize the BlueGene/Q port of HPX
 * **Abstract:** The BlueGene/Q (BG/Q) is a supercomputer architecture from IBM which is equipped with an embedded PowerPC CPU (SoC). One of the key features of this architecture is a in-order CPU Design with a total of 64 hardware threads providing fast context switches between threads. In addition, IBM equipped the BG/Q with a network interface on chip which comes with an Active Message library (PAMI). Active Messages and one sided communication are one of the key concepts within HPX. Fast context switches and a networking layer taylored towards the needs of HPX lead to the fact that this system is a perfect match for HPX. In order to fully utilize such a machine, a fast user level context switching as well as a parcelport based on the PAMI library need to be provided. Access to a BG/Q will be provided.
@@ -111,7 +102,7 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Difficulty:** Easy-Medium
 * **Expected result:** All existing schedulers need to converted to the plugin system and at least one example code needs to show the advantages of executors.
 * **Knowledge Prerequisite:** C++
-* **Mentor:** Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu) and Patricia Grubel (pagrubel@nmsu.edu)
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Patricia Grubel (pagrubel at nmsu.edu)
 
 ### Create parcelport based on websockets
 * **Abstract:** Create a new parcelport which is based on websockets. The [Websockets++](http://www.zaphoyd.com/websocketpp) library seems to be a perfect starting point to avoid having to dig into the websocket protocol too deeply.
@@ -125,7 +116,7 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Difficulty:** Medium
 * **Expected result:** Demonstrate functioning bindings by implementing small example scripts for different simple use cases
 * **Knowledge Prerequisite:** C++, Python or Lua
-* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com)
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Adrian Serio (aserio at cct.lsu.edu)
 
 ### All to All Communications
 * **Abstract:** Design and implement efficient all-to-all communication LCOs. While MPI provides mechanisms for [broadcasting](http://www.mpi-forum.org/docs/mpi22-report/node93.htm#Node93), [scattering](http://www.mpi-forum.org/docs/mpi22-report/node97.htm#Node97) and [gathering](http://www.mpi-forum.org/docs/mpi22-report/node95.htm#Node95) with all MPI processes inside a communicator, HPX currently misses this feature. It should be possible to exploit the Active Global Address Space to mimic global all-to-all communications without the need to actually communicate with every participating locality. Different strategies should be implemented and tested. A first and very basic [implementation of broadcast](https://github.com/STEllAR-GROUP/hpx/blob/master/hpx/lcos/broadcast.hpp) already exisits which tries to tackle the above described problem, however, more strategies to granularity control and locality exploitation need to be investigated an implemented.
@@ -139,7 +130,7 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Difficulty:** Medium-Hard
 * **Expected result:** Provide at least one policy which automatically creates components in the global address space
 * **Knowledge Prerequisite:** C++
-* **Mentor:** Thomas Heller (thom.heller at gmail.com) and Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu)
+* **Mentor:** Thomas Heller (thom.heller at gmail.com) and Hartmut Kaiser (hartmut.kaiser at gmail.com)
 
 ### A C++ Runtime Replacement
 * **Abstract:** Turn HPX into a replacement for the C++ runtime. We currently need to manually "lift" regular functions to HPX threads in order to have all the information for user-level threading available. This project should research the steps that need to be taken to implement a HPX C++ runtime replacement and provide a first proof of concept implementation for a platform of choice.
@@ -149,25 +140,25 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
 ### A Free Resumable functions implementation
-* **Abstract:** Implement resumable functions either in g++ or clang. This should be based on the corresponding proposal to the C++ standardization committee (see [N3858](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n3858.pdf). While this is not a project which directly related HPX, having resumable functions available and integrated with `hpx::future` would allow to improve the performance and readability of asynchronous code. This project sounds to be huge - but it actually shouldn't be too difficult to realize.
+* **Abstract:** Implement resumable functions either in g++ or clang. This should be based on the corresponding proposal to the C++ standardization committee (see [N4286](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4286.pdf). While this is not a project which directly related HPX, having resumable functions available and integrated with `hpx::future` would allow to improve the performance and readability of asynchronous code. This project sounds to be huge - but it actually shouldn't be too difficult to realize.
 * **Difficulty:** Medium-Hard
-* **Expected result:** Demonstrating the `__resumable`/`__await` functionality with appropriate tests
+* **Expected result:** Demonstrating the `await` functionality with appropriate tests
 * **Knowledge Prerequisite:** C++, knowledge of how to extend clang or gcc is clearly advantageous
-* **Mentor:** Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu)
+* **Mentor:** Agustín Bergé (k at fusionfenix.com) and Hartmut Kaiser (hartmut.kaiser at gmail.com)
 
 ### Add a mechanism to integrate C++AMP with HPXCL
 * **Abstract:** The [HPXCL](https://github.com/STEllAR-GROUP/hpxcl) project strives to build an infrastructure integrating GPGPUs (CUDA and OpenCL based) into HPX by allowing to manage those tasks transparently together with 'normal' HPX thread asynchrony. We would like to do the same (or similar) with C++AMP. There are two implementatons of C++AMP itself available, the original Microsoft implementation in Visual C++ and the other one supported by the [HSA Foundation](http://hsafoundation.com) (as announced [here](http://hsafoundation.com/bringing-camp-beyond-windows-via-clang-llvm/))
 * **Difficulty:** medium-hard
 * **Expected result:** Demonstrating a nicely integrated C++AMP kernel with a simple HPX program
 * **Knowledge Prerequisite:** C++, C++AMP, GPGPUs (CUDA or OpenCL experience might be helpful)
-* **Mentor:** Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu), Thomas Heller (thom.heller at gmail.com), and Artur Laksberg (arturl at microsoft.com)
+* **Mentor:** Agustín Bergé (k at fusionfenix.com) and Thomas Heller (thom.heller at gmail.com)
 
 ### Coroutine like Interface
 * **Abstract:** HPX is an excellent runtime system for doing task based parallelism. In its current form however results of tasks can only be expressed in terms of returning from a function. However, there are scenarios where this is not sufficient. One example would be lazy ranges of integers (For example fibonacci, 0 to n, etc.). For those a generator/yield construct would be perfect!
 * **Difficulty:** Easy-Medium
 * **Expected result:** Implement yield and demonstrate on at least one example
 * **Knowledge Prerequisite:** C++
-* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu)
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
 ### Bug Hunter
 * **Abstract:** In addition to our extensive ideas list, there are several active tickets listed in our [issue tracker](https://github.com/STEllAR-GROUP/hpx/issues) which are worth tackling as a separate project. Feel free to talk to us if you find something which is interesting to you. A prospective student should pick at least one ticket with medium to hard difficulty and discuss how it could be solved
@@ -176,19 +167,19 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
-### Port Graph500 Benchmark to HPX
-* **Abstract:** Implement Graph500 using the HPX Runtime System. Graph500 is the benchmark used by HPC industry to model important factors of many modern parallel analytical workloads. The Graph500 list is a performance list of systems using the benchmark and was designed to augment the Top 500 list. The current Graph500 benchmarks are implemented using OpenMP and MPI. HPX is well suited for the fine-grain and irregular workloads of graph applications. Porting Graph500 to HPX would require replacing the inherent barrier synchronization with asynchronous communications of HPX, producing a new benchmark for the HPC community as well as an addition to the HPX benchmark suite. See http://www.graph500.org/ for information on the present Graph500. 
+### Port the Graph500 Benchmark to HPX
+* **Abstract:** Implement Graph500 using the HPX Runtime System. Graph500 is the benchmark used by HPC industry to model important factors of many modern parallel analytical workloads. The Graph500 list is a performance list of systems using the benchmark and was designed to augment the Top 500 list. The current Graph500 benchmarks are implemented using OpenMP and MPI. HPX is well suited for the fine-grain and irregular workloads of graph applications. Porting Graph500 to HPX would require replacing the inherent barrier synchronization with asynchronous communications of HPX, producing a new benchmark for the HPC community as well as an addition to the HPX benchmark suite. See http://www.graph500.org/ for information on the present Graph500 implementations.
 * **Difficulty:** Medium
-* **Expected result:** New implementation of Graph500 benchmark.
+* **Expected result:** New implementation of the Graph500 benchmark.
 * **Knowledge Prerequisite:** C++
-* **Mentor:** Patricia Grubel (pagrubel@nmsu.edu) and Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu)
+* **Mentor:** Patricia Grubel (pagrubel at nmsu.edu) and Thomas Heller (thom.heller at gmail.com)
 
 ### Port Mantevo mini App(s) to HPX
-* **Abstract:** Implement a version of one or more mini apps from the Mantevo project (http://mantevo.org/) using HPX Runtime System. We are interested in mini applications ported to HPX that have irregular workloads. Some of these are under development and we will have access to them in addition to those listed on the site. On the site, MiniFE and phdMESH would be a good additions to include in HPX benchmark suites. Porting the mini apps would require porting the apps from C to C++ and replacing the inherent barrier sycnhronization with HPX's asynchronous communication. This project would be a great addition to the HPX benchmark suite and the HPC community. 
+* **Abstract:** Implement a version of one or more mini apps from the Mantevo project (http://mantevo.org/) using HPX Runtime System. We are interested in mini applications ported to HPX that have irregular workloads. Some of these are under development and we will have access to them in addition to those listed on the site. On the site, MiniFE and phdMESH would be a good additions to include in HPX benchmark suites. Porting the mini apps would require porting the apps from C to C++ and replacing the inherent barrier sycnhronization with HPX's asynchronous communication. This project would be a great addition to the HPX benchmark suite and the HPC community.
 * **Difficulty:** Medium
 * **Expected result:** New implementation of a Mantevo mini app or apps.
 * **Knowledge Prerequisite:** C, C++
-* **Mentor:** Patricia Grubel (pagrubel@nmsu.edu) and Bryce Adelstein-Lelbach (blelbach at cct.lsu.edu)
+* **Mentor:** Patricia Grubel (pagrubel at nmsu.edu) and Thomas Heller (thom.heller at gmail.com)
 
 ### Create an HPX communicator for Trilinos project Teuchos Subpackage
 * **Abstract:** The trilinos project (http://trilinos.org/) consists of many libraries for HPC applications in several capability areas (http://trilinos.org/capability-areas/). Communication between parallel processes is handled by an abstract communication API (http://trilinos.org/docs/dev/packages/teuchos/doc/html/index.html#TeuchosComm_src) which currently has implementations for MPI and serial only. Extending the implementation with an HPX backend would permit any of the Teuchos enabled Trilinos libraries to run in parallel using HPX in place of MPI. Of particular interest is the mesh partitioning library Zoltan2 (http://trilinos.org/packages/zoltan2/) which would be used as a test case for the new communications interface. Note that some new collective HPX algorithms may be required to fulfill the API requirements (see all-to-all-communications project above).
