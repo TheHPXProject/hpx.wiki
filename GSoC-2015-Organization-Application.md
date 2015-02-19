@@ -58,9 +58,9 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 
   Thomas Heller (username: sithhell)
 
-### What criteria did you use to select the mentors? Please be as specific as possible.
+### How many potential mentors do you have for this year's program? What criteria did you use to select them?
 
-Previous GSoC experience or new hackers mentoring is an important factor. Otherwise, the mentors are selected according to their involvement in the community and technical skills. We will assign two mentors to each student. This ensures the student to always have someone to guide him even when a mentor is on holidays.
+    We have a total of 7 potential mentors for our organization. Previous GSoC experience or new hackers mentoring is an important factor. Otherwise, the mentors are selected according to their involvement in the community and technical skills, the selected mentors are well connected amongst each other and already cooperate on various other different projects. We will assign two mentors to each student. This ensures the student to always have someone to guide him even when a mentor is on holidays.
 
 ### What is your plan for dealing with disappearing students? Please be as specific as possible.
 
