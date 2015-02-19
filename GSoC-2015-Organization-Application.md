@@ -12,9 +12,9 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 
 ### Why is your organization applying to participate in Google Summer of Code 2015? What do you hope to gain by participating?
 
-  From previous experiences with the Google Summer of Code program (we have several mentors and students participating in earlier years with the Boost organization), we've found that this is an effective way to get students involved in the project, by coding on a specific task with a finite timeline.
+  From previous experiences with the Google Summer of Code program (we have several mentors and students participating in earlier years with the Boost organization, and participating ourselves for the first time last year), we've found that this is an effective way to get students involved in the project, by coding on a specific task with a finite timeline.
 
-  We hope it to be beneficial for the project, as we expect it to give a huge boost to the project. Additionally, it will be beneficial for the students, who will get the chance to write code for an open source project (and get paid for it). We intend to involve students actively, encouraging them to stay after GSoC. 
+  We hope it to be beneficial for the project, as we expect it to give a huge boost to the project. Additionally, it will be beneficial for the students, who will get the chance to write code for an open source project (and get paid for it). We intend to involve students actively, encouraging them to stay after GSoC.
 
 ### Has your organization participated in past Google Summer of Codes? (yes/no)
 
@@ -22,7 +22,7 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 
 ### If you answered “yes” to the question above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
 
-  Last year our team was assigned three students. We were successfully able to mentor two students throughout the summer who were able to produce excellent results. [Elaborate here] One of the students, however, we were unable to reach. The student started out with a good plan but only contacted us at  the very beginning of the session. Since, we did not hear from him after [add a specific date] several of us inquired as to how he was progressing with no response. During the application period and early in the actual coding session he did contact us through both IRC and email. Help is almost always available on the IRC channel since our organization has international participation.
+  Last year our team was assigned three students. We were successfully able to mentor two students throughout the summer who were able to produce excellent results. The code developed by those two students have found their way into the main repository and is used in production. One of the students, however, we were unable to reach. The student started out with a good plan but only contacted us at  the very beginning of the session. Since, we did not hear from him after July 29th. Several of us inquired as to how he was progressing with no response. During the application period and early in the actual coding session he did contact us through both IRC and email. He started out well and delivered some code but seems to have lost interest after the mid term evaluations. Help is almost always available on the IRC channel since our organization has international participation.
 
 ### If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?
 
@@ -36,10 +36,10 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 
   [Boost Software License (BSL)](http://www.boost.org/users/license.html)
 
-### What is the URL for your Ideas list? 
+### What is the URL for your Ideas list?
 
   Please see https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-2015-Project-Ideas
-   
+
 ### What is the main development mailing list for your organization?
 
    mailto:hpx-devel@stellar.cct.lsu.edu
@@ -58,19 +58,19 @@ Previous GSoC experience or new hackers mentoring is an important factor. Otherw
 
 ### What is your plan for dealing with disappearing students? Please be as specific as possible.
 
-If a scheduled meeting is missed, we will begin daily attempts to reach them through multiple forms of communication. We will require a physical address and phone number, and we will confirm the phone number at the start of the program. If we cannot get in touch for 1 week without any advance notice from the student, they will be sent a final warning. If we hear nothing by the following day, they will be failed. Students will be informed of this policy when the program starts and will agree to follow it. 
+If a scheduled meeting is missed, we will begin daily attempts to reach them through multiple forms of communication. We will require a physical address and phone number, and we will confirm the phone number at the start of the program. If we cannot get in touch for 1 week without any advance notice from the student, they will be sent a final warning. If we hear nothing by the following day, they will be failed. Students will be informed of this policy when the program starts and will agree to follow it.
 
 ### What is your plan for dealing with disappearing mentors? Please be as specific as possible.
 
-We have available backup mentors so that students will never be without mentorship, even if the original mentor disappears. We will pursue the same communication methods as with students, and failures will be dealt with by blocking them from any future mentoring. 
+We have available backup mentors so that students will never be without mentorship, even if the original mentor disappears. We will pursue the same communication methods as with students, and failures will be dealt with by blocking them from any future mentoring.
 
 ### What steps will you take to encourage students to interact with your project's community before, during and after the program?
 
-We will strongly encourage applicants to interact with the community using our standard communication methods (mailing lists and IRC) before and during the application and evaluation periods. In fact, this is part of our [custom application template](https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-Submission-Template). If a student does not learn to do it during application and evaluation period, we can't expect that they will learn to do so during the next few months. That will count against them in the ranking of their application. Since communication will be one of the requirements for a successful application, we expect that problems during and after the program will be much rarer. 
+We will strongly encourage applicants to interact with the community using our standard communication methods (mailing lists and IRC) before and during the application and evaluation periods. In fact, this is part of our [custom application template](https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-Submission-Template). If a student does not learn to do it during application and evaluation period, we can't expect that they will learn to do so during the next few months. That will count against them in the ranking of their application. Since communication will be one of the requirements for a successful application, we expect that problems during and after the program will be much rarer.
 
-We will treat students in the same way we treat other new members of our community, a significant portion of whom are college students just like the applicants. By encouraging students to communicate directly with the community instead of privately with their mentors, we will infuse them with the process of open-source development. 
+We will treat students in the same way we treat other new members of our community, a significant portion of whom are college students just like the applicants. By encouraging students to communicate directly with the community instead of privately with their mentors, we will infuse them with the process of open-source development.
 
-In the past, we've discovered that a major key to sticky contributors is close personal ties with the community. Requiring students to become full members of the development community instead of segregating them with their mentors as conduits to the community will naturally result in a higher stickiness. 
+In the past, we've discovered that a major key to sticky contributors is close personal ties with the community. Requiring students to become full members of the development community instead of segregating them with their mentors as conduits to the community will naturally result in a higher stickiness.
 
 ### Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
 
@@ -82,4 +82,4 @@ Boost is going to vouch for us. They are a successful project being part of GSoC
 
 ### What will you do to encourage that your accepted students stick with the project after Google Summer of Code concludes?
 
-By encouraging ongoing community engagement during the student-mentor period we hope to knit the student into the project over the summer, to avoid the situation of having the student-mentor interaction happening in private and the code branch languishing without buy-in from the greater developer community. 
+By encouraging ongoing community engagement during the student-mentor period we hope to knit the student into the project over the summer, to avoid the situation of having the student-mentor interaction happening in private and the code branch languishing without buy-in from the greater developer community.
