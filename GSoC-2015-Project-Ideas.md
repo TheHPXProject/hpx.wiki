@@ -22,7 +22,7 @@
  * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
  * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
  * [Implement a HPX debugger](#implement-a-hpx-debugger)
- * [SIMD Wrapper for ARM NEON, Intel AVX512 & KNC](#simd-wrapper)
+ * [SIMD Wrapper for ARM NEON, Intel AVX512 & KNC](#simd-wrapper-for-arm-neon-intel-avx512--knc)
  * [Project Template](#project-template)
 
 ## Introduction
@@ -62,7 +62,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
 * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
 * [Implement a HPX debugger](#implement-a-hpx-debugger)
-* [SIMD Wrapper for ARM NEON, Intel AVX512 & KNC](#simd-wrapper)
+* [SIMD Wrapper for ARM NEON, Intel AVX512 & KNC](#simd-wrapper-for-arm-neon-intel-avx512--knc)
 * [Project Template](#project-template)
 
 ### Create an HPX backend for the ISPC Compiler
