@@ -80,7 +80,7 @@ In the past, we've discovered that a major key to sticky contributors is close p
 
 ### Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
 
-Boost is going to vouch for us. They are a successful project being part of GSoC since the beginning.
+  N/A
 
 ### Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
 
@@ -89,3 +89,6 @@ Boost is going to vouch for us. They are a successful project being part of GSoC
 ### What will you do to encourage that your accepted students stick with the project after Google Summer of Code concludes?
 
 By encouraging ongoing community engagement during the student-mentor period we hope to knit the student into the project over the summer, to avoid the situation of having the student-mentor interaction happening in private and the code branch languishing without buy-in from the greater developer community.
+
+### Is there anything else we should know or you'd like to tell us that doesn't fit anywhere else on the application?
+We really do appreciate the unique possibility offer by GSoC and are very thankful for such an opportunity that allows us to attract new talent for our project.
