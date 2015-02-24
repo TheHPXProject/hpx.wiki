@@ -98,7 +98,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Difficulty:** Medium-Hard
 * **Expected result:** A propotypical implementation running on an order of 1000 compute nodes
 * **Knowledge Prerequisite:** C++
-* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Andreas Schäfer (andreas.schaefer at fau.de)
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com), Andreas Schäfer (andreas.schaefer at fau.de), and Dylan Stark (dstark at sandia.gov)
 
 ### Implement a Plugin Mechanism for Thread schedulers
 * **Abstract:** Revise the thread scheduling subsystem of HPX such that it is more pluggable and allows for more fine grain control over what scheduler to use for the execution of a particular section of the user code. The proposal to the C++ Standards committee proposing work executors (see [N3562](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3562.pdf)) seems to provide a good starting point for a possible interface. Also, some initial work has been done already. However,
@@ -176,14 +176,14 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Difficulty:** Medium
 * **Expected result:** New implementation of the Graph500 benchmark.
 * **Knowledge Prerequisite:** C++
-* **Mentor:** Patricia Grubel (pagrubel at nmsu.edu) and Thomas Heller (thom.heller at gmail.com)
+* **Mentor:** Patricia Grubel (pagrubel at nmsu.edu), Thomas Heller (thom.heller at gmail.com), and Dylan Stark (dstark at sandia.gov)
 
 ### Port Mantevo mini App(s) to HPX
 * **Abstract:** Implement a version of one or more mini apps from the Mantevo project (http://mantevo.org/) using HPX Runtime System. We are interested in mini applications ported to HPX that have irregular workloads. Some of these are under development and we will have access to them in addition to those listed on the site. On the site, MiniFE and phdMESH would be a good additions to include in HPX benchmark suites. Porting the mini apps would require porting the apps from C to C++ and replacing the inherent barrier sycnhronization with HPX's asynchronous communication. This project would be a great addition to the HPX benchmark suite and the HPC community.
 * **Difficulty:** Medium
 * **Expected result:** New implementation of a Mantevo mini app or apps.
 * **Knowledge Prerequisite:** C, C++
-* **Mentor:** Patricia Grubel (pagrubel at nmsu.edu) and Thomas Heller (thom.heller at gmail.com)
+* **Mentor:** Patricia Grubel (pagrubel at nmsu.edu), Thomas Heller (thom.heller at gmail.com), and Dylan Stark (dstark at sandia.gov)
 
 ### Create an HPX communicator for Trilinos project Teuchos Subpackage
 * **Abstract:** The trilinos project (http://trilinos.org/) consists of many libraries for HPC applications in several capability areas (http://trilinos.org/capability-areas/). Communication between parallel processes is handled by an abstract communication API (http://trilinos.org/docs/dev/packages/teuchos/doc/html/index.html#TeuchosComm_src) which currently has implementations for MPI and serial only. Extending the implementation with an HPX backend would permit any of the Teuchos enabled Trilinos libraries to run in parallel using HPX in place of MPI. Of particular interest is the mesh partitioning library Zoltan2 (http://trilinos.org/packages/zoltan2/) which would be used as a test case for the new communications interface. Note that some new collective HPX algorithms may be required to fulfill the API requirements (see all-to-all-communications project above).
@@ -214,4 +214,3 @@ intrinsic runtime capabilities to help debugging running HPX applications. A fir
 * **Expected result:**
 * **Knowledge Prerequisite:**
 * **Mentor:**
-
