@@ -4,7 +4,7 @@
 2. ***[Requirements](#requirements)***
 3. ***[Project Ideas](#project-ideas)***
  * [Create an HPX backend for the ISPC Compiler](#create-an-hpx-backend-for-the-ispc-compiler)
- * [Create an HPX backend for Thrust](#create-an-hpx-backend-for-thrust)
+ * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms)
  * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
  * [Port HPX to IOS](#port-hpx-to-ios)
  * [Implement a Map/Reduce Framework](#implement-a-mapreduce-framework)
@@ -44,7 +44,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 ## Project Ideas
 
 * [Create an HPX backend for the ISPC Compiler](#create-an-hpx-backend-for-the-ispc-compiler)
-* [Create an HPX backend for Thrust](#create-an-hpx-backend-for-thrust)
+* [Work on parallel algorithms for HPX](#work-on-parallel-algorithms)
 * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
 * [Port HPX to IOS](#port-hpx-to-ios)
 * [Implement a Map/Reduce Framework](#implement-a-mapreduce-framework)
@@ -72,11 +72,11 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Thomas Heller (thom.heller at gmail.com) and Hartmut Kaiser (hartmut.kaiser at gmail.com)
 
-### Create an HPX backend for Thrust
-* **Abstract:** [Thrust](http://thrust.github.com/) is a library resembling the C++ Standard Template Library (STL). It provides an abstraction of C++ containers and parallel algorithms over different backend implementations (such as CUDA, OpenMP, and CPU). HPX sorely misses a parallel and distrbuted container and algorithm module. This project should use Thrust to implement such a module on top of HPX.
+### Work on parallel algorithms for HPX
+* **Abstract:** [N4310](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4310.html) is a C++ standardization proposal which is very likely to be accepted as a TS (technical specification) in 2015. It provides an abstraction of C++ parallel algorithms well aligned with the existing STL algorithms. HPX sorely misses a parallel and distributed algorithm module. This project should implement such a module on top of HPX. Some work in this direction has already been finished (see [#1141](https://github.com/STEllAR-GROUP/hpx/issues/1141) for our progress). While there is still some work to be done for #1141, we're especially interested in extending those parallel algorithms to work with distributed data structures, like `hpx::vector`. Some minimal work has been done in this direction as well (see [#1338](https://github.com/STEllAR-GROUP/hpx/issues/1338)) we look for interested students to continue implementing the distributed parallel algorithms.
 * **Difficulty:** Medium-Hard
-* **Expected result:** A proof of concept backend for Thrust with benchmark results
-* **Knowledge Prerequisite:** C++, CUDA or STL
+* **Expected result:** Implementations of various parallel and distributed algorithms for HPX
+* **Knowledge Prerequisite:** C++, STL
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
 ### Optimize the BlueGene/Q port of HPX
