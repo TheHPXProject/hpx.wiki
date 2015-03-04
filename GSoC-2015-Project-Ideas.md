@@ -4,7 +4,7 @@
 2. ***[Requirements](#requirements)***
 3. ***[Project Ideas](#project-ideas)***
  * [Create an HPX backend for the ISPC Compiler](#create-an-hpx-backend-for-the-ispc-compiler)
- * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms)
+ * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
  * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
  * [Port HPX to IOS](#port-hpx-to-ios)
  * [Implement a Map/Reduce Framework](#implement-a-mapreduce-framework)
@@ -44,7 +44,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 ## Project Ideas
 
 * [Create an HPX backend for the ISPC Compiler](#create-an-hpx-backend-for-the-ispc-compiler)
-* [Work on parallel algorithms for HPX](#work-on-parallel-algorithms)
+* [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
 * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
 * [Port HPX to IOS](#port-hpx-to-ios)
 * [Implement a Map/Reduce Framework](#implement-a-mapreduce-framework)
