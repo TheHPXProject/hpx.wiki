@@ -169,7 +169,7 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Difficulty:** Medium-Hard
 * **Expected result:** The selected issues need to be fixed
 * **Knowledge Prerequisite:** C++
-* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
+* **Mentor:**  and Thomas Heller (thom.heller at gmail.com)
 
 ### Port the Graph500 Benchmark to HPX
 * **Abstract:** Implement Graph500 using the HPX Runtime System. Graph500 is the benchmark used by HPC industry to model important factors of many modern parallel analytical workloads. The Graph500 list is a performance list of systems using the benchmark and was designed to augment the Top 500 list. The current Graph500 benchmarks are implemented using OpenMP and MPI. HPX is well suited for the fine-grain and irregular workloads of graph applications. Porting Graph500 to HPX would require replacing the inherent barrier synchronization with asynchronous communications of HPX, producing a new benchmark for the HPC community as well as an addition to the HPX benchmark suite. See http://www.graph500.org/ for information on the present Graph500 implementations.
@@ -207,6 +207,13 @@ intrinsic runtime capabilities to help debugging running HPX applications. A fir
 * **Expected result:** Implementation of short_vec class for ARM NEON and Intel AVX512 and IMCI
 * **Knowledge Prerequisite:** C++, SSE/AVX
 * **Mentor:** Andreas Schäfer (andreas.schaefer at fau.de)
+
+### Project: Template
+* **Abstract:** Create csv files with user defined parameters and hpx-counters, perform statistics and plot capabilites
+* **Difficulty:** Add user defined parameters to the counter destination file. This could include input parameters as well as output such as Execution Time, or other pertinent output from the application, or the runtime (ie, number of threads etc.). From this create a counter destination .csv file with header that contains small counter labels such that results of multiple samples with multiple input parameters can be logged with counters. Then write some python/pandas or R to do statistical processing and/or plots.
+* **Expected result:** Changes to hpx that would add the user define parameters to the counter destination file. Python scripts that would process samples give simple plots of any choosen counter or parameter.
+* **Knowledge Prerequisite:** familiarity with C++ and pandas
+* **Mentor:** Patricia Grubel (pagrubel at nmsu.edu), Hartmut Kaiser (hartmut.kaiser at gmail.com)
 
 ### Project: Template
 * **Abstract:**
