@@ -23,7 +23,7 @@
  * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
  * [Implement a HPX debugger](#implement-a-hpx-debugger)
  * [SIMD Wrapper for ARM NEON, Intel AVX512 & KNC](#simd-wrapper-for-arm-neon-intel-avx512--knc)
- * [Application/counter csv files](#csv-files)
+ * [Application/counter csv files](#applicationcounter-csv-files)
  * [Project Template](#project-template)
 
 ## Introduction
