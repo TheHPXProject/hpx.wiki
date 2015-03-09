@@ -208,7 +208,7 @@ intrinsic runtime capabilities to help debugging running HPX applications. A fir
 * **Knowledge Prerequisite:** C++, SSE/AVX
 * **Mentor:** Andreas Schäfer (andreas.schaefer at fau.de)
 
-### Project: Template
+### Project: Create csv files with application parameters and counters.
 * **Abstract:** Create csv files with user defined parameters and hpx-counters, perform statistics and plot capabilites
 * **Difficulty:** Add user defined parameters to the counter destination file. This could include input parameters as well as output such as Execution Time, or other pertinent output from the application, or the runtime (ie, number of threads etc.). From this create a counter destination .csv file with header that contains small counter labels such that results of multiple samples with multiple input parameters can be logged with counters. Then write some python/pandas or R to do statistical processing and/or plots.
 * **Expected result:** Changes to hpx that would add the user define parameters to the counter destination file. Python scripts that would process samples give simple plots of any choosen counter or parameter.
