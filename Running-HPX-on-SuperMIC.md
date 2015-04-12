@@ -152,7 +152,7 @@ checkpt | 72:00:00 | 360 | 160 | 2×Xeon Phi 7120P
 hybrid | 72:00:00 | 20 | - | 1×Xeon Phi 7120P and 1×NVIDIA Tesla K20X
 priority | 168:00:00 | 128 | - | -
 
-### View Queue Job Information
+### Viewing Queue Job Information
 
 Use `qstat` to check the status of a job. This returns a status report including CPU, memory, and wall-time usage of all jobs that are either queued or running.
 
@@ -162,14 +162,45 @@ To see queue information: `qstat -q`.
 
 If `-f` flag is used `qstat` will show resources used, with statistics aggregated across the nodes the job is running on. `-a` flag will show wall-time in hours and minutes.
 
+### Checking Resource Utilization
+
+Use `qshow` to check resource utilization on nodes allocated to a job.
+Example:
+
+    $ qshow 11111
+    PBS job: 11111, nodes: 20
+    Hostname  Days Load CPU U# (User:Process:VirtualMemory:Memory:Hours)
+    smic001      9 0.11 609 26 parsa:1d_stencil_8:12.3G:11G parsa:pbs_demux:13M:1M parsa:mpirun:95M:7M parsa:hydra_pmi_proxy:94M:7M
+    smic002      9 0.06 493  4 parsa:1d_stencil_8:10.9G:10G parsa:hydra_pmi_proxy:96M:7M
+    smic003      9 1.45 490  4 parsa:1d_stencil_8:11.8G:11G parsa:hydra_pmi_proxy:96M:7M
+    smic004      9 0.00 482  4 parsa:1d_stencil_8:12.0G:11G parsa:hydra_pmi_proxy:96M:7M
+    smic005      9 0.00 489  4 parsa:1d_stencil_8:12.2G:11G parsa:hydra_pmi_proxy:96M:7M
+    smic006      9 1.30 490  4 parsa:1d_stencil_8:11.4G:11G parsa:hydra_pmi_proxy:96M:7M
+    smic007      9 1.27 490  4 parsa:1d_stencil_8:11.8G:11G parsa:hydra_pmi_proxy:96M:7M
+    smic008      9 3.07 169  4 parsa:1d_stencil_8:7.3G:6.8G parsa:hydra_pmi_proxy:96M:7M
+    smic009      9 1.44 509  4 parsa:1d_stencil_8:11.4G:10G parsa:hydra_pmi_proxy:96M:7M
+    smic010      9 1.37 481  4 parsa:1d_stencil_8:11.4G:10G parsa:hydra_pmi_proxy:96M:7M
+    smic011      9 1.47 485  4 parsa:1d_stencil_8:11.9G:11G parsa:hydra_pmi_proxy:96M:7M
+    smic012      9 1.26 489  4 parsa:1d_stencil_8:12.5G:12G parsa:hydra_pmi_proxy:96M:7M
+    smic013      9 1.30 479  4 parsa:1d_stencil_8:11.6G:11G parsa:hydra_pmi_proxy:96M:7M
+    smic014      9 1.25 486  4 parsa:1d_stencil_8:10.8G:10G parsa:hydra_pmi_proxy:96M:7M
+    smic015      9 1.15 493  4 parsa:1d_stencil_8:10.5G:10G parsa:hydra_pmi_proxy:96M:7M
+    smic016      9 0.40 485  4 parsa:1d_stencil_8:11.7G:11G parsa:hydra_pmi_proxy:96M:7M
+    smic017      9 1.19 473  4 parsa:1d_stencil_8:11.4G:11G parsa:hydra_pmi_proxy:96M:7M
+    smic018      9 0.00 457  4 parsa:1d_stencil_8:11.4G:10G parsa:hydra_pmi_proxy:96M:7M
+    smic019      9 0.00 480  4 parsa:1d_stencil_8:11.3G:10G parsa:hydra_pmi_proxy:96M:7M
+    smic020      9 1.09 480  4 parsa:1d_stencil_8:12.2G:11G parsa:hydra_pmi_proxy:96M:7M
+    PBS_job=11111 user=parsa allocation=hpc_supermic01 queue=workq total_load=19.18 cpu_hours=0.46 wall_hours=0.06 unused_nodes=0 total_nodes=20 ppn=20 avg_load=0.95 avg_cpu=475% avg_mem=10760mb avg_vmem=12171mb top_proc=parsa:1d_stencil_8:smic001:12.3G:11G:0.0hr:607% toppm=cchukw1:test38:smic001:229M:140M node_processes=4
+
+
 ### Alter a Queued Job
 If your job has not started yet you can edit some attributes of your job until it starts using the `qalter` command. This is useful when SuperMIC is busy and your job will lose its' place in the queue if you cancel and enqueue another one. The script you passed as the argument however, cannot be changed with this command. The syntax is:
 
-	qalter [options ...] jobid
+    qalter [options ...] jobid
 
 For instance, if you want to change the wall-time limit on job 123456 to 5 hours:
 
-	qalter -l walltime=5:00:00 123456
+    qalter -l walltime=5:00:00 123456
 
 ### Estimate Job Start Time
 When you submit a job it will be queued and depending on the current status of the queues your job might spend some time in the queue until the resources are granted to it. `showstart` will give you a rough estimate which could be completely off. For instance if it shows exactly the midnight two or three days later in the future it's meaningless.
