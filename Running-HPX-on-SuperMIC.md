@@ -196,14 +196,17 @@ Example:
 ### Alter a Queued Job
 If your job has not started yet you can edit some attributes of your job until it starts using the `qalter` command. This is useful when SuperMIC is busy and your job will lose its' place in the queue if you cancel and enqueue another one. The script you passed as the argument however, cannot be changed with this command. The syntax is:
 
-    qalter [options ...] jobid
+    $ qalter [options ...] jobid
 
-For instance, if you want to change the wall-time limit on job 123456 to 5 hours:
+For instance, if you want to change the wall-time limit on job 11111 to 5 hours:
 
-    qalter -l walltime=5:00:00 123456
+    $ qalter -l walltime=5:00:00 11111
 
 ### Estimate Job Start Time
 When you submit a job it will be queued and depending on the current status of the queues your job might spend some time in the queue until the resources are granted to it. `showstart` will give you a rough estimate which could be completely off. For instance if it shows exactly the midnight two or three days later in the future it's meaningless.
+Example:
+
+    $ showstart 11111
 
 ### Cancelling a job
 
