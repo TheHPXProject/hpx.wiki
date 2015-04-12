@@ -139,13 +139,27 @@ checkpt | 72:00:00 | 360 | 160 | 2×Xeon Phi 7120P
 hybrid | 72:00:00 | 20 | - | 1×Xeon Phi 7120P and 1×NVIDIA Tesla K20X
 priority | 168:00:00 | 128 | - | -
 
-### Viewing Queue Information
+### View Queue Job Information
 
-Use `qstat` to check the status of a job. This returns a brief status report of all your jobs that are either queued or running.
+Use `qstat` to check the status of a job. This returns a status report including CPU, memory, and wall-time usage of all jobs that are either queued or running.
 
 To view from a particular user: `qstat -u <user-name>` e.g. To view your own jobs: ``qstat -u `whoami` ``.
 
 To see queue information: `qstat -q`.
+
+If `-f` flag is used `qstat` will show resources used, with statistics aggregated across the nodes the job is running on. `-a` flag will show wall-time in hours and minutes.
+
+### Alter a Queued Job
+If your job has not started yet you can edit some attributes of your job until it starts using the `qalter` command. This is useful when SuperMIC is busy and your job will lose its' place in the queue if you cancel and enqueue another one. The script you passed as the argument however, cannot be changed with this command. The syntax is:
+
+	qalter [options ...] jobid
+
+For instance, if you want to change the wall-time limit on job 123456 to 5 hours:
+
+	qalter -l walltime=5:00:00 123456
+
+### Estimate Job Start Time
+When you submit a job it will be queued and depending on the current status of the queues your job might spend some time in the queue until the resources are granted to it. `showstart` will give you a rough estimate which could be completely off. For instance if it shows exactly the midnight two or three days later in the future it's meaningless.
 
 ### Cancelling a job
 
