@@ -58,17 +58,6 @@ To get an interactive development shell on one of the nodes you can issue the fo
 
 Where `allocation-id` is your allocation name,  `number-of-nodes` is the number of nodes you would like, `-q desired-partition` is to specify the partition you would want to use, and wall time is the maximum session time in HH:MM:SS format. `ppn=20` cannot be changed, because each node on SuperMIC has 20 cores and the cluster's policy is that you have to specify that number to allocate the whole node. After the shell has been acquired, you can run your HPX application. By default, it uses all available cores. Note that if you requested one node, you don't need to do `mpirun` or `pbsdsh`.
 
-### Known Issues
-
-To run MPI HPX applications on SuperMIC you have to make a few adjustments to your environment for every job:
-
-```bash
-$ export HPX_ALL_NODEFILE=$PBS_NODEFILE
-$ uniq $PBS_NODEFILE >actual.nodes
-$ export HPX_NODEFILE=actual.nodes
-$ unset PBS_NODEFILE
-```
-
 ### Scheduling Batch Jobs
 
 The above mentioned method of running HPX applications is fine for development purposes. The disadvantage that comes with interactive sessions is that it only returns once the application is finished. This might not be appropriate for longer running applications (for example benchmarks or larger scale simulations). In order to cope with that limitation we use batch jobs.
@@ -130,6 +119,15 @@ $ pbsdsh -u $HOME/hpx/env.sh $HOME/hpx/tcp/bin/hello_world --hpx:nodes=`cat $PBS
 ```
 
 ### Running HPX applications with MPI selected as the parcelport
+
+To run MPI HPX applications on SuperMIC you have to make a few adjustments to your environment for every job:
+
+```bash
+$ export HPX_ALL_NODEFILE=$PBS_NODEFILE
+$ uniq $PBS_NODEFILE >actual.nodes
+$ export HPX_NODEFILE=actual.nodes
+$ unset PBS_NODEFILE
+```
 
 Running MPI HPX applications can be done on SuperMIC with `mpirun` command. In order to run a HPX application you can use the following command:
 
