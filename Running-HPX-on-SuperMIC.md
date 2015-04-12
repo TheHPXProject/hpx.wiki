@@ -138,7 +138,7 @@ $ mpirun -f $HPX_NODEFILE <hpx-application>
 #### Example:
 
 ```bash
-$ mpirun -f $HPX_NODEFILE -n $PBS_NUM_NODES ./build/bin/hello_world
+$ mpirun -f $HPX_NODEFILE ./build/bin/hello_world
 ```
 
 ## Queues
