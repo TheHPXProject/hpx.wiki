@@ -1,5 +1,5 @@
 ## Content
-* [[HPX Source Code Structure]]
+* [[HPX Source Code Structure and Coding Standards]]
 * [[Improvement of the HPX core runtime]]
 * [[How to Get Involved in Developing HPX]]
 * [[How to Report Bugs in HPX]]
