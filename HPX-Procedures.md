@@ -9,7 +9,7 @@ community continues to grow we will use this platform to document the
 strucutal changes needed to accomidate a larger community.
 
 ## Contents
-*[[# Commiting to Master]]
+*[Commiting to Master](#Commiting to Master)
 
 ## Commiting to Master
 
