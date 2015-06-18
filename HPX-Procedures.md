@@ -1,6 +1,15 @@
 ## Purpose
 
+This document was created to be a reference manual which outlines
+the policies used to guide HPX's development. In order to create a 
+stable, quality code base with a triving community of developers and 
+users we feel that it is necessary for everyone to be able to access the 
+hows and whys we do things the way we do them. Furthermore, as the HPX 
+community continues to grow we will use this platform to document the
+strucutal changes needed to accomidate a larger community.
+
 ## Contents
+*[[# Commiting to Master]]
 
 ## Commiting to Master
 
@@ -11,7 +20,7 @@ committing directly to master.
 
 ### Rational
 
-#### To keep broken code out of master
+#### Keep broken code out of master
 
 Code in the master branch is for users to play with and for developers 
 to maintain. The goal is to keep master in a working state, to not waste 
@@ -44,9 +53,9 @@ would be preferred.
 * Revert or fix, it should be applied as soon as possible, preferably by 
 the person responsible for the broken changes.
 
-#### Keeping buildbot useful
+#### Keep buildbot useful
 
-##### Detecting broken changes (for)
+##### Detecting broken changes
 
 Once a test has failed, it is not useful to know it keeps failing when 
 no related changes were done. Actually, it is harmful as it becomes 
@@ -54,7 +63,7 @@ noise, and it's often not easy to predict the ways in which a change
 will ripple throughout the codebase. The goal is to remove or reduce 
 noise from buildbot, so that new breakages can be easily spotted.
 
-##### Communicating broken code (against)
+##### Communicating broken code
 
 Once a test has failed, everyone (users and developers) should know that 
 it has failed. Once the test has been fixed, everyone (users and 
