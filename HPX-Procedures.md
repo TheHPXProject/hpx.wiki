@@ -9,17 +9,17 @@ community continues to grow we will use this platform to document the
 structural changes needed to accommodate a larger community.
 
 ## Contents
-* [Commiting to Master](#Commiting to Master)
+* [Committing to Master](#Committing to Master)
 
-<a name="Commiting to Master"/>
-## Commiting to Master
+<a name="Committing to Master"/>
+## Committing to Master
 
 During code development we often make small mistakes which get into the
 codebase. In order for master to be reactive to small errors that we
 discover such as typos and missing includes, we propose a policy for
 committing directly to master.
 
-### Rational
+### Rationale
 
 #### Keep broken code out of master
 
@@ -127,28 +127,44 @@ instability.
 
 ### Procedure
 
-When a developer who is a member of the Ste||ar group makes a small fix
+When a developer, who is a member of the STE||AR group, makes a small fix
 or improvement which in his/her considered opinion
-
 * Has a very low probability of causing build or test failures or
 warnings on any of the supported platforms and compilers
-
 * Does not significantly affect topics/branches or outstanding issues
 that others might be working on
-
 * Is unlikely to be considered controversial by other members of the
 development team and will not therefore require a review process
-
 * Does not break any public API or cause other backward incompatibilities
-
 * Can be easily reverted in future should the need arise, as it is atomic
 in nature and touches a very small number of files.
-
 * Where the git commit log is sufficiently detailed to document the
 fix so that it can be easily found at a later date.
-
-
   Then the fix may be applied directly to the master branch. If the fix
 does not comply with all of the above, or there is any doubt in the
 developer’s mind, then it must be applied to a branch with an
 accompanying Pull Request and is subject to a review process.
+
+Generally Speaking:
+1. Directly committing to master should be allowed only 
+  1. For trivial patches to documentation and comments
+  2. For cosmetic (formatting) changes which don't touch on the actual 
+code semantics
+  3. For fixes to obvious bugs caused for instance by differences in
+compilers/system libraries, etc. (like missing/superfluous typename
+keywords, obvious copy&paste errors, etc.)
+
+2. Any other changes, including non-trivial changes to documentation
+(especially those which go along with tests, or which touch several files)
+should go through a pull request. The purpose of a pull request is to
+propose a change, thus explanations of what the proposed change is for and
+why it is needed should be part of the ticket, and to allow for other
+developers in the group to review the proposed changes and to comment on
+those. All pull requests require at least one review from another person.
+Pull requests will be merged only after all raised issues have been resolved
+or explicitly turned into separate tickets. 
+
+3) Any direct commit to master will be unconditionally reverted if they
+cause any problems or if they turn out to be controversial. Any such
+reverted change will be considered non-trivial from this point on. 
+
