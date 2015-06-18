@@ -11,6 +11,7 @@ strucutal changes needed to accomidate a larger community.
 ## Contents
 *[Commiting to Master](#Commiting to Master)
 
+<a name="Commiting to Master"/>
 ## Commiting to Master
 
 During code development we often make small mistakes which get into the
