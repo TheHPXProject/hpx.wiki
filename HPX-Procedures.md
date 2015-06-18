@@ -2,11 +2,11 @@
 
 This document was created to be a reference manual which outlines
 the policies used to guide HPX's development. In order to create a 
-stable, quality code base with a triving community of developers and 
+stable, quality codebase with a thriving community of developers and 
 users we feel that it is necessary for everyone to be able to access the 
 hows and whys we do things the way we do them. Furthermore, as the HPX 
 community continues to grow we will use this platform to document the
-strucutal changes needed to accomidate a larger community.
+structural changes needed to accommodate a larger community.
 
 ## Contents
 * [Commiting to Master](#Commiting to Master)
@@ -15,7 +15,7 @@ strucutal changes needed to accomidate a larger community.
 ## Commiting to Master
 
 During code development we often make small mistakes which get into the
-code base. In order for master to be reactive to small errors that we
+codebase. In order for master to be reactive to small errors that we
 discover such as typos and missing includes, we propose a policy for
 committing directly to master.
 
@@ -23,7 +23,7 @@ committing directly to master.
 
 #### Keep broken code out of master
 
-Code in the master branch is for users to play with and for developers 
+Code in the master branch is for users to experiment with and for developers 
 to maintain. The goal is to keep master in a working state, to not waste 
 the time of users and developers alike.
 
@@ -36,14 +36,14 @@ they do not give up), and the worst possible answer we can give is
 Developers should be less likely to fall into those traps, but it has 
 been known to happen when communication in either or both sides is poor. 
 Additionally, developers need to fix the broken code (someone has to), 
-and unlike branches broken code in master is everyone's responsibility. 
+and unlike in branches, broken code in master is everyone's responsibility. 
 
 There is no question that broken code ought to be fixed, the question is 
-whether the change can be taken off master, where is less likely to be 
+whether the change can be taken off master, where it is less likely to be 
 problematic to others. Recently committed changes are trivial to revert, 
 taking newly introduced problems out of the way before they get a chance 
-to do any harm. Git makes the process straightforward, and it's likely 
-to be non-disruptive. The time window is to narrow for it to be used 
+to do any harm. Git makes the process straight forward, and it's likely 
+to be non-disruptive. The time window is too narrow for it to be used 
 elsewhere, and it would be unwise to build on top of untested code.
 
 It follows that:
@@ -150,5 +150,5 @@ fix so that it can be easily found at a later date.
 
   Then the fix may be applied directly to the master branch. If the fix
 does not comply with all of the above, or there is any doubt in the
-developer’s mind, then it must be applied to a branch with an
+developerâ€™s mind, then it must be applied to a branch with an
 accompanying Pull Request and is subject to a review process.
