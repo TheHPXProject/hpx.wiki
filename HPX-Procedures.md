@@ -140,13 +140,15 @@ development team and will not therefore require a review process
 in nature and touches a very small number of files.
 * Where the git commit log is sufficiently detailed to document the
 fix so that it can be easily found at a later date.
-  Then the fix may be applied directly to the master branch. If the fix
+
+Then the fix may be applied directly to the master branch. If the fix
 does not comply with all of the above, or there is any doubt in the
 developer’s mind, then it must be applied to a branch with an
 accompanying Pull Request and is subject to a review process.
 
 Generally Speaking:
-1. Directly committing to master should be allowed only 
+
+ 1. Directly committing to master should be allowed only 
   1. For trivial patches to documentation and comments
   2. For cosmetic (formatting) changes which don't touch on the actual 
 code semantics
@@ -154,7 +156,7 @@ code semantics
 compilers/system libraries, etc. (like missing/superfluous typename
 keywords, obvious copy&paste errors, etc.)
 
-2. Any other changes, including non-trivial changes to documentation
+ 2. Any other changes, including non-trivial changes to documentation
 (especially those which go along with tests, or which touch several files)
 should go through a pull request. The purpose of a pull request is to
 propose a change, thus explanations of what the proposed change is for and
@@ -164,7 +166,7 @@ those. All pull requests require at least one review from another person.
 Pull requests will be merged only after all raised issues have been resolved
 or explicitly turned into separate tickets. 
 
-3) Any direct commit to master will be unconditionally reverted if they
+ 3. Any direct commit to master will be unconditionally reverted if they
 cause any problems or if they turn out to be controversial. Any such
 reverted change will be considered non-trivial from this point on. 
 
