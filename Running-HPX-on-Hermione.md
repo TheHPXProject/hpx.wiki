@@ -86,4 +86,11 @@ command to schedule example:
     $sbatch example.sbatch
 
 ## Module files
-To handle the different compiler and libraries on Hermione you can use the modules files to set the environment variables for more details view http://modules.sourceforge.net/man/modulefile.html
+To handle the different compiler and libraries on Hermione you can use the modules files to set the environment variables for more details see http://modules.sourceforge.net/man/modulefile.html
+
+### Usage
+
+* module avail - List all available modules
+* module load gcc/5.2 - Loads the gcc 5.2 compiler in this terminal
+* module unload gcc/5.2 - Unlod the gcc 5.2 compiler in this terminal
+* module list - Lists all loaded module in this terminal
