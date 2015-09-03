@@ -84,3 +84,6 @@ example.sbatch:
 command to schedule example:
 
     $sbatch example.sbatch
+
+## Module files
+To handle the different compiler and libraries on Hermione you can use the modules files to set the environment variables for more details view http://modules.sourceforge.net/man/modulefile.html
