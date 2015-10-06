@@ -16,7 +16,7 @@ In order to manage multiple users, Hermione comes with the [SLURM](https://compu
   * **marv_ht**: 8 of the marvin nodes with hyper-threading on (marvin00-marvin07)
   * **marv_noht**: 8 of the marvin nodes with hyper-threading off (marvin08-marvin15)
   * **trillian**: Two nodes with four AMD Opteron Processor 6272s (64 cores in total) with 128 GB of RAM each
-  * **carson**, **reno**: Two nodes with two Intel Ivybridge CPUs (20 cores in total) with 128 GB of RAM each; reno has a NVidia K40 and an Intel Xeon Phi 7120P: carson has 2 Intel Xeon Phi 7120P accelerators installed. Hyper-threading is on for the reno and temporarily on for carson.
+  * **carson**, **reno**: Two nodes with two Intel Ivybridge CPUs (20 cores in total) with 128 GB of RAM each; reno has a NVidia K40 and an Intel Xeon Phi 7120P: carson has 2 Intel Xeon Phi 7120P accelerators installed. Hyper-threading is on for the reno and off for carson.
 
 For more information about the various node types, please see visit http://stellar.cct.lsu.edu/resources/hermione-cluster/
 
