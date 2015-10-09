@@ -1,4 +1,5 @@
 ## Content
+* [[HPX Resource Guide]]
 * [[HPX Source Code Structure and Coding Standards]]
 * [[Improvement of the HPX core runtime]]
 * [[How to Get Involved in Developing HPX]]
