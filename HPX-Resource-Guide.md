@@ -25,14 +25,14 @@ channel and can be used from the platform.
 
 In order to send out announcements, discuss more complex problems, and 
 field general questions we have setup several mailing list around HPX 
-development. [HPX-Users](hpx-users@stellar.cct.lsu.edu) is a mailing list 
+development. HPX-Users (hpx-users@stellar.cct.lsu.edu) is a mailing list 
 set up to disseminate announcements, updates, breaking changes to the HPX 
 user community. This list is most commonly used and most useful to new 
 users. Our developer’s mailing list, 
-[HPX-Devel](mailto:hpx-devel@stellar.cct.lsu.edu), is focused on technical discussions 
+HPX-Devel (hpx-devel@stellar.cct.lsu.edu), is focused on technical discussions 
 about issues, changes, and decisions that are internal to HPX. The list, 
 however, is open to all of those interested in joining. Finally, our 
-last mailing list is the [HPX-Commits](mailto:hpx-commits@stellar.cct.lsu.edu) 
+last mailing list is the HPX-Commits (hpx-commits@stellar.cct.lsu.edu) 
 list. This listserv provides an email for all commits to the HPX master 
 branch.
 
