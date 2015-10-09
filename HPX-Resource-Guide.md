@@ -16,7 +16,7 @@ community. Our group relies heavily on three forms of communication: IRC,
 mailing lists, and tools provided through GitHub.
 
 The fastest and one of the most commonly used methods to gain assistance 
-with HPX is to join the `[#ste||ar](irc://irc.freenode.net:6667/#ste||ar)` 
+with HPX is to join the [#ste||ar](irc://irc.freenode.net:6667/#ste||ar) 
 IRC channel on Freenode. The group maintains and almost 
 constant presence on the channel (In part due to the global make up of 
 our collaborators) where we can be reached for questions and discussion 
@@ -28,11 +28,11 @@ field general questions we have setup several mailing list around HPX
 development. [HPX-Users](hpx-users@stellar.cct.lsu.edu) is a mailing list 
 set up to disseminate announcements, updates, breaking changes to the HPX 
 user community. This list is most commonly used and most useful to new 
-users. Our developer’s mailing list, 
-[HPX-Devel](hpx-devel@stellar.cct.lsu.edu), is focused on technical discussions 
+users. Our developerâ€™s mailing list, 
+[HPX-Devel](mailto:hpx-devel@stellar.cct.lsu.edu), is focused on technical discussions 
 about issues, changes, and decisions that are internal to HPX. The list, 
 however, is open to all of those interested in joining. Finally, our 
-last mailing list is the [HPX-Commits](hpx-commits@stellar.cct.lsu.edu) 
+last mailing list is the [HPX-Commits](mailto:hpx-commits@stellar.cct.lsu.edu) 
 list. This listserv provides an email for all commits to the HPX master 
 branch.
 
