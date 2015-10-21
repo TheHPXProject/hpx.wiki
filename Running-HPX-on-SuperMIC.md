@@ -141,6 +141,14 @@ $ mpirun -f $HPX_NODEFILE <hpx-application>
 $ mpirun -f $HPX_NODEFILE ./build/bin/hello_world
 ```
 
+### Alternate method of running HPX applications with MPI selected as the parcelport
+
+The following command can be used to run HPX applications with MPI parcelport:
+
+```
+mpirun_rsh -ssh -np $PBS_NUM_NODES $(uniq $PBS_NODEFILE) <hpx-application>
+```
+
 ## Queues
 
 The following queues are available on SuperMIC:
