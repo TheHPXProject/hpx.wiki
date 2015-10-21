@@ -104,7 +104,7 @@ export LD_LIBRARY_PATH="/usr/local/packages/mvapich2/2.0/INTEL-14.0.2/lib:/usr/l
 "$@"
 ```
 
-This script needs to have execution permission, which can be done with `chmod +x <setup-script>`. Note that `"$@"` in the last line executes whatever parameter passed to the script. To run a TCP application, you can use the following command:
+This script needs to have execution permission, which can be done with `chmod +x <setup-script>`. Note that `"$@"` in the last line executes the parameter that is passed to the script. To run a TCP application, you can use the following command:
 
 ```bash
 $ pbsdsh -u <setup-script> <hpx-application> --hpx:nodes=`cat $PBS_NODEFILE` --hpx:endnodes <hpx-application-arguments>
