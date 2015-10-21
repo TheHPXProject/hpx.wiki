@@ -94,7 +94,7 @@ To schedule the script, run the following:
 
 ### Running HPX applications with TCP selected as the parcelport
 
-Running TCP HPX applications on SuperMIC can be done by using the `pbsdsh` command. Since `pbsdsh` does not pass some of the environment variables, most notably `LD_LIBRARY_PATH`, to the application, you need to use a setup script that prepares the environment before the actual run. Your script on SuperMIC might look like this:
+Running TCP HPX applications on SuperMIC can be done by using the `pbsdsh` command. Since `pbsdsh` does not pass some of the environment variables, most notably `LD_LIBRARY_PATH`, to the application, you need to use a setup script that prepares the environment before the actual run. Your script (which should be granted execution permission, which can be done with `chmod +x env.sh` or something similar) on SuperMIC might look like this:
 
 env.sh:
 ```bash
