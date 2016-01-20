@@ -1,4 +1,4 @@
-## Load Modules
+### Load Modules
 
 Load the following modules:
 
@@ -10,7 +10,7 @@ Load the following modules:
 
 `module load cmake/3.4.1`
 
-## jemalloc
+### jemalloc
 
 Download this jemalloc build script: [jemalloc-3.6.0.sh](https://gist.github.com/zbyerly/596ab1296426bc93f53c)
 
@@ -20,7 +20,7 @@ Download this jemalloc build script: [jemalloc-3.6.0.sh](https://gist.github.com
 
 `./jemalloc-3.6.0.sh $HOME/local_install`
 
-## Clone and build HPX
+### Clone and build HPX
 
 `git clone https://github.com/STEllAR-GROUP/hpx.git`
 
