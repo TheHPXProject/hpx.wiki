@@ -2,7 +2,7 @@ HPX comes with a Parcelport backend that is communicating via MPI. This has the 
 
 ## Compiling
 
-In order to compile HPX with the MPI Parcelport enabled, simply call cmake with ```-DHPX_HAVE_PARCELPORT_MPI=On```. Cmake will then detect the compile and link flags automatically. If that fails, you need to set ```MPI_CXX_COMPILER``` and ```MPI_C_COMPILER``` to point to the mpi compiler wrappers.
+In order to compile HPX with the MPI Parcelport enabled, simply call cmake with ```-DHPX_WITH_PARCELPORT_MPI=On```. Cmake will then detect the compile and link flags automatically. If that fails, you need to set ```MPI_CXX_COMPILER``` and ```MPI_C_COMPILER``` to point to the mpi compiler wrappers.
 
 ## Running
 
