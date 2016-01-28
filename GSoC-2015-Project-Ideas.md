@@ -220,6 +220,6 @@ intrinsic runtime capabilities to help debugging running HPX applications. A fir
 ### Project: Template
 * **Abstract:**
 * **Difficulty:**
-* **Expected result:**
+* **Expected result:** 
 * **Knowledge Prerequisite:**
 * **Mentor:**
