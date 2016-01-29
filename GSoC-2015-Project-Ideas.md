@@ -217,6 +217,13 @@ intrinsic runtime capabilities to help debugging running HPX applications. A fir
 * **Knowledge Prerequisite:** familiarity and willingness to work with C++, python and pandas
 * **Mentor:** Patricia Grubel (pagrubel at nmsu.edu), Hartmut Kaiser (hartmut.kaiser at gmail.com)
 
+### Project: Integration of the cuBLAS library (http://docs.nvidia.com/cuda/cublas/#axzz3ydgZQ3qc) within hpxcl (https://github.com/STEllAR-GROUP/hpxcl)
+* **Abstract:**
+* **Difficulty:**
+* **Expected result:** 
+* **Knowledge Prerequisite:** C++ and CUDA
+* **Mentor:** Patrick Diehl (diehl at ins.uni-bonn.de)
+
 ### Project: Template
 * **Abstract:**
 * **Difficulty:**
