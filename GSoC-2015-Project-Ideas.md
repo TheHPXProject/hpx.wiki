@@ -24,6 +24,7 @@
  * [Implement an HPX debugger](#implement-an-hpx-debugger)
  * [SIMD Wrapper for ARM NEON, Intel AVX512 & KNC](#simd-wrapper-for-arm-neon-intel-avx512--knc)
  * [Application/counter csv files](#applicationcounter-csv-files)
+ * [Integration of the cuBLAS library within hpxcl](#integration-of-the-cublas-library-within-hpxcl)
  * [Project Template](#project-template)
 
 ## Introduction
