@@ -65,6 +65,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Implement an HPX debugger](#implement-an-hpx-debugger)
 * [SIMD Wrapper for ARM NEON, Intel AVX512 & KNC](#simd-wrapper-for-arm-neon-intel-avx512--knc)
 * [Application/counter csv files](#applicationcounter-csv-files)
+* [Integration of the cuBLAS library within hpxcl](#Integration-of-the-cuBLAS-library-within-hpxcl)
 * [Project Template](#project-template)
 
 ### Create an HPX backend for the ISPC Compiler
@@ -217,7 +218,7 @@ intrinsic runtime capabilities to help debugging running HPX applications. A fir
 * **Knowledge Prerequisite:** familiarity and willingness to work with C++, python and pandas
 * **Mentor:** Patricia Grubel (pagrubel at nmsu.edu), Hartmut Kaiser (hartmut.kaiser at gmail.com)
 
-### Project: Integration of the cuBLAS library (http://docs.nvidia.com/cuda/cublas/#axzz3ydgZQ3qc) within hpxcl (https://github.com/STEllAR-GROUP/hpxcl)
+### Project: Integration of the cuBLAS library within hpxcl
 * **Abstract:**
 * **Difficulty:**
 * **Expected result:** 
