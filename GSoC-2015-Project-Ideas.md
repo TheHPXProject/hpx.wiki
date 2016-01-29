@@ -221,7 +221,7 @@ intrinsic runtime capabilities to help debugging running HPX applications. A fir
 
 ### Integration of the cuBLAS library within hpxcl
 * **Abstract:**
-* **Difficulty:**
+* **Difficulty:** Easy-Medium
 * **Expected result:** 
 * **Knowledge Prerequisite:** C++ and CUDA
 * **Mentor:** Patrick Diehl (diehl at ins.uni-bonn.de)
