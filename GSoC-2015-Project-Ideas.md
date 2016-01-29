@@ -220,7 +220,7 @@ intrinsic runtime capabilities to help debugging running HPX applications. A fir
 * **Mentor:** Patricia Grubel (pagrubel at nmsu.edu), Hartmut Kaiser (hartmut.kaiser at gmail.com)
 
 ### Integration of the cuBLAS library within hpxcl
-* **Abstract:**
+* **Abstract:** The cuBLAS library is the GPU accelerated version of Basic Linear Algebra Subroutines like solving linear equation systems. This tasks are of high importance in different applications for numerical simulations. During this project the student has the possibility to obtain insights in the basic linear algebra and the integration of acceleration cards to utilize the full capability of modern super computers. The main task of the project is the wrapping of the cuBLAS subroutines inside hpx actions to integrate them in the asynchronous execution graph of hpx. Some research is invested in the applicability of the existing data structures of cuBLAS to the serialization part. Depending on this result additional wrapping functionality for the data structures need to be provided.        
 * **Difficulty:** Easy-Medium
 * **Expected result:** Tight integration of the cuBlas functionality into hpx::future for the asynchronous integration in the hpx execution graph 
 * **Knowledge Prerequisite:** C++ and CUDA
