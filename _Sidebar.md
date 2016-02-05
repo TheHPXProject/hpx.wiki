@@ -10,9 +10,10 @@
   * [[Running HPX on an MPI Cluster]]
   * [[Building HPX on Lonestar 5]]
 * Google Summer of Code
-  * [[GSoC 2015 Project Ideas]]
-  * [[GSoC 2015 Organization Application]]
+  * [[GSoC 2016 Project Ideas]]
+  * [[GSoC 2016 Organization Application]]
   * [[GSoC Submission Template]]
+  * [[Hints for Successful Proposals]]
   * [[GSoC Archive]]
 * Documentation Projects
   * [[Numa Awareness in Performance Test]]

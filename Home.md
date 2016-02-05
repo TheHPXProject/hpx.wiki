@@ -12,6 +12,7 @@
   * [[GSoC 2016 Project Ideas]]
   * [[GSoC 2016 Organization Application]]
   * [[GSoC Submission Template]]
+  * [[Hints for Successful Proposals]]
   * [[GSoC Archive]]
 * Documentation Projects
   * [[Numa Awareness in Performance Test]]
