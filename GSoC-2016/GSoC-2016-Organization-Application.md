@@ -14,11 +14,11 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 
   parellelism, performance, scalability, standardization, distributed computing, high performance computing
 
-### Why is your organization applying to participate in Google Summer of Code 2015? What do you hope to gain by participating?
+### Why is your organization applying to participate in Google Summer of Code 2016? What do you hope to gain by participating?
 
-  From previous experiences with the Google Summer of Code program (we have several mentors and students participating in earlier years with the Boost organization, and participating ourselves for the first time last year), we've found that this is an effective way to get students involved in the project, by coding on a specific task with a finite timeline.
+  From previous experiences with the Google Summer of Code program (we have several mentors and students participating in earlier years with the Boost organization, and have been participating ourselves for the last two years), we've found that this program provides an effective way to get students involved in the project. The GSoC provides us a platform to offer define tasks that students can begin working on within a finite timeline.
 
-  We hope it to be beneficial for the project, as we expect it to give a huge boost to the project. Additionally, it will be beneficial for the students, who will get the chance to write code for an open source project (and get paid for it). We intend to involve students actively, encouraging them to stay after GSoC.
+  We hope the relationships created by this program are beneficial to the the student as well as the project. We believe that GSoC provides valuable learning opportunities for students to work with an online community, talented coders across the world, and contribute to an open source code project (and get paid for it). We intend to involve students actively, encouraging them to stay after GSoC.
 
 ### Has your organization participated in past Google Summer of Codes? (yes/no)
 
@@ -26,9 +26,11 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 
 ### If you answered “yes” to the question above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
 
-  Our first application was in 2013. Unfortunately we did not get selected as a mentor organization that year due to a mediocre ideas list. We were able to improve on that and succesfully applied again in 2014.
+  Our first application was in 2013. Unfortunately we did not get selected as a mentor organization that year due to a mediocre ideas list. We were able to improve and successfully applied in 2014. 
 
-  Last year, 2014, our team was assigned three students. We were successfully able to mentor two students throughout the summer who were able to produce excellent results. The code developed by those two students have found their way into the main repository and is used in production. One of the students, however, we were unable to reach. The student started out with a good plan but only contacted us at  the very beginning of the session. Since, we did not hear from him after July 29th. Several of us inquired as to how he was progressing with no response. During the application period and early in the actual coding session he did contact us through both IRC and email. He started out well and delivered some code but seems to have lost interest after the mid term evaluations. Help is almost always available on the IRC channel since our organization has international participation.
+  In 2014, our team was assigned three students. We were successfully able to mentor two students throughout the summer who were able to produce excellent results. The code developed by those two students have found their way into the main repository and is used in production. One of the students, however, we were unable to reach. The student started out with a good plan but only contacted us at  the very beginning of the session. Since, we did not hear from him after July 29th. Several of us inquired as to how he was progressing with no response. During the application period and early in the actual coding session he did contact us through both IRC and email. He started out well and delivered some code but seems to have lost interest after the mid term evaluations. Help is almost always available on the IRC channel since our organization has international participation.
+
+  Last year, 2015, we were able to produce five successful projects.
 
 ### If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?
 
@@ -44,7 +46,7 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 
 ### What is the URL for your Ideas list?
 
-  Please see https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-2015-Project-Ideas
+  Please see https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-2016-Project-Ideas
 
 ### What is the main development mailing list for your organization?
 
@@ -91,4 +93,5 @@ In the past, we've discovered that a major key to sticky contributors is close p
 By encouraging ongoing community engagement during the student-mentor period we hope to knit the student into the project over the summer, to avoid the situation of having the student-mentor interaction happening in private and the code branch languishing without buy-in from the greater developer community.
 
 ### Is there anything else we should know or you'd like to tell us that doesn't fit anywhere else on the application?
+
 We really do appreciate the unique possibility offer by GSoC and are very thankful for such an opportunity that allows us to attract new talent for our project.
