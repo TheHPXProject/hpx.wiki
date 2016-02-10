@@ -33,6 +33,7 @@ Please rate, from 0 to 5 (0 being no experience, 5 being expert), your knowledge
 * C++ Standard Library 
 * Boost C++ Libraries 
 * Git distributed source code control system
+* CUDA (Only if required by the project)
 
 What software development environments are you most familiar with (Visual Studio, Eclipse, KDevelop, etc.)?
  
