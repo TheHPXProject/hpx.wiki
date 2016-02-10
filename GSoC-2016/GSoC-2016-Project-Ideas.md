@@ -224,7 +224,7 @@ intrinsic runtime capabilities to help debugging running HPX applications. A fir
 * **Difficulty:** Easy-Medium
 * **Expected result:** Tight integration of the cuBlas functionality into hpx::future for the asynchronous integration in the hpx execution graph 
 * **Knowledge Prerequisite:** C++ and CUDA
-* **Mentor:** Patrick Diehl (diehl at ins.uni-bonn.de)
+* **Mentor:** Patrick Diehl (diehl at ins.uni-bonn.de) and Thomas Heller (thom.heller at gmail.com)
 
 ### Project: Template
 * **Abstract:**
