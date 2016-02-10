@@ -30,7 +30,7 @@ In order to apply to the Google Summer of Code as a mentoring organization we ne
 
   In 2014, our team was assigned three students. We were successfully able to mentor two students throughout the summer who were able to produce excellent results. The code developed by those two students have found their way into the main repository and is used in production. One of the students, however, we were unable to reach. The student started out with a good plan but only contacted us at  the very beginning of the session. Since, we did not hear from him after July 29th. Several of us inquired as to how he was progressing with no response. During the application period and early in the actual coding session he did contact us through both IRC and email. He started out well and delivered some code but seems to have lost interest after the mid term evaluations. Help is almost always available on the IRC channel since our organization has international participation.
 
-  Last year, 2015, we were able to produce five successful projects.
+  Last year, 2015, we were able to produce five successful projects. All five students produced good results. The code produced by two of the students already found its way into our main repository's master branch and was released as part of our HPX V0.9.11 release in November 2015. Two other students contributed to LibGeoDecomp, a library which depends on HPX, and their contributions are now being integrated with the main development branch.
 
 ### If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?
 
