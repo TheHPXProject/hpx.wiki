@@ -58,7 +58,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
 * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
 * [Implement an HPX debugger](#implement-an-hpx-debugger)
-* [Integration of the cuBLAS library within hpxcl](#Integration-of-the-cuBLAS-library-within-hpxcl)
+* [Integration of the cuBLAS library within hpxcl](#integration-of-the-cublas-library-within-hpxcl)
 * [Project Template](#project-template)
 
 ### Work on parallel algorithms for HPX
