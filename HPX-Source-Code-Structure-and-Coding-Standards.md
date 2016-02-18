@@ -8,6 +8,7 @@ The short version of the guidelines:
 
 * 80-character lines.
 * Absolutely no tabs (use spaces instead of tabs).
+* No whitespace at line endings
 * Because we use git, UNIX line endings.
 * Identifiers are C++ STL style: no CamelCase. E.g. `my_class` instead of `MyClass`.
 * Use expressive identifiers.
@@ -21,6 +22,22 @@ A few additional ones:
 
 * Use doxygen style comments to document API functions.
 * Before writing a piece of utility code, see if there is something in `hpx::util`, Boost or the C++ standard library that can be used to save time.
+
+We use a tool call `inspect` (derived from a tool in Boost with the same name) to check for a list of guidelines for every commit. This tool is run as part of our [CircleCI](https://circleci.com/gh/STEllAR-GROUP/hpx) continuous integration tests. The test will fail if any of the guidelines are violated. Here is a list of things checked by `inspect`:
+
+* Every file has to contain the Boost license info
+* Every file has to contain a copyright notice
+* Files should contain only 'proper' file endings (i.e. `'\n'` on Linux, `'\r\n'` on Windows, etc.)
+* Files should end with a newline
+* File and directory name should not be longer than 32 characters, overall file names shouldn't be longer than 255 characters
+* No tabs!
+* No non-ASCII chars
+* Certain Apple macros are used
+* C-style assert macro is used
+* The Boost min/max guidelines have been violated
+* Usages of unnamed namespaces in headers (including .ipp files)
+* Endline whitespace
+* Lines exceeding the character limit (soft limit: 80 characters, hard limit: 90 characters)
 
 The directory structure follows the structure of the C++ namespaces, except for the runtime directory portion. Headers are in the hpx directory, and source files in the src directory (both relative to the top directory of the HPX source tree). E.g. `hpx/lcos/mutex.hpp` is `hpx::lcos::mutex`, and `hpx/runtime/threads/threadmanager.hpp` is `hpx::threads::threadmanager`.
 
