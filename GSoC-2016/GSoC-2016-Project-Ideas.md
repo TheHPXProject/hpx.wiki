@@ -3,7 +3,6 @@
 1. ***[Introduction](#introduction)***
 2. ***[Requirements](#requirements)***
 3. ***[Project Ideas](#project-ideas)***
- * [Create an HPX backend for the ISPC Compiler](#create-an-hpx-backend-for-the-ispc-compiler)
  * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
  * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
  * [Port HPX to IOS](#port-hpx-to-ios)
@@ -15,15 +14,12 @@
  * [Distributed Component Placement](#distributed-component-placement)
  * [A C++ Runtime Replacement](#a-c-runtime-replacement)
  * [A Free Resumable functions implementation](#a-free-resumable-functions-implementation)
- * [Add a mechanism to integrate C++AMP with HPXCL](#add-a-mechanism-to-integrate-camp-with-hpxcl)
  * [Coroutine like Interface](#coroutine-like-interface)
  * [Bug Hunter](#bug-hunter)
  * [Port the Graph500 Benchmark to HPX](#port-graph500)
  * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
  * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
  * [Implement an HPX debugger](#implement-an-hpx-debugger)
- * [SIMD Wrapper for ARM NEON, Intel AVX512 & KNC](#simd-wrapper-for-arm-neon-intel-avx512--knc)
- * [Application/counter csv files](#applicationcounter-csv-files)
  * [Integration of the cuBLAS library within hpxcl](#integration-of-the-cublas-library-within-hpxcl)
  * [Project Template](#project-template)
 
@@ -45,7 +41,6 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 ## Project Ideas
 
-* [Create an HPX backend for the ISPC Compiler](#create-an-hpx-backend-for-the-ispc-compiler)
 * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
 * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
 * [Port HPX to IOS](#port-hpx-to-ios)
@@ -57,24 +52,14 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Distributed Component Placement](#distributed-component-placement)
 * [A C++ Runtime Replacement](#a-c-runtime-replacement)
 * [A Free Resumable functions implementation](#a-free-resumable-functions-implementation)
-* [Add a mechanism to integrate C++AMP with HPXCL](#add-a-mechanism-to-integrate-camp-with-hpxcl)
 * [Coroutine like Interface](#coroutine-like-interface)
 * [Bug Hunter](#bug-hunter)
 * [Port the Graph500 Benchmark to HPX](#port-graph500)
 * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
 * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
 * [Implement an HPX debugger](#implement-an-hpx-debugger)
-* [SIMD Wrapper for ARM NEON, Intel AVX512 & KNC](#simd-wrapper-for-arm-neon-intel-avx512--knc)
-* [Application/counter csv files](#applicationcounter-csv-files)
 * [Integration of the cuBLAS library within hpxcl](#Integration-of-the-cuBLAS-library-within-hpxcl)
 * [Project Template](#project-template)
-
-### Create an HPX backend for the ISPC Compiler
-* **Abstract:** The [Intel ISPC (SPMD) compiler](http://ispc.github.com/) is a compiler for a variant of the C programming language with extensions for "single program, multiple data" (SPMD) programming. The language follows a similar programming model than CUDA or OpenCL but is solely targeted at SIMD capable CPUs. It uses clang as a frontend and therefore LLVM as the backend to generate code. One important feature of the language is the availability to spawn asynchronous tasks. Those asynchronous tasks align very well with the HPX programming model. Fortunately, the API that ISPC uses to invoke new asynchronous tasks is well documented ([more information here](http://ispc.github.io/ispc.html#task-parallelism-runtime-requirements)). To leverage the possiblities provided by this compiler, the purpose of this project is to provide an implementation of that API using HPX functionalities. Moreover, we'd be interested in utilizing HPX's capabilities for distributed applications.
-* **Difficulty:** Easy-Medium
-* **Expected result:** The minimal expectations for that project is to have a functional HPX backend for ISPC. Benchmark results need to be presented showing the impact of the proposed backend.
-* **Knowledge Prerequisite:** C++
-* **Mentor:** Thomas Heller (thom.heller at gmail.com) and Hartmut Kaiser (hartmut.kaiser at gmail.com)
 
 ### Work on parallel algorithms for HPX
 * **Abstract:** [N4310](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4310.html) is a C++ standardization proposal which is very likely to be accepted as a TS (technical specification) in 2015. It provides an abstraction of C++ parallel algorithms well aligned with the existing STL algorithms. HPX sorely misses a parallel and distributed algorithm module. This project should implement such a module on top of HPX. Some work in this direction has already been finished (see [#1141](https://github.com/STEllAR-GROUP/hpx/issues/1141) for our progress). While there is still some work to be done for #1141, we're especially interested in extending those parallel algorithms to work with distributed data structures, like `hpx::vector`. Some minimal work has been done in this direction as well (see [#1338](https://github.com/STEllAR-GROUP/hpx/issues/1338)) but we look for interested students to continue implementing the distributed parallel algorithms.
@@ -120,10 +105,10 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
 ### Script language bindings
-* **Abstract:** Design and implement Python bindings for HPX exposing all or parts of the HPX functionality with a 'Pythonic' API. This should be possible as Python has a much more dynamic type system than C++. Using [Boost.Python](http://www.boost.org/doc/libs/1_55_0/libs/python/doc/) seems to be a good choice for this. A similar thing could be done for [Lua](http://www.lua.org/). We'd suggest to base the Lua bindings on [LuaBind](https://github.com/luabind/luabind.git), which is very similar to Boost.Python.
+* **Abstract:** Design and implement Python bindings for HPX exposing all or parts of the HPX functionality with a 'Pythonic' API. This should be possible as Python has a much more dynamic type system than C++. Using [Boost.Python](http://www.boost.org/doc/libs/1_55_0/libs/python/doc/) seems to be a good choice for this.
 * **Difficulty:** Medium
 * **Expected result:** Demonstrate functioning bindings by implementing small example scripts for different simple use cases
-* **Knowledge Prerequisite:** C++, Python or Lua
+* **Knowledge Prerequisite:** C++, Python
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Adrian Serio (aserio at cct.lsu.edu)
 
 ### All to All Communications
@@ -153,13 +138,6 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Expected result:** Demonstrating the `await` functionality with appropriate tests
 * **Knowledge Prerequisite:** C++, knowledge of how to extend clang or gcc is clearly advantageous
 * **Mentor:** Agustín Bergé (k at fusionfenix.com) and Hartmut Kaiser (hartmut.kaiser at gmail.com)
-
-### Add a mechanism to integrate C++AMP with HPXCL
-* **Abstract:** The [HPXCL](https://github.com/STEllAR-GROUP/hpxcl) project strives to build an infrastructure integrating GPGPUs (CUDA and OpenCL based) into HPX by allowing to manage those tasks transparently together with 'normal' HPX thread asynchrony. We would like to do the same (or similar) with C++AMP. There are two implementatons of C++AMP itself available, the original Microsoft implementation in Visual C++ and the other one supported by the [HSA Foundation](http://hsafoundation.com) (as announced [here](http://hsafoundation.com/bringing-camp-beyond-windows-via-clang-llvm/))
-* **Difficulty:** medium-hard
-* **Expected result:** Demonstrating a nicely integrated C++AMP kernel with a simple HPX program
-* **Knowledge Prerequisite:** C++, C++AMP, GPGPUs (CUDA or OpenCL experience might be helpful)
-* **Mentor:** Agustín Bergé (k at fusionfenix.com) and Thomas Heller (thom.heller at gmail.com)
 
 ### Coroutine like Interface
 * **Abstract:** HPX is an excellent runtime system for doing task based parallelism. In its current form however results of tasks can only be expressed in terms of returning from a function. However, there are scenarios where this is not sufficient. One example would be lazy ranges of integers (For example fibonacci, 0 to n, etc.). For those a generator/yield construct would be perfect!
@@ -204,31 +182,16 @@ intrinsic runtime capabilities to help debugging running HPX applications. A fir
 * **Knowledge Prerequisite:** C++, Python, gdb
 * **Mentor:** Thomas Heller (thom.heller at gmail.com) and Zach Byerly (zbyerly at gmail.com)
 
-### SIMD Wrapper for ARM NEON, Intel AVX512 & KNC
-* **Abstract:** Vectorization is imperative for writing highly efficient numerical kernels. The goal this project is to extend the already existing SIMD wrappers in LibFlatArray ( https://github.com/STEllAR-GROUP/libflatarray/blob/master/src/short_vec.hpp ) to further architectures (e.g. ARM NEON, Intel AVX512, Intel IMCI, CUDA etc.) and/or to extend the capabilities of these wrappers.
-
-* **Difficulty:** Easy-Medium
-* **Expected result:** Implementation of short_vec class for ARM NEON and Intel AVX512 and IMCI
-* **Knowledge Prerequisite:** C++, SSE/AVX
-* **Mentor:** Andreas Schäfer (andreas.schaefer at fau.de)
-
-### Application/counter csv files
-* **Abstract:** Create csv files with user defined parameters and hpx-counters, perform statistics and plot capabilites. 
-* **Difficulty:** Easy
-* **Expected result:** Changes to hpx that would add the user define parameters to the counter destination file. Python scripts that would process samples give simple plots of any choosen counter or parameter. Add user defined parameters to the counter destination file. This could include input parameters as well as output such as Execution Time, or other pertinent output from the application, or the runtime (ie, number of threads etc.). From this create a counter destination .csv file with header that contains small counter labels such that results of multiple samples with multiple input parameters can be logged with counters. Then write some python/pandas or R to do statistical processing and/or plots. Database ideas welcome.
-* **Knowledge Prerequisite:** familiarity and willingness to work with C++, python and pandas
-* **Mentor:** Patricia Grubel (pagrubel at nmsu.edu), Hartmut Kaiser (hartmut.kaiser at gmail.com)
-
 ### Integration of the cuBLAS library within hpxcl
-* **Abstract:** The cuBLAS library is the GPU accelerated version of Basic Linear Algebra Subroutines like solving linear equation systems. This tasks are of high importance in different applications for numerical simulations. During this project the student has the possibility to obtain insights in the basic linear algebra and the integration of acceleration cards to utilize the full capability of modern super computers. The main task of the project is the wrapping of the cuBLAS subroutines inside hpx actions to integrate them in the asynchronous execution graph of hpx. Some research is invested in the applicability of the existing data structures of cuBLAS to the serialization part. Depending on this result additional wrapping functionality for the data structures need to be provided.        
+* **Abstract:** The cuBLAS library is the GPU accelerated version of Basic Linear Algebra Subroutines like solving linear equation systems. This tasks are of high importance in different applications for numerical simulations. During this project the student has the possibility to obtain insights in the basic linear algebra and the integration of acceleration cards to utilize the full capability of modern super computers. The main task of the project is the wrapping of the cuBLAS subroutines inside hpx actions to integrate them in the asynchronous execution graph of hpx. Some research is invested in the applicability of the existing data structures of cuBLAS to the serialization part. Depending on this result additional wrapping functionality for the data structures need to be provided.
 * **Difficulty:** Easy-Medium
-* **Expected result:** Tight integration of the cuBlas functionality into hpx::future for the asynchronous integration in the hpx execution graph 
+* **Expected result:** Tight integration of the cuBlas functionality into hpx::future for the asynchronous integration in the hpx execution graph
 * **Knowledge Prerequisite:** C++ and CUDA
 * **Mentor:** Patrick Diehl (diehl at ins.uni-bonn.de) and Thomas Heller (thom.heller at gmail.com)
 
 ### Project: Template
 * **Abstract:**
 * **Difficulty:**
-* **Expected result:** 
+* **Expected result:**
 * **Knowledge Prerequisite:**
 * **Mentor:**
