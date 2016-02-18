@@ -30,8 +30,6 @@ Likewise, anything in a namespace called detail is an implementation detail. Thi
 
 The `hpx/util` (`hpx::util`) code is utilities and implementation details.
 
-Any directory called `preprocessed` contains automatically generated code. Do not touch those files. If you need to regenerate some of them, talk to us.
-
 We tell users, whenever possible, to avoid looking at implementation details. These implementation details tend to be highly technical. This is why we try to abstract them away.
 
 For those who are doing work on the HPX core, you may inevitably have to delve into these sections of the code, though.
