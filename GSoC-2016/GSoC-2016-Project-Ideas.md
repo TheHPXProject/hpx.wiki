@@ -67,8 +67,8 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 ### Trace Generation for HPX Tasks 
 * **Abstract:** Debugging task based applications is hard, one method that is used to help assess performance of an application is "trace visualization" where each task is shown on a plot as a coloured bar, with connections between bars normally indicating a communication path between processes and the size of the bar indicating duration (see [image search](https://www.google.ch/search?q=vampir+trace+plot&hl=en&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj4_OXW-o3LAhVDYZoKHcNZA7UQ_AUIBygB&biw=1176&bih=954#imgrc=_) for examples). The concept has been used for tracing MPI based applications for years, but is much more difficult with fine grained tasks as the tools used to generate traces are not designed for the job. Recently, support for generation of some task based traces was added to HPX as part of the [APEX project](https://github.com/khuck/xpress-apex).
-The objective of this project is to use libraries such as APEX, the [Open Trace Format](https://silc.zih.tu-dresden.de/otf2-current/html/), [Extrae](https://www.bsc.es/computer-sciences/performance-tools/trace-generation/extrae/extrae-user-guide) to improve support for Trace generation and analysis at task level (i.e. individual async calls).
-* **Difficulty:** Medium-Hard
+The objective of this project is to use libraries such as APEX, the [Open Trace Format](https://silc.zih.tu-dresden.de/otf2-current/html/), [Extrae](https://www.bsc.es/computer-sciences/performance-tools/trace-generation/extrae/extrae-user-guide) to improve support for trace generation and analysis at task level (i.e. individual async calls). Exploration of task dependencies (DAG) and timings should be made possible.
+* **Difficulty:** Medium
 * **Expected result:** Generation of traces at the async task level in HPX
 * **Knowledge Prerequisite:** C++, STL
 * **Mentor:** John Biddiscombe (biddisco at cscs . ch) and others TBD
