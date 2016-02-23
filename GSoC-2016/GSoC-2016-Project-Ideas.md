@@ -2,7 +2,9 @@
 
 1. ***[Introduction](#introduction)***
 2. ***[Requirements](#requirements)***
-3. ***[Project Ideas](#project-ideas)***
+3. ***[Project ideas (new or revamped for 2016)](#2016-project-ideas)***
+ * [Trace Generation for HPX Tasks](#trace-generation-for-hpx-tasks)
+4. ***[Project Ideas (older projects that still need doing)](#older-project-ideas)***
  * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
  * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
  * [Port HPX to IOS](#port-hpx-to-ios)
@@ -39,8 +41,10 @@ We strongly suggest that students interested in developing a proposal for HPX di
 
 If the descriptions of these projects seem a little vague... Well, that's intentional. We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community on the HPX mailing list (hpx-users@stellar.cct.lsu.edu) to help identify expectations.
 
-## Project Ideas
+## 2016 project ideas
+* [Trace Generation for HPX Tasks](#trace-generation-for-hpx-tasks)
 
+## Older project ideas
 * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
 * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
 * [Port HPX to IOS](#port-hpx-to-ios)
@@ -60,6 +64,14 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Implement an HPX debugger](#implement-an-hpx-debugger)
 * [Integration of the cuBLAS library within hpxcl](#integration-of-the-cublas-library-within-hpxcl)
 * [Project Template](#project-template)
+
+### Trace Generation for HPX Tasks 
+* **Abstract:** Debugging task based applications is hard, one method that is used to help assess performance of an application is "trace visualization" where each task is shown on a plot as a coloured bar, with connections between bars normally indicating a communication path between processes and the size of the bar indicating duration (see [image search](https://www.google.ch/search?q=vampir+trace+plot&hl=en&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj4_OXW-o3LAhVDYZoKHcNZA7UQ_AUIBygB&biw=1176&bih=954#imgrc=_) for examples). The concept has been used for tracing MPI based applications for years, but is much more difficult with fine grained tasks as the tools used to generate traces are not designed for the job. Recently, support for generation of some task based traces was added to HPX as part of the [APEX project](https://github.com/khuck/xpress-apex).
+The objective of this project is to use libraries such as APEX, the [Open Trace Format](https://silc.zih.tu-dresden.de/otf2-current/html/), [Extrae](https://www.bsc.es/computer-sciences/performance-tools/trace-generation/extrae/extrae-user-guide) to improve support for Trace generation and analysis at task level (i.e. individual async calls).
+* **Difficulty:** Medium-Hard
+* **Expected result:** Generation of traces at the async task level in HPX
+* **Knowledge Prerequisite:** C++, STL
+* **Mentor:** John Biddiscombe (biddisco at cscs . ch) and others TBD
 
 ### Work on parallel algorithms for HPX
 * **Abstract:** [N4310](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4310.html) is a C++ standardization proposal which is very likely to be accepted as a TS (technical specification) in 2015. It provides an abstraction of C++ parallel algorithms well aligned with the existing STL algorithms. HPX sorely misses a parallel and distributed algorithm module. This project should implement such a module on top of HPX. Some work in this direction has already been finished (see [#1141](https://github.com/STEllAR-GROUP/hpx/issues/1141) for our progress). While there is still some work to be done for #1141, we're especially interested in extending those parallel algorithms to work with distributed data structures, like `hpx::vector`. Some minimal work has been done in this direction as well (see [#1338](https://github.com/STEllAR-GROUP/hpx/issues/1338)) but we look for interested students to continue implementing the distributed parallel algorithms.
