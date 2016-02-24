@@ -1,5 +1,5 @@
 ## About
-> SuperMIC contains a total of 382 nodes, each with two 10-core 2.8GHz Intel Ivy Bridge-EP processors. 380 compute nodes each have 64 GB of memory and 500 GB of local HDD storage. 360 of the compute nodes have 2 Intel Xeon Phi 7120P coprocessors. 20 of the compute nodes have 1 Intel Xeon Phi 7120P coprocessor and 1 NVIDIA Tesla K20X.
+> SuperMIC contains a total of 382 nodes, each with two 10-core 2.8GHz Intel Ivy Bridge-EP processors. 380 compute nodes each have 64 GB of memory and 500 GB of local HDD storage. 360 of the compute nodes have 2 Intel Xeon Phi 7120P  (Knights Corner a.k.a KnC) coprocessors. 20 of the compute nodes have 1 Intel Xeon Phi 7120P coprocessor and 1 NVIDIA Tesla K20X.
 
 SuperMIC uses [Torque](http://www.adaptivecomputing.com/products/open-source/torque/) 3.0.6 as its batch scheduler. The official documentation for SuperMIC can be viewed at http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC.
 
@@ -153,12 +153,12 @@ mpirun_rsh -ssh -np $PBS_NUM_NODES $(uniq $PBS_NODEFILE) <hpx-application>
 
 The following queues are available on SuperMIC:
 
-Queue | Walltime | Nodes | Max Allocation Allowed | Comment
+Queue | Walltime (hh:mm:ss) | Nodes | Max Allocation Allowed | Comment
 --- | --- | --- | --- | ---
-workq | 72:00:00 | 128 | 128 | Regular Queue, 2×Xeon Phi 7120P
-checkpt | 72:00:00 | 360 | 160 | 2×Xeon Phi 7120P
-hybrid | 72:00:00 | 20 | - | 1×Xeon Phi 7120P and 1×NVIDIA Tesla K20X
-priority | 168:00:00 | 128 | - | -
+workq | 72:00:00 | 128 | 128 | Regular Queue. Nodes have 2×Xeon Phi 7120P
+checkpt | 72:00:00 | 360 | 160 | Nodes have 2×Xeon Phi 7120P
+hybrid | 72:00:00 | 20 | - | Nodes have 1×Xeon Phi 7120P and 1×NVIDIA Tesla K20X. Not available through XSEDE.
+priority | 168:00:00 | 128 | - | Does not seem to be available for regular users
 
 ### Viewing Queue Job Information
 
