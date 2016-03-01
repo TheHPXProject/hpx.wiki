@@ -43,6 +43,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 ## 2016 project ideas
 * [Trace Generation for HPX Tasks](#trace-generation-for-hpx-tasks)
+* [Integration of the cuBLAS library within hpxcl](#integration-of-the-cublas-library-within-hpxcl)
 
 ## Older project ideas
 * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
@@ -62,7 +63,6 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
 * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
 * [Implement an HPX debugger](#implement-an-hpx-debugger)
-* [Integration of the cuBLAS library within hpxcl](#integration-of-the-cublas-library-within-hpxcl)
 * [Project Template](#project-template)
 
 ### Trace Generation for HPX Tasks 
