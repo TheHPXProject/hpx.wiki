@@ -201,6 +201,20 @@ intrinsic runtime capabilities to help debugging running HPX applications. A fir
 * **Knowledge Prerequisite:** C++ and CUDA
 * **Mentor:** Patrick Diehl (diehl at ins.uni-bonn.de) and Thomas Heller (thom.heller at gmail.com)
 
+### Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library
+* **Abstract:** The Boost Graph Library (BGL) offers a set of data structures to store various kinds of graphs, together with generic algorithms to operate on these. For certain classes of graphs, which are relevant to high performance computing (HPC), the adjacency information could be stored more efficiently via a data structure we have developed for LibGeoDecomp: the Region class. Region stores basically a set of 1D/2D/3D coordinates with run-length compression. A set of 2D coordinates is equivalent to a set of directed edges of a graph. For this project we'd be interested in an adaptation of the Region interface to make it usable within BGL. The expected interface of adjacency classes is well defined within BGL.
+* **Difficulty:** Medium
+* **Expected result:** Adapter class or extended Region class for use in BGL, evaluation via set of relevant benchmarks
+* **Knowledge Prerequisite:** basic C++ and basic graph theory
+* **Mentor:** Andreas Schaefer (gentryx at gmx.de)
+
+### Add mask move/assign wrappers for vectorization intrinsics
+* **Abstract:** Vectorization is a key technique to leverage the full potential of modern CPUs. LibFlatArray is a C++ library which helps with transitioning scalar numerical algorithms on objects to vectorized implementations. It comes with expression templates that enable the user to write code that encapsulate vector intrinsics but appear to the user like standard mathematical datatypes and operations. These templates (dubbed short_vec in LibFlatArray) currently lack a mechanism to selectively set certain lanes of the vector registers via conditional masks. If we had this functionality we'd be able to represent if/then/else constructs way more idiomatically. Intrinsics for mask generation/application are readily available in all current vector instruction sets (Intel/ARM/IBM), we simply lack convenient/efficient wrappers to utilize them.
+* **Difficulty:** Medium
+* **Expected result:** Wrapper functions for comparison (to generate masks) and conditional assignment (using masks)
+* **Knowledge Prerequisite:** basic C++, vectorization via SSE, AVX/AVX2/AVX512
+* **Mentor:** Andreas Schaefer (gentryx at gmx.de)
+
 ### Project: Template
 * **Abstract:**
 * **Difficulty:**
