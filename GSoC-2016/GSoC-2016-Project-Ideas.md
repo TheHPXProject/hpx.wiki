@@ -215,6 +215,29 @@ intrinsic runtime capabilities to help debugging running HPX applications. A fir
 * **Knowledge Prerequisite:** basic C++, vectorization via SSE, AVX/AVX2/AVX512
 * **Mentor:** Andreas Schaefer (gentryx at gmx.de)
 
+### Newtonian physics sandbox
+* **Abstract:** Develop a tool which allows users to create physical
+  simulations of simple interacting solid objects (spheres,
+  tetrahedrons) with little effort. A force-based, time discrete
+  algorithm would be best suited for this. Ideally users could model a
+  scene in Blender, export it to a text file, import that file in the
+  tool and simulate it with LibGeoDecomp. LibGeoDecomp
+  (https://www.libgeodecomp.org) is a library for scalable computer
+  simulations. It can leverage HPX for parallelization, which is
+  extremely relevant in this context to even out the computational
+  load. LibGeoDecomp has been used in a number of science projects,
+  but the complexity of these means they're not good to introduce new
+  users. The purpose of this project is to show the capabilities of
+  LibGeoDecomp as well as to provide a non-trivial, yet manageable
+  example code. The focus of this project is the physical modelling
+  (not too hard) and embedding it in LibGeoDecomp. Stretch goals could
+  be in situ visualization via the existing VisIt interface, more
+  complicated object geometries, or output to POVRay. A rudimentary sketch of what we'd like to accomplish can be seen in this video: https://www.youtube.com/watch?v=x8tQGzJQmbo
+* **Difficulty:** Easy-Medium
+* **Expected result:** Command line tool for force-based. time-discrete simulation of Newtonian physics of simple solids based on LibGeoDecomp
+* **Knowledge Prerequisite:** pysical modelling, basic C++
+* **Mentor:** Andreas Schaefer (gentryx at gmx.de)
+
 ### Project: Template
 * **Abstract:**
 * **Difficulty:**
