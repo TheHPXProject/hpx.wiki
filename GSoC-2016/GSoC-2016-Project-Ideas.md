@@ -2,10 +2,10 @@
 
 1. ***[Introduction](#introduction)***
 2. ***[Requirements](#requirements)***
-3. ***[Project ideas (new or revamped for 2016)](#2016-project-ideas)***
+3. ***[Vangaurd Project ideas (new or revamped ideas for 2016)](#Vanguard-project-ideas)***
  * [Trace Generation for HPX Tasks](#trace-generation-for-hpx-tasks)
  * [Integration of the cuBLAS library within hpxcl](#integration-of-the-cublas-library-within-hpxcl)
-4. ***[Project Ideas (older projects that still need doing)](#older-project-ideas)***
+4. ***[Classic Project Ideas (legacy projects that still need doing)](#Classic-project-ideas)***
  * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
  * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
  * [Port HPX to IOS](#port-hpx-to-ios)
@@ -41,11 +41,11 @@ We strongly suggest that students interested in developing a proposal for HPX di
 
 If the descriptions of these projects seem a little vague... Well, that's intentional. We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community on the HPX mailing list (hpx-users@stellar.cct.lsu.edu) to help identify expectations.
 
-## 2016 project ideas
+## Vanguard project ideas
 * [Trace Generation for HPX Tasks](#trace-generation-for-hpx-tasks)
 * [Integration of the cuBLAS library within hpxcl](#integration-of-the-cublas-library-within-hpxcl)
 
-## Older project ideas
+## Classic project ideas
 * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
 * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
 * [Port HPX to IOS](#port-hpx-to-ios)
