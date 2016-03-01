@@ -2,9 +2,13 @@
 
 1. ***[Introduction](#introduction)***
 2. ***[Requirements](#requirements)***
-3. ***[Vangaurd Project ideas (new or revamped ideas for 2016)](#Vanguard-project-ideas)***
+3. ***[Vanguard Project ideas (new or revamped ideas for 2016)](#Vanguard-project-ideas)***
  * [Trace Generation for HPX Tasks](#trace-generation-for-hpx-tasks)
  * [Integration of the cuBLAS library within hpxcl](#integration-of-the-cublas-library-within-hpxcl)
+ * [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library
+](extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
+ * [Add mask move/assign wrappers for vectorization intrinsics](add-mask-moveassign-wrappers-for-vectorization-intrinsics)
+ * [Newtonian physics sandbox](newtonian-physics-sandbox)
 4. ***[Classic Project Ideas (legacy projects that still need doing)](#Classic-project-ideas)***
  * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
  * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
