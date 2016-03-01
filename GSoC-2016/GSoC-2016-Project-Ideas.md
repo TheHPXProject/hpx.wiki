@@ -4,6 +4,7 @@
 2. ***[Requirements](#requirements)***
 3. ***[Project ideas (new or revamped for 2016)](#2016-project-ideas)***
  * [Trace Generation for HPX Tasks](#trace-generation-for-hpx-tasks)
+ * [Integration of the cuBLAS library within hpxcl](#integration-of-the-cublas-library-within-hpxcl)
 4. ***[Project Ideas (older projects that still need doing)](#older-project-ideas)***
  * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
  * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
@@ -22,7 +23,6 @@
  * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
  * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
  * [Implement an HPX debugger](#implement-an-hpx-debugger)
- * [Integration of the cuBLAS library within hpxcl](#integration-of-the-cublas-library-within-hpxcl)
  * [Project Template](#project-template)
 
 ## Introduction
