@@ -9,6 +9,8 @@
 ](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
  * [Add mask move/assign wrappers for vectorization intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
  * [Newtonian physics sandbox](#newtonian-physics-sandbox)
+ * [Implement your favorite Parcelport backend](implement-your-favorite-parcelport-backend)
+ * [Implement a faster associative container for GIDs](#implement-a-faster-associative-container-for-gids)
 4. ***[Classic Project Ideas (legacy projects that still need doing)](#Classic-project-ideas)***
  * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
  * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
@@ -48,6 +50,12 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 ## Vanguard project ideas
 * [Trace Generation for HPX Tasks](#trace-generation-for-hpx-tasks)
 * [Integration of the cuBLAS library within hpxcl](#integration-of-the-cublas-library-within-hpxcl)
+* [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library
+(#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
+* [Add mask move/assign wrappers for vectorization intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
+* [Newtonian physics sandbox](#newtonian-physics-sandbox)
+* [Implement your favorite Parcelport backend](implement-your-favorite-parcelport-backend)
+* [Implement a faster associative container for GIDs](#implement-a-faster-associative-container-for-gids)
 
 ## Classic project ideas
 * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
@@ -69,7 +77,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Implement an HPX debugger](#implement-an-hpx-debugger)
 * [Project Template](#project-template)
 
-### Trace Generation for HPX Tasks 
+### Trace Generation for HPX Tasks
 * **Abstract:** Debugging task based applications is hard, one method that is used to help assess performance of an application is "trace visualization" where each task is shown on a plot as a coloured bar, with connections between bars normally indicating a communication path between processes and the size of the bar indicating duration (see [image search](https://www.google.ch/search?q=vampir+trace+plot&hl=en&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj4_OXW-o3LAhVDYZoKHcNZA7UQ_AUIBygB&biw=1176&bih=954#imgrc=_) for examples). The concept has been used for tracing MPI based applications for years, but is much more difficult with fine grained tasks as the tools used to generate traces are not designed for the job. Recently, support for generation of some task based traces was added to HPX as part of the [APEX project](https://github.com/khuck/xpress-apex).
 The objective of this project is to use libraries such as APEX, the [Open Trace Format](https://silc.zih.tu-dresden.de/otf2-current/html/), [Extrae](https://www.bsc.es/computer-sciences/performance-tools/trace-generation/extrae/extrae-user-guide) to improve support for trace generation and analysis at task level (i.e. individual async calls). Exploration of task dependencies (DAG) and timings should be made possible.
 * **Difficulty:** Medium
@@ -241,6 +249,21 @@ intrinsic runtime capabilities to help debugging running HPX applications. A fir
 * **Expected result:** Command line tool for force-based. time-discrete simulation of Newtonian physics of simple solids based on LibGeoDecomp
 * **Knowledge Prerequisite:** pysical modelling, basic C++
 * **Mentor:** Andreas Schaefer (gentryx at gmx.de)
+
+### Implement your favorite Parcelport backend
+* **Abstract:** The HPX runtime system uses a module called Parcelport to deliver packages over the network. An efficient implementation of this layer is indispensable and we are searching for new backend implementations based on CCI (https://github.com/CCI/cci), ucx (https://github.com/openucx/ucx) or libfabric (https://github.com/ofiwg/libfabric). All of these mentioned abstractions over various network transport layers offer the ability to do fast, one-sided RDMA transfers. The purpose of
+this project is to explore one of these and implement a parcelport using it.
+* **Difficulty:** Medium-Hard
+* **Expected result:** A proof of concept for a chosen backend implementation with performance results
+* **Knowledge Prerequisite:** C++, Basic understanding of Network transports
+* **Mentor:** Thomas Heller (thom.heller at gmail.com)
+
+### Implement a faster associative container for GIDs
+* **Abstract:** The HPX runtime system uses a Active Global Address Space (AGAS) in order to resolve global objects. Those objects are identified by 128bit unique global identifiers (GID). The performance of HPX relies on fast lookups of GIDs in associative containers. We currently experimented with binary search trees (std::map) and hash maps (std::unordered_map). However, we believe that we can implement a search data structure based on n-ary trees, tries or radix trees that exploit the structure of GIDs such that it allows us to have faster lookup and insertion.
+* **Difficulty:** Medium-Hard
+* **Expected result:** Various different container approaches to choose from together with realistic benchmarks to show the performance properties
+* **Knowledge Prerequisite:** C++, Algorithms
+* **Mentor:** Thomas Heller (thom.heller at gmail.com)
 
 ### Project: Template
 * **Abstract:**
