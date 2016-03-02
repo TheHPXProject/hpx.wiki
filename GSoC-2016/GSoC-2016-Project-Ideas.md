@@ -9,7 +9,7 @@
 ](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
  * [Add mask move/assign wrappers for vectorization intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
  * [Newtonian physics sandbox](#newtonian-physics-sandbox)
- * [Implement your favorite Parcelport backend](implement-your-favorite-parcelport-backend)
+ * [Implement your favorite Parcelport backend](#implement-your-favorite-parcelport-backend)
  * [Implement a faster associative container for GIDs](#implement-a-faster-associative-container-for-gids)
 4. ***[Classic Project Ideas (legacy projects that still need doing)](#Classic-project-ideas)***
  * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
@@ -54,7 +54,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 (#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
 * [Add mask move/assign wrappers for vectorization intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
 * [Newtonian physics sandbox](#newtonian-physics-sandbox)
-* [Implement your favorite Parcelport backend](implement-your-favorite-parcelport-backend)
+* [Implement your favorite Parcelport backend](#implement-your-favorite-parcelport-backend)
 * [Implement a faster associative container for GIDs](#implement-a-faster-associative-container-for-gids)
 
 ## Classic project ideas
