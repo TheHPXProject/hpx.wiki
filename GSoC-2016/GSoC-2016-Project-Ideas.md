@@ -50,8 +50,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 ## Vanguard project ideas
 * [Trace Generation for HPX Tasks](#trace-generation-for-hpx-tasks)
 * [Integration of the cuBLAS library within hpxcl](#integration-of-the-cublas-library-within-hpxcl)
-* [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library
-(#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
+* [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
 * [Add mask move/assign wrappers for vectorization intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
 * [Newtonian physics sandbox](#newtonian-physics-sandbox)
 * [Implement your favorite Parcelport backend](#implement-your-favorite-parcelport-backend)
