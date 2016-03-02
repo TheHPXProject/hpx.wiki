@@ -13,7 +13,6 @@
  * [Implement a faster associative container for GIDs](#implement-a-faster-associative-container-for-gids)
 4. ***[Classic Project Ideas (legacy projects that still need doing)](#Classic-project-ideas)***
  * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
- * [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
  * [Port HPX to IOS](#port-hpx-to-ios)
  * [Implement a Map/Reduce Framework](#implement-a-mapreduce-framework)
  * [Implement a Plugin Mechanism for Thread schedulers](#implement-a-plugin-mechanism-for-thread-schedulers)
@@ -58,7 +57,6 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 ## Classic project ideas
 * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
-* [Optimize the BlueGene/Q port of HPX](#optimize-the-bluegeneq-port-of-hpx)
 * [Port HPX to IOS](#port-hpx-to-ios)
 * [Implement a Map/Reduce Framework](#implement-a-mapreduce-framework)
 * [Implement a Plugin Mechanism for Thread schedulers](#implement-a-plugin-mechanism-for-thread-schedulers)
@@ -90,13 +88,6 @@ The objective of this project is to use libraries such as APEX, the [Open Trace 
 * **Expected result:** Implementations of various parallel and distributed algorithms for HPX
 * **Knowledge Prerequisite:** C++, STL
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
-
-### Optimize the BlueGene/Q port of HPX
-* **Abstract:** The BlueGene/Q (BG/Q) is a supercomputer architecture from IBM which is equipped with an embedded PowerPC CPU (SoC). One of the key features of this architecture is a in-order CPU Design with a total of 64 hardware threads providing fast context switches between threads. In addition, IBM equipped the BG/Q with a network interface on chip which comes with an Active Message library (PAMI). Active Messages and one sided communication are one of the key concepts within HPX. Fast context switches and a networking layer taylored towards the needs of HPX lead to the fact that this system is a perfect match for HPX. In order to fully utilize such a machine, a fast user level context switching as well as a parcelport based on the PAMI library need to be provided. Access to a BG/Q will be provided.
-* **Difficulty:** Medium-Hard
-* **Expected result:** Provide benchmark results which show the benefits of the performance optimizations
-* **Knowledge Prerequisite:** C++, Assembly (preferrably experience with the PowerPC architecture)
-* **Mentor:** Thomas Heller (thom.heller at gmail.com) and Hartmut Kaiser (hartmut.kaiser at gmail.com)
 
 ### Port HPX to IOS
 * **Abstract:** HPX has already proven to run efficiently on ARM based systems. This has been demonstrated with an [application written for Android tablet devices](http://www.youtube.com/watch?v=IwCJpzMi1jc). A port to handheld devices running with IOS would be the next logical steps! In order to be able to run HPX efficiently on there, we need to adapt our build system to be able to cross compile for IOS and add a code to interface with the IOS GUI and other system services.
