@@ -14,7 +14,7 @@
 4. ***[Classic Project Ideas (legacy projects that still need doing)](#Classic-project-ideas)***
  * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
  * [Port HPX to IOS](#port-hpx-to-ios)
- * [Augment csv Files](#augment-csv)
+ * [Augment csv Files](#augment-csv-files)
  * [Implement a Map/Reduce Framework](#implement-a-mapreduce-framework)
  * [Implement a Plugin Mechanism for Thread schedulers](#implement-a-plugin-mechanism-for-thread-schedulers)
  * [Create parcelport based on websockets](#create-parcelport-based-on-websockets)
