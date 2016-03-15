@@ -11,6 +11,8 @@
  * [Newtonian physics sandbox](#newtonian-physics-sandbox)
  * [Implement your favorite Parcelport backend](#implement-your-favorite-parcelport-backend)
  * [Implement a faster associative container for GIDs](#implement-a-faster-associative-container-for-gids)
+ * [HPX in the Cloud](#hpx-in-the-cloud)
+ * [Hybrid Cloud-Batch-Scheduling](#hybrid-cloud-batch-scheduling)
 4. ***[Classic Project Ideas (legacy projects that still need doing)](#Classic-project-ideas)***
  * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
  * [Port HPX to IOS](#port-hpx-to-ios)
@@ -29,8 +31,6 @@
  * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
  * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
  * [Implement an HPX debugger](#implement-an-hpx-debugger)
- * [HPX in the Cloud](#hpx-in-the-cloud)
- * [Hybrid Cloud-Batch-Scheduling](#hybrid-cloud-batch-scheduling)
  * [Project Template](#project-template)
 
 ## Introduction
@@ -57,6 +57,8 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Newtonian physics sandbox](#newtonian-physics-sandbox)
 * [Implement your favorite Parcelport backend](#implement-your-favorite-parcelport-backend)
 * [Implement a faster associative container for GIDs](#implement-a-faster-associative-container-for-gids)
+* [HPX in the Cloud](#hpx-in-the-cloud)
+* [Hybrid Cloud-Batch-Scheduling](#hybrid-cloud-batch-scheduling)
 
 ## Classic project ideas
 * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
@@ -76,8 +78,6 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
 * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
 * [Implement an HPX debugger](#implement-an-hpx-debugger)
-* [HPX in the Cloud](#hpx-in-the-cloud)
-* [Hybrid Cloud-Batch-Scheduling](#hybrid-cloud-batch-scheduling)
 * [Project Template](#project-template)
 
 ### Trace Generation for HPX Tasks
@@ -105,7 +105,7 @@ The objective of this project is to use libraries such as APEX, the [Open Trace 
 ### Augment csv Files
 * **Abstract:** A counter destination .csv file with header that contains small counter labels such that results of multiple samples with multiple input parameters can be logged with counters, but does not work correctly when counters are queried for multiple OS threads. This should be a simple fix and should be extended to multiple localities as well. Make additions to hpx that would add user define parameters to the counter destination file. This would enable a user to have their information along with the HPX counter info in one csv file. This could include input parameters as well as output such as Execution Time, or other pertinent output from the application, or the runtime (ie, number of threads etc.).  Then write some python/pandas or R to do statistical processing and/or plots.  Database ideas welcome, or get familiar with the APEX and Tau interfaces with HPX to do some data processing visualization using them and write up examples for users.
 * **Difficulty:** Easy
-* **Expected result:** .Augment csv files with user defined parameters and fix hpx-counters for multiple OS threads and interval, perform statistics and plot capabilites. 
+* **Expected result:** .Augment csv files with user defined parameters and fix hpx-counters for multiple OS threads and interval, perform statistics and plot capabilites.
 * **Knowledge Prerequisite:** familiarity and willingness to work with C++, python and pandas
 * **Mentors:** Patricia Grubel (pagrubel at nmsu.edu), Hartmut Kaiser (hartmut.kaiser at gmail.com)
 
