@@ -29,6 +29,8 @@
  * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
  * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
  * [Implement an HPX debugger](#implement-an-hpx-debugger)
+ * [HPX in the Cloud](#hpx-in-the-cloud)
+ * [Hybrid Cloud-Batch-Scheduling](#hybrid-cloud-batch-scheduling)
  * [Project Template](#project-template)
 
 ## Introduction
@@ -74,6 +76,8 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
 * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
 * [Implement an HPX debugger](#implement-an-hpx-debugger)
+* [HPX in the Cloud](#hpx-in-the-cloud)
+* [Hybrid Cloud-Batch-Scheduling](#hybrid-cloud-batch-scheduling)
 * [Project Template](#project-template)
 
 ### Trace Generation for HPX Tasks
@@ -263,6 +267,20 @@ this project is to explore one of these and implement a parcelport using it.
 * **Expected result:** Various different container approaches to choose from together with realistic benchmarks to show the performance properties
 * **Knowledge Prerequisite:** C++, Algorithms
 * **Mentor:** Thomas Heller (thom.heller at gmail.com)
+
+### Project: HPX in the Cloud
+* **Abstract:** The HPX runtime system permits the dynamic (re-)allocation of computing resources during execution. This feature is especially interesting for dynamic execution environments, i.e., Cloud Computing, as the availability of resources is not necessarily statically defined before the deployment of a computational task. Yet, the implementation of a demonstrator is not merely restricted to writing source code, but as there is currently little experience with dynamic resizing and redistribution of tasks during runtime we also want to develop a set of heuristics for HPX on dynamic execution environments.
+* **Difficulty:** Medium-Hard
+* **Expected result:** Sample Benchmarks and Implementations for dynamic scaling using HPX
+* **Knowledge Prerequisite:** C++, MPI, virtualization technologies (VMs and containers)
+* **Mentor:** Alexander Ditter (alexander.ditter at gmail dot com)
+
+### Project: Hybrid Cloud-Batch-Scheduling
+* **Abstract:** Currently HPX is mostly executed on conventional batch scheduled HPC systems, using tools like SLURM, TORQUE or PBS for the deployment of jobs. Along with the trend towards more dynamic execution environments, i.e., Cloud Computing, grows the need to supply available resources from existing cluster systems in order deploy software in virtual machines or containers. For this reason we want to provide an intermediate scheduler that allows the concurrent use of batch scheduling and cloud middleware on the same physical infrastructure. This meta scheduler receives requests for the deployment of virtual machines and maps them onto the batch scheduling systems that manages the cluster infrastructure. An existing approach may be extended, refactored or just considered for inspirational purposes.
+* **Difficulty:** Medium-Hard
+* **Expected result:** An extensible open source meta scheduler for the concurrent use of cloud middleware (e.g., Opennebula or Open Stack) on top of batch systems.
+* **Knowledge Prerequisite:** Basic knowledge on virtualization (libvirt), software engineering and scripting language(s) - e.g., Python
+* **Mentor:** Alexander Ditter (alexander.ditter at gmail dot com)
 
 ### Project: Template
 * **Abstract:**
