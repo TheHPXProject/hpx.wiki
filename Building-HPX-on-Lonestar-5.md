@@ -1,3 +1,10 @@
+### General LONESTAR 5 Info
+
+[Lonestar 5 User Guide](https://portal.tacc.utexas.edu/user-guides/lonestar5)
+
+Interactive session: `idev`
+
+
 ### Load Modules
 
 Load the following modules:
