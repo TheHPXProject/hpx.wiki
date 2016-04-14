@@ -9,6 +9,7 @@
   * [[Running HPX on SuperMIC]]
   * [[Running HPX on an MPI Cluster]]
   * [[Building HPX on Lonestar 5]]
+  * [[Building HPX on Stampede]]
 * Google Summer of Code
   * [[GSoC 2016 Project Ideas]]
   * [[GSoC 2016 Organization Application]]
