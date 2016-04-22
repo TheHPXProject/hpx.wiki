@@ -14,30 +14,29 @@ Because the $HOME directory quotas on Stampede are so small (5GB), we recommend 
 
 ### Install hwloc
 
-wget https://www.open-mpi.org/software/hwloc/v1.11/downloads/hwloc-1.11.2.tar.gz
+`wget https://www.open-mpi.org/software/hwloc/v1.11/downloads/hwloc-1.11.2.tar.gz`
 
-tar -xzvf hwloc-1.11.2.tar.gz
+`tar -xzvf hwloc-1.11.2.tar.gz`
 
-cd hwloc-1.11.2
+`cd hwloc-1.11.2`
 
-./configure --prefix=$WORK/local_install
+`./configure --prefix=$WORK/local_install`
 
-make
+`make`
 
-make install
+`make install`
 
 
 ### Install jemalloc
-download https://gist.github.com/zbyerly/596ab1296426bc93f53c
+download [jemalloc-3.6.0.sh](https://gist.github.com/zbyerly/596ab1296426bc93f53c)
 
-chmod +x jemalloc-3.6.0.sh
+`chmod +x jemalloc-3.6.0.sh`
 
-./jemalloc-3.6.0.sh $WORK/local_install
-
+`./jemalloc-3.6.0.sh $WORK/local_install`
 
 ### Clone HPX from GitHub
 
-git clone https://github.com/STEllAR-GROUP/hpx.git
+`git clone https://github.com/STEllAR-GROUP/hpx.git`
 
 ### Build HPX
 
