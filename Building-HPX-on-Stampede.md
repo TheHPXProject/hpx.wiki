@@ -18,6 +18,11 @@ cd hwloc-1.11.2
 
 ./configure --prefix=$HOME/local_install
 
+make
+
+make install
+
+
 ### install jemalloc
 download https://gist.github.com/zbyerly/596ab1296426bc93f53c
 
