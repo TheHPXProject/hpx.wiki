@@ -1,14 +1,18 @@
-mkdir $HOME/local_install
+Because the $HOME directory quotas on Stampede are so small (5GB), we recommend installing HPX in the $WORK directory.
 
-### load modules
+### Create Install Directory
 
-module swap intel/15.0.2 gcc/4.9.1
+`mkdir $WORK/local_install`
 
-module load boost/1.55.0
+### Load Modules
 
-module load cmake/3.1.0
+`module swap intel/15.0.2 gcc/4.9.1`
 
-### install hwloc
+`module load boost/1.55.0`
+
+`module load cmake/3.1.0`
+
+### Install hwloc
 
 wget https://www.open-mpi.org/software/hwloc/v1.11/downloads/hwloc-1.11.2.tar.gz
 
@@ -16,25 +20,29 @@ tar -xzvf hwloc-1.11.2.tar.gz
 
 cd hwloc-1.11.2
 
-./configure --prefix=$HOME/local_install
+./configure --prefix=$WORK/local_install
 
 make
 
 make install
 
 
-### install jemalloc
+### Install jemalloc
 download https://gist.github.com/zbyerly/596ab1296426bc93f53c
 
 chmod +x jemalloc-3.6.0.sh
 
-./jemalloc-3.6.0.sh $HOME/local_install
+./jemalloc-3.6.0.sh $WORK/local_install
 
 
-### clone HPX
+### Clone HPX from GitHub
 
 git clone https://github.com/STEllAR-GROUP/hpx.git
 
 ### Build HPX
-https://gist.github.com/zbyerly/792436eb0bf00bd9f945230f94b03a0b
 
+Download this build script:
+[build_hpx_release_stampede.sh](https://gist.github.com/zbyerly/792436eb0bf00bd9f945230f94b03a0b)
+
+`chmod +x build_hpx_release_stampede.sh`
+`./build_hpx_release_stampede.sh`
