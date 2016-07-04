@@ -45,3 +45,12 @@ Download this build script:
 
 `chmod +x build_hpx_release_stampede.sh`
 `./build_hpx_release_stampede.sh`
+
+### Building with Intel Compilers
+
+In order to enable support for some c++ features we need, we have to specify some extra compiler flags to the intel compiler:
+`-DCMAKE_CXX_FLAGS:STRING=-gcc-name=/opt/apps/gcc/4.9.1/bin/gcc -gxx-name=/opt/apps/gcc/4.9.1/bin/g++`
+
+And because the correct c libraries used are not part of the `LD_LIBRARY_PATH` when the Intel modules are loaded, we have to manually add the path to the correct libraries before running anything built:
+
+`export LD_LIBRARY_PATH=/opt/apps/gcc/4.9.1/lib64/:$LD_LIBRARY_PATH`
