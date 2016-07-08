@@ -48,7 +48,7 @@ Download this build script:
 
 This script assumes that you've cloned HPX in your `$WORK` directory.  Change any paths as needed.
 
-### Building with Intel Compilers
+### (Optional) Building with Intel Compilers
 
 In order to enable support for some c++ features we need, we have to specify some extra compiler flags to the intel compiler:
 `-DCMAKE_CXX_FLAGS:STRING=-gcc-name=/opt/apps/gcc/4.9.1/bin/gcc -gxx-name=/opt/apps/gcc/4.9.1/bin/g++`
