@@ -46,6 +46,8 @@ Download this build script:
 `chmod +x build_hpx_release_stampede.sh`
 `./build_hpx_release_stampede.sh`
 
+This script assumes that you've cloned HPX in your `$WORK` directory.  Change any paths as needed.
+
 ### Building with Intel Compilers
 
 In order to enable support for some c++ features we need, we have to specify some extra compiler flags to the intel compiler:
