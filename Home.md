@@ -8,6 +8,7 @@
   * [[Running HPX on Hermione]]
   * [[Running HPX on SuperMIC]]
   * [[Running HPX on an MPI Cluster]]
+  * [[Moving to Rostam]]
 * Google Summer of Code
   * [[GSoC 2016 Project Ideas]]
   * [[GSoC 2016 Organization Application]]
