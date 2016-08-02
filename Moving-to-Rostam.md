@@ -7,7 +7,7 @@ Rostam is our new cluster being built from some new nodes and nodes from Hermion
 We scheduled to move the servers in following order and we expect to move each patch of servers every 3 days or so.
 
   * Carson and Reno: done.
-  * Ariel Nodes
+  * Ariel Nodes: done.
   * 2 of Beowulf Nodes
   * Lyra Nodes
   * Trillian Nodes
