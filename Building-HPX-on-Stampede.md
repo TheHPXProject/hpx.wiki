@@ -47,7 +47,7 @@ Download this build script:
 `chmod +x build_hpx_release_stampede.sh`
 `./build_hpx_release_stampede.sh`
 
-This script assumes that you've cloned HPX in your `$WORK` directory.  Change any paths as needed.
+This script assumes that you've downloaded HPX in your `$WORK` directory.  Change any paths as needed.
 
 ### (Optional) Building with Intel Compilers
 
