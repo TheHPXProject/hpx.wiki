@@ -34,9 +34,10 @@ download [jemalloc-3.6.0.sh](https://gist.github.com/zbyerly/596ab1296426bc93f53
 
 `./jemalloc-3.6.0.sh $WORK/local_install`
 
-### Clone HPX from GitHub
+### Download HPX 0.9.99 Release 
 
-`git clone https://github.com/STEllAR-GROUP/hpx.git`
+`wget http://stellar.cct.lsu.edu/files/hpx_0.9.99.tar.gz`
+
 
 ### Build HPX
 
