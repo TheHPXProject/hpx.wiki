@@ -45,7 +45,12 @@ download [jemalloc-3.6.0.sh](https://gist.github.com/zbyerly/596ab1296426bc93f53
 Download this build script:
 [build_hpx_release_stampede.sh](https://gist.github.com/zbyerly/792436eb0bf00bd9f945230f94b03a0b)
 
+Make it executable:
+
 `chmod +x build_hpx_release_stampede.sh`
+
+And finally, run it:
+
 `./build_hpx_release_stampede.sh`
 
 This script assumes that you've downloaded HPX in your `$WORK` directory.  Change any paths as needed.
