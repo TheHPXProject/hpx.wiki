@@ -8,8 +8,8 @@ We scheduled to move the servers in following order and we expect to move each p
 
   * [x] Carson and Reno: done.
   * [x] Ariel Nodes: done.
-  * [ ] 2 of Beowulf Nodes
-  * [ ] Lyra Nodes
+  * [x] 2 of Beowulf Nodes
+  * [x] Lyra Nodes
   * [ ] Trillian Nodes
   * [ ] Tycho
   * [ ] The rest of Beowulf Nodes
