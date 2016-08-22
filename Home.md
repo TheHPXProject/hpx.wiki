@@ -5,6 +5,7 @@
 * [[How to Get Involved in Developing HPX]]
 * [[How to Report Bugs in HPX]]
 * How to run HPX on various Cluster environments
+  * [[Running HPX on Rostam]]
   * [[Running HPX on Hermione]]
   * [[Running HPX on SuperMIC]]
   * [[Running HPX on an MPI Cluster]]
