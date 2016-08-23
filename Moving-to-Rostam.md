@@ -10,7 +10,7 @@ We scheduled to move the servers in following order and we expect to move each p
   * [x] Ariel Nodes: done.
   * [x] 2 of Beowulf Nodes
   * [x] Lyra Nodes
-  * [ ] Trillian Nodes
+  * [x] Trillian Nodes
   * [ ] Tycho
   * [ ] The rest of Beowulf Nodes
   * [ ] Marvin Nodes
