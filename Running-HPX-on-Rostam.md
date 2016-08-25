@@ -19,7 +19,7 @@ There is a problem with compiling HPX when using boost modules, it appears the l
 
 ## Running
 
-In order to manage multiple users, Rostam comes with the [SLURM](https://computing.llnl.gov/linux/slurm/) batch scheduler. Hermione is a heterogeneous cluster with a total of 39 compute nodes. In order to give convenient access to the different nodes, the following partitions exist:
+In order to manage multiple users, Rostam comes with the [SLURM](https://computing.llnl.gov/linux/slurm/) batch scheduler. Hermione is a heterogeneous cluster with a total of 19 compute nodes. In order to give convenient access to the different nodes, the following partitions exist:
 
   * **rostam**: All compute nodes
   * **tycho**: Special purpose node with a K20 and Intel Xeon Phi 7120P accelerator
