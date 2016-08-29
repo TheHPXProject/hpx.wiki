@@ -8,12 +8,18 @@ Rostam comes with a set of already preinstalled software to be used with HPX. To
 
 * `$ module avail` - List all available modules
 * `$ module load gcc/5.4` - Loads the gcc 5.4 compiler in this terminal
-* `$ module unload gcc/5.4` - Unlod the gcc 5.4 compiler in this terminal
+* `$ module unload gcc/5.4` - Unload the gcc 5.4 compiler in this terminal
 * `$ module list` - Lists all loaded module in this session
+* `$ module purge` - Unload all loaded module in this session
 
-#### Versioning
+### Versioning
 Sometimes different versions of a particular software is installed. If the package compiled by debug flag a `-debug` attached to version. All the softwares are compiled by gcc 4.8.5, which comes by RedHat Enterprise Linux 7, otherwise the compiler name and version is added at the end of version number. If the software comes by RedHat but it is not the default version of the software and module file has been created for the software and a letter `s` added to the version.
 
+### Default Packages
+RedHat Enterprise Linux comes with many pre-compiled libraries, which all installed in `/usr`. These default packages have the PATH and everything set up, so there is no need for loading a module or specify the path for these packages. These default packages are what you get when loading no modules. All these default packages are compiler with gcc 4.8, therefor the only support the old ABI. 
+
+### Boost
+Boost from v 1.56 and upward are installed in `/opt/boost`, the newer version are compiled with several compilers. Boost v 1.53 is the pre-compiled default package, this is what you get when loading no modules.
 #### Boost Module Problem
 There is a problem with compiling HPX when using boost modules, it appears the linker cannot find boost library. To workaround the problem unload the boost module and use `-DBOOST_ROOT=/root/of/boost/installation` when running `cmake`. For other application boost module works perfectly.
 
@@ -25,6 +31,16 @@ Say you want to use gcc 6.1 and boost 1.61.0 to compile HPX, so you load gcc and
 But you should not load the boost module, instead you run cmake command like:
 
 ` $ cmake -DBOOST_ROOT=/opt/boost/1.61.0-gcc6/release /path/to/source/tree`
+
+### MPI
+
+There is no default package for MPI, If you want to use MPI you have to load the module, for gcc4 ABI compatible compilers (clang, intel and gcc4) use: `module load mpi/openmpi-x86_64`. For gcc5 and gcc6 use `module load openmpi/1.10.3-gcc5`
+
+### hwloc
+hwloc 1.7.5 is installed as default package, no need to load module to use hwloc.
+
+### papi
+hwloc 5.2.0 is installed as default package, no need to load module to use papi.
 
 ## Running
 
