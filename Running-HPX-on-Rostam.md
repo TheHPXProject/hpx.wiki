@@ -17,6 +17,15 @@ Sometimes different versions of a particular software is installed. If the packa
 #### Boost Module Problem
 There is a problem with compiling HPX when using boost modules, it appears the linker cannot find boost library. To workaround the problem unload the boost module and use `-DBOOST_ROOT=/root/of/boost/installation` when running `cmake`. For other application boost module works perfectly.
 
+###### Example
+Say you want to use gcc 6.1 and boost 1.61.0 to compile HPX, so you load gcc and cmake by:
+
+` $ module load cmake/3.3.1 gcc/6.1.0 `
+
+But you should not load the boost module, instead you run cmake command like:
+
+` $ cmake -DBOOST_ROOT=/opt/boost/1.61.0-gcc6/release /path/to/source/tree`
+
 ## Running
 
 In order to manage multiple users, Rostam comes with the [SLURM](https://computing.llnl.gov/linux/slurm/) batch scheduler. Hermione is a heterogeneous cluster with a total of 19 compute nodes. In order to give convenient access to the different nodes, the following partitions exist:
