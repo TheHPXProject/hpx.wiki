@@ -40,7 +40,7 @@ There is no default package for MPI, If you want to use MPI you have to load the
 hwloc 1.7.5 is installed as default package, no need to load module to use hwloc.
 
 ### papi
-hwloc 5.2.0 is installed as default package, no need to load module to use papi.
+papi 5.2.0 is installed as default package, no need to load module to use papi.
 
 ## Running
 
