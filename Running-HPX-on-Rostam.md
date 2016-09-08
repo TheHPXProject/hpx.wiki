@@ -49,7 +49,7 @@ In order to manage multiple users, Rostam comes with the [SLURM](https://computi
   * **rostam**: All compute nodes
   * **tycho**: Special purpose node with a K20 and Intel Xeon Phi 7120P accelerator
   * **ariel**: Two nodes with two Intel Xeon CPU E5-2690s (16 cores in total) with 64 GB of RAM each
-  * **beowulf**: 2 nodes with two Intel Xeon CPU X3430s (4 cores in total) with 12 GB of RAM each
+  * **beowulf**: 12 nodes with two Intel Xeon CPU X3430s (4 cores in total) with 12 GB of RAM each
   * **lyra**: Two nodes with eight AMD Opteron Processor 8431s (48 cores in total) with 96 GB of RAM each
   * **trillian**: Two nodes with four AMD Opteron Processor 6272s (64 cores in total) with 128 GB of RAM each
   * **carson**, **reno**: Two nodes with two Intel Ivybridge CPUs (20 cores in total) with 128 GB of RAM each; reno has a NVidia K40 and an Intel Xeon Phi 7120P: carson has 2 Intel Xeon Phi 7120P accelerators installed. Hyper-threading is on for the reno and off for carson.
