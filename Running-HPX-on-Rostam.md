@@ -44,7 +44,7 @@ papi 5.2.0 is installed as default package, no need to load module to use papi.
 
 ## Running
 
-In order to manage multiple users, Rostam comes with the [SLURM](https://computing.llnl.gov/linux/slurm/) batch scheduler. Hermione is a heterogeneous cluster with a total of 19 compute nodes. In order to give convenient access to the different nodes, the following partitions exist:
+In order to manage multiple users, Rostam comes with the [SLURM](https://computing.llnl.gov/linux/slurm/) batch scheduler. Hermione is a heterogeneous cluster with a total of 29 compute nodes. In order to give convenient access to the different nodes, the following partitions exist:
 
   * **rostam**: All compute nodes
   * **tycho**: Special purpose node with a K20 and Intel Xeon Phi 7120P accelerator
