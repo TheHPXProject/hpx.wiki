@@ -12,7 +12,7 @@ We scheduled to move the servers in following order and we expect to move each p
   * [x] Lyra Nodes
   * [x] Trillian Nodes
   * [x] Tycho
-  * [ ] The rest of Beowulf Nodes
+  * [x] The rest of Beowulf Nodes
   * [ ] Marvin Nodes
 
 ### Access to new Cluster
