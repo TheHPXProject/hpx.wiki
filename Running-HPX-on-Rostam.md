@@ -21,7 +21,8 @@ RedHat Enterprise Linux comes with many pre-compiled libraries, which all instal
 ### Boost
 Boost from v 1.56 and upward are installed in `/opt/boost`, the newer version are compiled with several compilers. Boost v 1.53 is the pre-compiled default package, this is what you get when loading no modules.
 #### Boost Module Problem
-There is a problem with compiling HPX when using boost modules, it appears the linker cannot find boost library. To workaround the problem unload the boost module and use `-DBOOST_ROOT=/root/of/boost/installation` when running `cmake`. For other application boost module works perfectly.
+There is a problem with compiling HPX when using boost modules, it appears the linker cannot find boost library. To workaround the problem unload the boost module and use `-DBOOST_ROOT=/root/of/boost/installation`
+`-DBOOST_LIBRARYDIR=/root/of/boost/installation/lib` when running `cmake`. For other applications the boost module works perfectly.
 
 ###### Example
 Say you want to use gcc 6.1 and boost 1.61.0 to compile HPX, so you load gcc and cmake by:
@@ -30,7 +31,7 @@ Say you want to use gcc 6.1 and boost 1.61.0 to compile HPX, so you load gcc and
 
 But you should not load the boost module, instead you run cmake command like:
 
-` $ cmake -DBOOST_ROOT=/opt/boost/1.61.0-gcc6/release /path/to/source/tree`
+` $ cmake -DBOOST_ROOT=/opt/boost/1.61.0-gcc6/release -DBOOST_LIBRARYDIR=/opt/boost/1.61.0-gcc6/release/lib /path/to/source/tree`
 
 ### MPI
 
