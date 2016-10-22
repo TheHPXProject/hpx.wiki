@@ -125,7 +125,7 @@ For a batch job you need to have a script that it can run once the requested res
 >qsub example.pbs
 >```
 
-### Running HPX applications with TCP selected as the parcelport
+### Running HPX applications with the TCP parcelport
 
 Running TCP HPX applications on SuperMIC can be done by using the `pbsdsh` command.
 
@@ -155,7 +155,7 @@ Where `<setup-script>` is the absolute path to the setup script, `<hpx-applicati
 $ pbsdsh -u $HOME/hpx/env.sh $HOME/hpx/tcp/bin/hello_world --hpx:nodes=$(cat $PBS_NODEFILE) --hpx:endnodes
 >```
 
-### Running HPX applications with MPI selected as the parcelport
+### Running HPX applications with the MPI parcelport
 
 >To run MPI HPX applications on SuperMIC you have to make a few adjustments to your environment for every job:
 >
@@ -178,9 +178,9 @@ $ mpirun -f $HPX_NODEFILE <hpx-application>
 $ mpirun -f $HPX_NODEFILE ./build/bin/hello_world
 >```
 
-### Alternate method for running HPX applications with MPI parcelport
+### Alternate method for running HPX applications with the MPI parcelport
 
-The following command can be used to run HPX applications with MPI parcelport:
+The following command can be used to run HPX applications with the MPI parcelport:
 
 ```sh
 mpirun_rsh -ssh -np $PBS_NUM_NODES $(uniq $PBS_NODEFILE) <hpx-application>
@@ -251,7 +251,7 @@ For instance, if you want to change the wall-time limit on job 11111 to 5 hours:
     $ qalter -l walltime=5:00:00 11111
 
 ### Estimate Job Start Time
-When you submit a job it will be queued and depending on the current status of the queues your job might spend some time in the queue until the resources are granted to it. `showstart` will give you a rough estimate which could be completely off. For instance if it shows exactly the midnight two or three days later in the future it's meaningless.
+When you submit a job it will be queued and depending on the current status of the queues your job might spend some time in the queue until the resources are granted to it. `showstart <job-id>` will give you a rough estimate which could be completely off. For instance if it shows exactly the midnight two or three days later in the future it's meaningless.
 
 >**Example**
 >
@@ -261,6 +261,6 @@ When you submit a job it will be queued and depending on the current status of t
 
 ### Cancelling a job
 
-To cancel a job: `qdel <job-id>` where `job-id` is the id of the task.
+To cancel a job: `qdel <job-id>` where `<job-id>` is the id of the task.
 
 For more information about job scheduling, take a look at the [How to Use HPX Applications with PBS](http://stellar-group.github.io/hpx/docs/html/hpx/tutorial/getting_started/unix_pbs.html) in [HPX Documentation](http://stellar-group.github.io/hpx/docs/html/) or visit http://www.hpc.lsu.edu/docs/pbs.php.
