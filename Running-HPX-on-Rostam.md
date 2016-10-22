@@ -16,9 +16,9 @@ Rostam is a heterogeneous cluster which has a wide variety of machine architectu
       * **Marvin_HT**: 8 nodes from Marvin nodes that have Hyperthreading enabled.
       * **Marvin_NoHT**: 8 nodes from Marvin nodes that have Hyperthreading disabled.
 
-## Available Software
+## Software
 
-### Modules
+### Modules System
 
 Rostam comes with a set of preinstalled software that can be used with HPX. Different compilers and libraries are available on Rostam by using the modules system to configure the environment.
 
