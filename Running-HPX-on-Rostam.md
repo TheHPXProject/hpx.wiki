@@ -57,46 +57,28 @@ cmake -DBOOST_ROOT=/opt/boost/1.61.0-gcc6/release -DBOOST_LIBRARYDIR=/opt/boost/
 
 Installed Boost versions:
 
-Version | Compiler | Configuration | Module | Path
---- | --- | --- | --- | ---
-1.56.0 | GCC 4.8.5 | Release | `boost/1.56.0` | `/opt/boost/1.56.0/release`
-1.56.0 | GCC 4.8.5 | Debug | `boost/1.56.0-debug` | `/opt/boost/1.56.0/debug`
-1.57.0 | GCC 4.8.5 | Release | `boost/1.57.0` | `/opt/boost/1.57.0/release`
-1.57.0 | GCC 4.8.5 | Debug | `boost/1.57.0-debug` | `/opt/boost/1.57.0/debug`
-1.58.0 | GCC 4.8.5 | Release | `boost/1.58.0` | `/opt/boost/1.58.0/release`
-1.58.0 | GCC 4.8.5 | Debug | `boost/1.58.0-debug` | `/opt/boost/1.58.0/debug`
-1.59.0 | GCC 4.8.5 | Release | `boost/1.59.0` | `/opt/boost/1.59.0/release`
-1.59.0 | GCC 4.8.5 | Debug | `boost/1.59.0-debug` | `/opt/boost/1.59.0/debug`
-1.60.0 | GCC 4.8.5 | Release | `boost/1.60.0` | `/opt/boost/1.60.0/release`
-1.60.0 | GCC 4.8.5 | Debug | `boost/1.60.0-debug` | `/opt/boost/1.60.0/debug`
-1.60.0 | GCC 5.4.0 | Release | `boost/1.60.0-gcc5.4.0` | `/opt/boost/1.60.0-gcc5.4.0/release`
-1.60.0 | GCC 5.4.0 | Debug | `boost/1.60.0-gcc5.4.0-debug` | `/opt/boost/1.60.0-gcc5.4.0/debug`
-1.60.0 | GCC 6.2.0 | Release | `boost/1.60.0-gcc6.2.0` | `/opt/boost/1.60.0-gcc6.2.0/release`
-1.60.0 | GCC 6.2.0 | Debug | `boost/1.60.0-gcc6.2.0-debug` | `/opt/boost/1.60.0-gcc6.2.0/debug`
-1.60.0 | Clang 3.8.1 | Release | `boost/1.60.0-clang3.8.1` | `/opt/boost/1.60.0-clang3.8.1/release`
-1.60.0 | Clang 3.8.1 | Debug | `boost/1.60.0-clang3.8.1-debug` | `/opt/boost/1.60.0-clang3.8.1/debug`
-1.60.0 | Clang 3.9.0 | Release | `boost/1.60.0-clang3.9.0` | `/opt/boost/1.60.0-clang3.9.0/release`
-1.60.0 | Clang 3.9.0 | Debug | `boost/1.60.0-clang3.9.0-debug` | `/opt/boost/1.60.0-clang3.9.0/debug`
-1.61.0 | GCC 4.8.5 | Release | `boost/1.61.0` | `/opt/boost/1.61.0/release`
-1.61.0 | GCC 4.8.5 | Debug | `boost/1.61.0-debug` | `/opt/boost/1.61.0/debug`
-1.61.0 | GCC 5.4.0 | Release | `boost/1.61.0-gcc5.4.0` | `/opt/boost/1.61.0-gcc5.4.0/release`
-1.61.0 | GCC 5.4.0 | Debug | `boost/1.61.0-gcc5.4.0-debug` | `/opt/boost/1.61.0-gcc5.4.0/debug`
-1.61.0 | GCC 6.2.0 | Release | `boost/1.61.0-gcc6.2.0` | `/opt/boost/1.61.0-gcc6.2.0/release`
-1.61.0 | GCC 6.2.0 | Debug | `boost/1.61.0-gcc6.2.0-debug` | `/opt/boost/1.61.0-gcc6.2.0/debug`
-1.61.0 | Clang 3.8.1 | Release | `boost/1.61.0-clang3.8.1` | `/opt/boost/1.61.0-clang3.8.1/release`
-1.61.0 | Clang 3.8.1 | Debug | `boost/1.61.0-clang3.8.1-debug` | `/opt/boost/1.61.0-clang3.8.1/debug`
-1.61.0 | Clang 3.9.0 | Release | `boost/1.61.0-clang3.9.0` | `/opt/boost/1.61.0-clang3.9.0/release`
-1.61.0 | Clang 3.9.0 | Debug | `boost/1.61.0-clang3.9.0-debug` | `/opt/boost/1.61.0-clang3.9.0/debug`
-1.62.0 | GCC 4.8.5 | Release | `boost/1.62.0` | `/opt/boost/1.62.0/release`
-1.62.0 | GCC 4.8.5 | Debug | `boost/1.62.0-debug` | `/opt/boost/1.62.0/debug`
-1.62.0 | GCC 5.4.0 | Release | `boost/1.62.0-gcc5.4.0` | `/opt/boost/1.62.0-gcc5.4.0/release`
-1.62.0 | GCC 5.4.0 | Debug | `boost/1.62.0-gcc5.4.0-debug` | `/opt/boost/1.62.0-gcc5.4.0/debug`
-1.62.0 | GCC 6.2.0 | Release | `boost/1.62.0-gcc6.2.0` | `/opt/boost/1.62.0-gcc6.2.0/release`
-1.62.0 | GCC 6.2.0 | Debug | `boost/1.62.0-gcc6.2.0-debug` | `/opt/boost/1.62.0-gcc6.2.0/debug`
-1.62.0 | Clang 3.8.1 | Release | `boost/1.62.0-clang3.8.1` | `/opt/boost/1.62.0-clang3.8.1/release`
-1.62.0 | Clang 3.8.1 | Debug | `boost/1.62.0-clang3.8.1-debug` | `/opt/boost/1.62.0-clang3.8.1/debug`
-1.62.0 | Clang 3.9.0 | Release | `boost/1.62.0-clang3.9.0` | `/opt/boost/1.62.0-clang3.9.0/release`
-1.62.0 | Clang 3.9.0 | Debug | `boost/1.62.0-clang3.9.0-debug` | `/opt/boost/1.62.0-clang3.9.0/debug`
+Version | Compiler | Module | Path
+--- | --- | --- | ---
+1.56.0 | GCC 4.8.5 | `boost/1.56.0`<br />`boost/1.56.0-debug` | `/opt/boost/1.56.0/release`<br />`/opt/boost/1.56.0/debug`
+1.57.0 | GCC 4.8.5 | `boost/1.57.0`<br />`boost/1.57.0-debug` | `/opt/boost/1.57.0/release`<br />`/opt/boost/1.57.0/debug`
+1.58.0 | GCC 4.8.5 | `boost/1.58.0`<br />`boost/1.58.0-debug` | `/opt/boost/1.58.0/release`<br />`/opt/boost/1.58.0/debug`
+1.59.0 | GCC 4.8.5 | `boost/1.59.0`<br />`boost/1.59.0-debug` | `/opt/boost/1.59.0/release`<br />`/opt/boost/1.59.0/debug`
+1.60.0 | GCC 4.8.5 | `boost/1.60.0`<br />`boost/1.60.0-debug` | `/opt/boost/1.60.0/release`<br />`/opt/boost/1.60.0/debug`
+1.60.0 | GCC 5.4.0 | `boost/1.60.0-gcc5.4.0`<br />`boost/1.60.0-gcc5.4.0-debug` | `/opt/boost/1.60.0-gcc5.4.0/release`<br />`/opt/boost/1.60.0-gcc5.4.0/debug`
+1.60.0 | GCC 6.2.0 | `boost/1.60.0-gcc6.2.0`<br />`boost/1.60.0-gcc6.2.0-debug` | `/opt/boost/1.60.0-gcc6.2.0/release`<br />`/opt/boost/1.60.0-gcc6.2.0/debug`
+1.60.0 | Clang 3.8.1 | `boost/1.60.0-clang3.8.1`<br />`boost/1.60.0-clang3.8.1-debug` | `/opt/boost/1.60.0-clang3.8.1/release`<br />`/opt/boost/1.60.0-clang3.8.1/debug`
+1.60.0 | Clang 3.9.0 | `boost/1.60.0-clang3.9.0`<br />`boost/1.60.0-clang3.9.0-debug` | `/opt/boost/1.60.0-clang3.9.0/release`<br />`/opt/boost/1.60.0-clang3.9.0/debug`
+1.61.0 | GCC 4.8.5 | `boost/1.61.0`<br />`boost/1.61.0-debug` | `/opt/boost/1.61.0/release`<br />`/opt/boost/1.61.0/debug`
+1.61.0 | GCC 5.4.0 | `boost/1.61.0-gcc5.4.0`<br />`boost/1.61.0-gcc5.4.0-debug` | `/opt/boost/1.61.0-gcc5.4.0/release`<br />`/opt/boost/1.61.0-gcc5.4.0/debug`
+1.61.0 | GCC 6.2.0 | `boost/1.61.0-gcc6.2.0`<br />`boost/1.61.0-gcc6.2.0-debug` | `/opt/boost/1.61.0-gcc6.2.0/release`<br />`/opt/boost/1.61.0-gcc6.2.0/debug`
+1.61.0 | Clang 3.8.1 | `boost/1.61.0-clang3.8.1`<br />`boost/1.61.0-clang3.8.1-debug` | `/opt/boost/1.61.0-clang3.8.1/release`<br />`/opt/boost/1.61.0-clang3.8.1/debug`
+1.61.0 | Clang 3.9.0 | `boost/1.61.0-clang3.9.0`<br />`boost/1.61.0-clang3.9.0-debug` | `/opt/boost/1.61.0-clang3.9.0/release`<br />`/opt/boost/1.61.0-clang3.9.0/debug`
+1.62.0 | GCC 4.8.5 | `boost/1.62.0`<br />`boost/1.62.0-debug` | `/opt/boost/1.62.0/release`<br />`/opt/boost/1.62.0/debug`
+1.62.0 | GCC 5.4.0 | `boost/1.62.0-gcc5.4.0`<br />`boost/1.62.0-gcc5.4.0-debug` | `/opt/boost/1.62.0-gcc5.4.0/release`<br />`/opt/boost/1.62.0-gcc5.4.0/debug`
+1.62.0 | GCC 6.2.0 | `boost/1.62.0-gcc6.2.0`<br />`boost/1.62.0-gcc6.2.0-debug` | `/opt/boost/1.62.0-gcc6.2.0/release`<br />`/opt/boost/1.62.0-gcc6.2.0/debug`
+1.62.0 | Clang 3.8.1 | `boost/1.62.0-clang3.8.1`<br />`boost/1.62.0-clang3.8.1-debug` | `/opt/boost/1.62.0-clang3.8.1/release`<br />`/opt/boost/1.62.0-clang3.8.1/debug`
+1.62.0 | Clang 3.9.0 | `boost/1.62.0-clang3.9.0`<br />`boost/1.62.0-clang3.9.0-debug` | `/opt/boost/1.62.0-clang3.9.0/release`<br />`/opt/boost/1.62.0-clang3.9.0/debug`
+
 
 ### MPI
 
