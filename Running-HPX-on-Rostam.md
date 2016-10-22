@@ -54,6 +54,7 @@ RedHat Enterprise Linux comes with many pre-compiled libraries, which all instal
 Boost from v 1.56 and upward are installed in `/opt/boost`, the newer version are compiled with several compilers. Boost v 1.53 is the pre-compiled default package, this is what you get when loading no modules.
 
 >**Note**
+>
 >There is a problem when users try to compile HPX when using Boost modules, which is linker cannot find Boost. As a workaround please unload the Boost module and instead when running CMake provide it with `BOOST_ROOT` and `BOOST_LIBRARYDIR` flags.
 >```sh
 module unload boost # Use this to unload Boost if you have it loaded
@@ -165,6 +166,7 @@ srun -p <partition> -N <number-of-nodes> --pty /bin/bash -l
 After a job is acquired, you can run your HPX application. By default, it will use all available cores. Note that if you requested one node, you do not need to do `srun` again. However, if you requested more than one nodes, and want to run your distributed application, use `srun` to start the HPX application which will use the resources that have been requested for the interactive shell.
 
 >**Note**
+>
 >Do not use the command above for MPI applications. If you need to test something use:
 > ```sh
 salloc -p <partition> -N <number-of-nodes> bash -l
