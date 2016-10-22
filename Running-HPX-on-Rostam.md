@@ -22,17 +22,17 @@ Rostam is a heterogeneous cluster which has a wide variety of machine architectu
 
 Rostam comes with a set of preinstalled software that can be used with HPX. Different compilers and libraries are available on Rostam by using the modules system to configure the environment.
 
-#### Usage
+>**Usage**
+>
+>* `module avail` - List all available modules
+>* `module load gcc/5.4` - Loads GCC 5.4 compiler in this terminal
+>* `module unload gcc/5.4` - Unload GCC 5.4 compiler in this terminal
+>* `module list` - Lists all loaded module in this session
+>* `module purge` - Unload all loaded module in this session
 
-* `module avail` - List all available modules
-* `module load gcc/5.4` - Loads GCC 5.4 compiler in this terminal
-* `module unload gcc/5.4` - Unload GCC 5.4 compiler in this terminal
-* `module list` - Lists all loaded module in this session
-* `module purge` - Unload all loaded module in this session
+### Software Versions
 
-### Versioning
-
-Sometimes different versions of a particular software is installed. As a naming convention, when a debug version of a software package is available on Rostam,  `-debug` extension is appended to their name. All software is compiled with GCC 4.8.5, which comes by RedHat Enterprise Linux 7, otherwise the compiler name and version is included at the end of version number. If the software comes by RedHat but it is not the default version of the software and module file has been created for the software and a letter `s` added to the version.
+In many cases Rostam has multiple versions of some software installed (e.g. GCC, Boost). When a `-debug` extension is present at the end of a module name, it indicates that the package is a debug version of the software (was compiled with debug symbols). Most software has been compiled with GCC 4.8.5, which is RedHat Enterprise Linux 7's default compiler. In cases where a different compiler was used the compiler name and version is included in the package name. If the software comes by RedHat but it is not the default version of the software letter `s` appears at the end of the module name.
 
 ### Default Modules
 
