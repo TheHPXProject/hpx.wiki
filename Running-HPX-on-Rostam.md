@@ -1,6 +1,6 @@
 ## Introduction
 
-Rostam is a heterogeneous cluster which has a wide variety of machine architectures and has a total of 47 computing nodes.  Rostam uses [SLURM](https://computing.llnl.gov/linux/slurm/) for job scheduling. In order to provide convenient access to the different nodes, compute nodes are partitioned into the following groups:
+Rostam is a heterogeneous cluster with a wide variety of machine architectures and has a total of 47 computing nodes.  Rostam uses [SLURM](https://computing.llnl.gov/linux/slurm/) for job scheduling. Rostam's compute nodes are partitioned into the following groups:
 
   * **Rostam**: All compute nodes
   * **Tycho**: Special purpose node with a K20 and Intel Xeon Phi 7120P accelerator
@@ -15,6 +15,10 @@ Rostam is a heterogeneous cluster which has a wide variety of machine architectu
   * **Marvin**: 16 nodes
       * **Marvin_HT**: 8 nodes from Marvin nodes that have Hyperthreading enabled.
       * **Marvin_NoHT**: 8 nodes from Marvin nodes that have Hyperthreading disabled.
+
+>**Note**
+>
+>This information can also be queried from the machine itself using `sinfo`.
 
 ---
 
