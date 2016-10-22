@@ -46,7 +46,16 @@ cmake -DBOOST_ROOT=/opt/boost/1.61.0-gcc6/release -DBOOST_LIBRARYDIR=/opt/boost/
 
 ### MPI
 
-There is no  MPI module is loaded in your environment by default and MPI library module of your choice needs be loaded for MPI applications. For GCC 4 ABI compatible compilers (Clang, Intel and GCC 4 itself) use: `module load mpi/openmpi-x86_64`. For GCC 5 and 6 use `module load openmpi/1.10.3-gcc5`
+* No  MPI module is loaded in your environment by default and MPI library module of your choice needs be loaded for MPI applications.
+* For GCC 4 ABI compatible compilers (Clang, Intel and GCC 4 itself) use one of the following modules:
+    * `mpi/compat-openmpi16-x86_64`
+    * `mpi/mpich-x86_64`
+    * `mpi/openmpi-x86_64`
+* For GCC 5 and 6 use one of the following modules.
+    * `openmpi/1.10.4`
+    * `openmpi/1.10.4-gcc5.4.0`
+    * `openmpi/1.10.4-gcc6.2.0`
+
 
 ### hwloc
 
@@ -71,8 +80,8 @@ In order to manage multiple users, Rostam comes with the [SLURM](https://computi
   * **Bahram**: A node with two Intel Haswell CPUs (20 cores in total) with 128 GB of memory; Bahram has two NVidia K80s. Hyper-threading is off on this node.
   * **Leo**: 7 nodes from old QueenBee cluster, each node with two  Intel Xeon E5345 (8 cores in total) with 16 GB of memory.
   * **Marvin**: 16 nodes
-	  * **Marvin_HT**: 8 nodes from Marvin nodes that have Hyperthreading enabled.
-	  * **Marvin_NoHT**: 8 nodes from Marvin nodes that have Hyperthreading disabled.
+      * **Marvin_HT**: 8 nodes from Marvin nodes that have Hyperthreading enabled.
+      * **Marvin_NoHT**: 8 nodes from Marvin nodes that have Hyperthreading disabled.
 
 ### Running HPX applications on compute nodes
 
