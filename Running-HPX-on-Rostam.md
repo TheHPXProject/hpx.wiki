@@ -16,9 +16,20 @@ Rostam comes with a set of preinstalled software that can be used with HPX. Diff
 
 Sometimes different versions of a particular software is installed. As a naming convention, when a debug version of a software package is available on Rostam,  `-debug` extension is appended to their name. All software is compiled with GCC 4.8.5, which comes by RedHat Enterprise Linux 7, otherwise the compiler name and version is included at the end of version number. If the software comes by RedHat but it is not the default version of the software and module file has been created for the software and a letter `s` added to the version.
 
-### Default Packages
+### Default Modules
 
-RedHat Enterprise Linux comes with many pre-compiled libraries, which all installed in `/usr`. These default packages have the PATH and everything set up, so there is no need for loading a module or specify the path for these packages. These default packages are what you get when loading no modules. All these default packages are compiler with gcc 4.8, therefor the only support the old ABI. 
+RedHat Enterprise Linux comes with many pre-compiled libraries, which all installed in `/usr`. These default packages have the PATH and everything set up, so there is no need for loading a module or specify the path for these packages. These default packages are what you get when loading no modules. All these default packages are compiler with GCC 4.8, therefor the only support the old ABI. 
+
+### Compiler Modules
+
+* `gcc/4.8.5s` - The default compiler, comes with RedHat Enterprise Linux 7 itself
+* `gcc/4.9.2s`
+* `gcc/4.9.3`
+* `gcc/4.9.4`
+* `gcc/5.2.1s`
+* `gcc/5.4.0`
+* `gcc/6.1.0`
+* `gcc/6.2.0`
 
 ### Boost
 
@@ -44,9 +55,144 @@ Run CMake (note that we do not use the the Boost module):
 cmake -DBOOST_ROOT=/opt/boost/1.61.0-gcc6/release -DBOOST_LIBRARYDIR=/opt/boost/1.61.0-gcc6/release/lib /path/to/source/tree
 ```
 
+Installed Boost versions:
+* 1.56.0, GCC 4.8.5
+    * Release
+        * Module: `boost/1.56.0`
+        * Path: /opt/boost/1.56.0/release
+    * Debug
+        * Module: `boost/1.56.0-debug`
+        * Path: /opt/boost/1.56.0/debug
+* 1.57.0, GCC 4.8.5
+    * Release
+        * Module: `boost/1.57.0`
+        * Path: /opt/boost/1.57.0/release
+    * Debug
+        * Module: `boost/1.57.0-debug`
+        * Path: /opt/boost/1.57.0/debug
+* 1.58.0, GCC 4.8.5
+    * Release
+        * Module: `boost/1.58.0`
+        * Path: /opt/boost/1.58.0/release
+    * Debug
+        * Module: `boost/1.58.0-debug`
+        * Path: /opt/boost/1.58.0/debug
+* 1.59.0, GCC 4.8.5
+    * Release
+        * Module: `boost/1.59.0`
+        * Path: /opt/boost/1.59.0/release
+    * Debug
+        * Module: `boost/1.59.0-debug`
+        * Path: /opt/boost/1.59.0/debug
+* 1.60.0, GCC 4.8.5
+    * Release:
+        * Module: `boost/1.60.0`
+        * Path: /opt/boost/1.60.0/release
+    * Debug:
+        * Module: `boost/1.60.0-debug`
+        * Path: /opt/boost/1.60.0/debug
+* 1.60.0, GCC 5.4.0
+    * Release:
+        * Module: `boost/1.60.0-gcc5.4.0`
+        * Path: /opt/boost/1.60.0-gcc5.4.0/release
+    * Debug:
+        * Module: `boost/1.60.0-gcc5.4.0-debug`
+        * Path: /opt/boost/1.60.0-gcc5.4.0/debug
+* 1.60.0, GCC 6.2.0
+    * Release:
+        * Module: `boost/1.60.0-gcc6.2.0`
+        * Path: /opt/boost/1.60.0-gcc6.2.0/release
+    * Debug:
+        * Module: `boost/1.60.0-gcc6.2.0-debug`
+        * Path: /opt/boost/1.60.0-gcc6.2.0/debug
+* 1.60.0, Clang 3.8.1
+    * Release:
+        * Module: `boost/1.60.0-clang3.8.1`
+        * Path: /opt/boost/1.60.0-clang3.8.1/release
+    * Debug:
+        * Module: `boost/1.60.0-clang3.8.1-debug`
+        * Path: /opt/boost/1.60.0-clang3.8.1/debug
+* 1.60.0, Clang 3.9.0
+    * Release:
+        * Module: `boost/1.60.0-clang3.9.0`
+        * Path: /opt/boost/1.60.0-clang3.9.0/release
+    * Debug:
+        * Module: `boost/1.60.0-clang3.9.0-debug`
+        * Path: /opt/boost/1.60.0-clang3.9.0/debug
+* 1.61.0, GCC 4.8.5
+    * Release:
+        * Module: `boost/1.61.0`
+        * Path: /opt/boost/1.61.0/release
+    * Debug:
+        * Module: `boost/1.61.0-debug`
+        * Path: /opt/boost/1.61.0/debug
+* 1.61.0, GCC 5.4.0
+    * Release:
+        * Module: `boost/1.61.0-gcc5.4.0`
+        * Path: /opt/boost/1.61.0-gcc5.4.0/release
+    * Debug:
+        * Module: `boost/1.61.0-gcc5.4.0-debug`
+        * Path: /opt/boost/1.61.0-gcc5.4.0/debug
+* 1.61.0, GCC 6.2.0
+    * Release:
+        * Module: `boost/1.61.0-gcc6.2.0`
+        * Path: /opt/boost/1.61.0-gcc6.2.0/release
+    * Debug:
+        * Module: `boost/1.61.0-gcc6.2.0-debug`
+        * Path: /opt/boost/1.61.0-gcc6.2.0/debug
+* 1.61.0, Clang 3.8.1
+    * Release:
+        * Module: `boost/1.61.0-clang3.8.1`
+        * Path: /opt/boost/1.61.0-clang3.8.1/release
+    * Debug:
+        * Module: `boost/1.61.0-clang3.8.1-debug`
+        * Path: /opt/boost/1.61.0-clang3.8.1/debug
+* 1.61.0, Clang 3.9.0
+    * Release:
+        * Module: `boost/1.61.0-clang3.9.0`
+        * Path: /opt/boost/1.61.0-clang3.9.0/release
+    * Debug:
+        * Module: `boost/1.61.0-clang3.9.0-debug`
+        * Path: /opt/boost/1.61.0-clang3.9.0/debug
+* 1.62.0, GCC 4.8.5
+    * Release:
+        * Module: `boost/1.62.0`
+        * Path: /opt/boost/1.62.0/release
+    * Debug:
+        * Module: `boost/1.62.0-debug`
+        * Path: /opt/boost/1.62.0/debug
+* 1.62.0, GCC 5.4.0
+    * Release:
+        * Module: `boost/1.62.0-gcc5.4.0`
+        * Path: /opt/boost/1.62.0-gcc5.4.0/release
+    * Debug:
+        * Module: `boost/1.62.0-gcc5.4.0-debug`
+        * Path: /opt/boost/1.62.0-gcc5.4.0/debug
+* 1.62.0, GCC 6.2.0
+    * Release:
+        * Module: `boost/1.62.0-gcc6.2.0`
+        * Path: /opt/boost/1.62.0-gcc6.2.0/release
+    * Debug:
+        * Module: `boost/1.62.0-gcc6.2.0-debug`
+        * Path: /opt/boost/1.62.0-gcc6.2.0/debug
+* 1.62.0, Clang 3.8.1
+    * Release:
+        * Module: `boost/1.62.0-clang3.8.1`
+        * Path: /opt/boost/1.62.0-clang3.8.1/release
+    * Debug:
+        * Module: `boost/1.62.0-clang3.8.1-debug`
+        * Path: /opt/boost/1.62.0-clang3.8.1/debug
+* 1.62.0, Clang 3.9.0
+    * Release:
+        * Module: `boost/1.62.0-clang3.9.0`
+        * Path: /opt/boost/1.62.0-clang3.9.0/release
+    * Debug:
+        * Module: `boost/1.62.0-clang3.9.0-debug`
+        * Path: /opt/boost/1.62.0-clang3.9.0/debug
+
 ### MPI
 
-* No  MPI module is loaded in your environment by default and MPI library module of your choice needs be loaded for MPI applications.
+* No  MPI module is loaded by default and MPI library module of your choice needs be loaded for MPI applications.
 * For GCC 4 ABI compatible compilers (Clang, Intel and GCC 4 itself) use one of the following modules:
     * `mpi/compat-openmpi16-x86_64`
     * `mpi/mpich-x86_64`
@@ -56,14 +202,19 @@ cmake -DBOOST_ROOT=/opt/boost/1.61.0-gcc6/release -DBOOST_LIBRARYDIR=/opt/boost/
     * `openmpi/1.10.4-gcc5.4.0`
     * `openmpi/1.10.4-gcc6.2.0`
 
+### CMake Modules
+
+* `cmake/3.3.1`
+* `cmake/3.5.2`
+* `cmake/3.6.2`
 
 ### hwloc
 
-hwloc 1.7.5 module is available and loaded into your environment by default.
+* `hwloc/1.11.3` - Loaded by default
 
 ### PAPI
 
-PAPI 5.2.0 module is available and loaded into your environment by default.
+PAPI 5.2.0 is installed on the machine itself.
 
 ## Running Applications on Rostam
 
