@@ -176,9 +176,9 @@ $ mpirun -f $HPX_NODEFILE <hpx-application>
 >**Example**
 >
 >```sh
-$ uniq $PBS_NODEFILE >actual.nodes
-$ unset PBS_NODEFILE
-$ mpirun -f actual.node ./build/bin/hello_world
+>$ uniq $PBS_NODEFILE >actual.nodes
+>$ unset PBS_NODEFILE
+>$ mpirun -f actual.nodes ./build/bin/hello_world
 >```
 
 #### Solution 2: Directly provide the list of nodes
@@ -188,6 +188,11 @@ The following command can be used to run HPX applications with the MPI parcelpor
 ```sh
 mpirun_rsh -ssh -np $PBS_NUM_NODES $(uniq $PBS_NODEFILE) <hpx-application>
 ```
+>**Example**
+>
+>```sh
+>$ mpirun_rsh -ssh -np $PBS_NUM_NODES $(uniq $PBS_NODEFILE) ./build/bin/hello_world
+>
 
 ## Queues
 
