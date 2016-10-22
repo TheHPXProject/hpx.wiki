@@ -143,7 +143,7 @@ srun -p <partition> -N <number-of-nodes> <path-hpx-application> [-n <number-of-p
 
 * `<partition>`: One of the partitions (see [Introduction](#introduction)).
 * `<number-of-nodes>`: Number of compute nodes. Default is 1.
-* `<number-of-processes>`: Overall number of processes. Number of processes per node will be ![<number-of-processes>/<number-of-nodes>](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cfrac%7B%3Cnumber-of-processes%3E%7D%7B%3Cnumber-of-nodes%3E%7D)`. Optional.
+* `<number-of-processes>`: Overall number of processes. Number of processes per node will be `<number-of-processes>/<number-of-nodes>`. Optional.
 * `<number-of-cores-per-processor>`: Number of cores SLURM will tell each process to use. Optional.
 
 >Note:
