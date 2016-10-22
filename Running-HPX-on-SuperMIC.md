@@ -3,13 +3,15 @@
 
 SuperMIC uses [Torque](http://www.adaptivecomputing.com/products/open-source/torque/) 3.0.6 as its batch scheduler. The official documentation for SuperMIC can be viewed at http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC.
 
-You can see your allocations and remaining balances on [LSU HPC's account management](https://accounts.hpc.lsu.edu/balances.php).
+## Accounts and Allocations
+
+You can create an account, request to join allocations, request new allocations, and see remaining balances on [LSU HPC's account management](https://accounts.hpc.lsu.edu/balances.php).
 
 ## Software
 
 SuperMIC provides its available software with [modules](http://modules.sourceforge.net/) .
 
-You can find the list of available modules by doing a `module avail` or you can also check the cluster's software [documentation](http://www.hpc.lsu.edu/docs/guides/index.php#name).
+The list of available modules can be viewed on the machine itself by doing a `module avail` or on the cluster's software [documentation](http://www.hpc.lsu.edu/docs/guides/index.php#Smic).
 
 ### Using modules
 * `module load <module_1>[ <module_2> [<module_3> ...]]`: Load module(s) &lt;module_1&gt;, etc to the current session
