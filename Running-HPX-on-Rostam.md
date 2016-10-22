@@ -67,8 +67,8 @@ module unload boost # Use this to unload Boost if you have it loaded
 >```
 >```sh
 cmake -DBOOST_ROOT=/root/of/boost/installation \
-           -DBOOST_LIBRARYDIR=/root/of/boost/installation/lib \
-           <other flags>
+      -DBOOST_LIBRARYDIR=/root/of/boost/installation/lib \
+      <other flags>
 >```
 >For applications that do not use CMake the Boost module works fine.
 
