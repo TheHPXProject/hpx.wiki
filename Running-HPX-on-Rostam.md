@@ -1,3 +1,21 @@
+## Introduction
+
+Rostam is a heterogeneous cluster which has a wide variety of machine architectures and has a total of 47 computing nodes.  Rostam uses [SLURM](https://computing.llnl.gov/linux/slurm/) for job scheduling. In order to provide convenient access to the different nodes, compute nodes are partitioned into the following groups:
+
+  * **Rostam**: All compute nodes
+  * **Tycho**: Special purpose node with a K20 and Intel Xeon Phi 7120P accelerator
+  * **Ariel**: Two nodes with two Intel Xeon CPU E5-2690s (16 cores in total) with 64 GB of RAM each
+  * **Beowulf**: 14 nodes with two Intel Xeon CPU X3430s (4 cores in total) with 12 GB of RAM each
+  * **Lyra**: Two nodes with eight AMD Opteron Processor 8431s (48 cores in total) with 96 GB of RAM each
+  * **Trillian**: Two nodes with four AMD Opteron Processor 6272s (64 cores in total) with 128 GB of RAM each
+  * **Phi**: Two nodes (**Carson** and **Reno**) with two 10-core Intel Ivybridge CPUs with 128 GB of RAM each. Reno has a NVidia K40 and an Intel Xeon Phi 7120P. Carson has 2 Intel Xeon Phi 7120P accelerators installed. Hyper-threading is on for the reno and off for carson.
+  * **Cuda**: Three nodes (**Bahram**, **Reno**, **Tycho**)
+  * **Bahram**: A node with two Intel Haswell CPUs (20 cores in total) with 128 GB of memory; Bahram has two NVidia K80s. Hyper-threading is off on this node.
+  * **Leo**: 7 nodes from old QueenBee cluster, each node with two  Intel Xeon E5345 (8 cores in total) with 16 GB of memory.
+  * **Marvin**: 16 nodes
+      * **Marvin_HT**: 8 nodes from Marvin nodes that have Hyperthreading enabled.
+      * **Marvin_NoHT**: 8 nodes from Marvin nodes that have Hyperthreading disabled.
+
 ## Available Software
 
 ### Modules
@@ -35,24 +53,27 @@ RedHat Enterprise Linux comes with many pre-compiled libraries, which all instal
 
 Boost from v 1.56 and upward are installed in `/opt/boost`, the newer version are compiled with several compilers. Boost v 1.53 is the pre-compiled default package, this is what you get when loading no modules.
 
->Note:
+>**Note**
 >There is a problem when users try to compile HPX when using Boost modules, which is linker cannot find Boost. As a workaround please unload the Boost module and instead when running CMake provide it with `BOOST_ROOT` and `BOOST_LIBRARYDIR` flags.
 >```sh
 module unload boost # Use this to unload Boost if you have it loaded
-```
-```sh
-cmake -DBOOST_ROOT=/root/of/boost/installation -DBOOST_LIBRARYDIR=/root/of/boost/installation/lib <other flags>
-```
+>```
+>```sh
+cmake -DBOOST_ROOT=/root/of/boost/installation \
+           -DBOOST_LIBRARYDIR=/root/of/boost/installation/lib \
+           <other flags>
+>```
 >For applications that do not use CMake the Boost module works fine.
 
-#### Example
-Say you want to use GCC 6.1.0 and Boost 1.61.0 to compile HPX. They can be loaded with:
+#### Example: HPX with GCC 6.1.0 and Boost 1.61.0
+Load CMake 3.3.1 and GCC 6.1.0 with:
 ```sh
-module load cmake/3.3.1 gcc/6.1.0 `
+module load cmake/3.3.1 gcc/6.1.0
 ```
 Run CMake (note that we do not use the the Boost module):
 ```sh
-cmake -DBOOST_ROOT=/opt/boost/1.61.0-gcc6/release -DBOOST_LIBRARYDIR=/opt/boost/1.61.0-gcc6/release/lib /path/to/source/tree
+cmake -DBOOST_ROOT=/opt/boost/1.61.0-gcc6/release \
+      -DBOOST_LIBRARYDIR=/opt/boost/1.61.0-gcc6/release/lib /path/to/source/tree
 ```
 
 Installed Boost versions:
@@ -106,24 +127,6 @@ Version | Compiler | Module | Path
 
 PAPI 5.2.0 is installed on the machine itself.
 
-## Running Applications on Rostam
-
-In order to manage multiple users, Rostam comes with the [SLURM](https://computing.llnl.gov/linux/slurm/) batch scheduler. Rosam is a heterogeneous cluster with a total of 47 compute nodes. In order to provide convenient access to the different nodes, nodes are grouped into the following partitions:
-
-  * **Rostam**: All compute nodes
-  * **Tycho**: Special purpose node with a K20 and Intel Xeon Phi 7120P accelerator
-  * **Ariel**: Two nodes with two Intel Xeon CPU E5-2690s (16 cores in total) with 64 GB of RAM each
-  * **Beowulf**: 14 nodes with two Intel Xeon CPU X3430s (4 cores in total) with 12 GB of RAM each
-  * **Lyra**: Two nodes with eight AMD Opteron Processor 8431s (48 cores in total) with 96 GB of RAM each
-  * **Trillian**: Two nodes with four AMD Opteron Processor 6272s (64 cores in total) with 128 GB of RAM each
-  * **Phi**: Two nodes (**Carson** and **Reno**) with two 10-core Intel Ivybridge CPUs with 128 GB of RAM each. Reno has a NVidia K40 and an Intel Xeon Phi 7120P. Carson has 2 Intel Xeon Phi 7120P accelerators installed. Hyper-threading is on for the reno and off for carson.
-  * **Cuda**: Three nodes (**Bahram**, **Reno**, **Tycho**)
-  * **Bahram**: A node with two Intel Haswell CPUs (20 cores in total) with 128 GB of memory; Bahram has two NVidia K80s. Hyper-threading is off on this node.
-  * **Leo**: 7 nodes from old QueenBee cluster, each node with two  Intel Xeon E5345 (8 cores in total) with 16 GB of memory.
-  * **Marvin**: 16 nodes
-      * **Marvin_HT**: 8 nodes from Marvin nodes that have Hyperthreading enabled.
-      * **Marvin_NoHT**: 8 nodes from Marvin nodes that have Hyperthreading disabled.
-
 ### Running HPX applications on compute nodes
 
 Running HPX applications on Rostam can be done by using the [srun](https://computing.llnl.gov/linux/slurm/srun.html) command. In order to run a HPX application you can use the following command:
@@ -161,7 +164,7 @@ srun -p <partition> -N <number-of-nodes> --pty /bin/bash -l
 ```
 After a job is acquired, you can run your HPX application. By default, it will use all available cores. Note that if you requested one node, you do not need to do `srun` again. However, if you requested more than one nodes, and want to run your distributed application, use `srun` to start the HPX application which will use the resources that have been requested for the interactive shell.
 
->Note: 
+>**Note**
 >Do not use the command above for MPI applications. If you need to test something use:
 > ```sh
 salloc -p <partition> -N <number-of-nodes> bash -l
