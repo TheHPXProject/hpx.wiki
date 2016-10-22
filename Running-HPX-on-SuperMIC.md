@@ -157,17 +157,18 @@ $ pbsdsh -u $HOME/hpx/env.sh $HOME/hpx/tcp/bin/hello_world --hpx:nodes=$(cat $PB
 
 ### Running HPX applications with the MPI parcelport
 
->To run MPI HPX applications on SuperMIC you have to make a few adjustments to your environment for every job:
->
+When run on PBS, HPX determines which nodes it is being run on by opening the file `$PBS_NODEFILE` points to examining its contents. However, SuperMIC makes this file available only to the PBS session that is running the job; meaning that not all HPX processes may be able to access it. Two solutions are available for this problem:
+
+#### Solution 1: Make the node file visible
+
+Put the list of nodes in `<node_file>`
 ```sh
-$ export HPX_ALL_NODEFILE=$PBS_NODEFILE
-$ uniq $PBS_NODEFILE >actual.nodes
-$ export HPX_NODEFILE=actual.nodes
+$ uniq $PBS_NODEFILE ><node_file>
 $ unset PBS_NODEFILE
+$ export HPX_NODEFILE=<node_file>
 ```
 
-Running MPI HPX applications can be done on SuperMIC with `mpirun` command. In order to run a HPX application you can use the following command:
-
+Use `mpirun` to run the HPX application and pass `actual.nodes` as the file containing the list of nodes.
 ```sh
 $ mpirun -f $HPX_NODEFILE <hpx-application>
 ```
@@ -175,10 +176,12 @@ $ mpirun -f $HPX_NODEFILE <hpx-application>
 >**Example**
 >
 >```sh
-$ mpirun -f $HPX_NODEFILE ./build/bin/hello_world
+$ uniq $PBS_NODEFILE >actual.nodes
+$ unset PBS_NODEFILE
+$ mpirun -f actual.node ./build/bin/hello_world
 >```
 
-### Alternate method for running HPX applications with the MPI parcelport
+#### Solution 2: Directly provide the list of nodes
 
 The following command can be used to run HPX applications with the MPI parcelport:
 
