@@ -115,11 +115,12 @@ After a job is acquired, you can run your HPX application. By default, it will u
 >```sh
 salloc -p <node-type> -N <number-of-nodes> bash -l
 ```
-
-This command will not open a shell like `mpirun` would and still runs on the head node until you issue the actual `srun` or `mpirun`. Thus, preferably just run your application directly with 
-
-* `salloc <slurm-args> mpirun <application-path>` for MPI applications
-* `salloc <slurm-args> srun <application-path>` for non-MPI applications
+>
+>This command will not open a shell like `mpirun` would and still runs on the head node until you issue the actual `srun` or >`mpirun`. Thus, preferably run your application with 
+>```sh
+salloc <slurm-args> mpirun <application-path> # for MPI applications
+salloc <slurm-args> srun <application-path>   # for non-MPI applications
+```
 
 ### Scheduling Batch Jobs
 
@@ -133,7 +134,7 @@ The above mentioned method of running HPX applications is fine for development p
 # File Name: example.sbatch
 #SBATCH -p marvin -N srun -p marvin -N 2 ./bin/hello_world
 ```
-The job cab submitted to the schedule by using the following command:
+The job can be submitted to the schedule by using the following command:
 ```sh
 sbatch example.sbatch
 ```
