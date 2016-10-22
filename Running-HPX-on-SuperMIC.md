@@ -1,48 +1,77 @@
 ## About
-> SuperMIC contains a total of 382 nodes, each with two 10-core 2.8GHz Intel Ivy Bridge-EP processors. 380 compute nodes each have 64 GB of memory and 500 GB of local HDD storage. 360 of the compute nodes have 2 Intel Xeon Phi 7120P  (Knights Corner a.k.a KnC) coprocessors. 20 of the compute nodes have 1 Intel Xeon Phi 7120P coprocessor and 1 NVIDIA Tesla K20X.
+> SuperMIC has a total of 382 nodes, each with two 10-core 2.8GHz Intel Ivy Bridge-EP processors. 380 compute nodes each have 64 GB of memory and 500 GB of local HDD storage. 360 of the compute nodes have 2 Intel Xeon Phi 7120P  [Knights Corner also known as KnC] coprocessors. 20 of the compute nodes have 1 Intel Xeon Phi 7120P coprocessor and 1 NVIDIA Tesla K20X. [HPC@LSU](http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC)
 
 SuperMIC uses [Torque](http://www.adaptivecomputing.com/products/open-source/torque/) 3.0.6 as its batch scheduler. The official documentation for SuperMIC can be viewed at http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC.
 
+You can see your allocations and remaining balances on [LSU HPC's account management](https://accounts.hpc.lsu.edu/balances.php).
+
 ## Software
 
-SuperMIC uses [modules](http://modules.sourceforge.net/) to manage the available software.
+SuperMIC provides its available software with [modules](http://modules.sourceforge.net/) .
 
 You can find the list of available modules by doing a `module avail` or you can also check the cluster's software [documentation](http://www.hpc.lsu.edu/docs/guides/index.php#name).
 
-You can load any module you wish with `module load <package-name>`.
+### Using modules
+* `module load <module_1>[ <module_2> [<module_3> ...]]`: Load module(s) &lt;module_1&gt;, etc to the current session
+    * Equivalent to `module add <module_1>[ <module_2> [<module_3> ...]]`
+    * e.g. `module load GCC/4.9.0 python/2.7.7/GCC-4.9.0`
+* `module unload <module_1>[ <module_2> [<module_3> ...]]`: Unloading module(s) &lt;module_1&gt;, etc from the current session
+    * Equivalent to `module rm <module_1>[ <module_2> [<module_3> ...]]`
+    * e.g. `module unload intel`
+* `module swap <module_1> <module_2>`: Unload module &lt;module_1&gt; and load &lt;module_2&gt;. Typically used when two modules conflict with each other
+    * Equivalent to `module switch <module_1> <module_2>`
+* `module list`: List all modules loaded on the current session
+* `module purge`: Unload all modules loaded from the current session
+
+For more documentation consult module's [man page](http://modules.sourceforge.net/man/module.html).
+
+### HPX
+
+HPX itself is available as a module on SuperMIC:
+
+* `hpx/0.9.10/impi-4.1.3.048-intel64` is HPX 0.9.10 compiled with Intel 14.0.2 and Intel MPI 4.1.3
+* `hpx/0.9.10/impi-4.1.3.048-intel64-mic` is a Xeon Phi build HPX 0.9.10 compiled with Intel 14.0.2 and Intel MPI 4.1.3
+* `hpx/0.9.10/mvapich2-2.0-INTEL-14.0.2` is HPX 0.9.10 compiled with Intel 14.0.2 and MVAPICH 2 2.0
 
 ### Compilers
 
-* [Intel](http://www.hpc.lsu.edu/docs/guides/software.php?software=intel), [PGI](http://www.hpc.lsu.edu/docs/guides/software.php?software=pgi) and [GCC](http://www.hpc.lsu.edu/docs/guides/software.php?software=gcc) compilers are available on SuperMIC, with Intel 14 being the default compiler.
+* [Intel](http://www.hpc.lsu.edu/docs/guides/software.php?software=intel), [PGI](http://www.hpc.lsu.edu/docs/guides/software.php?software=pgi) and [GCC](http://www.hpc.lsu.edu/docs/guides/software.php?software=gcc) compilers are available on SuperMIC, with Intel 14.0.2 being the default compiler.
 
-* Intel 15 compiler is also installed on SuperMIC, but is not available as a module yet, thus if you want to use it, run the following or add them to your ~/.bashrc:
+* Intel 15 compiler is available as a module named `INTEL/15.0.0`.
 
-```bash
-source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2015.0.090/bin/compilervars.sh intel64
-source /usr/local/packages/compilers/Intel/parallel_studio_xe_2015/composer_xe_2015.0.090/bin/debuggervars.sh intel64
-```
-
-* You can load GCC 4.9 with `module load gcc/4.9.0`, but note that Intel compilers have issues with GCC 4.9's headers, so you will have to unload GCC if it's loaded (e.g.: `module unload gcc/4.9.0`) should you need to use Intel compilers.
+* GCC 4.9.0  is available as a module named `gcc/4.9.0`.
 
 ### [Boost](http://www.boost.org/) libraries
 
-[Boost 1.55](http://www.boost.org/users/history/version_1_55_0.html) can be loaded with: `module load boost/1.55.0/INTEL-14.0.2`. If you need another version of Boost, you need to [download](http://www.boost.org/users/download/) and [compile](http://www.boost.org/build/doc/html/) it yourself.
+* [Boost 1.55](http://www.boost.org/users/history/version_1_55_0.html) can be loaded with: `module load boost/1.55.0/INTEL-14.0.2`.
+* If you need another version of Boost, you need to [download](http://www.boost.org/users/download/) and [compile](http://www.boost.org/build/doc/html/) it yourself. [@brycelelbach](https://github.com/brycelelbach)'s [script](https://github.com/STEllAR-GROUP/hpx/blob/master/tools/build_boost.sh) used to work for many users.
 
-### HPX prerequisite libraries
+### [MPI](http://mpi-forum.org/index.html) Libraries
 
-* [HDF 5](http://www.hdfgroup.org/HDF5/) 1.8.12 is available and can be loaded with: `module load hdf5/1.8.12/INTEL-140-MVAPICH2-2.0`.
-* [libunwind](http://www.nongnu.org/libunwind/), [jemalloc](http://www.canonware.com/jemalloc/), [gperftools](https://code.google.com/p/gperftools/), and [hwloc](http://www.open-mpi.org/projects/hwloc/) are not currently available as modules and have to be downloaded and compiled from their respective developers web pages.
+* [MVAPICH](http://mvapich.cse.ohio-state.edu/) 2.0 is available as `INTEL-140-MVAPICH2/2.0`
+* [Intel MPI](https://software.intel.com/en-us/intel-mpi-library/documentation) 4.1.3 is available as `impi/4.1.3.048/intel64`.
+* [Intel MPI](https://software.intel.com/en-us/intel-mpi-library/documentation) 5.0.1.035 is available as `impi/5.0.1.035/intel64`.
+* [MPICH](https://www.mpich.org/documentation/guides/) 3.0.3 is available as `mpich/3.0.3/INTEL-14.0.2`.
+* [MPICH](https://www.mpich.org/documentation/guides/) 3.1.1 is available as `mpich/3.1.1/INTEL-14.0.2` or `INTEL-140-MPICH/3.1.1`.
+* [OpenMPI 1.8.4](https://www.open-mpi.org/doc/v1.8/) is available as `openmpi/1.8.4/INTEL-14.0.2`.
+
+### Other HPX prerequisite libraries
+
+* [hwloc](http://www.open-mpi.org/projects/hwloc/) 1.10.0 is available as `hwloc/1.10.0/INTEL-14.0.2`
+* [HDF 5](http://www.hdfgroup.org/HDF5/) 1.8.12 is available as `hdf5/1.8.12/INTEL-140-MVAPICH2-2.0`.
+* [libunwind](http://www.nongnu.org/libunwind/), [jemalloc](http://www.canonware.com/jemalloc/), [gperftools](https://code.google.com/p/gperftools/) are not currently available as modules and have to be downloaded and compiled from their respective developers web pages.
 
 ### Other software
 
-* [CMake](http://www.cmake.org/) 2.8.12 is available and can be loaded with: `module load cmake/2.8.12/INTEL-14.0.2`
-* [Python](https://www.python.org/) 2.7.7 is available and can be loaded with: `module load python/2.7.7-anaconda`. This module is the [Anaconda Python distribution](http://continuum.io/downloads) and comes with [many scientific packages](http://docs.continuum.io/anaconda/pkg-docs.html). For more information about Anaconda Python, visit http://docs.continuum.io/anaconda/index.html.
+* [CMake](http://www.cmake.org/) 2.8.12 is available as `cmake/2.8.12/INTEL-14.0.2`
+* [Python](https://www.python.org/) 2.7.7 is available as `python/2.7.7/GCC-4.9.0`.
+* [Anaconda Python distribution](http://continuum.io/downloads) is available as `python/2.7.7-anaconda`. Anaconda Python comes with many [scientific packages and tools](http://docs.continuum.io/anaconda/pkg-docs.html) pre-installed.  For more information about Anaconda Python, visit http://docs.continuum.io/anaconda/index.html.
 
 ### Debugging Tools
 
-* [Valgrind](http://valgrind.org/) 3.9.0 is available and can be loaded with `module load valgrind/3.9.0/GCC-4.9.0`.
-* [DDT](http://www.allinea.com/knowledge-center/tutorials) 4.2.1 is available and can be loaded with `module load ddt/4.2.1`.
-* [TotalView](https://computing.llnl.gov/tutorials/totalview/) 8.12.1 is available and can be loaded with `module load totalview/8.12.1`.
+* [Valgrind](http://valgrind.org/) 3.9.0 is available as `valgrind/3.9.0/GCC-4.9.0`.
+* [DDT](http://www.allinea.com/knowledge-center/tutorials) 4.2.1 is available as `load ddt/4.2.1`.
+* [TotalView](https://computing.llnl.gov/tutorials/totalview/) 8.12.1 is available as `totalview/8.12.1`.
 
 ## Compilation
 
@@ -70,7 +99,7 @@ The following example script runs `hello_world` on 2 nodes and schedules it in t
 
 example.pbs:
 
-```bash
+```sh
 #!/bin/bash
 
 #PBS -q workq
@@ -94,35 +123,37 @@ To schedule the script, run the following:
 
 ### Running HPX applications with TCP selected as the parcelport
 
-Running TCP HPX applications on SuperMIC can be done by using the `pbsdsh` command. Since `pbsdsh` does not pass some of the environment variables, most notably `LD_LIBRARY_PATH`, to the application, you need to use an additional script that prepares the environment before the actual run. For example, your script might look like this:
+Running TCP HPX applications on SuperMIC can be done by using the `pbsdsh` command. Since `pbsdsh` does not pass some of the environment variables, notably `LD_LIBRARY_PATH`, to the application. An additional script that prepares the environment before the actual run is one way to amend this issue. One such script looks like this:
 
-env.sh:
+
 ```bash
 #!/bin/bash
-
+# File Name: env.sh
 export LD_LIBRARY_PATH="/usr/local/packages/mvapich2/2.0/INTEL-14.0.2/lib:/usr/local/compilers/Intel/cluster_studio_xe_2013.1.046/composer_xe_2013_sp1.2.144/compiler/lib/intel64:/usr/local/compilers/Intel/cluster_studio_xe_2013.1.046/composer_xe_2013_sp1.2.144/mkl/lib/intel64"
 "$@"
 ```
 
-This script needs to have execution permission, which can be done with `chmod +x <setup-script>`. Note that `"$@"` in the last line executes the parameter that is passed to the script. To run a TCP application, you can use the following command:
+This script needs to have execution permission, which can be done with `chmod +x <setup-script>`.
+
+To run a TCP application, the following command may be used:
 
 ```bash
-$ pbsdsh -u <setup-script> <hpx-application> --hpx:nodes=`cat $PBS_NODEFILE` --hpx:endnodes <hpx-application-arguments>
+$ pbsdsh -u <setup-script> <hpx-application> --hpx:nodes=$(cat $PBS_NODEFILE) --hpx:endnodes <hpx-application-arguments>
 ```
 
-Where `setup-script` is the absolute path to the setup script, `hpx-application` is your application, `hpx-application-arguments` are the arguments you would like to pass to your application. To convert your relative path to absolute you can use $PBS_O_WORKDIR variable if you prefer.
+Where `setup-script` is the absolute path to the setup script, `hpx-application` is the application, `hpx-application-arguments` contains the arguments that are passed to the application.
 
 #### Example:
 
-```bash
-$ pbsdsh -u $HOME/hpx/env.sh $HOME/hpx/tcp/bin/hello_world --hpx:nodes=`cat $PBS_NODEFILE` --hpx:endnodes
+```sh
+$ pbsdsh -u $HOME/hpx/env.sh $HOME/hpx/tcp/bin/hello_world --hpx:nodes=$(cat $PBS_NODEFILE) --hpx:endnodes
 ```
 
 ### Running HPX applications with MPI selected as the parcelport
 
 To run MPI HPX applications on SuperMIC you have to make a few adjustments to your environment for every job:
 
-```bash
+```sh
 $ export HPX_ALL_NODEFILE=$PBS_NODEFILE
 $ uniq $PBS_NODEFILE >actual.nodes
 $ export HPX_NODEFILE=actual.nodes
@@ -131,21 +162,21 @@ $ unset PBS_NODEFILE
 
 Running MPI HPX applications can be done on SuperMIC with `mpirun` command. In order to run a HPX application you can use the following command:
 
-```bash
+```sh
 $ mpirun -f $HPX_NODEFILE <hpx-application>
 ```
 
 #### Example:
 
-```bash
+```sh
 $ mpirun -f $HPX_NODEFILE ./build/bin/hello_world
 ```
 
-### Alternate method of running HPX applications with MPI selected as the parcelport
+### Alternate method for running HPX applications with MPI selected as the parcelport
 
 The following command can be used to run HPX applications with MPI parcelport:
 
-```
+```sh
 mpirun_rsh -ssh -np $PBS_NUM_NODES $(uniq $PBS_NODEFILE) <hpx-application>
 ```
 
