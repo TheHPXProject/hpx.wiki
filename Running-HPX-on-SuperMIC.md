@@ -247,7 +247,7 @@ For instance, if you want to change the wall-time limit on job 11111 to 5 hours:
 ### Estimate Job Start Time
 When you submit a job it will be queued and depending on the current status of the queues your job might spend some time in the queue until the resources are granted to it. `showstart` will give you a rough estimate which could be completely off. For instance if it shows exactly the midnight two or three days later in the future it's meaningless.
 
->Example:
+>**Example**
 >
 >```
 >$ showstart 11111
