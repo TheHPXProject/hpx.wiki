@@ -114,10 +114,9 @@ For a batch job you need to have a script that it can run once the requested res
 >#PBS -N ExampleJob
 >
 >uniq $PBS_NODEFILE >actual.nodes
->export HPX_NODEFILE=actual.nodes
 >unset PBS_NODEFILE
 >
->mpirun -f $HPX_NODEFILE ./build/bin/hello_world
+>mpirun -f actual.nodes ./build/bin/hello_world
 >```
 >
 >To schedule the script, run the following:
