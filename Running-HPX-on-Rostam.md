@@ -116,7 +116,7 @@ After a job is acquired, you can run your HPX application. By default, it will u
 salloc -p <node-type> -N <number-of-nodes> bash -l
 ```
 >
->This command will not open a shell like `mpirun` would and still runs on the head node until you issue the actual `srun` or >`mpirun`. Thus, preferably run your application with 
+>This command does not create a session and commands will continue to run on the login node until `srun` or `mpirun` are issued. Therefore, consider using the following to run applications.
 >```sh
 salloc <slurm-args> mpirun <application-path> # for MPI applications
 salloc <slurm-args> srun <application-path>   # for non-MPI applications
