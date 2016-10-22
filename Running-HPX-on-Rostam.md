@@ -6,11 +6,11 @@ Rostam comes with a set of preinstalled software that can be used with HPX. Diff
 
 #### Usage
 
-* `$ module avail` - List all available modules
-* `$ module load gcc/5.4` - Loads GCC 5.4 compiler in this terminal
-* `$ module unload gcc/5.4` - Unload GCC 5.4 compiler in this terminal
-* `$ module list` - Lists all loaded module in this session
-* `$ module purge` - Unload all loaded module in this session
+* `module avail` - List all available modules
+* `module load gcc/5.4` - Loads GCC 5.4 compiler in this terminal
+* `module unload gcc/5.4` - Unload GCC 5.4 compiler in this terminal
+* `module list` - Lists all loaded module in this session
+* `module purge` - Unload all loaded module in this session
 
 ### Versioning
 
@@ -36,12 +36,13 @@ cmake -DBOOST_ROOT=/root/of/boost/installation -DBOOST_LIBRARYDIR=/root/of/boost
 
 #### Example
 Say you want to use GCC 6.1.0 and Boost 1.61.0 to compile HPX. They can be loaded with:
-
-` $ module load cmake/3.3.1 gcc/6.1.0 `
-
+```sh
+module load cmake/3.3.1 gcc/6.1.0 `
+```
 Run CMake (note that we do not use the the Boost module):
-
-` $ cmake -DBOOST_ROOT=/opt/boost/1.61.0-gcc6/release -DBOOST_LIBRARYDIR=/opt/boost/1.61.0-gcc6/release/lib /path/to/source/tree`
+```sh
+cmake -DBOOST_ROOT=/opt/boost/1.61.0-gcc6/release -DBOOST_LIBRARYDIR=/opt/boost/1.61.0-gcc6/release/lib /path/to/source/tree
+```
 
 ### MPI
 
@@ -76,9 +77,9 @@ In order to manage multiple users, Rostam comes with the [SLURM](https://computi
 ### Running HPX applications on compute nodes
 
 Running HPX applications on Rostam can be done by using the [srun](https://computing.llnl.gov/linux/slurm/srun.html) command. In order to run a HPX application you can use the following command:
-
-    $ srun -p <partition> -N <number-of-nodes> <path-hpx-application>
-
+```sh
+srun -p <partition> -N <number-of-nodes> <path-hpx-application>
+```
 Where `<partition>` is one of the above mentioned partitions and `<number-of-nodes>` is the number of compute nodes you want to use. By default, the HPX application is started with one locality per node and uses all available cores on a node. You can change the number of localities per node by specifying the `-n` option. We recommend always supplying `-n <number-of-instances>`, even when the number of instances is `1`. The number of cores per locality can be set with `-c`.
 
 
@@ -87,31 +88,33 @@ Where `<partition>` is one of the above mentioned partitions and `<number-of-nod
 The following examples assume that you successfully built HPX on Hermione and the your current working directory is the HPX install directory.
 
 Running `hello_world` on one of Trillian nodes on all cores:
-
-    $ srun -p trillian -N 1 ./bin/hello_world
-
+```sh
+srun -p trillian -N 1 ./bin/hello_world
+```
 Running `hello_world` on two Marvin nodes on all cores:
-
-    $ srun -p marvin -N 2 ./bin/hello_world
-
+```sh
+srun -p marvin -N 2 ./bin/hello_world
+```
 Running `hello_world` on two Marvin nodes, using one locality per NUMA domain:
-
-    $ srun -p marvin -N 2 -n 4 -c 8 ./bin/hello_world
-
+```sh
+srun -p marvin -N 2 -n 4 -c 8 ./bin/hello_world
+```
 Running the MPI version of `hello_world` on four Marvin nodes, using two localities per NUMA domain:
-
-    $ salloc -p marvin -N 4 -n 8 -c 8 mpirun ./bin/hello_world
-
+```sh
+salloc -p marvin -N 4 -n 8 -c 8 mpirun ./bin/hello_world
+```
 ### Interactive Shells
 
 To get an interactive development shell on one of the nodes you can issue the following command:
-
-    $ srun -p <node-type> -N <number-of-nodes> --pty /bin/bash -l
-
+```sh
+srun -p <node-type> -N <number-of-nodes> --pty /bin/bash -l
+```
 After a job is acquired, you can run your HPX application. By default, it will use all available cores. Note that if you requested one node, you do not need to do `srun` again. However, if you requested more than one nodes, and want to run your distributed application, use `srun` to start the HPX application which will use the resources that have been requested for the interactive shell.
 
 >Note: Do not use the command above for MPI applications. If you need to test something use:
->`$ salloc -p <node-type> -N <number-of-nodes> bash -l`
+>```sh
+salloc -p <node-type> -N <number-of-nodes> bash -l
+```
 
 This command will not open a shell like `mpirun` would and still runs on the head node until you issue the actual `srun` or `mpirun`. Thus, preferably just run your application directly with 
 
@@ -131,5 +134,6 @@ The above mentioned method of running HPX applications is fine for development p
 #SBATCH -p marvin -N srun -p marvin -N 2 ./bin/hello_world
 ```
 command to schedule example:
-
-    $ sbatch example.sbatch
+```sh
+sbatch example.sbatch
+```
