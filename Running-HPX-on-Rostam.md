@@ -40,18 +40,20 @@ RedHat Enterprise Linux comes with many pre-compiled libraries, which all instal
 
 ### Compiler Modules
 
-* `gcc/4.8.5s` - The default compiler, comes with RedHat Enterprise Linux 7 itself
-* `gcc/4.9.2s`
-* `gcc/4.9.3`
-* `gcc/4.9.4`
-* `gcc/5.2.1s`
-* `gcc/5.4.0`
-* `gcc/6.1.0`
-* `gcc/6.2.0`
-* `clang/3.6.2`
-* `clang/3.7.1`
-* `clang/3.8.1`
-* `clang/3.9.0`
+* GCC
+    * `gcc/4.8.5s` - The default compiler, comes with RedHat Enterprise Linux 7 itself
+    * `gcc/4.9.2s`
+    * `gcc/4.9.3`
+    * `gcc/4.9.4`
+    * `gcc/5.2.1s`
+    * `gcc/5.4.0`
+    * `gcc/6.1.0`
+    * `gcc/6.2.0`
+* Clang
+    * `clang/3.6.2`
+    * `clang/3.7.1`
+    * `clang/3.8.1`
+    * `clang/3.9.0`
 
 ### Boost
 
