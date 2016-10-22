@@ -1,5 +1,5 @@
 ## About
-> SuperMIC has a total of 382 nodes, each with two 10-core 2.8GHz Intel Ivy Bridge-EP processors. 380 compute nodes each have 64 GB of memory and 500 GB of local HDD storage. 360 of the compute nodes have 2 Intel Xeon Phi 7120P  [Knights Corner also known as KnC] coprocessors. 20 of the compute nodes have 1 Intel Xeon Phi 7120P coprocessor and 1 NVIDIA Tesla K20X. [HPC@LSU](http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC)
+>SuperMIC has a total of 382 nodes, each with two 10-core 2.8GHz Intel Ivy Bridge-EP processors. 380 compute nodes each have 64 GB of memory and 500 GB of local HDD storage. 360 of the compute nodes have 2 Intel Xeon Phi 7120P  [Knights Corner also known as KnC] coprocessors. 20 of the compute nodes have 1 Intel Xeon Phi 7120P coprocessor and 1 NVIDIA Tesla K20X. [HPC@LSU](http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC)
 
 SuperMIC uses [Torque](http://www.adaptivecomputing.com/products/open-source/torque/) 3.0.6 as its batch scheduler. The official documentation for SuperMIC can be viewed at http://www.hpc.lsu.edu/resources/hpc/system.php?system=SuperMIC.
 
@@ -29,7 +29,7 @@ For more documentation consult module's [man page](http://modules.sourceforge.ne
 
 ### HPX
 
-HPX itself is available as a module on SuperMIC:
+HPX 0.9.10 is available as a module on SuperMIC:
 
 * `hpx/0.9.10/impi-4.1.3.048-intel64` is HPX 0.9.10 compiled with Intel 14.0.2 and Intel MPI 4.1.3
 * `hpx/0.9.10/impi-4.1.3.048-intel64-mic` is a Xeon Phi build HPX 0.9.10 compiled with Intel 14.0.2 and Intel MPI 4.1.3
@@ -39,8 +39,8 @@ HPX itself is available as a module on SuperMIC:
 
 * [Intel](http://www.hpc.lsu.edu/docs/guides/software.php?software=intel), [PGI](http://www.hpc.lsu.edu/docs/guides/software.php?software=pgi) and [GCC](http://www.hpc.lsu.edu/docs/guides/software.php?software=gcc) compilers are available on SuperMIC, with Intel 14.0.2 being the default compiler.
 
-* Intel 15 compiler is available as `INTEL/15.0.0`.
-
+* Intel 14 is available as `INTEL/14.0.2`. It is loaded by default.
+* Intel 15 is available as `INTEL/15.0.0`.
 * GCC 4.9.0  is available as `gcc/4.9.0`.
 
 ### [Boost](http://www.boost.org/) libraries
@@ -95,13 +95,12 @@ The above mentioned method of running HPX applications is fine for development p
 
 For a batch job you need to have a script that it can run once the requested resources are available. In order to request resources you need to add `#PBS ` comments in your script or provide the necessary parameters to `qsub` directly. The commands you need to execute are the same you would need to start your application as if you were in an interactive shell.
 
-#### Example batch script:
-
-The following example script runs `hello_world` on 2 nodes and schedules it in the `workq` queue.
-
-example.pbs:
-
-```sh
+>**Example batch script**
+>
+>The following example script runs `hello_world` on 2 nodes and schedules it in the `workq` queue.
+>
+>example.pbs:
+>```sh
 #!/bin/bash
 
 #PBS -q workq
@@ -117,16 +116,15 @@ export HPX_NODEFILE=actual.nodes
 unset PBS_NODEFILE
 
 mpirun -f $HPX_NODEFILE ./build/bin/hello_world
-```
-
-To schedule the script, run the following:
-
-    $ qsub example.pbs
-
+>```
+>
+>To schedule the script, run the following:
+>```sh
+>qsub example.pbs
+>```
 ### Running HPX applications with TCP selected as the parcelport
 
 Running TCP HPX applications on SuperMIC can be done by using the `pbsdsh` command. Since `pbsdsh` does not pass some of the environment variables, notably `LD_LIBRARY_PATH`, to the application. An additional script that prepares the environment before the actual run is one way to amend this issue. One such script looks like this:
-
 
 ```bash
 #!/bin/bash
@@ -145,11 +143,11 @@ $ pbsdsh -u <setup-script> <hpx-application> --hpx:nodes=$(cat $PBS_NODEFILE) --
 
 Where `setup-script` is the absolute path to the setup script, `hpx-application` is the application, `hpx-application-arguments` contains the arguments that are passed to the application.
 
-#### Example:
-
-```sh
+>**Example**
+>
+>```sh
 $ pbsdsh -u $HOME/hpx/env.sh $HOME/hpx/tcp/bin/hello_world --hpx:nodes=$(cat $PBS_NODEFILE) --hpx:endnodes
-```
+>```
 
 ### Running HPX applications with MPI selected as the parcelport
 
@@ -168,13 +166,13 @@ Running MPI HPX applications can be done on SuperMIC with `mpirun` command. In o
 $ mpirun -f $HPX_NODEFILE <hpx-application>
 ```
 
-#### Example:
-
-```sh
+>**Example**
+>
+>```sh
 $ mpirun -f $HPX_NODEFILE ./build/bin/hello_world
-```
+>```
 
-### Alternate method for running HPX applications with MPI selected as the parcelport
+### Alternate method for running HPX applications with MPI parcelport
 
 The following command can be used to run HPX applications with MPI parcelport:
 
@@ -189,15 +187,15 @@ The following queues are available on SuperMIC:
 Queue | Walltime (hh:mm:ss) | Nodes | Max Allocation Allowed | Comment
 --- | --- | --- | --- | ---
 workq | 72:00:00 | 128 | 128 | Regular Queue. Nodes have 2×Xeon Phi 7120P
-checkpt | 72:00:00 | 360 | 160 | Nodes have 2×Xeon Phi 7120P
-hybrid | 72:00:00 | 20 | - | Nodes have 1×Xeon Phi 7120P and 1×NVIDIA Tesla K20X. Not available through XSEDE.
+checkpt | 72:00:00 | 200 | 160 | Nodes have 2×Xeon Phi 7120P
+hybrid | 72:00:00 | 8 | - | Nodes have 1×Xeon Phi 7120P and 1×NVIDIA Tesla K20X. Not available through XSEDE.
 priority | 168:00:00 | 128 | - | Does not seem to be available for regular users
 
 ### Viewing Queue Job Information
 
 Use `qstat` to check the status of a job. This returns a status report including CPU, memory, and wall-time usage of all jobs that are either queued or running.
 
-To view from a particular user: `qstat -u <user-name>` e.g. To view your own jobs: ``qstat -u `whoami` ``.
+To view from a particular user: `qstat -u <user-name>` e.g. To view your own jobs: `qstat -u $USER `.
 
 To see queue information: `qstat -q`.
 
@@ -235,6 +233,7 @@ Example:
 
 
 ### Alter a Queued Job
+
 If your job has not started yet you can edit some attributes of your job until it starts using the `qalter` command. This is useful when SuperMIC is busy and your job will lose its' place in the queue if you cancel and enqueue another one. The script you passed as the argument however, cannot be changed with this command. The syntax is:
 
     $ qalter [options ...] jobid
@@ -251,6 +250,6 @@ Example:
 
 ### Cancelling a job
 
-To cancel a job do: `qdel <job-id>` where `job-id` is the id of the task.
+To cancel a job: `qdel <job-id>` where `job-id` is the id of the task.
 
 For more information about job scheduling, take a look at the [How to Use HPX Applications with PBS](http://stellar-group.github.io/hpx/docs/html/hpx/tutorial/getting_started/unix_pbs.html) in [HPX Documentation](http://stellar-group.github.io/hpx/docs/html/) or visit http://www.hpc.lsu.edu/docs/pbs.php.
