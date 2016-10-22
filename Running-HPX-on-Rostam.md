@@ -105,15 +105,15 @@ salloc -p marvin -N 4 -n 8 -c 8 mpirun ./bin/hello_world
 ```
 ### Interactive Shells
 
-To get an interactive development shell on one of the nodes you can issue the following command:
+To acquire an interactive session on one of the compute nodes you can issue the following command:
 ```sh
-srun -p <node-type> -N <number-of-nodes> --pty /bin/bash -l
+srun -p <partition> -N <number-of-nodes> --pty /bin/bash -l
 ```
 After a job is acquired, you can run your HPX application. By default, it will use all available cores. Note that if you requested one node, you do not need to do `srun` again. However, if you requested more than one nodes, and want to run your distributed application, use `srun` to start the HPX application which will use the resources that have been requested for the interactive shell.
 
 >Note: Do not use the command above for MPI applications. If you need to test something use:
 >```sh
-salloc -p <node-type> -N <number-of-nodes> bash -l
+salloc -p <partition> -N <number-of-nodes> bash -l
 ```
 >
 >This command does not create a session and commands will continue to run on the login node until `srun` or `mpirun` are issued. Therefore, consider using the following to run applications.
