@@ -45,7 +45,7 @@ There is no  MPI module is loaded in your environment by default and MPI library
 
 hwloc 1.7.5 module is available and loaded into your environment by default.
 
-### papi
+### PAPI
 
 PAPI 5.2.0 module is available and loaded into your environment by default.
 
