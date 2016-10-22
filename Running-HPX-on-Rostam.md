@@ -133,7 +133,7 @@ The above mentioned method of running HPX applications is fine for development p
 # File Name: example.sbatch
 #SBATCH -p marvin -N srun -p marvin -N 2 ./bin/hello_world
 ```
-command to schedule example:
+The job cab submitted to the schedule by using the following command:
 ```sh
 sbatch example.sbatch
 ```
