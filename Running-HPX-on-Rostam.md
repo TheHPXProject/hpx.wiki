@@ -28,6 +28,7 @@ Boost from v 1.56 and upward are installed in `/opt/boost`, the newer version ar
 >There is a problem when users try to compile HPX when using Boost modules, which is linker cannot find Boost. As a workaround please unload the Boost module and instead when running CMake provide it with `BOOST_ROOT` and `BOOST_LIBRARYDIR` flags.
 >```sh
 module unload boost # Use this to unload Boost if you have it loaded
+```
 ```sh
 cmake -DBOOST_ROOT=/root/of/boost/installation -DBOOST_LIBRARYDIR=/root/of/boost/installation/lib <other flags>
 ```
