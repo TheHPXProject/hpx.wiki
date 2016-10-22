@@ -40,7 +40,9 @@ HPX 0.9.10 is available as a module on SuperMIC:
 * [Intel](http://www.hpc.lsu.edu/docs/guides/software.php?software=intel), [PGI](http://www.hpc.lsu.edu/docs/guides/software.php?software=pgi) and [GCC](http://www.hpc.lsu.edu/docs/guides/software.php?software=gcc) compilers are available on SuperMIC, with Intel 14.0.2 being the default compiler.
 
 * Intel 14 is available as `INTEL/14.0.2`. It is loaded by default.
+
 * Intel 15 is available as `INTEL/15.0.0`.
+
 * GCC 4.9.0  is available as `gcc/4.9.0`.
 
 ### [Boost](http://www.boost.org/) libraries
