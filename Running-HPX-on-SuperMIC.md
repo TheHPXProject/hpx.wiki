@@ -101,21 +101,21 @@ For a batch job you need to have a script that it can run once the requested res
 >
 >example.pbs:
 >```sh
-#!/bin/bash
-
-#PBS -q workq
-#PBS -l nodes=2:ppn=20
-#PBS -l walltime=00:05:00
-#PBS -o example.out
-#PBS -e example.err
-#PBS -j oe
-#PBS -N ExampleJob
-
-uniq $PBS_NODEFILE >actual.nodes
-export HPX_NODEFILE=actual.nodes
-unset PBS_NODEFILE
-
-mpirun -f $HPX_NODEFILE ./build/bin/hello_world
+>#!/bin/bash
+>
+>#PBS -q workq
+>#PBS -l nodes=2:ppn=20
+>#PBS -l walltime=00:05:00
+>#PBS -o example.out
+>#PBS -e example.err
+>#PBS -j oe
+>#PBS -N ExampleJob
+>
+>uniq $PBS_NODEFILE >actual.nodes
+>export HPX_NODEFILE=actual.nodes
+>unset PBS_NODEFILE
+>
+>mpirun -f $HPX_NODEFILE ./build/bin/hello_world
 >```
 >
 >To schedule the script, run the following:
