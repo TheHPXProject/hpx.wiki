@@ -48,6 +48,10 @@ RedHat Enterprise Linux comes with many pre-compiled libraries, which all instal
 * `gcc/5.4.0`
 * `gcc/6.1.0`
 * `gcc/6.2.0`
+* `clang/3.6.2`
+* `clang/3.7.1`
+* `clang/3.8.1`
+* `clang/3.9.0`
 
 ### Boost
 
