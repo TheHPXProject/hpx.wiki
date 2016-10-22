@@ -131,7 +131,7 @@ Running TCP HPX applications on SuperMIC can be done by using the `pbsdsh` comma
 
 >**Note**
 >
->`pbsdsh` does not pass some important environment variables (such as `LD_LIBRARY_PATH`) to the application. Wrapping the run in a script that prepares the environment is one solution to this problem. One such script looks like this:
+>`pbsdsh` does not pass some important environment variables (such as `LD_LIBRARY_PATH`) to the application. Wrapping the execution in a setup script that prepares the environment is one solution to this problem. One such script looks like this:
 >```bash
 >#!/bin/bash
 ># File Name: env.sh
@@ -147,7 +147,7 @@ To run a TCP application, the following command may be used:
 $ pbsdsh -u <setup-script> <hpx-application> --hpx:nodes=$(cat $PBS_NODEFILE) --hpx:endnodes <hpx-application-arguments>
 ```
 
-Where `setup-script` is the absolute path to the setup script, `hpx-application` is the application, `hpx-application-arguments` contains the arguments that are passed to the application.
+Where `<setup-script>` is the absolute path to the setup script, `<hpx-application>` is the application, `<hpx-application-arguments>` contains the arguments that are passed to the application.
 
 >**Example**
 >
