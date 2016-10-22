@@ -56,8 +56,9 @@ cmake -DBOOST_ROOT=/opt/boost/1.61.0-gcc6/release -DBOOST_LIBRARYDIR=/opt/boost/
 ```
 
 Installed Boost versions:
+
 Version | Compiler | Configuration | Module | Path
---- | --- | --- | ---
+--- | --- | --- | --- | ---
 1.56.0 | GCC 4.8.5 | Release | `boost/1.56.0` | `/opt/boost/1.56.0/release`
 1.56.0 | GCC 4.8.5 | Debug | `boost/1.56.0-debug` | `/opt/boost/1.56.0/debug`
 1.57.0 | GCC 4.8.5 | Release | `boost/1.57.0` | `/opt/boost/1.57.0/release`
