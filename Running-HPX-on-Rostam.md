@@ -161,7 +161,8 @@ srun -p <partition> -N <number-of-nodes> --pty /bin/bash -l
 ```
 After a job is acquired, you can run your HPX application. By default, it will use all available cores. Note that if you requested one node, you do not need to do `srun` again. However, if you requested more than one nodes, and want to run your distributed application, use `srun` to start the HPX application which will use the resources that have been requested for the interactive shell.
 
->Note: Do not use the command above for MPI applications. If you need to test something use:
+>Note: 
+>Do not use the command above for MPI applications. If you need to test something use:
 > ```sh
 salloc -p <partition> -N <number-of-nodes> bash -l
 >```
