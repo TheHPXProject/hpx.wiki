@@ -138,9 +138,18 @@ PAPI 5.2.0 is installed on the machine itself.
 
 Running HPX applications on Rostam can be done by using the [srun](https://computing.llnl.gov/linux/slurm/srun.html) command. In order to run a HPX application you can use the following command:
 ```sh
-srun -p <partition> -N <number-of-nodes> <path-hpx-application>
+srun -p <partition> -N <number-of-nodes> <path-hpx-application> [-n <number-of-processes>] [-c <number-of-cores-per-process>]
 ```
-Where `<partition>` is one of the above mentioned partitions and `<number-of-nodes>` is the number of compute nodes you want to use. By default, the HPX application is started with one locality per node and uses all available cores on a node. You can change the number of localities per node by specifying the `-n` option. We recommend always supplying `-n <number-of-instances>`, even when the number of instances is `1`. The number of cores per locality can be set with `-c`.
+
+* `<partition>`: One of the partitions (see [Introduction](#introduction)).
+* `<number-of-nodes>`: Number of compute nodes. Default is 1.
+* `<number-of-processes>`: Overall number of processes. Number of processes per node will be `![<number-of-processes>`/`<number-of-nodes>](http://latex.codecogs.com/gif.latex?%5Cinline%20%5Cfrac%7B%3Cnumber-of-processes%3E%7D%7B%3Cnumber-of-nodes%3E%7D)`. Optional.
+* `<number-of-cores-per-processor>`: Number of cores SLURM will tell each process to use. Optional.
+
+>Note:
+>
+>You can change the number of localities per node by specifying the `-n` option.
+>We recommend always supplying `-n <number-of-instances>`, even when the number of instances is `1`. The number of cores per locality can be set with `-c`.
 
 
 #### Example:
