@@ -127,16 +127,19 @@ For a batch job you need to have a script that it can run once the requested res
 
 ### Running HPX applications with TCP selected as the parcelport
 
-Running TCP HPX applications on SuperMIC can be done by using the `pbsdsh` command. Since `pbsdsh` does not pass some of the environment variables, notably `LD_LIBRARY_PATH`, to the application. An additional script that prepares the environment before the actual run is one way to amend this issue. One such script looks like this:
+Running TCP HPX applications on SuperMIC can be done by using the `pbsdsh` command.
 
-```bash
-#!/bin/bash
-# File Name: env.sh
-export LD_LIBRARY_PATH="/usr/local/packages/mvapich2/2.0/INTEL-14.0.2/lib:/usr/local/compilers/Intel/cluster_studio_xe_2013.1.046/composer_xe_2013_sp1.2.144/compiler/lib/intel64:/usr/local/compilers/Intel/cluster_studio_xe_2013.1.046/composer_xe_2013_sp1.2.144/mkl/lib/intel64"
-"$@"
-```
-
-This script needs to have execution permission, which can be done with `chmod +x <setup-script>`.
+>**Note**
+>
+>`pbsdsh` does not pass some important environment variables (such as `LD_LIBRARY_PATH`) to the application. Wrapping the run in a script that prepares the environment is one solution to this problem. One such script looks like this:
+>```bash
+>#!/bin/bash
+># File Name: env.sh
+>export LD_LIBRARY_PATH="/usr/local/packages/mvapich2/2.0/INTEL->14.0.2/lib:/usr/local/compilers/Intel/cluster_studio_xe_2013.1.046/composer_xe_2013_sp1.2.144/compiler/lib/intel64:/usr/local/compilers/Intel/cluster_studio_xe_2013.1.046/composer_xe_2013_sp1.2.144/mkl/lib/intel64"
+>
+>"$@"
+>```
+>This script needs to have execution permission (Can be done with `chmod +x <setup-script>`).
 
 To run a TCP application, the following command may be used:
 
