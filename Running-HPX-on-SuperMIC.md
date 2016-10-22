@@ -151,8 +151,8 @@ $ pbsdsh -u $HOME/hpx/env.sh $HOME/hpx/tcp/bin/hello_world --hpx:nodes=$(cat $PB
 
 ### Running HPX applications with MPI selected as the parcelport
 
-To run MPI HPX applications on SuperMIC you have to make a few adjustments to your environment for every job:
-
+>To run MPI HPX applications on SuperMIC you have to make a few adjustments to your environment for every job:
+>
 ```sh
 $ export HPX_ALL_NODEFILE=$PBS_NODEFILE
 $ uniq $PBS_NODEFILE >actual.nodes
