@@ -73,7 +73,7 @@ cmake -DBOOST_ROOT=/root/of/boost/installation \
 >For applications that do not use CMake the Boost module works fine.
 
 #### Example: HPX with GCC 6.1.0 and Boost 1.61.0
-Load CMake 3.3.1 and GCC 6.1.0 with:
+Load CMake 3.3.1 and GCC 6.1.0:
 ```sh
 module load cmake/3.3.1 gcc/6.1.0
 ```
