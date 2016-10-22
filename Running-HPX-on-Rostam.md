@@ -120,7 +120,7 @@ The above mentioned method of running HPX applications is fine for development p
 
 #### Example batch script:
 ```sh
-#!/bin/bash
+#!/usr/bin/env bash
 # File Name: example.sbatch
 #SBATCH -p marvin -N srun -p marvin -N 2 ./bin/hello_world
 ```
