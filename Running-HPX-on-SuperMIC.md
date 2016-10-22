@@ -16,10 +16,10 @@ The list of available modules can be viewed on the machine itself by doing a `mo
 ### Using modules
 * `module load <module_1>[ <module_2> [<module_3> ...]]`: Load module(s) &lt;module_1&gt;, etc to the current session
     * Equivalent to `module add <module_1>[ <module_2> [<module_3> ...]]`
-    > **e.g.** `module load GCC/4.9.0 python/2.7.7/GCC-4.9.0`
+> **e.g.** `module load GCC/4.9.0 python/2.7.7/GCC-4.9.0`
 * `module unload <module_1>[ <module_2> [<module_3> ...]]`: Unloading module(s) &lt;module_1&gt;, etc from the current session
     * Equivalent to `module rm <module_1>[ <module_2> [<module_3> ...]]`
-    > **e.g.** `module unload intel`
+> **e.g.** `module unload intel`
 * `module swap <module_1> <module_2>`: Unload module &lt;module_1&gt; and load &lt;module_2&gt;. Typically used when two modules conflict with each other
     * Equivalent to `module switch <module_1> <module_2>`
 * `module list`: List all modules loaded on the current session
