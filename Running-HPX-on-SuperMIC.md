@@ -39,14 +39,14 @@ HPX itself is available as a module on SuperMIC:
 
 * [Intel](http://www.hpc.lsu.edu/docs/guides/software.php?software=intel), [PGI](http://www.hpc.lsu.edu/docs/guides/software.php?software=pgi) and [GCC](http://www.hpc.lsu.edu/docs/guides/software.php?software=gcc) compilers are available on SuperMIC, with Intel 14.0.2 being the default compiler.
 
-* Intel 15 compiler is available as a module named `INTEL/15.0.0`.
+* Intel 15 compiler is available as `INTEL/15.0.0`.
 
-* GCC 4.9.0  is available as a module named `gcc/4.9.0`.
+* GCC 4.9.0  is available as `gcc/4.9.0`.
 
 ### [Boost](http://www.boost.org/) libraries
 
 * [Boost 1.55](http://www.boost.org/users/history/version_1_55_0.html) can be loaded with: `module load boost/1.55.0/INTEL-14.0.2`.
-* If you need another version of Boost, you need to [download](http://www.boost.org/users/download/) and [compile](http://www.boost.org/build/doc/html/) it yourself. [@brycelelbach](https://github.com/brycelelbach)'s [script](https://github.com/STEllAR-GROUP/hpx/blob/master/tools/build_boost.sh) used to work for many users.
+* If Boost compiled with a different compiler, different configuration, or another version of Boost is needed users need to [download](http://www.boost.org/users/download/) and [compile](http://www.boost.org/build/doc/html/) it themselves. [@brycelelbach](https://github.com/brycelelbach)'s [script](https://github.com/STEllAR-GROUP/hpx/blob/master/tools/build_boost.sh) used to work for many users.
 
 ### [MPI](http://mpi-forum.org/index.html) Libraries
 
