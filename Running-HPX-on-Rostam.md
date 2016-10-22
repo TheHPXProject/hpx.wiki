@@ -16,19 +16,20 @@ Rostam is a heterogeneous cluster which has a wide variety of machine architectu
       * **Marvin_HT**: 8 nodes from Marvin nodes that have Hyperthreading enabled.
       * **Marvin_NoHT**: 8 nodes from Marvin nodes that have Hyperthreading disabled.
 
-## Software
+---
 
-### Modules System
+## Software
 
 Rostam comes with a set of preinstalled software that can be used with HPX. Different compilers and libraries are available on Rostam by using the modules system to configure the environment.
 
->**Usage**
->
->* `module avail` - List all available modules
->* `module load gcc/5.4` - Loads GCC 5.4 compiler in this terminal
->* `module unload gcc/5.4` - Unload GCC 5.4 compiler in this terminal
->* `module list` - Lists all loaded module in this session
->* `module purge` - Unload all loaded module in this session
+### Modules System
+**Usage**
+
+* `module avail` - List all available modules
+* `module load gcc/5.4` - Loads GCC 5.4 compiler in this terminal
+* `module unload gcc/5.4` - Unload GCC 5.4 compiler in this terminal
+* `module list` - Lists all loaded module in this session
+* `module purge` - Unload all loaded module in this session
 
 ### Software Versions
 
@@ -134,6 +135,8 @@ Version | Compiler | Module | Path
 
 PAPI 5.2.0 is installed on the machine itself.
 
+---
+
 ### Running HPX applications on compute nodes
 
 Running HPX applications on Rostam can be done by using the [srun](https://computing.llnl.gov/linux/slurm/srun.html) command. In order to run a HPX application you can use the following command:
@@ -172,7 +175,7 @@ Running the MPI version of `hello_world` on four Marvin nodes, using two localit
 ```sh
 salloc -p marvin -N 4 -n 8 -c 8 mpirun ./bin/hello_world
 ```
-### Interactive Shells
+### Interactive Sessions
 
 To acquire an interactive session on one of the compute nodes you can issue the following command:
 ```sh
@@ -197,15 +200,21 @@ salloc <slurm-args> srun <application-path>   # for non-MPI applications
 
 The above mentioned method of running HPX applications is fine for development purposes. However, `srun`'s disadvantage is that it's lifetime depends on the user's session. This may not be appropriate for longer running applications (for example benchmarks or larger scale simulations). In order to cope with that limitation you can use the [sbatch](https://computing.llnl.gov/linux/slurm/sbatch.html) command.
 
-`sbatch` expects a script that it can run once the requested resources are available. In order to request resources you need to add `#SBATCH` comments in your script or provide the necessary parameters to `sbatch` directly. The parameters are the same as with srun. The commands you need to execute are the same you would need to start your application as if you were in an interactive shell.
+`sbatch` expects a script that it can run once the requested resources are available. In order to request resources you need to add `#SBATCH` comments in your script or provide the necessary parameters to `sbatch` directly. The parameters are the same as with srun. The commands you can execute are the same command you can execute in interactive shells.
 
-#### Example batch script:
+#### Example batch job:
+We have a script named `example.sbatch` which runs the `hello_world` HPX application. It contains the following:
 ```sh
 #!/usr/bin/env bash
-# File Name: example.sbatch
-#SBATCH -p marvin -N srun -p marvin -N 2 ./bin/hello_world
+
+#SBATCH -o hostname_%j.out
+#SBATCH -t 0-00:02
+#SBATCH -p marvin
+#SBATCH -N 2
+
+srun ~/demo_hpx/bin/hello_world
 ```
-The job can be submitted to the schedule by using the following command:
+Submit the job:
 ```sh
 sbatch example.sbatch
 ```
