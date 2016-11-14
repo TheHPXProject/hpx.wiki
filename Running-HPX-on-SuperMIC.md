@@ -156,7 +156,7 @@ $ pbsdsh -u $HOME/hpx/env.sh $HOME/hpx/tcp/bin/hello_world --hpx:nodes=$(cat $PB
 
 ### Running HPX applications with the MPI parcelport
 
-When run on PBS, HPX determines which nodes it is being run on by opening the file `$PBS_NODEFILE` points to examining its contents. However, SuperMIC makes this file available only to the PBS session that is running the job; meaning that not all HPX processes may be able to access it. Two solutions are available for this problem:
+When run on PBS, HPX determines which nodes it is being run on by opening the file `$PBS_NODEFILE` points to examining its contents. However, SuperMIC makes this file available only to the PBS session that is running the job; meaning that not all HPX instances may be able to access it. In case you ran into this issue, we have two solutions for it:
 
 #### Solution 1: Make the node file visible
 
