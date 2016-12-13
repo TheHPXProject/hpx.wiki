@@ -4,3 +4,6 @@
 * Google Summer of Code 2015
   * [[GSoC 2015 Organization Application]]
   * [[GSoC 2015 Project Ideas]]
+* Google Summer of Code 2016
+  * [[GSoC 2016 Organization Application]]
+  * [[GSoC 2016 Project Ideas]]
