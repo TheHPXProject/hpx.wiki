@@ -29,7 +29,6 @@
  * [Port the Graph500 Benchmark to HPX](#port-graph500)
  * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
  * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
- * [Implement an HPX debugger](#implement-an-hpx-debugger)
  * [Project Template](#project-template)
 
 ## Introduction
@@ -75,7 +74,6 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Port the Graph500 Benchmark to HPX](#port-graph500)
 * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
 * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
-* [Implement an HPX debugger](#implement-an-hpx-debugger)
 * [Project Template](#project-template)
 
 ### Trace Generation for HPX Tasks
@@ -191,14 +189,6 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Expected result:** A demo application for partitioning meshes using HPX and Zoltan.
 * **Knowledge Prerequisite:** C, C++, (MPI)
 * **Mentor:** John Biddiscombe (biddisco at cscs.ch) and Thomas Heller (thom.heller at gmail.com)
-
-### Implement an HPX debugger
-* **Abstract:** It is currently unreasonably hard to debug large scale HPX applications. This is mainly due to the fact that debuggers don't understand user-level threads. In addition, extracting useful information out of the current runtime state proves to be incredibly hard with gdb or lldb. In order to remedy this shortcoming, HPX users need to have the ability to 1) easily attach a debugger to a running large scale application on a supercomputer and 2) Implement pretty printers and
-intrinsic runtime capabilities to help debugging running HPX applications. A first implementation of this is available at (https://github.com/STEllAR-GROUP/hpx/tree/master/tools/gdb)
-* **Difficulty:** Easy-Medium
-* **Expected result:** Major improvement of the debugging experience of HPX applications.
-* **Knowledge Prerequisite:** C++, Python, gdb
-* **Mentor:** Thomas Heller (thom.heller at gmail.com) and Zach Byerly (zbyerly at gmail.com)
 
 ### Integration of the cuBLAS library within hpxcl
 * **Abstract:** The cuBLAS library is the GPU accelerated version of Basic Linear Algebra Subroutines like solving linear equation systems. This tasks are of high importance in different applications for numerical simulations. During this project the student has the possibility to obtain insights in the basic linear algebra and the integration of acceleration cards to utilize the full capability of modern super computers. The main task of the project is the wrapping of the cuBLAS subroutines inside hpx actions to integrate them in the asynchronous execution graph of hpx. Some research is invested in the applicability of the existing data structures of cuBLAS to the serialization part. Depending on this result additional wrapping functionality for the data structures need to be provided.
