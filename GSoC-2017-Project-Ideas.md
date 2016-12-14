@@ -83,7 +83,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Difficulty:** Medium
 * **Expected result:** A demo application that runs OpenCV on HPX threads
 * **Knowledge Prerequisite:** C++, STL
-* **Mentor:** John Biddiscombe (biddisco at cscs . ch) and others TBD
+* **Mentor:** John Biddiscombe (biddisco at cscs . ch) and Patrick Diehl (diehl at ins . uni-bonn .de)
 
 ### Trace Generation for HPX Tasks
 * **Abstract:** Debugging task based applications is hard, one method that is used to help assess performance of an application is "trace visualization" where each task is shown on a plot as a coloured bar, with connections between bars normally indicating a communication path between processes and the size of the bar indicating duration (see [image search](https://www.google.ch/search?q=vampir+trace+plot&hl=en&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj4_OXW-o3LAhVDYZoKHcNZA7UQ_AUIBygB&biw=1176&bih=954#imgrc=_) for examples). The concept has been used for tracing MPI based applications for years, but is much more difficult with fine grained tasks as the tools used to generate traces are not designed for the job. Recently, support for generation of some task based traces was added to HPX as part of the [APEX project](https://github.com/khuck/xpress-apex).
@@ -91,7 +91,7 @@ The objective of this project is to use libraries such as APEX, the [Open Trace 
 * **Difficulty:** Medium
 * **Expected result:** Generation of traces at the async task level in HPX
 * **Knowledge Prerequisite:** C++, STL
-* **Mentor:** John Biddiscombe (biddisco at cscs . ch) and others TBD
+* **Mentor:** John Biddiscombe (biddisco at cscs . ch) and Patrick Diehl (diehl at ins . uni-bonn .de)
 
 ### Work on parallel algorithms for HPX
 * **Abstract:** [N4310](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4310.html) is a C++ standardization proposal which is very likely to be accepted as a TS (technical specification) in 2015. It provides an abstraction of C++ parallel algorithms well aligned with the existing STL algorithms. HPX sorely misses a parallel and distributed algorithm module. This project should implement such a module on top of HPX. Some work in this direction has already been finished (see [#1141](https://github.com/STEllAR-GROUP/hpx/issues/1141) for our progress). While there is still some work to be done for #1141, we're especially interested in extending those parallel algorithms to work with distributed data structures, like `hpx::vector`. Some minimal work has been done in this direction as well (see [#1338](https://github.com/STEllAR-GROUP/hpx/issues/1338)) but we look for interested students to continue implementing the distributed parallel algorithms.
