@@ -17,7 +17,6 @@
  * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
  * [Port HPX to IOS](#port-hpx-to-ios)
  * [Augment csv Files](#augment-csv-files)
- * [Implement a Plugin Mechanism for Thread schedulers](#implement-a-plugin-mechanism-for-thread-schedulers)
  * [Create parcelport based on websockets](#create-parcelport-based-on-websockets)
  * [Script language bindings](#script-language-bindings)
  * [All to All Communications](#all-to-all-communications)
@@ -62,7 +61,6 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
 * [Port HPX to IOS](#port-hpx-to-ios)
 * [Augment csv Files](#augment-csv)
-* [Implement a Plugin Mechanism for Thread schedulers](#implement-a-plugin-mechanism-for-thread-schedulers)
 * [Create parcelport based on websockets](#create-parcelport-based-on-websockets)
 * [Script language bindings](#script-language-bindings)
 * [All to All Communications](#all-to-all-communications)
@@ -111,14 +109,6 @@ The objective of this project is to use libraries such as APEX, the [Open Trace 
 * **Expected result:** .Augment csv files with user defined parameters and fix hpx-counters for multiple OS threads and interval, perform statistics and plot capabilites.
 * **Knowledge Prerequisite:** familiarity and willingness to work with C++, python and pandas
 * **Mentors:** Patricia Grubel (pagrubel at nmsu.edu), Hartmut Kaiser (hartmut.kaiser at gmail.com)
-
-### Implement a Plugin Mechanism for Thread schedulers
-* **Abstract:** Revise the thread scheduling subsystem of HPX such that it is more pluggable and allows for more fine grain control over what scheduler to use for the execution of a particular section of the user code. The proposal to the C++ Standards committee proposing work executors (see [N3562](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3562.pdf)) seems to provide a good starting point for a possible interface. Also, some initial work has been done already. However,
-more work needs to be applied to have everything working in an acceptable manner. One of the big advantages of executors is to express locality of where tasks are supposed to run. Examples for this are interactions with GUI libraries like Qt and proper NUMA memory placement.
-* **Difficulty:** Easy-Medium
-* **Expected result:** All existing schedulers need to converted to the plugin system and at least one example code needs to show the advantages of executors.
-* **Knowledge Prerequisite:** C++
-* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Patricia Grubel (pagrubel at nmsu.edu)
 
 ### Create parcelport based on websockets
 * **Abstract:** Create a new parcelport which is based on websockets. The [Websockets++](http://www.zaphoyd.com/websocketpp) library seems to be a perfect starting point to avoid having to dig into the websocket protocol too deeply.
