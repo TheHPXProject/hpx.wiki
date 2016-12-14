@@ -14,7 +14,6 @@
  * [Implement a faster associative container for GIDs](#implement-a-faster-associative-container-for-gids)
  * [HPX in the Cloud](#hpx-in-the-cloud)
  * [Hybrid Cloud-Batch-Scheduling](#hybrid-cloud-batch-scheduling)
- * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
  * [Port HPX to IOS](#port-hpx-to-ios)
  * [Augment csv Files](#augment-csv-files)
  * [Create parcelport based on websockets](#create-parcelport-based-on-websockets)
@@ -58,7 +57,6 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Implement a faster associative container for GIDs](#implement-a-faster-associative-container-for-gids)
 * [HPX in the Cloud](#hpx-in-the-cloud)
 * [Hybrid Cloud-Batch-Scheduling](#hybrid-cloud-batch-scheduling)
-* [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
 * [Port HPX to IOS](#port-hpx-to-ios)
 * [Augment csv Files](#augment-csv)
 * [Create parcelport based on websockets](#create-parcelport-based-on-websockets)
@@ -88,13 +86,6 @@ The objective of this project is to use libraries such as APEX, the [Open Trace 
 * **Expected result:** Generation of traces at the async task level in HPX
 * **Knowledge Prerequisite:** C++, STL
 * **Mentor:** John Biddiscombe (biddisco at cscs . ch) and Patrick Diehl (diehl at ins . uni-bonn .de)
-
-### Work on parallel algorithms for HPX
-* **Abstract:** [N4310](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4310.html) is a C++ standardization proposal which is very likely to be accepted as a TS (technical specification) in 2015. It provides an abstraction of C++ parallel algorithms well aligned with the existing STL algorithms. HPX sorely misses a parallel and distributed algorithm module. This project should implement such a module on top of HPX. Some work in this direction has already been finished (see [#1141](https://github.com/STEllAR-GROUP/hpx/issues/1141) for our progress). While there is still some work to be done for #1141, we're especially interested in extending those parallel algorithms to work with distributed data structures, like `hpx::vector`. Some minimal work has been done in this direction as well (see [#1338](https://github.com/STEllAR-GROUP/hpx/issues/1338)) but we look for interested students to continue implementing the distributed parallel algorithms.
-* **Difficulty:** Medium-Hard
-* **Expected result:** Implementations of various parallel and distributed algorithms for HPX
-* **Knowledge Prerequisite:** C++, STL
-* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) and Thomas Heller (thom.heller at gmail.com)
 
 ### Port HPX to IOS
 * **Abstract:** HPX has already proven to run efficiently on ARM based systems. This has been demonstrated with an [application written for Android tablet devices](http://www.youtube.com/watch?v=IwCJpzMi1jc). A port to handheld devices running with IOS would be the next logical steps! In order to be able to run HPX efficiently on there, we need to adapt our build system to be able to cross compile for IOS and add a code to interface with the IOS GUI and other system services.
