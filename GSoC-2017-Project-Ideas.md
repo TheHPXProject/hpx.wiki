@@ -77,7 +77,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Project Template](#project-template)
 
 ### HPX Backend for OpenCV
-* **Abstract:** The Image processing toolbox OpenCV supports multithreading via TBB or OpenMP, but not HPX. The aim of this project is to develop an HPX threading backend for OpenCV and test it on some examples and integrate it into a simple Qt based application that displays a webcam captured image and applies an OpenCV filter to it.
+* **Abstract:** The Image processing toolbox OpenCV supports multithreading via TBB or OpenMP (see [here](https://github.com/opencv/opencv/blob/5985d71657d766c4a20159651ddd1342d54f816e/modules/core/src/parallel.cpp)), but not HPX. The aim of this project is to develop an HPX threading backend for OpenCV with the same API as the OpenMP class. Such that all parallel algorithms can be easily used within HPX. The existing algorithm should be tested with small examples. As a test case a simple Qt based application that displays a webcam captured image and applies an OpenCV filter to it should be provided.
 * **Difficulty:** Medium
 * **Expected result:** A demo application that runs OpenCV on HPX threads
 * **Knowledge Prerequisite:** C++, STL
