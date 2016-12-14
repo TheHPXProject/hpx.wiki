@@ -6,7 +6,6 @@
  * [HPX backend for OpenCV](#hpx-backend-for-opencv)
 4. ***[Classic Project Ideas (legacy projects that still need doing)](#Classic-project-ideas)***
  * [Trace Generation for HPX Tasks](#trace-generation-for-hpx-tasks)
- * [Integration of the cuBLAS library within hpxcl](#integration-of-the-cublas-library-within-hpxcl)
  * [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library
 ](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
  * [Add mask move/assign wrappers for vectorization intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
@@ -53,7 +52,6 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 ## Classic project ideas
 * [Trace Generation for HPX Tasks](#trace-generation-for-hpx-tasks)
-* [Integration of the cuBLAS library within hpxcl](#integration-of-the-cublas-library-within-hpxcl)
 * [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
 * [Add mask move/assign wrappers for vectorization intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
 * [Newtonian physics sandbox](#newtonian-physics-sandbox)
@@ -198,13 +196,6 @@ more work needs to be applied to have everything working in an acceptable manner
 * **Expected result:** A demo application for partitioning meshes using HPX and Zoltan.
 * **Knowledge Prerequisite:** C, C++, (MPI)
 * **Mentor:** John Biddiscombe (biddisco at cscs.ch) and Thomas Heller (thom.heller at gmail.com)
-
-### Integration of the cuBLAS library within hpxcl
-* **Abstract:** The cuBLAS library is the GPU accelerated version of Basic Linear Algebra Subroutines like solving linear equation systems. This tasks are of high importance in different applications for numerical simulations. During this project the student has the possibility to obtain insights in the basic linear algebra and the integration of acceleration cards to utilize the full capability of modern super computers. The main task of the project is the wrapping of the cuBLAS subroutines inside hpx actions to integrate them in the asynchronous execution graph of hpx. Some research is invested in the applicability of the existing data structures of cuBLAS to the serialization part. Depending on this result additional wrapping functionality for the data structures need to be provided.
-* **Difficulty:** Easy-Medium
-* **Expected result:** Tight integration of the cuBlas functionality into hpx::future for the asynchronous integration in the hpx execution graph
-* **Knowledge Prerequisite:** C++ and CUDA
-* **Mentor:** Patrick Diehl (diehl at ins.uni-bonn.de) and Thomas Heller (thom.heller at gmail.com)
 
 ### Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library
 * **Abstract:** The Boost Graph Library (BGL) offers a set of data structures to store various kinds of graphs, together with generic algorithms to operate on these. For certain classes of graphs, which are relevant to high performance computing (HPC), the adjacency information could be stored more efficiently via a data structure we have developed for LibGeoDecomp: the Region class. Region stores basically a set of 1D/2D/3D coordinates with run-length compression. A set of 2D coordinates is equivalent to a set of directed edges of a graph. For this project we'd be interested in an adaptation of the Region interface to make it usable within BGL. The expected interface of adjacency classes is well defined within BGL.
