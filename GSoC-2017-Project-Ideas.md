@@ -2,7 +2,9 @@
 
 1. ***[Introduction](#introduction)***
 2. ***[Requirements](#requirements)***
-3. ***[Vanguard Project ideas (new or revamped ideas for 2016)](#Vanguard-project-ideas)***
+3. ***[Vanguard Project ideas (new or revamped ideas for 2017)](#Vanguard-project-ideas)***
+ * [HPX backend for OpenCV](#hpx-backend-for-opencv)
+4. ***[Classic Project Ideas (legacy projects that still need doing)](#Classic-project-ideas)***
  * [Trace Generation for HPX Tasks](#trace-generation-for-hpx-tasks)
  * [Integration of the cuBLAS library within hpxcl](#integration-of-the-cublas-library-within-hpxcl)
  * [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library
@@ -13,7 +15,6 @@
  * [Implement a faster associative container for GIDs](#implement-a-faster-associative-container-for-gids)
  * [HPX in the Cloud](#hpx-in-the-cloud)
  * [Hybrid Cloud-Batch-Scheduling](#hybrid-cloud-batch-scheduling)
-4. ***[Classic Project Ideas (legacy projects that still need doing)](#Classic-project-ideas)***
  * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
  * [Port HPX to IOS](#port-hpx-to-ios)
  * [Augment csv Files](#augment-csv-files)
@@ -48,6 +49,9 @@ We strongly suggest that students interested in developing a proposal for HPX di
 If the descriptions of these projects seem a little vague... Well, that's intentional. We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community on the HPX mailing list (hpx-users@stellar.cct.lsu.edu) to help identify expectations.
 
 ## Vanguard project ideas
+* [HPX backend for OpenCV](#hpx-backend-for-opencv)
+
+## Classic project ideas
 * [Trace Generation for HPX Tasks](#trace-generation-for-hpx-tasks)
 * [Integration of the cuBLAS library within hpxcl](#integration-of-the-cublas-library-within-hpxcl)
 * [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
@@ -57,8 +61,6 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Implement a faster associative container for GIDs](#implement-a-faster-associative-container-for-gids)
 * [HPX in the Cloud](#hpx-in-the-cloud)
 * [Hybrid Cloud-Batch-Scheduling](#hybrid-cloud-batch-scheduling)
-
-## Classic project ideas
 * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
 * [Port HPX to IOS](#port-hpx-to-ios)
 * [Augment csv Files](#augment-csv)
@@ -75,6 +77,13 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
 * [Create an HPX communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
 * [Project Template](#project-template)
+
+### HPX Backend for OpenCV
+* **Abstract:** The Image processing toolbox OpenCV supports multithreading via TBB or OpenMP, but not HPX. The aim of this project is to develop an HPX threading backend for OpenCV and test it on some examples and integrate it into a simple Qt based application that displays a webcam captured image and applies an OpenCV filter to it.
+* **Difficulty:** Medium
+* **Expected result:** A demo application that runs OpenCV on HPX threads
+* **Knowledge Prerequisite:** C++, STL
+* **Mentor:** John Biddiscombe (biddisco at cscs . ch) and others TBD
 
 ### Trace Generation for HPX Tasks
 * **Abstract:** Debugging task based applications is hard, one method that is used to help assess performance of an application is "trace visualization" where each task is shown on a plot as a coloured bar, with connections between bars normally indicating a communication path between processes and the size of the bar indicating duration (see [image search](https://www.google.ch/search?q=vampir+trace+plot&hl=en&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj4_OXW-o3LAhVDYZoKHcNZA7UQ_AUIBygB&biw=1176&bih=954#imgrc=_) for examples). The concept has been used for tracing MPI based applications for years, but is much more difficult with fine grained tasks as the tools used to generate traces are not designed for the job. Recently, support for generation of some task based traces was added to HPX as part of the [APEX project](https://github.com/khuck/xpress-apex).
