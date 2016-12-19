@@ -5,7 +5,7 @@ Rostam is a heterogeneous cluster with a wide variety of machine architectures a
   * **Rostam**: All compute nodes
   * **Tycho**: Special purpose node with a K20 and Intel Xeon Phi 7120P accelerator
   * **Ariel**: Two nodes with two Intel Xeon CPU E5-2690s (16 cores in total) with 64 GB of RAM each
-  * **Beowulf**: 14 nodes with two Intel Xeon CPU X3430s (4 cores in total) with 12 GB of RAM each
+  * **Beowulf**: 15 nodes with two Intel Xeon CPU X3430s (4 cores in total) with 12 GB of RAM each
   * **Lyra**: Two nodes with eight AMD Opteron Processor 8431s (48 cores in total) with 96 GB of RAM each
   * **Trillian**: Two nodes with four AMD Opteron Processor 6272s (64 cores in total) with 128 GB of RAM each
   * **Phi**: Two nodes (**Carson** and **Reno**) with two 10-core Intel Ivybridge CPUs with 128 GB of RAM each. Reno has a NVidia K40 and an Intel Xeon Phi 7120P. Carson has 2 Intel Xeon Phi 7120P accelerators installed. Hyper-threading is on for the reno and off for carson.
