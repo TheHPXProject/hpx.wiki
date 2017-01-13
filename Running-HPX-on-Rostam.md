@@ -11,7 +11,7 @@ Rostam is a heterogeneous cluster with a wide variety of machine architectures a
   * **Phi**: Two nodes (**Carson** and **Reno**) with two 10-core Intel Ivybridge CPUs with 128 GB of RAM each. Reno has a NVidia K40 and an Intel Xeon Phi 7120P. Carson has 2 Intel Xeon Phi 7120P accelerators installed. Hyper-threading is on for the reno and off for carson.
   * **Cuda**: Three nodes (**Bahram**, **Reno**, **Tycho**)
   * **Bahram**: A node with two Intel Haswell CPUs (20 cores in total) with 128 GB of memory; Bahram has two NVidia K80s. Hyper-threading is off on this node.
-  * **Leo**: 7 nodes from old QueenBee cluster, each node with two  Intel Xeon E5345 (8 cores in total) with 16 GB of memory.
+  * **Leo**: 5 nodes from old QueenBee cluster, each node with two  Intel Xeon E5345 (8 cores in total) with 16 GB of memory.
   * **Marvin**: 16 nodes
       * **Marvin_HT**: 8 nodes from Marvin nodes that have Hyperthreading enabled.
       * **Marvin_NoHT**: 8 nodes from Marvin nodes that have Hyperthreading disabled.
@@ -50,15 +50,19 @@ RedHat Enterprise Linux comes with many pre-compiled libraries, which all instal
     * `gcc/4.9.2s`
     * `gcc/4.9.3`
     * `gcc/4.9.4`
-    * `gcc/5.2.1s`
+    * `gcc/5.3.1s` - Provided by RedHat, uses GCC 4 compatible ABI
     * `gcc/5.4.0`
     * `gcc/6.1.0`
     * `gcc/6.2.0`
+    * `gcc/6.2.1s` - Provided by RedHat, uses GCC 4 compatible ABI
+    * `gcc/6.3.0`
 * Clang
     * `clang/3.6.2`
     * `clang/3.7.1`
     * `clang/3.8.1`
     * `clang/3.9.0`
+    * `clang/3.9.1`
+    * `clang/trunk` -  clang version 4.0.0
 
 ### Boost
 
@@ -111,29 +115,34 @@ Version | Compiler | Module | Path
 1.62.0 | GCC 6.2.0 | `boost/1.62.0-gcc6.2.0`<br />`boost/1.62.0-gcc6.2.0-debug` | `/opt/boost/1.62.0-gcc6.2.0/release`<br />`/opt/boost/1.62.0-gcc6.2.0/debug`
 1.62.0 | Clang 3.8.1 | `boost/1.62.0-clang3.8.1`<br />`boost/1.62.0-clang3.8.1-debug` | `/opt/boost/1.62.0-clang3.8.1/release`<br />`/opt/boost/1.62.0-clang3.8.1/debug`
 1.62.0 | Clang 3.9.0 | `boost/1.62.0-clang3.9.0`<br />`boost/1.62.0-clang3.9.0-debug` | `/opt/boost/1.62.0-clang3.9.0/release`<br />`/opt/boost/1.62.0-clang3.9.0/debug`
-
+1.63.0 | GCC 4.8.5 | `boost/1.63.0`<br />`boost/1.63.0-debug` | `/opt/boost/1.63.0/release`<br />`/opt/boost/1.63.0/debug`
+1.63.0 | GCC 6.3.0 | `boost/1.63.0-gcc6.3.0`<br />`boost/1.63.0-gcc6.3.0-debug` | `/opt/boost/1.63.0-gcc6.3.0/release`<br />`/opt/boost/1.63.0-gcc6.3.0/debug`
+1.63.0 | Clang 3.9.1 | `boost/1.63.0-clang3.9.1`<br />`boost/1.63.0-clang3.9.1-debug` | `/opt/boost/1.63.0-clang3.9.1/release`<br />`/opt/boost/1.63.0-clang3.9.1/debug`
 
 ### MPI
 
 * No  MPI module is loaded by default and MPI library module of your choice needs be loaded for MPI applications.
 * For GCC 4 ABI compatible compilers (Clang, Intel and GCC 4 itself) use one of the following modules:
     * `mpi/compat-openmpi16-x86_64`
-    * `mpi/mpich-x86_64`
+    * `mpi/mpich-x86_64` - Loads the `mpich-3.0`
+    * `mpi/mpich-3.0-x86_64`
+    * `mpi/mpich-3.2-x86_64`
     * `mpi/openmpi-x86_64`
-* For GCC 5 and 6 use one of the following modules.
     * `openmpi/1.10.4`
+* For GCC 5 and 6 use one of the following modules.
     * `openmpi/1.10.4-gcc5.4.0`
     * `openmpi/1.10.4-gcc6.2.0`
+    * `openmpi/1.10.5-gcc6.3.0`
 
 ### CMake Modules
-
+* `2.8.12` - default
 * `cmake/3.3.1`
 * `cmake/3.5.2`
 * `cmake/3.6.2`
 
 ### hwloc
-
-* `hwloc/1.11.3` - Loaded by default
+* `1.11.2` - default
+* `hwloc/1.11.3`
 
 ### PAPI
 
