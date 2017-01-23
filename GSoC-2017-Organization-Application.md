@@ -1,97 +1,199 @@
-In order to apply to the Google Summer of Code as a mentoring organization we need to be able to answer the following questions.
+## Organization Applicaiton
 
-## Questionair
+### Why does your org want to participate in Google Summer of Code?
 
-### Describe your organization.
+A fundamental goal of the STE||AR Group is to build an international 
+community of developers focused on improving application scalability. 
+Google Summer of Code has provided the us with a platform to reach out 
+across the world and interest young developers in solving the challenges 
+faced by an increasingly parallel world. In the past, we have had great 
+success engaging and nurturing students which has produced several long-term, 
+fruitful relationships. We look forward to the opportunity to engage 
+new students who are interested in tackling programming challenges 
+of the future.
 
-  The STE||AR group (which stands for Systems Technologies, Emergent Parallelism, and Algorithms Research) is a group of students, researchers, and faculty members focusing on developing tools supporting future execution models for tomorrow's computer architectures. Many of those ideas are applicable to solving some of today's problems we face when writing parallel applications for modern multi-core machines. For this reason we center our effort around HPX (High Performance ParalleX), a general purpose C++ runtime system for parallel and distributed applications of any scale, which implements many of those ideas.
+### How many potential mentors have agreed to mentor this year?
 
-  The goal for HPX is to create a high quality, freely available, open source implementation of the ParalleX model for conventional systems, such as classic Linux based Beowulf clusters or multi-socket highly parallel SMP nodes. At the same time, we want to have a very modular and well designed runtime system architecture which would allow us to port our implementation onto new computer system architectures. We use real world applications to drive the development of the runtime system, coining out required functionalities and converging onto an stable API which will provide a smooth migration path for developers. The API exposed by HPX is modeled after the interfaces defined by the C++ ISO standard and adheres to the programming guidelines used by the Boost collection of C++ libraries.
+6-10
 
-  HPX has an active development team that has increased non-stop since 2007 (ref: http://www.openhub.net/p/stellar-hpx) thanks to a modular design that enables features to be added easily.
+### How will you keep mentors engaged with their students?
 
-### Tags
+ Before the program starts, we encourage applicants to discuss their 
+proposals with their potential mentors. This ensures that there is 
+a clear understanding and interest in the project from both parties. 
+Additionally, our mentors are required to get at least a weekly update 
+of the student's progress and upcoming issues. If the mentor does not 
+hear from the student, the mentor is responsible for contacting the 
+student and inquiring what is leading to the lack of communication. 
+The mentor will then, if necessary, try to work with the student to 
+guarantee the success of the project. At the end the mentors do their 
+best to engage students and provide the most convenient 
+atmosphere for the work on the project.
 
-  parellelism, performance, scalability, standardization, distributed computing, high performance computing
+### How will you help your students stay on schedule to complete their projects? 
 
-### Why is your organization applying to participate in Google Summer of Code 2016? What do you hope to gain by participating?
+One key feature we require in a student's application is a project plan. 
+We ask them to lay out milestones and estimate the time it will 
+take to deliver these milestones. This provides a road map for the 
+mentor and the student to gauge their progress. The students are 
+also required to setup a weekly meeting with their mentors where the 
+student reports the progress. It is in these meetings where progress 
+and schedule slippage can be addressed.
 
-  From previous experiences with the Google Summer of Code program (we have several mentors and students participating in earlier years with the Boost organization, and have been participating ourselves for the last **two years**), we've found that this program provides an effective way to get students involved in the project. The GSoC provides us a platform to offer define tasks that students can begin working on within a finite timeline.
+### How will you get your students involed in your community during GSoC?
 
-  We hope the relationships created by this program are beneficial to the the student as well as the project. We believe that GSoC provides valuable learning opportunities for students to work with an online community, talented coders across the world, and contribute to an open source code project (and get paid for it). We intend to involve students actively, encouraging them to stay after GSoC.
+In order to engage students with the broader community, we encourage 
+students to interact with their mentors  using our organization's 
+standard communication methods (mailing lists and IRC). Through 
+these channels students have access to all of the members of 
+the STE||AR Group. During our last GSoC, we had several discussions 
+in our IRC channel and the mailing list initialed by students 
+asking the community about HPX and challenges that they 
+encountered. In addition to their project related questions, 
+the students participate in community discussions and decisions 
+which include feature requests, design feedback, and code review.
 
-### Has your organization participated in past Google Summer of Codes? (yes/no)
+### How will you keep students invilved with your community after GSoC?
 
-  Yes
+We have discovered that a major factor that influences whether or not 
+a student will stay involved in the community is the personal ties 
+developed during the program. To encourage a tighter connection with 
+the community, we encourage our students to post questions and submit 
+work in the same public forums that the rest of the community uses. 
+This enables other members of our team to interact with the participants 
+and increases the sense of community which is central to open source 
+projects. Last year, for example, one student continued to work on and 
+improve his project after the official program ended. He has recently 
+provided a stable release, which is available in our GitHub repository.
 
-### If you answered “yes” to the question above, please summarize your involvement and the successes and challenges of your participation. Please also list your pass/fail rate for each year.
+### Has your org been accepted as a mentor org in Google Summer of Code before? 
 
-  Our first application was in 2013. Unfortunately we did not get selected as a mentor organization that year due to a mediocre ideas list. We were able to improve and successfully applied in 2014. 
+Yes
 
-  In 2014, our team was assigned three students. We were successfully able to mentor two students throughout the summer who were able to produce excellent results. The code developed by those two students have found their way into the main repository and is used in production. One of the students, however, we were unable to reach. The student started out with a good plan but only contacted us at  the very beginning of the session. Since, we did not hear from him after July 29th. Several of us inquired as to how he was progressing with no response. During the application period and early in the actual coding session he did contact us through both IRC and email. He started out well and delivered some code but seems to have lost interest after the mid term evaluations. Help is almost always available on the IRC channel since our organization has international participation.
+### Which years did your org participate in GSoC?
 
-  Last year, 2015, we were able to produce five successful projects. All five students produced good results. The code produced by two of the students already found its way into our main repository's master branch and was released as part of our HPX V0.9.11 release in November 2015. Another student produced results which will be used as the bases for the work he will perform during a 4 month internship with the STE||AR Group at LSU. The two other students contributed to LibGeoDecomp, a library which depends on HPX, and their contributions are now being integrated with the main development branch. For more details about the outcome of our GSoC 2015 please see [our blog post](http://stellar-group.org/2015/10/gsoc-2015-results-success/).
+2016, 2015, and 2014
 
-### If your organization has not previously participated in Google Summer of Code, have you applied in the past? If so, for what year(s)?
+### For each year your organization has participated, provide the counts and total students. (e.g. 2016: 3/4)
 
-  N/a
+2016: 4/6
+2015: 5/5
+2014: 2/3
 
-### Does your organization have an application template you would like to see students use? If so, please provide it now.
+### If your org has applied for GSoC before but not been accepted, select the years:
 
-  Please see https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-Submission-Template.
+2013
 
-### What Open Source Initiative approved license(s) does your project use?
+### If you are a new organization to GSoC, is there a Google employee or previously participating organization who 
+will vouch for you? If so, please enter thier name, contact email, and relationship to your organization. (optional)
+
+N/A
+
+###What year was your project started?
+
+2008
+
+### Anything else we should know (optional)?
+
+We really do appreciate the unique possibility offer by GSoC and are very 
+thankful for such an opportunity that allows us to attract new talent for 
+our project.
+
+## Organization Profile
+
+### Name
+
+STE||AR Group
+
+### Website URL
+
+http://stellar-group.org/
+
+### Tagline
+
+Shaping a Scalable Future
+
+### Logo
+
+stellar256px.png
+
+### Primary Open Source License
 
   [Boost Software License (BSL)](http://www.boost.org/users/license.html)
 
-### What is the URL for your Ideas list?
+### Organization Category
 
-  Please see https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-2016-Project-Ideas
+Other
 
-### What is the main development mailing list for your organization?
+### Technology Tags
 
-   mailto:hpx-devel@stellar.cct.lsu.edu
+C++, Boost, HPX
 
-### What is the main IRC channel for your organization?
+### Topic Tags
 
-  \#ste||ar at freenode.org
+Runtime systems, C++ standardization, Algorithms
 
-### Who will be your backup organization administrator?
+### Ideas list
 
-  Thomas Heller (username: sithhell)
+https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-2017-Project-Ideas
 
-### How many potential mentors do you have for this year's program? What criteria did you use to select them?
+### Short Description
 
-  We have a total of 7 potential mentors for our organization. Previous GSoC experience or new hackers mentoring is an important factor. Otherwise, the mentors are selected according to their involvement in the community and technical skills, the selected mentors are well connected amongst each other and already cooperate on various other different projects. We will assign two mentors to each student. This ensures the student to always have someone to guide him even when a mentor is on holidays.
+HPX is shaking up HPC through a unique combination of C++ language 
+development and parallelism research. Join the STE||AR Group this 
+summer to help push the bar on what's possible.
 
-### What is your plan for dealing with disappearing students? Please be as specific as possible.
+### Long Description
 
-If a scheduled meeting is missed, we will begin daily attempts to reach them through multiple forms of communication. We will require a physical address and phone number, and we will confirm the phone number at the start of the program. If we cannot get in touch for 1 week without any advance notice from the student, they will be sent a final warning. If we hear nothing by the following day, they will be failed. Students will be informed of this policy when the program starts and will agree to follow it.
+The STE||AR Group is an international team of researchers who understand 
+that a new approach to parallel computation is needed.  Our work is crafted 
+around the idea that we need to invent new ways to more efficiently use 
+the resources that we have and use the knowledge that we gain to help 
+guide the creation of the machines of tomorrow.  While we develop several 
+software products, the library which is most heavily developed and core 
+to our team is HPX. 
 
-### What is your plan for dealing with disappearing mentors? Please be as specific as possible.
+HPX (High Performance ParalleX) is a general purpose C++ runtime system 
+for parallel and distributed applications of any scale. It strives to 
+provide a unified programming model which transparently utilizes the 
+available resources to achieve unprecedented levels of scalability.  
+This library strictly adheres to the C++11 Standard and leverages the 
+Boost C++ Libraries which makes HPX easy to use, highly optimized, and 
+very portable.  HPX is developed for conventional architectures including 
+Linux-based systems, Windows, Mac, and the BlueGene/Q, as well as 
+accelerators such as the Xeon Phi.
 
-We have available backup mentors so that students will never be without mentorship, even if the original mentor disappears. We will pursue the same communication methods as with students, and failures will be dealt with by blocking them from any future mentoring.
+We envision HPX as a library which provides services to applications 
+which makes writing efficient, maintainable, and scalable parallel and 
+distributed codes much simplier than current popular paradigms. Currently 
+HPX is used to develop scientific and industrial applications and in the 
+future we hope to expand its influence to include common applications 
+that touch our everyday lives.
 
-### What steps will you take to encourage students to interact with your project's community before, during and after the program?
+If you are looking for a project which incorporates cutting edge HPC 
+research, runtime library development, and C++ standardization check 
+out our [ideas page](https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-2017-Project-Ideas) 
+and contact us either though the #ste||ar channel on IRC (Freenode) 
+or via an email at <hpx-users@stellar.cct.lsu.edu>
 
-We will strongly encourage applicants to interact with the community using our standard communication methods (mailing lists and IRC) before and during the application and evaluation periods. In fact, this is part of our [custom application template](https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-Submission-Template). If a student does not learn to do it during application and evaluation period, we can't expect that they will learn to do so during the next few months. That will count against them in the ranking of their application. Since communication will be one of the requirements for a successful application, we expect that problems during and after the program will be much rarer.
+### Application Instructions
 
-We will treat students in the same way we treat other new members of our community, a significant portion of whom are college students just like the applicants. By encouraging students to communicate directly with the community instead of privately with their mentors, we will infuse them with the process of open-source development.
+Please see our complete instructions for proposal submission 
+[here](https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-Submission-Template)
 
-In the past, we've discovered that a major key to sticky contributors is close personal ties with the community. Requiring students to become full members of the development community instead of segregating them with their mentors as conduits to the community will naturally result in a higher stickiness.
+### Proposal Tags
 
-### Are you a new organization who has a Googler or other organization to vouch for you? If so, please list their name(s) here.
+HPX, LibGeoDecomp, Parallel Algorithms, Application, Optimization, Library
 
-  N/A
+### Chat
 
-### Are you an established or larger organization who would like to vouch for a new organization applying this year? If so, please list their name(s) here.
+https://github.com/STEllAR-GROUP/hpx/wiki/HPX-Resource-Guide
 
-  no
+### Mailing List
 
-### What will you do to encourage that your accepted students stick with the project after Google Summer of Code concludes?
+https://mail.cct.lsu.edu/mailman/listinfo/hpx-users
 
-By encouraging ongoing community engagement during the student-mentor period we hope to knit the student into the project over the summer, to avoid the situation of having the student-mentor interaction happening in private and the code branch languishing without buy-in from the greater developer community.
+### General Email
 
-### Is there anything else we should know or you'd like to tell us that doesn't fit anywhere else on the application?
+hpx-users@stellar.cct.lsu.edu
 
-We really do appreciate the unique possibility offer by GSoC and are very thankful for such an opportunity that allows us to attract new talent for our project.
