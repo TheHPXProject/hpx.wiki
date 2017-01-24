@@ -93,6 +93,30 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Mentor:** John Biddiscombe (biddisco at cscs.ch) and Hartmut Kaiser (hartmut.kaiser at gmail.com)
 * See [issue on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2235)
 
+### Create generic histogram performance counter
+* **Abstract:**
+* **Difficulty:**
+* **Expected result:**
+* **Knowledge Prerequisite:**
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) 
+* See [also](https://github.com/STEllAR-GROUP/hpx/issues/2327)
+
+### Add more arithmetic performance counters
+* **Abstract:**
+* **Difficulty:**
+* **Expected result:**
+* **Knowledge Prerequisite:**
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) 
+* See [also](https://github.com/STEllAR-GROUP/hpx/issues/2455)
+
+### Stack overflow detection for linux
+* **Abstract:** In contrast to Microsoft Windows, Linux isn't able to reliably detect stack overflows. Instead It simply reports segmentation faults. As HPX supports a very high number of threads, it can only allocate comparably small stacks. Therefore, stack overflows can occur even in the context of correct code. To help developers detect stack overflows, in this project a stack overflow detector is to be either created, or a good library is to be integrated into HPX.
+* **Difficulty:** Medium
+* **Expected result:** Stack overflows reported as stack overflows and not as segmentation faults 
+* **Knowledge Prerequisite:** Good C or C++ knowledge
+* **Mentor:**
+* See [also](https://github.com/STEllAR-GROUP/hpx/issues/2408)
+
 ### Trace Generation for HPX Tasks
 * **Abstract:** Debugging task based applications is hard, one method that is used to help assess performance of an application is "trace visualization" where each task is shown on a plot as a coloured bar, with connections between bars normally indicating a communication path between processes and the size of the bar indicating duration (see [image search](https://www.google.ch/search?q=vampir+trace+plot&hl=en&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj4_OXW-o3LAhVDYZoKHcNZA7UQ_AUIBygB&biw=1176&bih=954#imgrc=_) for examples). The concept has been used for tracing MPI based applications for years, but is much more difficult with fine grained tasks as the tools used to generate traces are not designed for the job. Recently, support for generation of some task based traces was added to HPX as part of the [APEX project](https://github.com/khuck/xpress-apex).
 The objective of this project is to use libraries such as APEX, the [Open Trace Format](https://silc.zih.tu-dresden.de/otf2-current/html/), [Extrae](https://www.bsc.es/computer-sciences/performance-tools/trace-generation/extrae/extrae-user-guide) to improve support for trace generation and analysis at task level (i.e. individual async calls). Exploration of task dependencies (DAG) and timings should be made possible.
@@ -257,30 +281,6 @@ this project is to explore one of these and implement a parcelport using it.
 * **Expected result:** An extensible open source meta scheduler for the concurrent use of cloud middleware (e.g., Opennebula or Open Stack) on top of batch systems.
 * **Knowledge Prerequisite:** Basic knowledge on virtualization (libvirt), software engineering and scripting language(s) - e.g., Python
 * **Mentor:** Alexander Ditter (alexander.ditter at gmail dot com)
-
-### Create generic histogram performance counter
-* **Abstract:**
-* **Difficulty:**
-* **Expected result:**
-* **Knowledge Prerequisite:**
-* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) 
-* See [also](https://github.com/STEllAR-GROUP/hpx/issues/2327)
-
-### Add more arithmetic performance counters
-* **Abstract:**
-* **Difficulty:**
-* **Expected result:**
-* **Knowledge Prerequisite:**
-* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) 
-* See [also](https://github.com/STEllAR-GROUP/hpx/issues/2455)
-
-### Stack overflow detection for linux
-* **Abstract:** In contrast to Microsoft Windows, Linux isn't able to reliably detect stack overflows. Instead It simply reports segmentation faults. As HPX supports a very high number of threads, it can only allocate comparably small stacks. Therefore, stack overflows can occur even in the context of correct code. To help developers detect stack overflows, in this project a stack overflow detector is to be either created, or a good library is to be integrated into HPX.
-* **Difficulty:** Medium
-* **Expected result:** Stack overflows reported as stack overflows and not as segmentation faults 
-* **Knowledge Prerequisite:** Good C or C++ knowledge
-* **Mentor:**
-* See [also](https://github.com/STEllAR-GROUP/hpx/issues/2408)
 
 ### Project: Template
 * **Abstract:**
