@@ -4,7 +4,7 @@
 2. ***[Requirements](#requirements)***
 3. ***[Vanguard Project ideas (new or revamped ideas for 2017)](#Vanguard-project-ideas)***
  * [HPX backend for OpenCV](#hpx-backend-for-opencv)
- * [Stackoverflow detection for linux](#stackoverflow-detection-for-linux)
+ * [Stack overflow detection for linux](#stack-overflow-detection-for-linux)
  * [Create generic histogram performance counter](#create-generic-histogram-performance-counter)
  * [Concurrent data structures support](#concurrent-data-structures-support)
  * [Add more arithmetic performance counters](#add-more-arithmetic-performance-counters)
@@ -275,11 +275,11 @@ this project is to explore one of these and implement a parcelport using it.
 * See [also](https://github.com/STEllAR-GROUP/hpx/issues/2455)
 
 ### Stack overflow detection for linux
-* **Abstract: In contrast to Microsoft Windows, Linux isn't able to reliably detect stack overflows. Instead It simply reports segmentation faults. As HPX supports a very high number of threads, it can only allocate comparably small stacks. Therefore, stack overflows can occur even in the context of correct code. To help developers detect stack overflows, in this project a stack overflow detector is to be either created or at least integrated into HPX. **
-* **Difficulty: ** Medium
-* **Expected result: ** Stack overflows reported as stack overflows and not as segmentation faults 
-* **Knowledge Prerequisite: ** Good C or C++
-* **Mentor: **
+* **Abstract:** In contrast to Microsoft Windows, Linux isn't able to reliably detect stack overflows. Instead It simply reports segmentation faults. As HPX supports a very high number of threads, it can only allocate comparably small stacks. Therefore, stack overflows can occur even in the context of correct code. To help developers detect stack overflows, in this project a stack overflow detector is to be either created, or a good library is to be integrated into HPX.
+* **Difficulty:** Medium
+* **Expected result:** Stack overflows reported as stack overflows and not as segmentation faults 
+* **Knowledge Prerequisite:** Good C or C++ knowledge
+* **Mentor:**
 * See [also](https://github.com/STEllAR-GROUP/hpx/issues/2408)
 
 ### Project: Template
