@@ -275,11 +275,11 @@ this project is to explore one of these and implement a parcelport using it.
 * See [also](https://github.com/STEllAR-GROUP/hpx/issues/2455)
 
 ### Stackoverflow detection for linux
-* **Abstract:**
-* **Difficulty:**
-* **Expected result:**
-* **Knowledge Prerequisite:**
-* **Mentor: David Pfander (David.Pfander at ipvs.uni-stuttgart.de) **
+* **Abstract: In contrast to Microsoft Windows, Linux isn't able to reliably detect stack overflows. Instead It simply reports segmentation faults. As HPX supports a very high number of threads, it can only allocate comparably small stacks. Therefore, stack overflows can occur even in the context of correct code. To help developers detect stack overflows, in this project a stack overflow detector is to be either created or at least integrated into HPX. **
+* **Difficulty: Medium**
+* **Expected result: Stack overflows reported as stackoverflows and not as segmentation faults **
+* **Knowledge Prerequisite: Good C or C++**
+* **Mentor: **
 * See [also](https://github.com/STEllAR-GROUP/hpx/issues/2408)
 
 ### Project: Template
