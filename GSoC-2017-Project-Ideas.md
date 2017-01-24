@@ -4,6 +4,8 @@
 2. ***[Requirements](#requirements)***
 3. ***[Vanguard Project ideas (new or revamped ideas for 2017)](#Vanguard-project-ideas)***
  * [HPX backend for OpenCV](#hpx-backend-for-opencv)
+ * [Stackoverflow detection for linux](#stackoverflow-detection-for-linux)
+
 4. ***[Classic Project Ideas (legacy projects that still need doing)](#Classic-project-ideas)***
  * [Trace Generation for HPX Tasks](#trace-generation-for-hpx-tasks)
  * [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library
@@ -47,6 +49,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 ## Vanguard project ideas
 * [HPX backend for OpenCV](#hpx-backend-for-opencv)
+
 
 ## Classic project ideas
 * [Trace Generation for HPX Tasks](#trace-generation-for-hpx-tasks)
