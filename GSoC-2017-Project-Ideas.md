@@ -279,7 +279,7 @@ this project is to explore one of these and implement a parcelport using it.
 * **Difficulty:**
 * **Expected result:**
 * **Knowledge Prerequisite:**
-* **Mentor:**
+* **Mentor: David Pfander (David.Pfander at ipvs.uni-stuttgart.de) **
 * See [also](https://github.com/STEllAR-GROUP/hpx/issues/2408)
 
 ### Project: Template
