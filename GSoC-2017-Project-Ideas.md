@@ -244,6 +244,38 @@ this project is to explore one of these and implement a parcelport using it.
 * **Knowledge Prerequisite:** Basic knowledge on virtualization (libvirt), software engineering and scripting language(s) - e.g., Python
 * **Mentor:** Alexander Ditter (alexander.ditter at gmail dot com)
 
+### Create generic histogram performance counter
+* **Abstract:**
+* **Difficulty:**
+* **Expected result:**
+* **Knowledge Prerequisite:**
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) 
+* See [also](https://github.com/STEllAR-GROUP/hpx/issues/2327)
+
+### Add more arithmetic performance counters
+* **Abstract:**
+* **Difficulty:**
+* **Expected result:**
+* **Knowledge Prerequisite:**
+* **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) 
+* See [also](https://github.com/STEllAR-GROUP/hpx/issues/2455)
+
+### Concurrent data structures support
+* **Abstract:**
+* **Difficulty:**
+* **Expected result:**
+* **Knowledge Prerequisite:**
+* **Mentor:** John Biddiscombe (biddisco at cscs.ch)
+* See [also](https://github.com/STEllAR-GROUP/hpx/issues/2235)
+
+### Stackoverflow detection for linux
+* **Abstract:**
+* **Difficulty:**
+* **Expected result:**
+* **Knowledge Prerequisite:**
+* **Mentor:**
+* See [also](https://github.com/STEllAR-GROUP/hpx/issues/2408)
+
 ### Project: Template
 * **Abstract:**
 * **Difficulty:**
