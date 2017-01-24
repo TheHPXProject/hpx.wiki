@@ -5,6 +5,9 @@
 3. ***[Vanguard Project ideas (new or revamped ideas for 2017)](#Vanguard-project-ideas)***
  * [HPX backend for OpenCV](#hpx-backend-for-opencv)
  * [Stackoverflow detection for linux](#stackoverflow-detection-for-linux)
+ * [Create generic histogram performance counter](#create-generic-histogram-performance-counter)
+ * [Concurrent data structures support](#concurrent-data-structures-support)
+ * [Add more arithmetic performance counters](#add-more-arithmetic-performance-counters)
 
 4. ***[Classic Project Ideas (legacy projects that still need doing)](#Classic-project-ideas)***
  * [Trace Generation for HPX Tasks](#trace-generation-for-hpx-tasks)
