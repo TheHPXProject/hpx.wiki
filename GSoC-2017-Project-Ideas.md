@@ -10,7 +10,6 @@
  * [Add more arithmetic performance counters](#add-more-arithmetic-performance-counters)
 
 4. ***[Classic Project Ideas (legacy projects that still need doing)](#Classic-project-ideas)***
- * [Trace Generation for HPX Tasks](#trace-generation-for-hpx-tasks)
  * [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library
 ](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
  * [Add mask move/assign wrappers for vectorization intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
@@ -55,7 +54,6 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 
 ## Classic project ideas
-* [Trace Generation for HPX Tasks](#trace-generation-for-hpx-tasks)
 * [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
 * [Add mask move/assign wrappers for vectorization intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
 * [Newtonian physics sandbox](#newtonian-physics-sandbox)
@@ -116,14 +114,6 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Knowledge Prerequisite:** Good C or C++ knowledge
 * **Mentor:**
 * See [also](https://github.com/STEllAR-GROUP/hpx/issues/2408)
-
-### Trace Generation for HPX Tasks
-* **Abstract:** Debugging task based applications is hard, one method that is used to help assess performance of an application is "trace visualization" where each task is shown on a plot as a coloured bar, with connections between bars normally indicating a communication path between processes and the size of the bar indicating duration (see [image search](https://www.google.ch/search?q=vampir+trace+plot&hl=en&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj4_OXW-o3LAhVDYZoKHcNZA7UQ_AUIBygB&biw=1176&bih=954#imgrc=_) for examples). The concept has been used for tracing MPI based applications for years, but is much more difficult with fine grained tasks as the tools used to generate traces are not designed for the job. Recently, support for generation of some task based traces was added to HPX as part of the [APEX project](https://github.com/khuck/xpress-apex).
-The objective of this project is to use libraries such as APEX, the [Open Trace Format](https://silc.zih.tu-dresden.de/otf2-current/html/), [Extrae](https://www.bsc.es/computer-sciences/performance-tools/trace-generation/extrae/extrae-user-guide) to improve support for trace generation and analysis at task level (i.e. individual async calls). Exploration of task dependencies (DAG) and timings should be made possible.
-* **Difficulty:** Medium
-* **Expected result:** Generation of traces at the async task level in HPX
-* **Knowledge Prerequisite:** C++, STL
-* **Mentor:** John Biddiscombe (biddisco at cscs . ch) and Patrick Diehl (diehl at ins . uni-bonn .de)
 
 ### Port HPX to IOS
 * **Abstract:** HPX has already proven to run efficiently on ARM based systems. This has been demonstrated with an [application written for Android tablet devices](http://www.youtube.com/watch?v=IwCJpzMi1jc). A port to handheld devices running with IOS would be the next logical steps! In order to be able to run HPX efficiently on there, we need to adapt our build system to be able to cross compile for IOS and add a code to interface with the IOS GUI and other system services.
