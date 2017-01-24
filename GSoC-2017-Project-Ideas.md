@@ -85,6 +85,14 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Knowledge Prerequisite:** C++, STL
 * **Mentor:** John Biddiscombe (biddisco at cscs . ch) and Patrick Diehl (diehl at ins . uni-bonn .de)
 
+### Concurrent data structures support
+* **Abstract:** STL containers such as vectors/maps/sets/etc are not thread safe. One cannot safely add or remove elements from one of these containers in one thread, whilst iterating or adding/removing in another thread without potentially catastrophic consequences (usually segmentation faults leading to eventual program failure). Some work has begun on implementing concurrent structures in HPX, a concurrent unordered map with reader/writer lock and a partial implementation of concurrent vector exist, but they have not all been completed, do not have unit tests and need to be unified into an `hpx::concurrent` namespace. A number of libraries implementing thread safe (sometimes lockfree) containers already exist that can be used for ideas and where code uses a boost compatible license can be integrated into HPX. The aim of the project is to collect as much information and as many implementations of threads safe containers and create or integrate them into the HPX library.
+* **Difficulty:** Medium/Hard
+* **Expected result:** A contribution of an `hpx::concurrent` namespace including as many STL compatible containers (and/or helper structures) as possible, with unit testing and examples that use them.
+* **Knowledge Prerequisite:** Thread safe programming.
+* **Mentor:** John Biddiscombe (biddisco at cscs.ch) and Hartmut Kaiser (hartmut.kaiser at gmail.com)
+* See [issue on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2235)
+
 ### Trace Generation for HPX Tasks
 * **Abstract:** Debugging task based applications is hard, one method that is used to help assess performance of an application is "trace visualization" where each task is shown on a plot as a coloured bar, with connections between bars normally indicating a communication path between processes and the size of the bar indicating duration (see [image search](https://www.google.ch/search?q=vampir+trace+plot&hl=en&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj4_OXW-o3LAhVDYZoKHcNZA7UQ_AUIBygB&biw=1176&bih=954#imgrc=_) for examples). The concept has been used for tracing MPI based applications for years, but is much more difficult with fine grained tasks as the tools used to generate traces are not designed for the job. Recently, support for generation of some task based traces was added to HPX as part of the [APEX project](https://github.com/khuck/xpress-apex).
 The objective of this project is to use libraries such as APEX, the [Open Trace Format](https://silc.zih.tu-dresden.de/otf2-current/html/), [Extrae](https://www.bsc.es/computer-sciences/performance-tools/trace-generation/extrae/extrae-user-guide) to improve support for trace generation and analysis at task level (i.e. individual async calls). Exploration of task dependencies (DAG) and timings should be made possible.
@@ -265,14 +273,6 @@ this project is to explore one of these and implement a parcelport using it.
 * **Knowledge Prerequisite:**
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) 
 * See [also](https://github.com/STEllAR-GROUP/hpx/issues/2455)
-
-### Concurrent data structures support
-* **Abstract:**
-* **Difficulty:**
-* **Expected result:**
-* **Knowledge Prerequisite:**
-* **Mentor:** John Biddiscombe (biddisco at cscs.ch)
-* See [also](https://github.com/STEllAR-GROUP/hpx/issues/2235)
 
 ### Stackoverflow detection for linux
 * **Abstract:**
