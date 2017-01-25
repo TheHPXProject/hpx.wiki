@@ -51,7 +51,10 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 
 ## Vanguard project ideas
 * [HPX backend for OpenCV](#hpx-backend-for-opencv)
-
+* [Stack overflow detection for linux](#stack-overflow-detection-for-linux)
+* [Create generic histogram performance counter](#create-generic-histogram-performance-counter)
+* [Concurrent data structures support](#concurrent-data-structures-support)
+* [Add more arithmetic performance counters](#add-more-arithmetic-performance-counters)
 
 ## Classic project ideas
 * [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
@@ -97,7 +100,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Expected result:**
 * **Knowledge Prerequisite:**
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) 
-* See [also](https://github.com/STEllAR-GROUP/hpx/issues/2327)
+* See [issue on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2327)
 
 ### Add more arithmetic performance counters
 * **Abstract:**
@@ -105,7 +108,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Expected result:**
 * **Knowledge Prerequisite:**
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail.com) 
-* See [also](https://github.com/STEllAR-GROUP/hpx/issues/2455)
+* See [issue on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2455)
 
 ### Stack overflow detection for linux
 * **Abstract:** In contrast to Microsoft Windows, Linux isn't able to reliably detect stack overflows. Instead It simply reports segmentation faults. As HPX supports a very high number of threads, it can only allocate comparably small stacks. Therefore, stack overflows can occur even in the context of correct code. To help developers detect stack overflows, in this project a stack overflow detector is to be either created, or a good library is to be integrated into HPX.
@@ -113,7 +116,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * **Expected result:** Stack overflows reported as stack overflows and not as segmentation faults 
 * **Knowledge Prerequisite:** Good C or C++ knowledge
 * **Mentor:**
-* See [also](https://github.com/STEllAR-GROUP/hpx/issues/2408)
+* See [issue on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2408)
 
 ### Port HPX to IOS
 * **Abstract:** HPX has already proven to run efficiently on ARM based systems. This has been demonstrated with an [application written for Android tablet devices](http://www.youtube.com/watch?v=IwCJpzMi1jc). A port to handheld devices running with IOS would be the next logical steps! In order to be able to run HPX efficiently on there, we need to adapt our build system to be able to cross compile for IOS and add a code to interface with the IOS GUI and other system services.
