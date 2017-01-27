@@ -4,6 +4,7 @@
 2. ***[Requirements](#requirements)***
 3. ***[Vanguard Project ideas (new or revamped ideas for 2017)](#Vanguard-project-ideas)***
  * [HPX backend for OpenCV](#hpx-backend-for-opencv)
+ * [Applying Machine Learning Techniques on HPX Parallel Algorithms](#Applying-Machine-Learning-Techniques-on-HPX-Parallel-Algorithms)
  * [Stack overflow detection for linux](#stack-overflow-detection-for-linux)
  * [Create generic histogram performance counter](#create-generic-histogram-performance-counter)
  * [Concurrent data structures support](#concurrent-data-structures-support)
