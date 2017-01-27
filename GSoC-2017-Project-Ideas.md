@@ -94,7 +94,7 @@ The aim of the project is to a) studying on different machine learning algorithm
 * **Difficulty:** Medium/Hard
 * **Expected result:** Analyzing performance of the implemented ML algorithms in HPX and studying their results on different benchmarks. 
 * **Knowledge Prerequisite:** C++, STL
-* **Mentor:** Zahra Khatami (zkhata1 at lsu . edu)
+* **Mentor:** Zahra Khatami (zkhata1 at lsu . edu) and Hartmut Kaiser (hartmut.kaiser at gmail.com)
  
 ### Concurrent data structures support
 * **Abstract:** STL containers such as vectors/maps/sets/etc are not thread safe. One cannot safely add or remove elements from one of these containers in one thread, whilst iterating or adding/removing in another thread without potentially catastrophic consequences (usually segmentation faults leading to eventual program failure). Some work has begun on implementing concurrent structures in HPX, a concurrent unordered map with reader/writer lock and a partial implementation of concurrent vector exist, but they have not all been completed, do not have unit tests and need to be unified into an `hpx::concurrent` namespace. A number of libraries implementing thread safe (sometimes lockfree) containers already exist that can be used for ideas and where code uses a boost compatible license can be integrated into HPX. The aim of the project is to collect as much information and as many implementations of threads safe containers and create or integrate them into the HPX library.
