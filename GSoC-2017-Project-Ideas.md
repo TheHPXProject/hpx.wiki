@@ -9,7 +9,7 @@
  * [Create generic histogram performance counter](#create-generic-histogram-performance-counter)
  * [Concurrent data structures support](#concurrent-data-structures-support)
  * [Add more arithmetic performance counters](#add-more-arithmetic-performance-counters)
- * [Re-implement `hpx::util::unwrapped`](#re-implement--hpx--util--unwrapped-)
+ * [Re-implement `hpx::util::unwrapped`](#re-implement-hpxutilunwrapped)
  * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
  * [Add vectorization to the par_unseq implementations of the parallel algorithms](#add-vectorization-to-the-par_unseq-implementations-of-the-parallel-algorithms)
 
@@ -59,7 +59,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Create generic histogram performance counter](#create-generic-histogram-performance-counter)
 * [Concurrent data structures support](#concurrent-data-structures-support)
 * [Add more arithmetic performance counters](#add-more-arithmetic-performance-counters)
-* [Re-implement `hpx::util::unwrapped`](#re-implement--hpx--util--unwrapped-)
+* [Re-implement `hpx::util::unwrapped`](#re-implement-hpxutilunwrapped)
 * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
 * [Add vectorization to the par_unseq implementations of the parallel algorithms](#add-vectorization-to-the-par_unseq-implementations-of-the-parallel-algorithms)
 
@@ -137,7 +137,7 @@ The aim of the project is to a) studying on different machine learning algorithm
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail dot com) 
 * See [issue on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2455)
 
-### Project: Re-implement `hpx::util::unwrapped`
+### Re-implement `hpx::util::unwrapped`
 * **Abstract:** Our helper facility [`hpx::util::unwrapped`](https://github.com/STEllAR-GROUP/hpx/blob/master/hpx/util/unwrapped.hpp)
   exposes a couple of undesired problems
   (see for instance the tickets [#1404](https://github.com/STEllAR-GROUP/hpx/issues/1404),
@@ -168,7 +168,7 @@ The aim of the project is to a) studying on different machine learning algorithm
 * **Mentor:** Hartmut Kaiser (hartmut.kaiser at gmail dot com) and Thomas Heller (thom.heller at gmail dot com)
 * See [#1141](https://github.com/STEllAR-GROUP/hpx/issues/1141) and [#1338](https://github.com/STEllAR-GROUP/hpx/issues/1338)
 
-### Project: Add vectorization to the par_unseq implementations of the parallel algorithms
+### Add vectorization to the par_unseq implementations of the parallel algorithms
 * **Abstract:** Our parallel algorithms currently don't support the `par_unseq` execution policy.
   This project is centered around the idea to implement this execution policy for at least some of
   the existing algorithms (such as `for_each` and similar).
