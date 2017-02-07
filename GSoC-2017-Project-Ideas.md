@@ -12,6 +12,7 @@
  * [Re-implement `hpx::util::unwrapped`](#re-implement-hpxutilunwrapped)
  * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
  * [Add vectorization to the par_unseq implementations of the parallel algorithms](#add-vectorization-to-the-par_unseq-implementations-of-the-parallel-algorithms)
+ * [Dynamic load balancing using HPX migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
 
 4. ***[Classic Project Ideas (legacy projects that still need doing)](#Classic-project-ideas)***
  * [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
@@ -62,6 +63,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Re-implement `hpx::util::unwrapped`](#re-implement-hpxutilunwrapped)
 * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
 * [Add vectorization to the par_unseq implementations of the parallel algorithms](#add-vectorization-to-the-par_unseq-implementations-of-the-parallel-algorithms)
+* [Dynamic load balancing using HPX migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
 
 ## Classic project ideas
 * [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
@@ -178,6 +180,14 @@ The aim of the project is to a) studying on different machine learning algorithm
 * **Knowledge Prerequisite:** Vectorization, parallel algorithms.
 * **Mentor:** Bryce Lelbach (brycelelbach at gmail dot com) 
 * See [issue on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2271)
+
+### Dynamic load balancing using HPX migration for LibGeoDecomp and STORM Project
+* **Abstract:** The STORM project is a collaborative effort to use HPX and LibGeoDecomp to enable the hurricane storm surge forecasting application ADCIRC to efficiently run on large HPC systems. Currently, the ADCIRC code uses Fortran and MPI, and uses no load balancing at all. We now have a C++ application code that runs on LibGeoDecomp with an HPX backend for parallelization. A dynamic load balancing module for LibGeoDecomp that uses HPX's migration feature would greatly improve performance of this critical application.
+* **Difficulty:** Medium
+* **Expected result:** Dynamic load balancing for LibGeoDecomp that employs HPX migration
+* **Knowledge Prerequisite:** Good C++ knowledge
+* **Mentor:** Zach Byerly (zbyerly at gmail dot com)
+* See [LibGeoDecomp](https://github.com/gentryx/libgeodecomp) and [the STORM project](http://storm.stellar-group.org/)
 
 ### Stack overflow detection for linux
 * **Abstract:** In contrast to Microsoft Windows, Linux isn't able to reliably detect stack overflows. Instead It simply reports segmentation faults. As HPX supports a very high number of threads, it can only allocate comparably small stacks. Therefore, stack overflows can occur even in the context of correct code. To help developers detect stack overflows, in this project a stack overflow detector is to be either created, or a good library is to be integrated into HPX.
