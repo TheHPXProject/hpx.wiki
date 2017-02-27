@@ -13,6 +13,7 @@
  * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
  * [Add vectorization to the par_unseq implementations of the parallel algorithms](#add-vectorization-to-the-par_unseq-implementations-of-the-parallel-algorithms)
  * [Dynamic load balancing using HPX migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
+* []
 
 4. ***[Classic Project Ideas (legacy projects that still need doing)](#Classic-project-ideas)***
  * [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
@@ -64,6 +65,7 @@ If the descriptions of these projects seem a little vague... Well, that's intent
 * [Work on parallel algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
 * [Add vectorization to the par_unseq implementations of the parallel algorithms](#add-vectorization-to-the-par_unseq-implementations-of-the-parallel-algorithms)
 * [Dynamic load balancing using HPX migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
+*  [HPXCL - Asynchronous integration of CUDA and OpenCL to HPX]()
 
 ## Classic project ideas
 * [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
