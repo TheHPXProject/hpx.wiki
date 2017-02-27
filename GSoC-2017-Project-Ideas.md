@@ -354,6 +354,13 @@ this project is to explore one of these and implement a parcelport using it.
 * **Knowledge Prerequisite:** Basic knowledge on virtualization (libvirt), software engineering and scripting language(s) - e.g., Python
 * **Mentor:** Alexander Ditter (alexander.ditter at gmail dot com)
 
+### Project: [HPXCL](https://github.com/STEllAR-GROUP/hpxcl) - Asynchronous integration of CUDA and OpenCL to HPX
+* **Abstract:** For the full utilization of resources of modern supercomputers the combination of CPU and accerlation cards, like GPUs is essential. Therefore, HPXCL provides the asynchronous integration of CUDA and OPenCL into the HPX framework. Such that the launch of a kernel and the data transfer can be integrated in the asyncrhonous execution graph of HPX. In this project the existing implementation of CUDA or OpenCL should be extended and improved.
+* **Difficulty:** Medium-Hard
+* **Expected result:** For both tasks we expect that the existing implementation is adapted to the latest version of HPX and old methods are re implemented with new HPX features. For the OpenCL part, we expect that all functionality is compatible with the latest OpenCL version. For the CUDA part only the basics are implemented yet, here we expect that the missing functionality with respect. to the OpenCL par is implemented. In both cases we expect a benchmark, which documents that the changes in the code do no reduce the existing performance or much better improve it.    
+* **Knowledge Prerequisite:** Basic knowledge in CUDA or OpenCl and good knowledge in C++
+* **Mentor: Patrick Diehl (diehl at ins dot uni-bonn dot de) and Thomas Heller (thom.heller at gmail dot com)
+
 ### Project: Template
 * **Abstract:**
 * **Difficulty:**
