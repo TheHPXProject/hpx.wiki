@@ -277,6 +277,13 @@ hpxio is a side project to HPX which tries to uses HPX’s facilities to achieve
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Thomas Heller (thom.heller at gmail dot com)
 
+### Graphical and Terminal User Interface for Scimitar
+* **Abstract:** [Scimitar, the HPX debugger](https://github.com/STEllAR-GROUP/scimitar) is a distributed front-end for GDB with HPX support. It is a command-line application and in order to facilitate user experience it needs a graphical interface and a terminal interface. This task is not difficult but is very time consuming.
+* **Difficulty:** Easy-Medium
+* **Expected result:** A functional GUI and terminal interface (ncurses, etc)
+* **Knowledge Prerequisite:** Python, C++, Qt or a comparable library, and possibly x86 Assembly
+* **Mentor:** Parsa Amini (parsa at cct dot lsu dot edu)
+
 ### Port the Graph500 Benchmark to HPX
 * **Abstract:** Implement Graph500 using the HPX Runtime System. Graph500 is the benchmark used by HPC industry to model important factors of many modern parallel analytical workloads. The Graph500 list is a performance list of systems using the benchmark and was designed to augment the Top 500 list. The current Graph500 benchmarks are implemented using OpenMP and MPI. HPX is well suited for the fine-grain and irregular workloads of graph applications. Porting Graph500 to HPX would require replacing the inherent barrier synchronization with asynchronous communications of HPX, producing a new benchmark for the HPC community as well as an addition to the HPX benchmark suite. See http://www.graph500.org/ for information on the present Graph500 implementations.
 * **Difficulty:** Medium
@@ -377,4 +384,3 @@ this project is to explore one of these and implement a parcelport using it.
 * **Expected result:**
 * **Knowledge Prerequisite:**
 * **Mentor:**
-
