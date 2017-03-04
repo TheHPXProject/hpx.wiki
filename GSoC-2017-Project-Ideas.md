@@ -379,6 +379,8 @@ this project is to explore one of these and implement a parcelport using it.
 * **Knowledge Prerequisite:** Basic knowledge in CUDA or OpenCl and good knowledge in C++
 * **Mentor: Patrick Diehl (diehl at ins dot uni-bonn dot de) and Thomas Heller (thom dot heller at gmail dot com)
 
+* * *
+
 ### Project: Template
 * **Abstract:**
 * **Difficulty:**
