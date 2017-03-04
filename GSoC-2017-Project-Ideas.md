@@ -69,7 +69,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 *  [HPXCL - Asynchronous integration of CUDA and OpenCL to HPX]()
 
 ## Classic Project Ideas
-* [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-to-boost-graph-library)
+* [Extension/Evaluation of `LibGeoDecomp::Region` as an alternative adjacency container for Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-to-boost-graph-library)
 * [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
 * [Newtonian Physics Sandbox](#newtonian-physics-sandbox)
 * [Implement Your Favorite Parcelport Backend](#implement-your-favorite-parcelport-backend)
@@ -115,7 +115,7 @@ The aim of the project is to a) studying on different machine learning algorithm
 * See [issue on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2235)
 
 ### Create Generic Histogram Performance Counter
-* **Abstract:** HPX supports performance counters which return a set of values for each invocation.
+* **Abstract:** HPX supports [performance counters](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.manual.performance_counters) that return a set of values for each invocation.
   We have used this to implement performance counters collecting histograms for various characteristics
   related to parcel coalescing (such as the histogram of the time intervals between parcels). The idea of
   this project is to create a general purpose performance counter which collects the value of any
@@ -129,7 +129,7 @@ The aim of the project is to a) studying on different machine learning algorithm
 * See [issue on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2327)
 
 ### Add More Arithmetic Performance Counters
-* **Abstract:** HPX already supports performance counter which can be used to dynamically calculate
+* **Abstract:** HPX already supports [performance counters](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.manual.performance_counters) that can be used to dynamically calculate
   the result of addition, subtraction, multiplication, and division of values gathered from a set
   of other given performance counters. The idea of this project is to create more performance counters
   which are very similar to the existing ones, except that those calculate various other statistical
@@ -164,7 +164,7 @@ The aim of the project is to a) studying on different machine learning algorithm
   missing algorithms on top of HPX. Some work in this direction has already been finished
   (see [#1141](https://github.com/STEllAR-GROUP/hpx/issues/1141) for our progress). While there is
   still some work to be done for #1141, we're especially interested in extending those parallel
-  algorithms to work with distributed data structures, like `hpx::partitioned_vector`. Some
+  algorithms to work with distributed data structures, like [`hpx::partitioned_vector`](https://github.com/STEllAR-GROUP/hpx/blob/master/hpx/components/containers/partitioned_vector/partitioned_vector.hpp). Some
   work has been done in this direction as well (see [#1338](https://github.com/STEllAR-GROUP/hpx/issues/1338))
   but we look for interested students to continue implementing the distributed parallel algorithms.
 * **Difficulty:** Medium/Hard
@@ -174,7 +174,7 @@ The aim of the project is to a) studying on different machine learning algorithm
 * See [#1141](https://github.com/STEllAR-GROUP/hpx/issues/1141) and [#1338](https://github.com/STEllAR-GROUP/hpx/issues/1338)
 
 ### Add Vectorization to `par_unseq` Implementations of Parallel Algorithms
-* **Abstract:** Our parallel algorithms currently don't support the `par_unseq` execution policy.
+* **Abstract:** Our parallel algorithms currently don't support the [`par_unseq` execution policy](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.parallel.execution.par_unseq).
   This project is centered around the idea to implement this execution policy for at least some of
   the existing algorithms (such as `for_each` and similar).
 * **Difficulty:** Medium/Hard
@@ -182,11 +182,11 @@ The aim of the project is to a) studying on different machine learning algorithm
   `par_unseq` execution policy. The loop body should end up being vectorized.
 * **Knowledge Prerequisite:** Vectorization, parallel algorithms.
 * **Mentor:** Bryce Lelbach (brycelelbach at gmail dot com) 
-* See [issue on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2271)
+* See the [issue on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2271)
 
 ### Adding Lustre Backend to hpxio
 * **Abstract:** 
-hpxio is a side project to HPX which tries to uses HPX’s facilities to achieve acync I/O on top of POSIX library as well as OrangeFS distributed file system. Lustre is parallel distributed file system which is used in many computer cluster. Adding lustre backend to hpxio will add more usability to hpxio while many computer cluster already have lustre file system.
+[hpxio](https://github.com/STEllAR-GROUP/hpxio) is a side project to HPX which tries to uses HPX’s facilities to achieve asynchronous I/O on top of POSIX libraries as well as [OrangeFS distributed file system](http://www.orangefs.org "OrangeFS Home Page"). [Lustre](http://lustre.org) is parallel distributed file system that is used in many clusters. Adding a Lustre backend to hpxio will be a great addition hpxio since many clusters already use Lustre file system.
 * **Difficulty:** Easy/Medium
 * **Expected result:** hpxio library will be able to lustre file system as backend.
 * **Knowledge Prerequisite:** Good C++ knowledge
@@ -200,7 +200,7 @@ hpxio is a side project to HPX which tries to uses HPX’s facilities to achieve
 * **Mentor:** Zach Byerly (zbyerly at gmail dot com)
 * See [LibGeoDecomp](https://github.com/gentryx/libgeodecomp) and [the STORM project](http://storm.stellar-group.org/)
 
-### Stack Overflow Detection on linux
+### Stack Overflow Detection on Linux
 * **Abstract:** In contrast to Microsoft Windows, Linux isn't able to reliably detect stack overflows. Instead It simply reports segmentation faults. As HPX supports a very high number of threads, it can only allocate comparably small stacks. Therefore, stack overflows can occur even in the context of correct code. To help developers detect stack overflows, in this project a stack overflow detector is to be either created, or a good library is to be integrated into HPX.
 * **Difficulty:** Medium
 * **Expected result:** Stack overflows reported as stack overflows and not as segmentation faults 
@@ -209,21 +209,21 @@ hpxio is a side project to HPX which tries to uses HPX’s facilities to achieve
 * See [issue on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2408)
 
 ### Port HPX to iOS
-* **Abstract:** HPX has already proven to run efficiently on ARM based systems. This has been demonstrated with an [application written for Android tablet devices](http://www.youtube.com/watch?v=IwCJpzMi1jc). A port to handheld devices running with iOS would be the next logical steps! In order to be able to run HPX efficiently on there, we need to adapt our build system to be able to cross compile for iOS and add a code to interface with the iOS GUI and other system services.
+* **Abstract:** HPX has already proven to run efficiently on ARM based systems. This has been demonstrated with an [application written for Android tablet devices](https://www.youtube.com/watch?v=IwCJpzMi1jc "VanDouken Demo: Using Supercomputer Tech to Animate Paintings"). A port to handheld devices running with iOS would be the next logical steps! In order to be able to run HPX efficiently on there, we need to adapt our build system to be able to cross compile for iOS and add a code to interface with the iOS GUI and other system services.
 * **Difficulty:** Easy-Medium
 * **Expected result:** Provide a prototype HPX application running on an iPhone or iPad
 * **Knowledge Prerequisite:** C++, Objective-C, iOS
 * **Mentor:** Hartmut Kaiser (hartmut dot kaiser at gmail dot com) and Thomas Heller (thom dot heller at gmail dot com)
 
 ### Augment CSV Files
-* **Abstract:** A counter destination .csv file with header that contains small counter labels such that results of multiple samples with multiple input parameters can be logged with counters, but does not work correctly when counters are queried for multiple OS threads. This should be a simple fix and should be extended to multiple localities as well. Make additions to HPX that would add user define parameters to the counter destination file. This would enable a user to have their information along with the HPX counter info in one CSV file. This could include input parameters as well as output such as Execution Time, or other pertinent output from the application, or the runtime (ie, number of threads etc.).  Then write some python/pandas or R to do statistical processing and/or plots.  Database ideas welcome, or get familiar with the APEX and Tau interfaces with HPX to do some data processing visualization using them and write up examples for users.
+* **Abstract:** A counter destination .csv file with header that contains small counter labels such that results of multiple samples with multiple input parameters can be logged with counters, but does not work correctly when counters are queried for multiple OS threads. This should be a simple fix and should be extended to multiple localities as well. Make additions to HPX that would add user define parameters to the counter destination file. This would enable a user to have their information along with the HPX counter info in one CSV file. This could include input parameters as well as output such as Execution Time, or other pertinent output from the application, or the runtime (i.e. number of threads etc.). Then write some python/pandas or R to do statistical processing and/or plots.  Database ideas welcome, or get familiar with the APEX and Tau interfaces with HPX to do some data processing visualization using them and write up examples for users.
 * **Difficulty:** Easy
 * **Expected result:** Augment CSV files with user defined parameters and fix hpx-counters for multiple OS threads and interval, perform statistics and plot capabilites.
 * **Knowledge Prerequisite:** familiarity and willingness to work with C++, python and pandas
 * **Mentors:** Patricia Grubel (pagrubel at nmsu dot edu), Hartmut Kaiser (hartmut dot kaiser at gmail dot com)
 
 ### Create A Parcelport Based on WebSockets
-* **Abstract:** Create a new parcelport which is based on WebSockets. The [Websockets++](http://www.zaphoyd.com/websocketpp) library seems to be a perfect starting point to avoid having to dig into the websocket protocol too deeply.
+* **Abstract:** Create a new parcelport which is based on WebSockets. The [WebSockets++](http://www.zaphoyd.com/websocketpp "C++ WebSocket Client/Server Library") library seems to be a perfect starting point to avoid having to dig into the WebSocket protocol too deeply.
 * **Difficulty:** Medium-Hard
 * **Expected result:** A proof of concept parcelport based on WebSockets with benchmark results
 * **Knowledge Prerequisite:** C++, knowing WebSockets is a plus
@@ -293,14 +293,14 @@ hpxio is a side project to HPX which tries to uses HPX’s facilities to achieve
 * **Mentor:** Patricia Grubel (pagrubel at nmsu dot edu), and Thomas Heller (thom dot heller at gmail dot com)
 
 ### Port Mantevo MiniApps to HPX
-* **Abstract:** Implement a version of one or more mini apps from the Mantevo project (http://mantevo.org/) using HPX Runtime System. We are interested in mini applications ported to HPX that have irregular workloads. Some of these are under development and we will have access to them in addition to those listed on the site. On the site, MiniFE and phdMESH would be a good additions to include in HPX benchmark suites. Porting the mini apps would require porting the apps from C to C++ and replacing the inherent barrier synchronization with HPX's asynchronous communication. This project would be a great addition to the HPX benchmark suite and the HPC community.
+* **Abstract:** Implement a version of one or more mini apps from the Mantevo project (http://mantevo.org/ "Mantevo Project Home Page") using HPX Runtime System. We are interested in mini applications ported to HPX that have irregular workloads. Some of these are under development and we will have access to them in addition to those listed on the site. On the site, MiniFE and phdMESH would be a good additions to include in HPX benchmark suites. Porting the mini apps would require porting the apps from C to C++ and replacing the inherent barrier synchronization with HPX's asynchronous communication. This project would be a great addition to the HPX benchmark suite and the HPC community.
 * **Difficulty:** Medium
 * **Expected result:** New implementation of a Mantevo mini app or apps.
 * **Knowledge Prerequisite:** C, C++
 * **Mentor:** Patricia Grubel (pagrubel at nmsu dot edu) and Thomas Heller (thom dot heller at gmail dot com)
 
 ### Create An HPX Communicator for Trilinos Project Teuchos Subpackage
-* **Abstract:** The trilinos project (http://trilinos.org/) consists of many libraries for HPC applications in several capability areas (http://trilinos.org/capability-areas/). Communication between parallel processes is handled by an abstract communication API (http://trilinos.org/docs/dev/packages/teuchos/doc/html/index.html#TeuchosComm_src) which currently has implementations for MPI and serial only. Extending the implementation with an HPX backend would permit any of the Teuchos enabled Trilinos libraries to run in parallel using HPX in place of MPI. Of particular interest is the mesh partitioning library Zoltan2 (http://trilinos.org/packages/zoltan2/) which would be used as a test case for the new communications interface. Note that some new collective HPX algorithms may be required to fulfill the API requirements (see all-to-all-communications project above).
+* **Abstract:** The trilinos project (http://trilinos.org/) consists of many libraries for HPC applications in several capability areas (http://trilinos.org/capability-areas/). Communication between parallel processes is handled by an abstract communication API (http://trilinos.org/docs/dev/packages/teuchos/doc/html/index.html#TeuchosComm_src) which currently has implementations for MPI and serial only. Extending the implementation with an HPX backend would permit any of the Teuchos enabled Trilinos libraries to run in parallel using HPX in place of MPI. Of particular interest is the mesh partitioning library Zoltan2 (http://trilinos.org/packages/zoltan2/ "Zoltan2 - A Package for Load Balancing and Combinatorial Scientific Computing") which would be used as a test case for the new communications interface. Note that some new collective HPX algorithms may be required to fulfill the API requirements (see all-to-all-communications project above).
 * **Difficulty:** Medium-Hard
 * **Expected result:** A demo application for partitioning meshes using HPX and Zoltan.
 * **Knowledge Prerequisite:** C, C++, (MPI)
@@ -314,20 +314,20 @@ hpxio is a side project to HPX which tries to uses HPX’s facilities to achieve
 * **Mentor:** Andreas Schaefer (gentryx at gmx dot de)
 
 ### Add Mask Move/Assign Wrappers for Vectorization Intrinsics
-* **Abstract:** Vectorization is a key technique to leverage the full potential of modern CPUs. LibFlatArray is a C++ library which helps with transitioning scalar numerical algorithms on objects to vectorized implementations. It comes with expression templates that enable the user to write code that encapsulate vector intrinsics but appear to the user like standard mathematical datatypes and operations. These templates (dubbed short_vec in LibFlatArray) currently lack a mechanism to selectively set certain lanes of the vector registers via conditional masks. If we had this functionality we'd be able to represent if/then/else constructs way more idiomatically. Intrinsics for mask generation/application are readily available in all current vector instruction sets (Intel/ARM/IBM), we simply lack convenient/efficient wrappers to utilize them.
+* **Abstract:** Vectorization is a key technique to leverage the full potential of modern CPUs. LibFlatArray is a C++ library which helps with transitioning scalar numerical algorithms on objects to vectorized implementations. It comes with expression templates that enable the user to write code that encapsulate vector intrinsics but appear to the user like standard mathematical datatypes and operations. These templates (dubbed `short_vec` in LibFlatArray) currently lack a mechanism to selectively set certain lanes of the vector registers via conditional masks. If we had this functionality we'd be able to represent if/then/else constructs way more idiomatically. Intrinsics for mask generation/application are readily available in all current vector instruction sets (Intel/ARM/IBM), we simply lack convenient/efficient wrappers to utilize them.
 * **Difficulty:** Medium
 * **Expected result:** Wrapper functions for comparison (to generate masks) and conditional assignment (using masks)
 * **Knowledge Prerequisite:** basic C++, vectorization via SSE, AVX/AVX2/AVX512
 * **Mentor:** Andreas Schaefer (gentryx at gmx dot de)
 
 ### Newtonian Physics Sandbox
-* **Abstract:** Develop a tool which allows users to create physical
+* **Abstract:** Develop a tool that allows users to create physical
   simulations of simple interacting solid objects (spheres,
   tetrahedrons) with little effort. A force-based, time discrete
   algorithm would be best suited for this. Ideally users could model a
   scene in Blender, export it to a text file, import that file in the
   tool and simulate it with LibGeoDecomp. LibGeoDecomp
-  (https://www.libgeodecomp.org) is a library for scalable computer
+  (https://www.libgeodecomp.org "LibGeoDecomp - Petascale Computer Simulations") is a library for scalable computer
   simulations. It can leverage HPX for parallelization, which is
   extremely relevant in this context to even out the computational
   load. LibGeoDecomp has been used in a number of science projects,
@@ -344,7 +344,7 @@ hpxio is a side project to HPX which tries to uses HPX’s facilities to achieve
 * **Mentor:** Andreas Schaefer (gentryx at gmx dot de)
 
 ### Implement Your Favorite Parcelport Backend
-* **Abstract:** The HPX runtime system uses a module called Parcelport to deliver packages over the network. An efficient implementation of this layer is indispensable and we are searching for new backend implementations based on [CCI](https://github.com/CCI/cci), [ucx](https://github.com/openucx/ucx) or [libfabric](https://github.com/ofiwg/libfabric). All of these mentioned abstractions over various network transport layers offer the ability to do fast, one-sided RDMA transfers. The purpose of
+* **Abstract:** The HPX runtime system uses a module called Parcelport to deliver packages over the network. An efficient implementation of this layer is indispensable and we are searching for new backend implementations based on [CCI](https://github.com/CCI/cci), [ucx](https://github.com/openucx/ucx "Unified Communication X") or [libfabric](https://github.com/ofiwg/libfabric "Open Fabric Interfaces"). All of these mentioned abstractions over various network transport layers offer the ability to do fast, one-sided RDMA transfers. The purpose of
 this project is to explore one of these and implement a parcelport using it.
 * **Difficulty:** Medium-Hard
 * **Expected result:** A proof of concept for a chosen backend implementation with performance results
@@ -352,7 +352,7 @@ this project is to explore one of these and implement a parcelport using it.
 * **Mentor:** Thomas Heller (thom dot heller at gmail dot com)
 
 ### Implement a Faster Associative Container for GIDs
-* **Abstract:** The HPX runtime system uses a Active Global Address Space (AGAS) in order to resolve global objects. Those objects are identified by 128bit unique global identifiers (GID). The performance of HPX relies on fast lookups of GIDs in associative containers. We currently experimented with binary search trees (std::map) and hash maps (std::unordered_map). However, we believe that we can implement a search data structure based on n-ary trees, tries or radix trees that exploit the structure of GIDs such that it allows us to have faster lookup and insertion.
+* **Abstract:** The HPX runtime system uses Active Global Address Space (AGAS) to address global objects. Objects in HPX are identified by a 128-bit unique global identifier, abbreviated as a GID. The performance of HPX relies on fast lookups of GIDs in associative containers. We have experimented with binary search trees (`std::map`) and hash maps (`std::unordered_map`). However, we believe that we can implement a search data structure based on n-ary trees, tries or radix trees that exploit the structure of GIDs such that it allows us to have faster lookup and insertion.
 * **Difficulty:** Medium-Hard
 * **Expected result:** Various different container approaches to choose from together with realistic benchmarks to show the performance properties
 * **Knowledge Prerequisite:** C++, Algorithms
@@ -369,11 +369,11 @@ this project is to explore one of these and implement a parcelport using it.
 * **Abstract:** Currently HPX is mostly executed on conventional batch scheduled HPC systems, using tools like SLURM, TORQUE or PBS for the deployment of jobs. Along with the trend towards more dynamic execution environments, i.e., Cloud Computing, grows the need to supply available resources from existing cluster systems in order deploy software in virtual machines or containers. For this reason we want to provide an intermediate scheduler that allows the concurrent use of batch scheduling and cloud middleware on the same physical infrastructure. This meta scheduler receives requests for the deployment of virtual machines and maps them onto the batch scheduling systems that manages the cluster infrastructure. An existing approach may be extended, refactored or just considered for inspirational purposes.
 * **Difficulty:** Medium-Hard
 * **Expected result:** An extensible open source meta scheduler for the concurrent use of cloud middleware (e.g., OpenNebula or Open Stack) on top of batch systems.
-* **Knowledge Prerequisite:** Basic knowledge on virtualization (libvirt), software engineering and scripting language(s) - e.g., Python
+* **Knowledge Prerequisite:** Basic knowledge on virtualization (e.g. [libvirt](https://libvirt.org "libvirt: The virtualization API")), software engineering and scripting language(s) - e.g., Python
 * **Mentor:** Alexander Ditter (alexander dot ditter at gmail dot com)
 
 ### Project: [HPXCL](https://github.com/STEllAR-GROUP/hpxcl "HPXCL") - Asynchronous integration of CUDA and OpenCL to HPX
-* **Abstract:** For the full utilization of resources of modern supercomputers the combination of CPU and acceleration cards (like GPUs) is essential. Therefore, HPXCL provides the asynchronous integration of CUDA and OPenCL into the HPX framework. Such that the launch of a kernel and the data transfer can be integrated in the asynchronous execution graph of HPX. In this project the existing implementation of CUDA or OpenCL should be extended and improved.
+* **Abstract:** To fully utilize the resources of modern supercomputers, combining CPUs and acceleration cards such as GPUs is essential. Therefore, HPXCL provides the asynchronous integration of CUDA and OpenCL into the HPX framework. Such that the launch of a kernel and the data transfer can be integrated in the asynchronous execution graph of HPX. In this project the existing implementation of CUDA or OpenCL should be extended and improved.
 * **Difficulty:** Medium-Hard
 * **Expected result:** For both tasks we expect that the existing implementation is adapted to the latest version of HPX and old methods are re implemented with new HPX features. For the OpenCL part, we expect that all functionality is compatible with the latest OpenCL version. For the CUDA part only the basics are implemented yet, here we expect that the missing functionality with respect. to the OpenCL par is implemented. In both cases we expect a benchmark, which documents that the changes in the code do no reduce the existing performance or much better improve it.    
 * **Knowledge Prerequisite:** Basic knowledge in CUDA or OpenCl and good knowledge in C++
