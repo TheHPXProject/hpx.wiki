@@ -49,7 +49,7 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 
 ## Requirements
 
-Students must submit a proposal. A template for the proposal can be found [[here|GSoC Submission Template "GSoC Submission Template"]]. Hints for writing a good proposal can be found [[here|Hints for Successful Proposals "Hints for Successful Proposals"]].
+Students must submit a proposal. A template for the proposal can be found [[here|GSoC Submission Template]]. Hints for writing a good proposal can be found [[here|Hints for Successful Proposals]].
 
 We strongly suggest that students interested in developing a proposal for HPX discuss their ideas on the mailing list in order to help refine the requirements and goals. Students who actively discuss projects on the mailing list are also ranked before those that do not.
 
