@@ -377,7 +377,7 @@ this project is to explore one of these and implement a parcelport using it.
 * **Difficulty:** Medium-Hard
 * **Expected result:** For both tasks we expect that the existing implementation is adapted to the latest version of HPX and old methods are re implemented with new HPX features. For the OpenCL part, we expect that all functionality is compatible with the latest OpenCL version. For the CUDA part only the basics are implemented yet, here we expect that the missing functionality with respect. to the OpenCL par is implemented. In both cases we expect a benchmark, which documents that the changes in the code do no reduce the existing performance or much better improve it.    
 * **Knowledge Prerequisite:** Basic knowledge in CUDA or OpenCl and good knowledge in C++
-* **Mentor: Patrick Diehl (diehl at ins dot uni-bonn dot de) and Thomas Heller (thom dot heller at gmail dot com)
+* **Mentor:** Patrick Diehl (diehl at ins dot uni-bonn dot de) and Thomas Heller (thom dot heller at gmail dot com)
 
 * * *
 
