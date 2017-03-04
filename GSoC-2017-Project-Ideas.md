@@ -26,7 +26,7 @@
  * [Hybrid Cloud-Batch-Scheduling](#hybrid-cloud-batch-scheduling)
  * [Port HPX to iOS](#port-hpx-to-ios)
  * [Augment CSV Files](#augment-csv-files)
- * [Create a Parcelport Based on WebSockets](#create-a-parcelport-based-on-websockets)
+ * [Create A Parcelport Based on WebSockets](#create-a-parcelport-based-on-websockets)
  * [Script Language Bindings](#script-language-bindings)
  * [All to All Communications](#all-to-all-communications)
  * [Distributed Component Placement](#distributed-component-placement)
@@ -222,7 +222,7 @@ hpxio is a side project to HPX which tries to uses HPX’s facilities to achieve
 * **Knowledge Prerequisite:** familiarity and willingness to work with C++, python and pandas
 * **Mentors:** Patricia Grubel (pagrubel at nmsu dot edu), Hartmut Kaiser (hartmut dot kaiser at gmail dot com)
 
-### Create Parcelport Based on WebSockets
+### Create A Parcelport Based on WebSockets
 * **Abstract:** Create a new parcelport which is based on WebSockets. The [Websockets++](http://www.zaphoyd.com/websocketpp) library seems to be a perfect starting point to avoid having to dig into the websocket protocol too deeply.
 * **Difficulty:** Medium-Hard
 * **Expected result:** A proof of concept parcelport based on WebSockets with benchmark results
