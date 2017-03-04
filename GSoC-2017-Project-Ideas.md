@@ -2,7 +2,7 @@
 
 1. ***[Introduction](#introduction)***
 2. ***[Requirements](#requirements)***
-3. ***[Vanguard Project Ideas (New or Revamped Ideas for GSOC 2017)](#Vanguard-project-ideas)***
+3. ***[Vanguard Project Ideas (New or Revamped Ideas for GSOC 2017)](#vanguard-project-ideas)***
  * [HPX Backend for OpenCV](#hpx-backend-for-opencv)
  * [Applying Machine Learning Techniques on HPX Parallel Algorithms](#applying-machine-learning-techniques-on-hpx-parallel-algorithms)
  * [Stack Overflow Detection on Linux](#stack-overflow-detection-on-linux)
