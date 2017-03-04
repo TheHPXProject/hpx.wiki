@@ -11,7 +11,7 @@
  * [Add More Arithmetic Performance Counters](#add-more-arithmetic-performance-counters)
  * [Re-implement `hpx::util::unwrapped`](#re-implement-hpxutilunwrapped)
  * [Work on Parallel Algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
- * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-the-par_unseq-implementations-of-the-parallel-algorithms)
+ * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [Dynamic Load Balancing Using HPX Migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
  * [HPXCL - Asynchronous Integration of CUDA and OpenCL to HPX](#project-hpxcl---asynchronous-integration-of-cuda-and-opencl-to-hpx)
  * [Graphical and Terminal User Interface for Scimitar](#graphical-and-terminal-user-interface-for-scimitar)
