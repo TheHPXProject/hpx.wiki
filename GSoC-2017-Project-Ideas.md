@@ -35,7 +35,7 @@
  * [Coroutine-like Interface](#coroutine-like-interface)
  * [Bug Hunter](#bug-hunter)
  * [Port Graph500 to HPX](#port-graph500-to-hpx)
- * [Port Mantevo Mini App(s) to HPX](#port-mantevo)
+ * [Port Mantevo MiniApps to HPX](#port-mantevo-miniapps-to-hpx)
  * [Create an HPX Communicator for Trilinos Project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
  * [Project Template](#project-template)
 
@@ -87,7 +87,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * [Coroutine like Interface](#coroutine-like-interface)
 * [Bug Hunter](#bug-hunter)
 * [Port Graph500 to HPX](#port-graph500-to-hpx)
-* [Port Mantevo MiniApps to HPX](#port-mantevo)
+* [Port Mantevo MiniApps to HPX](#port-mantevo-miniapps-to-hpx)
 * [Create an HPX Communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
 * [Project Template](#project-template)
 
