@@ -1,12 +1,13 @@
-Students who will have the best chances to get awarded engage the community - participate on the mailing list (hpx-users@stellar.cct.lsu.edu), or the STE||AR IRC channel (#ste||ar at Freenode) - prior to submitting an application, and write good proposals.
+Students who will have the best chances to get awarded engage the community - participate on [the mailing list](https://mail.cct.lsu.edu/mailman/listinfo/hpx-users), or the [STE||AR IRC channel (#ste||ar on freenode.net)](irc://chat.freenode.net:6697/#ste||ar) - prior to submitting an application, and write good proposals.
  
 ## Engage the Community
  
-Join the mailing list, and the IRC channel. Talk about what you want to do. If we know you're willing to get involved, then we'll review your proposal more favorably. Also, if you're active on the mailing list, it might lead us to believe that you are willing to participate beyond the end of your summer project.
+[Join the mailing list](https://mail.cct.lsu.edu/mailman/listinfo/hpx-users), and [the IRC channel](irc://chat.freenode.net:6697/#ste||ar). Talk about what you want to do. If we know you're willing to get involved, then we'll review your proposal more favorably. Also, if you're active on the mailing list, it might lead us to believe that you are willing to participate beyond the end of your summer project.
  
 ## What Makes a Good Proposal?
  
 Writing good proposals can be difficult and takes practice. Remember to be precise, concise, and professional in your proposal.
+
 * Write Precisely - Be very specific about the project you are proposing. Don't be vague. Say what you're proposing to do early the text of your submission. Demonstrate that you understand the requirements, design space, and solution space of you proposal by seeing what others have done before. Including notes on related projects and their potential impact on your work will convince
 * Write Concisely - Only write about the work you are proposing to do and work related to your proposal. Telling us that you placed highly in a programming competition doesn't necessarily demonstrate your qualifications with respect to your project.
 * Write Professionally - Writing a GSoC proposal is no different than applying for a job. Emoticons do not belong in job applications.
