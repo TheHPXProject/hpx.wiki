@@ -112,7 +112,7 @@ The aim of the project is to a) studying on different machine learning algorithm
 * **Expected result:** A contribution of an `hpx::concurrent` namespace including as many STL compatible containers (and/or helper structures) as possible, with unit testing and examples that use them.
 * **Knowledge Prerequisite:** Thread safe programming.
 * **Mentor:** John Biddiscombe (biddisco at cscs dot ch) and Hartmut Kaiser (hartmut dot kaiser at gmail dot com)
-* See [issue on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2235)
+* See [issue #2235 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2235)
 
 ### Create Generic Histogram Performance Counter
 * **Abstract:** HPX supports [performance counters](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.manual.performance_counters) that return a set of values for each invocation.
@@ -126,7 +126,7 @@ The aim of the project is to a) studying on different machine learning algorithm
   other given performance counter as collected at given time intervals.
 * **Knowledge Prerequisite:** Minimal knowledge of statistical analysis is required.
 * **Mentor:** Hartmut Kaiser (hartmut dot kaiser at gmail dot com) 
-* See [issue on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2327)
+* See [issue #2237 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2327)
 
 ### Add More Arithmetic Performance Counters
 * **Abstract:** HPX already supports [performance counters](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.manual.performance_counters) that can be used to dynamically calculate
@@ -140,7 +140,7 @@ The aim of the project is to a) studying on different machine learning algorithm
   of various statistical operations for a set of other given performance counters.
 * **Knowledge Prerequisite:** Minimal knowledge of statistical analysis is required.
 * **Mentor:** Hartmut Kaiser (hartmut dot kaiser at gmail dot com) 
-* See [issue on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2455)
+* See [issue #2455 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2455)
 
 ### Re-implement `hpx::util::unwrapped`
 * **Abstract:** Our helper facility [`hpx::util::unwrapped`](https://github.com/STEllAR-GROUP/hpx/blob/master/hpx/util/unwrapped.hpp)
@@ -154,7 +154,7 @@ The aim of the project is to a) studying on different machine learning algorithm
 * **Knowledge Prerequisite:** This project requires sufficient knowledge in using C++ templates and
   might also require some meta-template programming experience.
 * **Mentor:** Hartmut Kaiser (hartmut dot kaiser at gmail dot com) 
-* See [issue on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2456)
+* See [issue #2456 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2456)
 
 ### Work on Parallel Algorithms for HPX
 * **Abstract:** [N4409](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4409.pdf) is a C++
@@ -182,7 +182,7 @@ The aim of the project is to a) studying on different machine learning algorithm
   `par_unseq` execution policy. The loop body should end up being vectorized.
 * **Knowledge Prerequisite:** Vectorization, parallel algorithms.
 * **Mentor:** Bryce Lelbach (brycelelbach at gmail dot com) 
-* See the [issue on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2271)
+* See [issue #2271 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2271)
 
 ### Adding Lustre Backend to hpxio
 * **Abstract:** 
@@ -206,7 +206,7 @@ The aim of the project is to a) studying on different machine learning algorithm
 * **Expected result:** Stack overflows reported as stack overflows and not as segmentation faults 
 * **Knowledge Prerequisite:** Good C or C++ knowledge
 * **Mentor:** Bryce Lelbach (brycelelbach at gmail dot com) 
-* See [issue on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2408)
+* See [issue #2408 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2408)
 
 ### Port HPX to iOS
 * **Abstract:** HPX has already proven to run efficiently on ARM based systems. This has been demonstrated with an [application written for Android tablet devices](https://www.youtube.com/watch?v=IwCJpzMi1jc "VanDouken Demo: Using Supercomputer Tech to Animate Paintings"). A port to handheld devices running with iOS would be the next logical steps! In order to be able to run HPX efficiently on there, we need to adapt our build system to be able to cross compile for iOS and add a code to interface with the iOS GUI and other system services.
