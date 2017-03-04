@@ -69,7 +69,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 *  [HPXCL - Asynchronous integration of CUDA and OpenCL to HPX]()
 
 ## Classic Project Ideas
-* [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
+* [Extension/Evaluation of LibGeoDecomp::Region as an alternative adjacency container for Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-to-boost-graph-library)
 * [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
 * [Newtonian Physics Sandbox](#newtonian-physics-sandbox)
 * [Implement Your Favorite Parcelport Backend](#implement-your-favorite-parcelport-backend)
