@@ -16,7 +16,7 @@
  * [HPXCL - Asynchronous Integration of CUDA and OpenCL to HPX](#project-hpxcl---asynchronous-integration-of-cuda-and-opencl-to-hpx)
  * [Graphical and Terminal User Interface for Scimitar](#graphical-and-terminal-user-interface-for-scimitar)
 
-4. ***[Classic Project Ideas (Legacy Projects That Still Need Doing)](#Classic-project-ideas)***
+4. ***[Classic Project Ideas (Legacy Projects That Still Need Doing)](#classic-project-ideas)***
  * [Extension/Evaluation of `LibGeoDecomp::Region` As An Alternative Adjacency Container to Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-for-boost-graph-library)
  * [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
  * [Newtonian Physics Sandbox](#newtonian-physics-sandbox)
