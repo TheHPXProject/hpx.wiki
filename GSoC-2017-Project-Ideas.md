@@ -262,7 +262,7 @@ The aim of the project is to a) studying on different machine learning algorithm
 * **Difficulty:** Medium-Hard
 * **Expected result:** Demonstrating the `await` functionality with appropriate tests
 * **Knowledge Prerequisite:** C++, knowledge of how to extend clang or gcc is clearly advantageous
-* **Mentor:** Agustín Bergé (![@k](https://gist.githubusercontent.com/parsa/4b6795dd39d30061a2f86bf141d087cf/raw/k.gif)) and Hartmut Kaiser (![@hartmut.kaiser](https://gist.githubusercontent.com/parsa/4b6795dd39d30061a2f86bf141d087cf/raw/hartmut.kaiser.gif))
+* **Mentor:** Hartmut Kaiser (![@hartmut.kaiser](https://gist.githubusercontent.com/parsa/4b6795dd39d30061a2f86bf141d087cf/raw/hartmut.kaiser.gif))
 
 ### Coroutine-like Interface
 * **Abstract:** HPX is an excellent runtime system for doing task based parallelism. In its current form however results of tasks can only be expressed in terms of returning from a function. However, there are scenarios where this is not sufficient. One example would be lazy ranges of integers (For example fibonacci, 0 to n, etc.). For those a generator/yield construct would be perfect!
