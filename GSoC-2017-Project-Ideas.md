@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 ***Table of Contents:***
 
 1. ***[Introduction](#introduction)***
