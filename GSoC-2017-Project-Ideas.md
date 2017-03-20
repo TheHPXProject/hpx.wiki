@@ -381,7 +381,7 @@ this project is to explore one of these and implement a parcelport using it.
 * **Knowledge Prerequisite:** Basic knowledge in CUDA or OpenCl and good knowledge in C++
 * **Mentor:** Patrick Diehl (![@diehl](https://gist.githubusercontent.com/parsa/4b6795dd39d30061a2f86bf141d087cf/raw/diehl.gif)) and Thomas Heller (![@thom.heller](https://gist.githubusercontent.com/parsa/4b6795dd39d30061a2f86bf141d087cf/raw/thom.heller.gif))
 
-### Project: SYCL backend for HPX Compute
+### SYCL backend for HPX Compute
 * **Abstract:** HPX.Compute provides a new approach to work and data distribution for parallel algorithms. The existing implementation supports execution on CUDA-enabled GPUs and we have worked on alternative backends for AMD HCC and Khronos SYCL. In this project a preliminary implementation of SYCL backend should be extended with new features. An example of missing feature and good starting point is an implementation of a tuple which is C++ standard layout. Having that would vastly simplify the implementation of executor and allow to integrate an index-based for loop. Other tasks involve implementing and testing other parallel algorithms, implementing a concurrent executor or supporting work dispatch to multiple devices
 * **Difficulty:** Medium-Hard
 * **Expected result:** The backend is comparable with CUDA in terms of supported features and can schedule at least few algorithms, including index-based for loop
