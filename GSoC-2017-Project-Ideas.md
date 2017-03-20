@@ -15,6 +15,7 @@
  * [Dynamic Load Balancing Using HPX Migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
  * [HPXCL - Asynchronous Integration of CUDA and OpenCL to HPX](#project-hpxcl---asynchronous-integration-of-cuda-and-opencl-to-hpx)
  * [Graphical and Terminal User Interface for Scimitar](#graphical-and-terminal-user-interface-for-scimitar)
+ * [SYCL backend for HPX Compute](#sycl-backend-for-hpx-compute)
 
 4. ***[Classic Project Ideas (Legacy Projects That Still Need Doing)](#classic-project-ideas)***
  * [Extension/Evaluation of `LibGeoDecomp::Region` As An Alternative Adjacency Container to Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-to-boost-graph-library)
@@ -67,6 +68,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * [Vectorizing `par_unseq` Implementations of Parallel Algorithms](#vectorizing-par_unseq-implementations-of-the-parallel-algorithms)
 * [Dynamic Load balancing using HPX migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
 *  [HPXCL - Asynchronous integration of CUDA and OpenCL to HPX]()
+* [SYCL backend for HPX Compute](#sycl-backend-for-hpx-compute)
 
 ## Classic Project Ideas
 * [Extension/Evaluation of `LibGeoDecomp::Region` as an alternative adjacency container for Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-to-boost-graph-library)
@@ -378,6 +380,13 @@ this project is to explore one of these and implement a parcelport using it.
 * **Expected result:** For both tasks we expect that the existing implementation is adapted to the latest version of HPX and old methods are re implemented with new HPX features. For the OpenCL part, we expect that all functionality is compatible with the latest OpenCL version. For the CUDA part only the basics are implemented yet, here we expect that the missing functionality with respect. to the OpenCL par is implemented. In both cases we expect a benchmark, which documents that the changes in the code do no reduce the existing performance or much better improve it.    
 * **Knowledge Prerequisite:** Basic knowledge in CUDA or OpenCl and good knowledge in C++
 * **Mentor:** Patrick Diehl (![@diehl](https://gist.githubusercontent.com/parsa/4b6795dd39d30061a2f86bf141d087cf/raw/diehl.gif)) and Thomas Heller (![@thom.heller](https://gist.githubusercontent.com/parsa/4b6795dd39d30061a2f86bf141d087cf/raw/thom.heller.gif))
+
+### Project: SYCL backend for HPX Compute
+* **Abstract:** HPX.Compute provides a new approach to work and data distribution for parallel algorithms. The existing implementation supports execution on CUDA-enabled GPUs and we have worked on alternative backends for AMD HCC and Khronos SYCL. In this project a preliminary implementation of SYCL backend should be extended with new features. An example of missing feature and good starting point is an implementation of a tuple which is C++ standard layout. Having that would vastly simplify the implementation of executor and allow to integrate an index-based for loop. Other tasks involve implementing and testing other parallel algorithms, implementing a concurrent executor or supporting work dispatch to multiple devices
+* **Difficulty:** Medium-Hard
+* **Expected result:** The backend is comparable with CUDA in terms of supported features and can schedule at least few algorithms, including index-based for loop
+* **Knowledge Prerequisite:** Basic knowledge in either OpenCL or SYCL, good knowledge in C++
+* **Mentor:** Marcin Copik (mcopik@gmail.com)
 
 * * *
 
