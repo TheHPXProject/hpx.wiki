@@ -19,4 +19,4 @@ Other things which could be possibly be exposed are:
 
 ## Possible entities
 
-  * NUMA awareness: while it is possibleto allocate memory on a particular NUMA domain, HPX has currently no means to force executing code working on that memory right next to it.
+  * NUMA awareness: while it is possible to allocate memory on a particular NUMA domain, HPX has currently no means to force executing code working on that memory right next to it.
