@@ -386,7 +386,7 @@ this project is to explore one of these and implement a parcelport using it.
 * **Difficulty:** Medium-Hard
 * **Expected result:** The backend is comparable with CUDA in terms of supported features and can schedule at least few algorithms, including index-based for loop
 * **Knowledge Prerequisite:** Basic knowledge in either OpenCL or SYCL, good knowledge in C++
-* **Mentor:** Marcin Copik (mcopik@gmail.com)
+* **Mentor:** Marcin Copik (![mcopik](https://cloud.githubusercontent.com/assets/322657/24816196/61cac15c-1b9d-11e7-8264-9a6b09ef7ddf.gif))
 
 * * *
 
