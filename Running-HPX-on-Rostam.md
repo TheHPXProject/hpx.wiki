@@ -56,12 +56,14 @@ RedHat Enterprise Linux comes with many pre-compiled libraries, which all instal
     * `gcc/6.2.0`
     * `gcc/6.2.1s` - Provided by RedHat, uses GCC 4 compatible ABI
     * `gcc/6.3.0`
+    * `gcc/7.1.0`
 * Clang
     * `clang/3.6.2`
     * `clang/3.7.1`
     * `clang/3.8.1`
     * `clang/3.9.0`
     * `clang/3.9.1`
+    * `clang/4.0.0`
     * `clang/trunk` -  clang version 4.0.0
 
 ### Boost
