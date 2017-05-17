@@ -22,7 +22,7 @@ constant presence on the channel (In part due to the global make up of
 our collaborators) where we can be reached for questions and discussion 
 about the library. In addition, many of our tools are integrated with the 
 channel and can be used from the platform. You can find the chat logs
-at [http://irc.cct.lsu.edu/](http://irc.cct.lsu.edu/).
+at [http://irclog.cct.lsu.edu/](http://irclog.cct.lsu.edu/).
 
 In order to send out announcements, discuss more complex problems, and 
 field general questions we have setup several mailing list around HPX 
