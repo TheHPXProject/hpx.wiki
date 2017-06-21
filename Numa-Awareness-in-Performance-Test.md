@@ -1,6 +1,6 @@
 This page is place to work on the documentation of Numa Awareness in HPX.  This topic was brought up on our IRC channel and a transcript is posted below.  We would like to take this transcript and eventually turn it into a more concise explanation of the subject:
 
-> **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** i have a question about [the paper](https://link.springer.com/article/10.1007/s00450-012-0217-1): http://stellar.cct.lsu.edu/pubs/isc2012.pdf <br />
+> **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** i have a question about [the paper](http://rdcu.be/tAVq): http://stellar.cct.lsu.edu/pubs/isc2012.pdf ![1](https://user-images.githubusercontent.com/322657/27367940-478f96de-5615-11e7-8060-4ed8d5f0f050.png) <br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** I'm trying to reproduce [Fig. 3](https://link.springer.com/article/10.1007/s00450-012-0217-1#Fig7)<br />
 > ![Fig. 3](https://user-images.githubusercontent.com/322657/27367339-ef6b0068-5611-11e7-8b5e-de91b8e02fbf.gif)<br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** ok<br />
