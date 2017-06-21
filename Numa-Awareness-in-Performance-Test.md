@@ -71,7 +71,7 @@ This page is place to work on the documentation of Numa Awareness in HPX.  This 
 > **&lt;[heller](https://github.com/sithhell)&gt;** [mariomulansky](https://github.com/mariomulansky): also, the `perfctr likwid` tool will report the correct bandwidth ;) <br />
 > **&lt;@[wash](https://github.com/brycelelbach)&gt;** one sec, will just install `numactl` <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** [wash](https://github.com/brycelelbach): thanks <br />
-> **&lt;[heller](https://github.com/sithhell)&gt;** [mariomulansky](https://github.com/mariomulansky): also, try the above commands with the NUMA or NUMA2 performance group (after the -g switch) <br />
+> **&lt;[heller](https://github.com/sithhell)&gt;** [mariomulansky](https://github.com/mariomulansky): also, try the above commands with the NUMA or NUMA2 performance group (after the `-g` switch) <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** and observe <br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** ok i see <br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** thanks a lot, this is way more complicated than i would it like to be <br />
