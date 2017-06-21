@@ -10,7 +10,7 @@ structural changes needed to accommodate a larger community.
 
 ## Contents
 
-* [Committing to Master](#Committing-to-Master)
+* [Committing to Master](#committing-to-master)
 
 ## Committing to Master
 
