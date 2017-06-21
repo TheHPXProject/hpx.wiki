@@ -9,9 +9,9 @@ community continues to grow we will use this platform to document the
 structural changes needed to accommodate a larger community.
 
 ## Contents
-* [Committing to Master](#Committing to Master)
 
-<a name="Committing to Master"/>
+* [Committing to Master](#Committing-to-Master)
+
 ## Committing to Master
 
 During code development we often make small mistakes which get into the
