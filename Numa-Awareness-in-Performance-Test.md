@@ -1,7 +1,7 @@
 This page is place to work on the documentation of Numa Awareness in HPX.  This topic was brought up on our IRC channel and a transcript is posted below.  We would like to take this transcript and eventually turn it into a more concise explanation of the subject:
 
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** i have a question about [the paper](https://link.springer.com/article/10.1007/s00450-012-0217-1): http://stellar.cct.lsu.edu/pubs/isc2012.pdf <br />
-> **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** I'm trying to reproduce [Fig. 3](https://link-springer-com.libezp.lib.lsu.edu/article/10.1007/s00450-012-0217-1#Fig7)<br />
+> **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** I'm trying to reproduce [Fig. 3](https://link.springer.com/article/10.1007/s00450-012-0217-1#Fig7)<br />
 > ![Fig. 3](https://user-images.githubusercontent.com/322657/27367339-ef6b0068-5611-11e7-8b5e-de91b8e02fbf.gif)<br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** ok<br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** but my single socket performance is lower and the 8-socket performance is higher g<br />
@@ -10,7 +10,7 @@ This page is place to work on the documentation of Numa Awareness in HPX.  This 
 > **&lt;[heller](https://github.com/sithhell)&gt;** err <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** you lost me ... <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** are you running the jacobi examples? <br />
-> **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** [Fig. 3](https://link-springer-com.libezp.lib.lsu.edu/article/10.1007/s00450-012-0217-1#Fig7) in the paper reports memory bandwidth from [STREAM](https://www.cs.virginia.edu/stream/) <br />
+> **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** [Fig. 3](https://link.springer.com/article/10.1007/s00450-012-0217-1#Fig7) in the paper reports memory bandwidth from [STREAM](https://www.cs.virginia.edu/stream/) <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** ahh, yes of course <br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** so i'm running [STREAM](https://www.cs.virginia.edu/stream/) on lyra, but i get different numbers - namely a gain of factor ~9 when going from 1 to 48 threads <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** ok <br />
@@ -76,7 +76,7 @@ This page is place to work on the documentation of Numa Awareness in HPX.  This 
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** ok i see <br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** thanks a lot, this is way more complicated than i would it like to be <br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** i have to go now <br />
-> **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** maybe you can tell me what settings you used for [Fig. 3](https://link-springer-com.libezp.lib.lsu.edu/article/10.1007/s00450-012-0217-1#Fig7) :) <br />
+> **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** maybe you can tell me what settings you used for [Fig. 3](https://link.springer.com/article/10.1007/s00450-012-0217-1#Fig7) :) <br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** thanks [wash](https://github.com/brycelelbach) ! <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** [mariomulansky](https://github.com/mariomulansky): didn't i already? <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** what is it you are missing? <br />
