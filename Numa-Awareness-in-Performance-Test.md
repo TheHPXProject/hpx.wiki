@@ -31,11 +31,11 @@ This page is place to work on the documentation of Numa Awareness in HPX.  This 
 > **&lt;[heller](https://github.com/sithhell)&gt;** the bottleneck is the bandwidth to main memory <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** you can measure the NUMA traffic with `likwid-perfctr` <br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** ah well that's what i mean - the bandwidth to memory from other NUMA domains <br />
-> **&lt;[heller](https://github.com/sithhell)&gt;** you should also set the array size to 20000000 ([`stream.c`](https://www.cs.virginia.edu/stream/FTP/Code/stream.c) line 57) <br />
+> **&lt;[heller](https://github.com/sithhell)&gt;** you should also set the array size to 20,000,000 ([`stream.c`](https://www.cs.virginia.edu/stream/FTP/Code/stream.c) line 57) <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** that is determined by the bandwidth of one memory controller <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** which is the maximum acheivable bandwidth for one socket <br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** ok, so did you set interleaved memory placement? <br />
-> **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** i'm running with 10000000 <br />
+> **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** i'm running with 10,000,000 <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** the bandwidth reported for the copy test needs to be multiplied by 1.5 <br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** why? is that the one u used? <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** yeah <br />
