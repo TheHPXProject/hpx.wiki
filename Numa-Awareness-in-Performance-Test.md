@@ -49,7 +49,7 @@ This page is place to work on the documentation of Numa Awareness in HPX.  This 
 > **&lt;[heller](https://github.com/sithhell)&gt;** compare: `numactl --interleave=0-7 likwid-pin -c 0-47 ./stream_omp` <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** with: `likwid-pin -c 0-47 ./stream_omp` <br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** `numactl: command not found` <br />
-> **&lt;[heller](https://github.com/sithhell)&gt;** [mariomulansky](https://github.com/mariomulansky): `/home/[heller](https://github.com/sithhell)/bin/numactl` <br />
+> **&lt;[heller](https://github.com/sithhell)&gt;** [mariomulansky](https://github.com/mariomulansky): `/home/heller/bin/numactl` <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** use that one <br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** permission denied <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** one sec <br />
@@ -58,7 +58,7 @@ This page is place to work on the documentation of Numa Awareness in HPX.  This 
 > **&lt;[heller](https://github.com/sithhell)&gt;** `/usr/local/bin/likwid-perfctr -g MEM -C S0:0@S1:0 ./stream_omp` <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** `numactl --interleave=0,1 /usr/local/bin/likwid-perfctr -g MEM -C S0:0@S1:0 ./stream_omp` <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** `numactl --membind=0 /usr/local/bin/likwid-perfctr -g MEM -C S0:0@S1:0 ./stream_omp` <br />
-> **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** `$ ls /home/[heller](https://github.com/sithhell)/bin/numactl` <br />
+> **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** `$ ls /home/heller/bin/numactl` <br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** `ls: cannot access /home/heller/bin/numactl: Permission denied` <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** look at "`|   Memory bandwidth [MBytes/s]   | 9075.92 | 8847.24 |`" <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** for the different cores <br />
