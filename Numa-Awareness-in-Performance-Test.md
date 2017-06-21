@@ -59,7 +59,7 @@ This page is place to work on the documentation of Numa Awareness in HPX.  This 
 > **&lt;[heller](https://github.com/sithhell)&gt;** `numactl --interleave=0,1 /usr/local/bin/likwid-perfctr -g MEM -C S0:0@S1:0 ./stream_omp` <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** `numactl --membind=0 /usr/local/bin/likwid-perfctr -g MEM -C S0:0@S1:0 ./stream_omp` <br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** `$ ls /home/[heller](https://github.com/sithhell)/bin/numactl` <br />
-> **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** `ls: cannot access /home/[heller](https://github.com/sithhell)/bin/numactl: Permission denied` <br />
+> **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** `ls: cannot access /home/heller/bin/numactl: Permission denied` <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** look at "`|   Memory bandwidth [MBytes/s]   | 9075.92 | 8847.24 |`" <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** for the different cores <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** grmp <br />
@@ -99,7 +99,7 @@ This page is place to work on the documentation of Numa Awareness in HPX.  This 
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** with `numactl` <br />
 > **&lt;[heller](https://github.com/sithhell)&gt;** yup <br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** ok <br />
-> **&lt;[heller](https://github.com/sithhell)&gt;** note, numactl is just a tool that uses the libnuma user level API <br />
+> **&lt;[heller](https://github.com/sithhell)&gt;** note, `numactl` is just a tool that uses the [`libnuma`](http://oss.sgi.com/projects/libnuma/) user level API <br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** i will look into that further later <br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** now i have to go <br />
 > **&lt;[mariomulansky](https://github.com/mariomulansky)&gt;** thanks a lot! <br />
