@@ -1,6 +1,14 @@
-## General info
+### Contents
 
-###Coding Standards 
+* [Coding Standards](#coding-standards)
+* [Directory Structure](#directory-structures)
+* [Commit Message Standards](#commit-message-standards)
+* [General Structure](#general-structure)
+* [Thread Stuff](#thread-stuff)
+
+***
+
+### Coding Standards 
 
 Coding standards used are: http://www.boost.org/development/requirements.html#Guidelines
 
@@ -41,6 +49,10 @@ We use a tool call `inspect` (derived from a tool in Boost with the same name) t
 * Endline whitespace
 * Lines exceeding the character limit (soft limit: 80 characters, hard limit: 90 characters)
 
+***
+
+### Directory Structure
+
 The directory structure follows the structure of the C++ namespaces, except for the runtime directory portion. Headers are in the hpx directory, and source files in the src directory (both relative to the top directory of the HPX source tree). E.g. `hpx/lcos/mutex.hpp` is `hpx::lcos::mutex`, and `hpx/runtime/threads/threadmanager.hpp` is `hpx::threads::threadmanager`.
 
 Anything that ends in _impl is some technical details that are not part of the interface. In some places, things are called _impl_impl :p.
@@ -52,6 +64,8 @@ The `hpx/util` (`hpx::util`) code is utilities and implementation details.
 We tell users, whenever possible, to avoid looking at implementation details. These implementation details tend to be highly technical. This is why we try to abstract them away.
 
 For those who are doing work on the HPX core, you may inevitably have to delve into these sections of the code, though.
+
+***
 
 ### Commit Message Standards
 
@@ -96,9 +110,11 @@ An example of a properly formatted commit message is below:
     See also: #456, #789
     
 
-## General structure
+***
 
-HPX has a couple major subsystems. I have listed most of them, by header path (replace hpx/ with src/ to get the path to the .cpp files):
+## General Structure
+
+HPX has a couple major subsystems. Most of them are listed below, by header path (replace hpx/ with src/ to get the path to the .cpp files):
 
 * `hpx/lcos` - LCOs
 * `hpx/lcos/local` - LCOs optimized for shared memory usage
@@ -116,9 +132,11 @@ HPX has a couple major subsystems. I have listed most of them, by header path (r
 * `hpx/include` - Forwarding headers (boring).
 * `hpx/runtime.hpp`, `src/runtime.cpp`, `hpx/runtime_impl.hpp`, `hpx/runtime_impl.cpp` - The runtime data structure. Contains a portion of startup and initialization related code. An instance of the hpx::runtime class represents an instance of the HPX runtime system.
 * `hpx/hpx_init.hpp`, `hpx_init_impl.hpp`, `hpx_start.hpp`, `hpx_start_impl.hpp`, `hpx/hpx_finalize.hpp` - Command line handling and pre-runtime initialization code.
-* `src/pre_main.cpp` - Post-bootstrap, pre-hpx-main initialization code.
+* `src/pre_main.cpp` - Post-bootstrap, pre-`hpx_main()` initialization code.
 
-## Thread stuff
+***
+
+## Thread Stuff
 
 The thread schedulers are in (relative to the top directory of the tarball):
 
@@ -139,4 +157,3 @@ These are other places that may be of interest to you, listed from least scary t
 * `src/util/coroutine` - low-level threading implementation.
 
 The thread scheduler subsystem isn't as pluggable as it could be - there are a few places where you will need to copy/paste boilerplate code. 
-
