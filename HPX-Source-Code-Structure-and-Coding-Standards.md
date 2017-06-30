@@ -3,7 +3,7 @@
 * [Coding Standards](#coding-standards)
 * [Directory Structure](#directory-structures)
 * [Commit Message Standards](#commit-message-standards)
-* [General Structure](#general-structure)
+* [File Structure](#file-structure)
 * [Thread Stuff](#thread-stuff)
 
 ***
@@ -112,9 +112,9 @@ An example of a properly formatted commit message is below:
 
 ***
 
-## General Structure
+## File Structure
 
-HPX has a couple major subsystems. Most of them are listed below, by header path (replace hpx/ with src/ to get the path to the .cpp files):
+HPX has a couple major subsystems. Most of them are listed below, by header path (replace `hpx/` with `src/` to get the path to the `.cpp` files):
 
 * `hpx/lcos` - LCOs
 * `hpx/lcos/local` - LCOs optimized for shared memory usage
