@@ -26,7 +26,7 @@ There is a `.editorconfig` file in the HPX root directory which can be used for 
 
 There is also a `.clang-format` file in the HPX root directory which you can use to manually format the code you contribute. This configuration file can be used with [clang-format](https://clang.llvm.org/docs/ClangFormat.html), a tool created by the [Clang](https://clang.llvm.org/) project.
 
-All of HPX (and we mean _all_ of it) is released under the Boost Software License V1.0 (see: http://www.boost.org/LICENSE_1_0.txt). We insist in all contributions being released under the same license to simplify the life of our users. No sane lawyer will ever agree to use an external piece of software which does not follow a clear licensing policy. Since HPX relies on [Boost](www.boost.org) we decided to keep HPX itself under the Boost license as well. [Here](http://www.boost.org/users/license.html) you can find more information about the Boost Software License itself.
+All of HPX (and we mean _all_ of it) is released under the [Boost Software License V1.0](http://www.boost.org/LICENSE_1_0.txt) (see: http://www.boost.org/LICENSE_1_0.txt). We insist in all contributions being released under the same license to simplify the life of our users. No sane lawyer will ever agree to use an external piece of software which does not follow a clear licensing policy. Since HPX relies on [Boost](http://www.boost.org/) we decided to keep HPX itself under the Boost license as well. Learn more about the Boost Software License at: http://www.boost.org/users/license.html .
 
 A few additional ones:
 
