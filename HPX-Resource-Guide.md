@@ -1,7 +1,7 @@
 This document contains information about the resources available to the 
 developers of HPX.
 
-##Table of Contents
+## Table of Contents
 
 * [Communications](#communications)
 * [Machines](#machines)
@@ -9,7 +9,7 @@ developers of HPX.
 * [Documentation](#documentation)
 * [Websites](#websites)
 
-##Communications
+## Communications
 
 HPX is a fast growing library which is supported by an active development 
 community. Our group relies heavily on three forms of communication: IRC, 
@@ -61,7 +61,7 @@ on by all users. In this way we can get community feedback, involvement,
 and error checking into our commit process. We will explain other 
 features of GitHub in later sections.
 
-##Machines
+## Machines
 
 HPX experiments are set up to run on many machines including Babbage, 
 Edison, SuperMIC, and other Top500 machines. Currently, however, 
@@ -72,7 +72,7 @@ cluster. You can read more about the machine on the Wiki page
 [Running HPX on Hermione]
 (https://github.com/STEllAR-GROUP/hpx/wiki/Running-HPX-on-Hermione).
 
-##Tools
+## Tools
 
 HPX is developed with the help of several software tools including 
 GitHub, Buildbot, CircleCI, and Docker.
@@ -124,7 +124,7 @@ of HPX Master branch we also create a new docker image
 which is uploaded to the [HPX CircleCI site] 
 (https://circleci.com/gh/STEllAR-GROUP/hpx/tree/master).
 
-##Documentation
+## Documentation
 
 There are three main sources of HPX documentation the 
 documentation in the code base, the HPX wiki, and the 
@@ -152,7 +152,7 @@ numbers where header objects are instantiated. You can read more
 about genetrating Doxygen documentation on their [website]
 (http://www.stack.nl/~dimitri/doxygen/). 
 
-##Websites
+## Websites
 
 News, articles, and other information about HPX are 
 posted on two websites that our group maintains.
