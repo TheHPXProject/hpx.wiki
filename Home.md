@@ -12,8 +12,8 @@
   * [[Running HPX on an MPI Cluster]]
   * [[Moving to Rostam]]
 * Google Summer of Code
-  * [[GSoC 2017 Project Ideas]]
-  * [[GSoC 2017 Organization Application]]
+  * [[GSoC 2018 Project Ideas]]
+  * [[GSoC 2018 Organization Application]]
   * [[GSoC Submission Template]]
   * [[Hints for Successful Proposals]]
   * [[GSoC Archive]]
