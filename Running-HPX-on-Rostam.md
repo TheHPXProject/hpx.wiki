@@ -12,7 +12,7 @@ Rostam is a heterogeneous cluster with a wide variety of machine architectures a
   * **Cuda**: Three nodes (**Bahram**, **Reno**, **Tycho**)
   * **Bahram**: A node with two Intel Haswell CPUs (20 cores in total) with 128 GB of memory; Bahram has two NVidia K80s. Hyper-threading is off on this node.
   * **Leo**: 5 nodes from old QueenBee cluster, each node with two  Intel Xeon E5345 (8 cores in total) with 16 GB of memory.
-  * **Marvin**: 16 nodes
+  * **Marvin**: 16 nodes, each with 16 cores and 48GB memory.
       * **Marvin_HT**: 8 nodes from Marvin nodes that have Hyperthreading enabled.
       * **Marvin_NoHT**: 8 nodes from Marvin nodes that have Hyperthreading disabled.
 
