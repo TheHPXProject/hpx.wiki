@@ -10,10 +10,8 @@
  * [Concurrent Data Structure Support](#concurrent-data-structure-support)
  * [Add More Arithmetic Performance Counters](#add-more-arithmetic-performance-counters)
  * [Re-implement `hpx::util::unwrapped`](#re-implement-hpxutilunwrapped)
- * [Work on Parallel Algorithms for HPX](#work-on-parallel-algorithms-for-hpx)
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [Dynamic Load Balancing Using HPX Migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
- * [HPXCL - Asynchronous Integration of CUDA and OpenCL to HPX](#project-hpxcl---asynchronous-integration-of-cuda-and-opencl-to-hpx)
  * [Graphical and Terminal User Interface for Scimitar](#graphical-and-terminal-user-interface-for-scimitar)
  * [SYCL backend for HPX Compute](#sycl-backend-for-hpx-compute)
 
@@ -158,23 +156,6 @@ The aim of the project is to a) studying on different machine learning algorithm
 * **Mentor:** Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) 
 * See [issue #2456 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2456)
 
-### Work on Parallel Algorithms for HPX
-* **Abstract:** [N4409](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4409.pdf) is a C++
-  standardization proposal which has been voted into the new C++ 17 standard. It provides an
-  abstraction of C++ parallel algorithms well aligned with the existing STL algorithms. HPX sorely
-  misses an implementation of some of those algorithms. This project should implement some of the
-  missing algorithms on top of HPX. Some work in this direction has already been finished
-  (see [#1141](https://github.com/STEllAR-GROUP/hpx/issues/1141) for our progress). While there is
-  still some work to be done for #1141, we're especially interested in extending those parallel
-  algorithms to work with distributed data structures, like [`hpx::partitioned_vector`](https://github.com/STEllAR-GROUP/hpx/blob/master/hpx/components/containers/partitioned_vector/partitioned_vector.hpp). Some
-  work has been done in this direction as well (see [#1338](https://github.com/STEllAR-GROUP/hpx/issues/1338))
-  but we look for interested students to continue implementing the distributed parallel algorithms.
-* **Difficulty:** Medium/Hard
-* **Expected result:** Implementations of various parallel and distributed algorithms for HPX
-* **Knowledge Prerequisite:** C++, STL
-* **Mentor:** Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Thomas Heller (![thom heller](https://cloud.githubusercontent.com/assets/322657/24816200/61dc106a-1b9d-11e7-9464-55257b7072b2.gif))
-* See [#1141](https://github.com/STEllAR-GROUP/hpx/issues/1141) and [#1338](https://github.com/STEllAR-GROUP/hpx/issues/1338)
-
 ### Add Vectorization to `par_unseq` Implementations of Parallel Algorithms
 * **Abstract:** Our parallel algorithms currently don't support the [`par_unseq` execution policy](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.parallel.execution.par_unseq).
   This project is centered around the idea to implement this execution policy for at least some of
@@ -201,14 +182,6 @@ The aim of the project is to a) studying on different machine learning algorithm
 * **Knowledge Prerequisite:** Good C++ knowledge
 * **Mentor:** Zach Byerly (![zbyerly](https://cloud.githubusercontent.com/assets/322657/24816199/61d5d9e8-1b9d-11e7-862f-37c251a39b02.gif))
 * See [LibGeoDecomp](https://github.com/gentryx/libgeodecomp) and [the STORM project](http://storm.stellar-group.org/)
-
-### Stack Overflow Detection on Linux
-* **Abstract:** In contrast to Microsoft Windows, Linux isn't able to reliably detect stack overflows. Instead It simply reports segmentation faults. As HPX supports a very high number of threads, it can only allocate comparably small stacks. Therefore, stack overflows can occur even in the context of correct code. To help developers detect stack overflows, in this project a stack overflow detector is to be either created, or a good library is to be integrated into HPX.
-* **Difficulty:** Medium
-* **Expected result:** Stack overflows reported as stack overflows and not as segmentation faults 
-* **Knowledge Prerequisite:** Good C or C++ knowledge
-* **Mentor:** Bryce Lelbach (![brycelelbach](https://cloud.githubusercontent.com/assets/322657/24816189/61b922f8-1b9d-11e7-9a66-ba6e328ec0d0.gif)) 
-* See [issue #2408 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2408)
 
 ### Port HPX to iOS
 * **Abstract:** HPX has already proven to run efficiently on ARM based systems. This has been demonstrated with an [application written for Android tablet devices](https://www.youtube.com/watch?v=IwCJpzMi1jc "VanDouken Demo: Using Supercomputer Tech to Animate Paintings"). A port to handheld devices running with iOS would be the next logical steps! In order to be able to run HPX efficiently on there, we need to adapt our build system to be able to cross compile for iOS and add a code to interface with the iOS GUI and other system services.
@@ -373,13 +346,6 @@ this project is to explore one of these and implement a parcelport using it.
 * **Expected result:** An extensible open source meta scheduler for the concurrent use of cloud middleware (e.g., OpenNebula or Open Stack) on top of batch systems.
 * **Knowledge Prerequisite:** Basic knowledge on virtualization (e.g. [libvirt](https://libvirt.org "libvirt: The virtualization API")), software engineering and scripting language(s) - e.g., Python
 * **Mentor:** Alexander Ditter (![alexander ditter](https://cloud.githubusercontent.com/assets/322657/24816185/61b3c3ee-1b9d-11e7-9468-939bd6bfa18d.gif))
-
-### Project: [HPXCL](https://github.com/STEllAR-GROUP/hpxcl "HPXCL") - Asynchronous integration of CUDA and OpenCL to HPX
-* **Abstract:** To fully utilize the resources of modern supercomputers, combining CPUs and acceleration cards such as GPUs is essential. Therefore, HPXCL provides the asynchronous integration of CUDA and OpenCL into the HPX framework. Such that the launch of a kernel and the data transfer can be integrated in the asynchronous execution graph of HPX. In this project the existing implementation of CUDA or OpenCL should be extended and improved.
-* **Difficulty:** Medium-Hard
-* **Expected result:** For both tasks we expect that the existing implementation is adapted to the latest version of HPX and old methods are re implemented with new HPX features. For the OpenCL part, we expect that all functionality is compatible with the latest OpenCL version. For the CUDA part only the basics are implemented yet, here we expect that the missing functionality with respect. to the OpenCL par is implemented. In both cases we expect a benchmark, which documents that the changes in the code do no reduce the existing performance or much better improve it.    
-* **Knowledge Prerequisite:** Basic knowledge in CUDA or OpenCl and good knowledge in C++
-* **Mentor:** Patrick Diehl (![diehl](https://cloud.githubusercontent.com/assets/322657/24816188/61b68656-1b9d-11e7-852b-84c99d3aea49.gif)) and Thomas Heller (![thom heller](https://cloud.githubusercontent.com/assets/322657/24816200/61dc106a-1b9d-11e7-9464-55257b7072b2.gif))
 
 ### SYCL backend for HPX Compute
 * **Abstract:** HPX.Compute provides a new approach to work and data distribution for parallel algorithms. The existing implementation supports execution on CUDA-enabled GPUs and we have worked on alternative backends for AMD HCC and Khronos SYCL. In this project a preliminary implementation of SYCL backend should be extended with new features. An example of missing feature and good starting point is an implementation of a tuple which is C++ standard layout. Having that would vastly simplify the implementation of executor and allow to integrate an index-based for loop. Other tasks involve implementing and testing other parallel algorithms, implementing a concurrent executor or supporting work dispatch to multiple devices
