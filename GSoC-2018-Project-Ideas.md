@@ -190,12 +190,6 @@ The aim of the project is to a) studying on different machine learning algorithm
 * **Knowledge Prerequisite:** C++, Objective-C, iOS
 * **Mentor:** Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Thomas Heller (![thom heller](https://cloud.githubusercontent.com/assets/322657/24816200/61dc106a-1b9d-11e7-9464-55257b7072b2.gif))
 
-### Augment CSV Files
-* **Abstract:** A counter destination .csv file with header that contains small counter labels such that results of multiple samples with multiple input parameters can be logged with counters, but does not work correctly when counters are queried for multiple OS threads. This should be a simple fix and should be extended to multiple localities as well. Make additions to HPX that would add user define parameters to the counter destination file. This would enable a user to have their information along with the HPX counter info in one CSV file. This could include input parameters as well as output such as Execution Time, or other pertinent output from the application, or the runtime (i.e. number of threads etc.). Then write some python/pandas or R to do statistical processing and/or plots.  Database ideas welcome, or get familiar with the APEX and Tau interfaces with HPX to do some data processing visualization using them and write up examples for users.
-* **Difficulty:** Easy
-* **Expected result:** Augment CSV files with user defined parameters and fix hpx-counters for multiple OS threads and interval, perform statistics and plot capabilites.
-* **Knowledge Prerequisite:** familiarity and willingness to work with C++, python and pandas
-* **Mentors:** Patricia Grubel (![pagrubel](https://cloud.githubusercontent.com/assets/322657/24816198/61cfd6ba-1b9d-11e7-8b33-e046d02de72d.gif)), Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif))
 
 ### Create A Parcelport Based on WebSockets
 * **Abstract:** Create a new parcelport which is based on WebSockets. The [WebSockets++](http://www.zaphoyd.com/websocketpp "C++ WebSocket Client/Server Library") library seems to be a perfect starting point to avoid having to dig into the WebSocket protocol too deeply.
