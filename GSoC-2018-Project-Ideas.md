@@ -254,9 +254,9 @@ The aim of the project is to a) studying on different machine learning algorithm
 * **Mentor:** Thomas Heller (![thom heller](https://cloud.githubusercontent.com/assets/322657/24816200/61dc106a-1b9d-11e7-9464-55257b7072b2.gif))
 
 ### Graphical and Terminal User Interface for Scimitar
-* **Abstract:** [Scimitar, the HPX debugger](https://github.com/STEllAR-GROUP/scimitar) is a distributed front-end for GDB with HPX support. It is a command-line application and in order to facilitate user experience it needs a graphical interface and a terminal interface. This task is not difficult but is very time consuming.
+* **Abstract:** [Scimitar, the HPX debugger](https://github.com/STEllAR-GROUP/scimitar) is a distributed front-end for GDB with HPX support. In its current form it is a command-line application and in order to make the tool easier to use it needs a graphical interface and a terminal interface. This is not a difficult task but is expected to be very time consuming.
 * **Difficulty:** Easy-Medium
-* **Expected result:** A GUI and terminal interface (ncurses, etc) for on top of Scimitar.
+* **Expected result:** A GUI and terminal interface (ncurses, etc) for Scimitar.
 * **Knowledge Prerequisite:** Python, C++, Qt or a comparable library, and possibly x86 Assembly
 * **Mentor:** Parsa Amini (![parsa](https://cloud.githubusercontent.com/assets/322657/24816197/61ce8b34-1b9d-11e7-8f3a-5f6c66cc98e1.gif))
 
