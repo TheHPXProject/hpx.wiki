@@ -96,7 +96,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Difficulty:** Medium
 * **Expected result:** A demo application that runs OpenCV on HPX threads
 * **Knowledge Prerequisite:** C++, STL
-* **Mentor:** John Biddiscombe (![biddisco](https://cloud.githubusercontent.com/assets/322657/24816187/61b597a0-1b9d-11e7-86c9-eb44b16ea477.gif)) and Patrick Diehl (![diehl](https://cloud.githubusercontent.com/assets/322657/24816188/61b68656-1b9d-11e7-852b-84c99d3aea49.gif))
+* **Mentor:** John Biddiscombe (![biddisco](https://cloud.githubusercontent.com/assets/322657/24816187/61b597a0-1b9d-11e7-86c9-eb44b16ea477.gif)), Patrick Diehl (![diehl](https://cloud.githubusercontent.com/assets/322657/24816188/61b68656-1b9d-11e7-852b-84c99d3aea49.gif)) and Marcin Copik (![mcopik](https://cloud.githubusercontent.com/assets/322657/24816196/61cac15c-1b9d-11e7-8264-9a6b09ef7ddf.gif))
 
 ### Applying Machine Learning Techniques on HPX Parallel Algorithms
 * **Abstract:** Runtime information is often speculative, solely relying on it doesn’t guarantee maximizing parallelization performance. In general, the parallelization performance of an application depends on the values measured at runtime and the related transformations such as loop skewing and loop scheduling performed at compile time. Collecting the outcome of the static analysis performed by the compiler could significantly improve the runtime performance. These information are needed to be analyzed for choosing optimizations to be implemented with runtime system. Manually tuning the parameters becomes ineffective and almost impossible when there are too many features are given to the program. Hence, we rely on specific machine learning algorithms to predict the optimization method. These algorithms has been studied to automate this process, which is able to choose the optimum decision by considering different and non-linear static information. There are many existing works on automatically tuning compiler optimizations based on static information extracted at compile time. However, none of them consider both static information obtained at compile time and dynamic information obtained at runtime. Also, most of them require user to compile their application twice, first compilation for gathering information and the second one for recompiling the application based on the extracted data. The goal of this project is to optimize HPX performance by considering both static and dynamic information and to develop a technique for avoiding application from needing an extra compilation. We believe that this optimization outperforms the current HPX performance. 
@@ -104,14 +104,14 @@ The aim of the project is to a) studying on different machine learning algorithm
 * **Difficulty:** Medium/Hard
 * **Expected result:** Analyzing performance of the implemented ML algorithms in HPX and studying their results on different benchmarks. 
 * **Knowledge Prerequisite:** C++, STL
-* **Mentor:**  Patrick Diehl (![diehl](https://cloud.githubusercontent.com/assets/322657/24816188/61b68656-1b9d-11e7-852b-84c99d3aea49.gif)) and Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif))
+* **Mentor:**  Patrick Diehl (![diehl](https://cloud.githubusercontent.com/assets/322657/24816188/61b68656-1b9d-11e7-852b-84c99d3aea49.gif)), Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Marcin Copik (![mcopik](https://cloud.githubusercontent.com/assets/322657/24816196/61cac15c-1b9d-11e7-8264-9a6b09ef7ddf.gif))
  
 ### Concurrent Data structure Support
 * **Abstract:** STL containers such as vectors/maps/sets/etc are not thread safe. One cannot safely add or remove elements from one of these containers in one thread, whilst iterating or adding/removing in another thread without potentially catastrophic consequences (usually segmentation faults leading to eventual program failure). Some work has begun on implementing concurrent structures in HPX, a concurrent unordered map with reader/writer lock and a partial implementation of concurrent vector exist, but they have not all been completed, do not have unit tests and need to be unified into an `hpx::concurrent` namespace. A number of libraries implementing thread safe (sometimes lockfree) containers already exist that can be used for ideas and where code uses a boost compatible license can be integrated into HPX. The aim of the project is to collect as much information and as many implementations of threads safe containers and create or integrate them into the HPX library.
 * **Difficulty:** Medium/Hard
 * **Expected result:** A contribution of an `hpx::concurrent` namespace including as many STL compatible containers (and/or helper structures) as possible, with unit testing and examples that use them.
 * **Knowledge Prerequisite:** Thread safe programming.
-* **Mentor:** John Biddiscombe (![biddisco](https://cloud.githubusercontent.com/assets/322657/24816187/61b597a0-1b9d-11e7-86c9-eb44b16ea477.gif)) and Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif))
+* **Mentor:** John Biddiscombe (![biddisco](https://cloud.githubusercontent.com/assets/322657/24816187/61b597a0-1b9d-11e7-86c9-eb44b16ea477.gif)), Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Marcin Copik (![mcopik](https://cloud.githubusercontent.com/assets/322657/24816196/61cac15c-1b9d-11e7-8264-9a6b09ef7ddf.gif))
 * See [issue #2235 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2235)
 
 ### Create Generic Histogram Performance Counter
@@ -139,7 +139,7 @@ The aim of the project is to a) studying on different machine learning algorithm
 * **Expected result:** Implement a set of functioning performance counters which return the result
   of various statistical operations for a set of other given performance counters.
 * **Knowledge Prerequisite:** Minimal knowledge of statistical analysis is required.
-* **Mentor:** Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) 
+* **Mentor:** Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Marcin Copik (![mcopik](https://cloud.githubusercontent.com/assets/322657/24816196/61cac15c-1b9d-11e7-8264-9a6b09ef7ddf.gif))
 * See [issue #2455 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2455)
 
 ### Re-implement `hpx::util::unwrapped`
@@ -164,7 +164,7 @@ The aim of the project is to a) studying on different machine learning algorithm
 * **Expected result:** The result should be functioning parallel algorithms when used with the
   `par_unseq` execution policy. The loop body should end up being vectorized.
 * **Knowledge Prerequisite:** Vectorization, parallel algorithms.
-* **Mentor:** Bryce Lelbach (![brycelelbach](https://cloud.githubusercontent.com/assets/322657/24816189/61b922f8-1b9d-11e7-9a66-ba6e328ec0d0.gif)) 
+* **Mentor:** Bryce Lelbach (![brycelelbach](https://cloud.githubusercontent.com/assets/322657/24816189/61b922f8-1b9d-11e7-9a66-ba6e328ec0d0.gif)) and Marcin Copik (![mcopik](https://cloud.githubusercontent.com/assets/322657/24816196/61cac15c-1b9d-11e7-8264-9a6b09ef7ddf.gif))
 * See [issue #2271 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2271)
 
 ### Adding Lustre Backend to hpxio
