@@ -9,7 +9,6 @@
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
  * [Concurrent Data Structure Support](#concurrent-data-structure-support)
  * [Add More Arithmetic Performance Counters](#add-more-arithmetic-performance-counters)
- * [Re-implement `hpx::util::unwrapped`](#re-implement-hpxutilunwrapped)
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [Dynamic Load Balancing Using HPX Migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
  * [Graphical and Terminal User Interface for Scimitar](#graphical-and-terminal-user-interface-for-scimitar)
@@ -37,6 +36,7 @@
  * [Port Graph500 to HPX](#port-graph500-to-hpx)
  * [Port Mantevo MiniApps to HPX](#port-mantevo-miniapps-to-hpx)
  * [Create an HPX Communicator for Trilinos Project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
+ * [Re-implement `hpx::util::unwrapped`](#re-implement-hpxutilunwrapped)
  * [Project Template](#project-template)
 
 ## Introduction
