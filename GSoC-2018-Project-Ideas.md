@@ -13,7 +13,7 @@
  * [Dynamic Load Balancing Using HPX Migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
  * [Graphical and Terminal User Interface for Scimitar](#graphical-and-terminal-user-interface-for-scimitar)
  * [SYCL backend for HPX Compute](#sycl-backend-for-hpx-compute)
- * [Extend the Blaze math library by data structures suited for sparse solvers, like MUMPS, SuperLU, etc]()
+ * [Extend the Blaze math library by data structures suited for sparse solvers, like MUMPS, SuperLU, etc](#extend-the-blaze-math-library-by-data-structures-suited-for-sparse-solvers-like-mumps-superlu-etc)
 
 4. ***[Classic Project Ideas (Legacy Projects That Still Need Doing)](#classic-project-ideas)***
  * [Extension/Evaluation of `LibGeoDecomp::Region` As An Alternative Adjacency Container to Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-to-boost-graph-library)
@@ -67,8 +67,8 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * [Parallel Algorithms for HPX](#parallel-algorithms-for-hpx)
 * [Vectorizing `par_unseq` Implementations of Parallel Algorithms](#vectorizing-par_unseq-implementations-of-the-parallel-algorithms)
 * [Dynamic Load balancing using HPX migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
-*  [HPXCL - Asynchronous integration of CUDA and OpenCL to HPX]()
 * [SYCL backend for HPX Compute](#sycl-backend-for-hpx-compute)
+ * [Extend the Blaze math library by data structures suited for sparse solvers, like MUMPS, SuperLU, etc](#extend-the-blaze-math-library-by-data-structures-suited-for-sparse-solvers-like-mumps-superlu-etc)
 
 ## Classic Project Ideas
 * [Extension/Evaluation of `LibGeoDecomp::Region` as an alternative adjacency container for Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-to-boost-graph-library)
