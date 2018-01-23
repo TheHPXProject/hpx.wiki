@@ -107,7 +107,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Knowledge Prerequisite:** C++, STL
 * **Mentor:** John Biddiscombe (![biddisco](https://cloud.githubusercontent.com/assets/322657/24816187/61b597a0-1b9d-11e7-86c9-eb44b16ea477.gif)), Patrick Diehl (![diehl](https://cloud.githubusercontent.com/assets/322657/24816188/61b68656-1b9d-11e7-852b-84c99d3aea49.gif)) and Marcin Copik (![mcopik](https://cloud.githubusercontent.com/assets/322657/24816196/61cac15c-1b9d-11e7-8264-9a6b09ef7ddf.gif))
 
-### Project: Template
+### Domain composition and load balancing for crack and fracture mechanics code
 * **Abstract:** Peridynamics is used to model cracks and fractures in materials. In recent years there have been several numerical approximations proposed for peridynamics. Peridynamics is a nonlocal model, i.e. to compute force/strain/energy at a point, one has to look at the neighbors of a point within a finite radius. A code utilizing the parallel algorithms and futurization within HPX for a single shared memory node is available. This code should be extended with a domain decomposition for computations on several nodes. Here, the challenge would be an efficient load balancing of the domain partitions. In case of damage, the computational costs in the domain where the damage occurs in the material decreases. In this project, an efficient algorithm which detects where the computational costs are decreasing and how to redistribute the domains such that load is balanced should be developed. 
 * **Difficulty:** Medium 
 * **Expected result:** 
