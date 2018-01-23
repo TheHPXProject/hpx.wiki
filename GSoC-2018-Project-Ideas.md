@@ -5,7 +5,7 @@
 3. ***[Vanguard Project Ideas (New or Revamped Ideas for GSOC 2018)](#vanguard-project-ideas)***
  * [HPX Backend for OpenCV](#hpx-backend-for-opencv)
  * [Applying Machine Learning Techniques on HPX Parallel Algorithms](#applying-machine-learning-techniques-on-hpx-parallel-algorithms)
- * [Conflict (range-based) based locks](#conflict-range-based-locks)
+ * [Conflict (range-based) Locks](#conflict-range-based-locks)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
  * [Concurrent Data Structure Support](#concurrent-data-structure-support)
  * [Add More Arithmetic Performance Counters](#add-more-arithmetic-performance-counters)
