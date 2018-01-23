@@ -5,7 +5,7 @@
 3. ***[Vanguard Project Ideas (New or Revamped Ideas for GSOC 2018)](#vanguard-project-ideas)***
  * [HPX Backend for OpenCV](#hpx-backend-for-opencv)
  * [Applying Machine Learning Techniques on HPX Parallel Algorithms](#applying-machine-learning-techniques-on-hpx-parallel-algorithms)
- * [Stack Overflow Detection on Linux](#stack-overflow-detection-on-linux)
+ * [Conflict (range-based) based locks](#conflict-range-based-locks)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
  * [Concurrent Data Structure Support](#concurrent-data-structure-support)
  * [Add More Arithmetic Performance Counters](#add-more-arithmetic-performance-counters)
@@ -19,6 +19,7 @@
  * [Extension/Evaluation of `LibGeoDecomp::Region` As An Alternative Adjacency Container to Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-to-boost-graph-library)
  * [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
  * [Newtonian Physics Sandbox](#newtonian-physics-sandbox)
+ * [Stack Overflow Detection on Linux](#stack-overflow-detection-on-linux)
  * [Implement Your Favorite Parcelport Backend](#implement-your-favorite-parcelport-backend)
  * [Implement A Faster Associative Container for GIDs](#implement-a-faster-associative-container-for-gids)
  * [HPX in the Cloud](#hpx-in-the-cloud)
@@ -106,6 +107,13 @@ The aim of the project is to a) studying on different machine learning algorithm
 * **Knowledge Prerequisite:** C++, STL
 * **Mentor:**  Patrick Diehl (![diehl](https://cloud.githubusercontent.com/assets/322657/24816188/61b68656-1b9d-11e7-852b-84c99d3aea49.gif)), Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Marcin Copik (![mcopik](https://cloud.githubusercontent.com/assets/322657/24816196/61cac15c-1b9d-11e7-8264-9a6b09ef7ddf.gif))
  
+### Conflict Range-Based Locks
+* **Abstract:** Some multi-threaded algorithms may require resources that must be held using a lock, but the locking mechanism may be range-based rather than absolute. Consider a large array of N items where a task requires some small subset of the items to be locked whilst a a second task requires a second range. If these tasks are placed into a DAG so that task2 can only run once task1 has completed, it will be inefficient when the range of items used by task2 does not overlap the range from task1. When many tasks operate on the range, with randomly overlapping or non-overlapping regions, DAG based task scheduling leads to a highly inefficient strategy. We need a range based lock that can be templated over <items> that can then be locked/unlocked on ranges (of those items) and interact with out future<> based scheduling so that items will become _ready_ when the range they need has no locks outstanding, and so that when a task releases a lock, any other tasks that overlap the range are in turn signaled as possibly ready. (For an example of how this is used in conventional HPC programming, look up Byte Range locks in MPI for Parallel IO to a single file).
+* **Difficulty:** Medium/Hard
+* **Expected result:** A test application that creates arrays of items and randomly assigns tasks to operate on regions of those items with locking and schedules the tasks to operate in a non conflicting way.
+* **Knowledge Prerequisite:** Thread safe programming. Futures. 
+* **Mentor:** John Biddiscombe (![biddisco](https://cloud.githubusercontent.com/assets/322657/24816187/61b597a0-1b9d-11e7-86c9-eb44b16ea477.gif))
+
 ### Concurrent Data structure Support
 * **Abstract:** STL containers such as vectors/maps/sets/etc are not thread safe. One cannot safely add or remove elements from one of these containers in one thread, whilst iterating or adding/removing in another thread without potentially catastrophic consequences (usually segmentation faults leading to eventual program failure). Some work has begun on implementing concurrent structures in HPX, a concurrent unordered map with reader/writer lock and a partial implementation of concurrent vector exist, but they have not all been completed, do not have unit tests and need to be unified into an `hpx::concurrent` namespace. A number of libraries implementing thread safe (sometimes lockfree) containers already exist that can be used for ideas and where code uses a boost compatible license can be integrated into HPX. The aim of the project is to collect as much information and as many implementations of threads safe containers and create or integrate them into the HPX library.
 * **Difficulty:** Medium/Hard
