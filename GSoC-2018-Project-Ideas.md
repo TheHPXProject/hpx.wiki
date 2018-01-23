@@ -180,7 +180,7 @@ The aim of the project is to a) studying on different machine learning algorithm
 * **Expected result:** The result should be functioning parallel algorithms when used with the
   `par_unseq` execution policy. The loop body should end up being vectorized.
 * **Knowledge Prerequisite:** Vectorization, parallel algorithms.
-* **Mentor:** Bryce Lelbach (![brycelelbach](https://cloud.githubusercontent.com/assets/322657/24816189/61b922f8-1b9d-11e7-9a66-ba6e328ec0d0.gif)) and Marcin Copik (![mcopik](https://cloud.githubusercontent.com/assets/322657/24816196/61cac15c-1b9d-11e7-8264-9a6b09ef7ddf.gif))
+* **Mentor:** Marcin Copik (![mcopik](https://cloud.githubusercontent.com/assets/322657/24816196/61cac15c-1b9d-11e7-8264-9a6b09ef7ddf.gif))
 * See [issue #2271 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2271)
 
 ### Adding Lustre Backend to hpxio
