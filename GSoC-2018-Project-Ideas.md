@@ -68,7 +68,8 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * [Vectorizing `par_unseq` Implementations of Parallel Algorithms](#vectorizing-par_unseq-implementations-of-the-parallel-algorithms)
 * [Dynamic Load balancing using HPX migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
 * [SYCL backend for HPX Compute](#sycl-backend-for-hpx-compute)
- * [Extend the Blaze math library by data structures suited for sparse solvers, like MUMPS, SuperLU, etc](#extend-the-blaze-math-library-by-data-structures-suited-for-sparse-solvers-like-mumps-superlu-etc)
+* [Extend the Blaze math library by data structures suited for sparse solvers, like MUMPS, SuperLU, etc](#extend-the-blaze-math-library-by-data-structures-suited-for-sparse-solvers-like-mumps-superlu-etc)
+* [Domain composition and load balancing for a crack and fracture mechanics code](#domain-composition-and-load-balancing-for-crack-and-fracture-mechanics-code)
 
 ## Classic Project Ideas
 * [Extension/Evaluation of `LibGeoDecomp::Region` as an alternative adjacency container for Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-to-boost-graph-library)
@@ -114,7 +115,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 1. Extend the existing implementation with domain decomposition for multiple nodes 
 2. Provide an efficient load balancing algorithms which redistribute the domains after damage.
 * **Knowledge Prerequisite:** C++, STL
-* **Mentor:** Patrick Diehl (![diehl](https://cloud.githubusercontent.com/assets/322657/24816188/61b68656-1b9d-11e7-852b-84c99d3aea49.gif)) and Prashant Jhja
+* **Mentor:** Patrick Diehl (![diehl](https://cloud.githubusercontent.com/assets/322657/24816188/61b68656-1b9d-11e7-852b-84c99d3aea49.gif)) and Prashant Jha
 
 ### Applying Machine Learning Techniques on HPX Parallel Algorithms
 * **Abstract:** Runtime information is often speculative, solely relying on it doesn’t guarantee maximizing parallelization performance. In general, the parallelization performance of an application depends on the values measured at runtime and the related transformations such as loop skewing and loop scheduling performed at compile time. Collecting the outcome of the static analysis performed by the compiler could significantly improve the runtime performance. These information are needed to be analyzed for choosing optimizations to be implemented with runtime system. Manually tuning the parameters becomes ineffective and almost impossible when there are too many features are given to the program. Hence, we rely on specific machine learning algorithms to predict the optimization method. These algorithms has been studied to automate this process, which is able to choose the optimum decision by considering different and non-linear static information. There are many existing works on automatically tuning compiler optimizations based on static information extracted at compile time. However, none of them consider both static information obtained at compile time and dynamic information obtained at runtime. Also, most of them require user to compile their application twice, first compilation for gathering information and the second one for recompiling the application based on the extracted data. The goal of this project is to optimize HPX performance by considering both static and dynamic information and to develop a technique for avoiding application from needing an extra compilation. We believe that this optimization outperforms the current HPX performance. 
