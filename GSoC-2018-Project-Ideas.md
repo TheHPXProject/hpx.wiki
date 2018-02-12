@@ -126,7 +126,7 @@ The aim of the project is to implementing these algorithms on HPX to enable it t
 * **Difficulty:** Medium
 * **Expected result:** Analyzing performance of the implemented ML algorithms in HPX and studying their results on different benchmarks. 
 * **Knowledge Prerequisite:** C++, STL
-* **Mentor:**  Patrick Diehl (![diehl](https://cloud.githubusercontent.com/assets/322657/24816188/61b68656-1b9d-11e7-852b-84c99d3aea49.gif)), Zahra Khatami (z.khatami88@gmail.com), Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Marcin Copik (![mcopik](https://cloud.githubusercontent.com/assets/322657/24816196/61cac15c-1b9d-11e7-8264-9a6b09ef7ddf.gif)).
+* **Mentor:**  Patrick Diehl (![diehl](https://cloud.githubusercontent.com/assets/322657/24816188/61b68656-1b9d-11e7-852b-84c99d3aea49.gif)), Zahra Khatami (![07454c4741c855faa93d6fe9ec97632a](https://user-images.githubusercontent.com/3922435/36113174-e1dd72a6-1023-11e8-964d-9752cfdf5ffa.png)), Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Marcin Copik (![mcopik](https://cloud.githubusercontent.com/assets/322657/24816196/61cac15c-1b9d-11e7-8264-9a6b09ef7ddf.gif)).
 * See [Compiler and Runtime Optimization Techniques for Implementation Scalable Parallel Application](https://digitalcommons.lsu.edu/cgi/viewcontent.cgi?article=5092&context=gradschool_dissertations)
  
 ### Conflict (Range-Based) Locks
