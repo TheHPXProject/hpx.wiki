@@ -100,7 +100,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Difficulty:**  Medium
 * **Expected result:** Blaze sparse matrices can be converted to formats required by sparse solvers (e.g. MUMPS, SuperLU, …)
 * **Knowledge Prerequisite:** C++, knowledge about MUMPS and SuperLU, possible other sparse solver libraries.
-* **Mentor:** Klaus Iglberger
+* **Mentor:** Klaus Iglberger (![iglberger](https://user-images.githubusercontent.com/3922435/36112956-26bd721e-1023-11e8-97a9-21038f5a2f58.png))
 
 ### HPX Backend for OpenCV
 * **Abstract:** The Image processing toolbox OpenCV supports multithreading via TBB or OpenMP (see [here](https://github.com/opencv/opencv/blob/5985d71657d766c4a20159651ddd1342d54f816e/modules/core/src/parallel.cpp)), but not HPX. The aim of this project is to develop an HPX threading backend for OpenCV with the same API as the OpenMP class. Such that all parallel algorithms can be easily used within HPX. The existing algorithm should be tested with small examples. As a test case a simple Qt based application that displays a webcam captured image and applies an OpenCV filter to it should be provided.
