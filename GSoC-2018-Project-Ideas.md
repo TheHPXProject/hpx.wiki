@@ -116,7 +116,8 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 1. Extend the existing implementation with domain decomposition for multiple nodes 
 2. Provide an efficient load balancing algorithms which redistribute the domains after damage.
 * **Knowledge Prerequisite:** C++, STL
-* **Mentor:** Patrick Diehl (![diehl](https://cloud.githubusercontent.com/assets/322657/24816188/61b68656-1b9d-11e7-852b-84c99d3aea49.gif)), Prashant Jha, and Robert Lipton
+* **Mentor:** Patrick Diehl (![diehl](https://cloud.githubusercontent.com/assets/322657/24816188/61b68656-1b9d-11e7-852b-84c99d3aea49.gif)), Prashant Jha (![6722ace35608528b1c2128bbba68d6ca](https://user-images.githubusercontent.com/3922435/36113109-a331b08a-1023-11e8-8797-a2db97784d9b.png)
+), and Robert Lipton
 
 ### Applying Machine Learning Techniques on HPX Parallel Algorithms
 * **Abstract:** Runtime information is often speculative, solely relying on it doesn’t guarantee maximizing parallelization performance. The parallelization performance of an application depends on the values measured at runtime and the related transformations performed at compile time. Collecting the outcome of the static analysis performed by the compiler could significantly improve HPX runtime performance. 
