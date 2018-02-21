@@ -41,8 +41,11 @@ What software documentation tool are you most familiar with (Doxygen, DocBook, Q
  
 ## Project Proposal
  
-Please provide a description of your proposed work. 
+Your proposal should contain following topics
+* Description of the problem
+* Description of your solution
+* Describe how you want to implement your solution
 
 ## Proposed Milestones and Schedule
  
-Please provide estimated milestones and schedule for completing the proposed work.
+Please provide estimated milestones and schedule for completing the proposed work. Your schedule should be align with the time line of Google Summer of Code. Thus, we can see what you will plan to deliver before every evaluation.
