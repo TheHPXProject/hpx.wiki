@@ -20,7 +20,6 @@
  * [Extension/Evaluation of `LibGeoDecomp::Region` As An Alternative Adjacency Container to Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-to-boost-graph-library)
  * [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
  * [Newtonian Physics Sandbox](#newtonian-physics-sandbox)
- * [Stack Overflow Detection on Linux](#stack-overflow-detection-on-linux)
  * [Implement Your Favorite Parcelport Backend](#implement-your-favorite-parcelport-backend)
  * [Implement A Faster Associative Container for GIDs](#implement-a-faster-associative-container-for-gids)
  * [HPX in the Cloud](#hpx-in-the-cloud)
@@ -60,7 +59,6 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 ## Vanguard Project Ideas
 * [HPX Backend for OpenCV](#hpx-backend-for-opencv)
 * [Applying Machine Learning Techniques on HPX Parallel Algorithms](#applying-machine-learning-techniques-on-hpx-parallel-algorithms)
-* [Stack Overflow Detection on Linux](#stack-overflow-detection-on-linux)
 * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
 * [Concurrent Data Structure Support](#concurrent-data-structure-support)
 * [More Arithmetic Performance Counters](#more-arithmetic-performance-counters)
