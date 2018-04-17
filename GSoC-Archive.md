@@ -10,6 +10,6 @@
 * Google Summer of Code 2017
   * [[GSoC 2017 Organization Application]]
   * [[GSoC 2017 Project Ideas]]
-* Google Summer of Code 2017
+* Google Summer of Code 2018
   * [[GSoC 2018 Organization Application]]
   * [[GSoC 2018 Project Ideas]]
