@@ -11,6 +11,8 @@
   * [[Running HPX on SuperMIC]]
   * [[Running HPX on an MPI Cluster]]
   * [[Moving to Rostam]]
+  * [[Building HPX on Lonestar 5]]
+  * [[Building HPX on Stampede]]
 * Google Summer of Code
   * [[GSoC 2018 Project Ideas]]
   * [[GSoC 2018 Organization Application]]
