@@ -13,6 +13,7 @@
   * [[Moving to Rostam]]
   * [[Building HPX on Lonestar 5]]
   * [[Building HPX on Stampede]]
+  * [[Building HPX on Windows]]
 * Google Summer of Code
   * [[GSoC 2018 Project Ideas]]
   * [[GSoC 2018 Organization Application]]
