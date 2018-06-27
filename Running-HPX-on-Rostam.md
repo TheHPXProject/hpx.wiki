@@ -2,16 +2,18 @@
 
 Rostam is a heterogeneous cluster with a wide variety of machine architectures and has a total of 47 computing nodes.  Rostam uses [SLURM](https://computing.llnl.gov/linux/slurm/) for job scheduling. Rostam's compute nodes are partitioned into the following groups:
 
-  * **Rostam**: All compute nodes
-  * **Tycho**: Special purpose node with a K20 and Intel Xeon Phi 7120P accelerator
-  * **Ariel**: Two nodes with two Intel Xeon CPU E5-2690s (16 cores in total) with 64 GB of RAM each
-  * **Beowulf**: 15 nodes with two Intel Xeon CPU X3430s (4 cores in total) with 12 GB of RAM each
-  * **Lyra**: Two nodes with eight AMD Opteron Processor 8431s (48 cores in total) with 96 GB of RAM each
-  * **Trillian**: Two nodes with four AMD Opteron Processor 6272s (64 cores in total) with 128 GB of RAM each
-  * **Phi**: Two nodes (**Carson** and **Reno**) with two 10-core Intel Ivybridge CPUs with 128 GB of RAM each. Reno has a NVidia K40 and an Intel Xeon Phi 7120P. Carson has 2 Intel Xeon Phi 7120P accelerators installed. Hyper-threading is on for the reno and off for carson.
-  * **Cuda**: Three nodes (**Bahram**, **Reno**, **Tycho**)
-  * **Bahram**: A node with two Intel Haswell CPUs (20 cores in total) with 128 GB of memory; Bahram has two NVidia K80s. Hyper-threading is off on this node.
-  * **Leo**: 5 nodes from old QueenBee cluster, each node with two  Intel Xeon E5345 (8 cores in total) with 16 GB of memory.
+  * **rostam**: All compute nodes
+  * **tycho**: Special purpose node with a K20 and Intel Xeon Phi 7120P accelerator
+  * **ariel**: Two nodes with two Intel Xeon CPU E5-2690s (16 cores in total) with 64 GB of RAM each
+  * **beowulf**: 11 nodes with two Intel Xeon CPU X3430s (4 cores in total) with 12 GB of RAM each
+  * **lyra**: Two nodes with eight AMD Opteron Processor 8431s (48 cores in total) with 96 GB of RAM each
+  * **trillian**: Two nodes with four AMD Opteron Processor 6272s (64 cores in total) with 128 GB of RAM each
+  * **sc13**: Two nodes (**carson** and **reno**) with two 10-core Intel Ivybridge CPUs with 128 GB of RAM each. Reno has a NVidia K40 and an Intel Xeon Phi 7120P. Carson has 2 Intel Xeon Phi 7120P accelerators installed. Hyper-threading is on for the reno and off for carson.
+  * **phi**: Nodes with Intel Xeon Phi co-processors, currently **carson** and **reno**. Discontinued, The driver is no longer updated.
+  * **cuda**: Nodes with Nvidia GPUs: currently three nodes (**bahram**, **reno**, **tycho**)
+  * **bahram**: A node with two Intel Haswell CPUs (20 cores in total) with 128 GB of memory; Bahram has two NVidia K80s. Hyper-threading is off on this node.
+  * **ati**: Nodes with AMD/ATI GPU, currently just one node: **geev**, with two Radeon R9 Nano, otherwise the node is identical to **bahram**
+  * **sc15**: Two nodes: **bahram** and **geev**
   * **Marvin**: 16 nodes, each with 16 cores and 48GB memory.
       * **Marvin_HT**: 8 nodes from Marvin nodes that have Hyperthreading enabled.
       * **Marvin_NoHT**: 8 nodes from Marvin nodes that have Hyperthreading disabled.
