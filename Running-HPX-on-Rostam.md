@@ -118,35 +118,35 @@ Version | Compiler | Module | Path
 ### MPI
 
 * No  MPI module is loaded by default and MPI library module of your choice needs be loaded for MPI applications.
-* For GCC 4 ABI compatible compilers (Clang, Intel and GCC 4 itself) use one of the following modules:
+* Following modules are available:
     * `mpi/compat-openmpi16-x86_64`
     * `mpi/mpich-x86_64` - Loads the `mpich-3.0`
     * `mpi/mpich-3.0-x86_64`
     * `mpi/mpich-3.2-x86_64`
-    * `mpi/openmpi-x86_64`
-    * `openmpi/1.10.4`
-* For GCC 5 and 6 use one of the following modules.
-    * `openmpi/1.10.4-gcc5.4.0`
-    * `openmpi/1.10.4-gcc6.2.0`
-    * `openmpi/1.10.5-gcc6.3.0`
+    * `mpi/openmpi-x86_64` - verson 1.10.7
+    * `mpi/mvapich2-2.2-x86_64`
+    * `impi/2017.2.174`
+    * `impi/2017.3.196`
 
 ### CMake Modules
-* `2.8.12` - default
-* `cmake/3.3.1`
-* `cmake/3.5.2`
-* `cmake/3.6.2`
+* `2.8.12` - default: too old for HPX
+* `cmake/3.9.0`
+* `cmake/3.10.2`
+
 
 ### hwloc
 * `1.11.2` - default
 * `hwloc/1.11.3`
+* `hwloc/2.0.0`
 
 ### PAPI
+* `5.2.0` - default
+* `papi/5.6.0`
 
-PAPI 5.2.0 is installed on the machine itself.
 
 ---
 
-### Running HPX applications on compute nodes
+## Running HPX applications on compute nodes
 
 Running HPX applications on Rostam can be done by using the [srun](https://computing.llnl.gov/linux/slurm/srun.html) command. In order to run a HPX application you can use the following command:
 ```sh
