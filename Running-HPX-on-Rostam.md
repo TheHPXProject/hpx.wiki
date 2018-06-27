@@ -143,6 +143,26 @@ Version | Compiler | Module | Path
 * `5.2.0` - default
 * `papi/5.6.0`
 
+### binutils
+* `2.27` - default
+* `binutils/2.28`
+* `binutils/2.30`
+>**Note:**
+> The newer compiler require newer version on binutils, loading those compilers module will load binutils automatically.
+
+### tcmalloc
+* `2.6.1` - default
+* `gperftools/2.7`
+>**Note:**
+> There is a problem with system provided tcmalloc which causes `Attempt to free invalid pointer` error in gcc 7 and 8, to be safe load newer version.
+
+### debugger
+* gdb:
+  * `7.6.1` - default
+  * `gdb/8.1`
+* lldb: since version 6.0.0 llvm/clang is compiled with lldb, you can use lldb by loading clang module
+  * `3.4.2`  - default
+  * `clang/6.0.0`
 
 ---
 
