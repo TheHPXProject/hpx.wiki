@@ -140,7 +140,7 @@ Version | Compiler | Module | Path
 * `hwloc/2.0.0`
 
 ### PAPI
-* `5.2.0` - default
+* `5.2.0` - default - has some problem after patches for Meltdown and Spectre.
 * `papi/5.6.0`
 
 ### binutils
