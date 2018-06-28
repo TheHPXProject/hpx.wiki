@@ -49,7 +49,7 @@ RedHat Enterprise Linux comes with many pre-compiled libraries, which all instal
 
 * GCC
     * `gcc/4.8.5s` - The default compiler, comes with RedHat Enterprise Linux 7 itself
-    * `gcc/4.9.2s`
+    * `gcc/4.9.2s` - Provided by RedHat,
     * `gcc/4.9.3`
     * `gcc/4.9.4`
     * `gcc/5.3.1s` - Provided by RedHat, uses GCC 4 compatible ABI
@@ -60,8 +60,8 @@ RedHat Enterprise Linux comes with many pre-compiled libraries, which all instal
     * `gcc/6.3.0`
     * `gcc/7.1.0`
     * `gcc/7.2.0`
-    * `gcc/7.2.1s` - Provided by RedHat, uses GCC 4 compatible ABI
     * `gcc/7.3.0`
+    * `gcc/7.3.1s` - Provided by RedHat, uses GCC 4 compatible ABI
     * `gcc/8.1.0`
 * Clang
     * `clang/3.6.2`
