@@ -58,13 +58,6 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Knowledge Prerequisite:** C++, knowledge about MUMPS and SuperLU, possible other sparse solver libraries.
 * **Mentor:** Klaus Iglberger (![iglberger](https://user-images.githubusercontent.com/3922435/36112956-26bd721e-1023-11e8-97a9-21038f5a2f58.png))
 
-### HPX Backend for OpenCV
-* **Abstract:** The Image processing toolbox OpenCV supports multithreading via TBB or OpenMP (see [here](https://github.com/opencv/opencv/blob/5985d71657d766c4a20159651ddd1342d54f816e/modules/core/src/parallel.cpp)), but not HPX. The aim of this project is to develop an HPX threading backend for OpenCV with the same API as the OpenMP class. Such that all parallel algorithms can be easily used within HPX. The existing algorithm should be tested with small examples. As a test case a simple Qt based application that displays a webcam captured image and applies an OpenCV filter to it should be provided.
-* **Difficulty:** Medium
-* **Expected result:** A demo application that runs OpenCV on HPX threads
-* **Knowledge Prerequisite:** C++, STL
-* **Mentor:** John Biddiscombe (![biddisco](https://cloud.githubusercontent.com/assets/322657/24816187/61b597a0-1b9d-11e7-86c9-eb44b16ea477.gif)), Patrick Diehl (![diehl](https://cloud.githubusercontent.com/assets/322657/24816188/61b68656-1b9d-11e7-852b-84c99d3aea49.gif)) and Marcin Copik (![mcopik](https://cloud.githubusercontent.com/assets/322657/24816196/61cac15c-1b9d-11e7-8264-9a6b09ef7ddf.gif))
-
 ### Domain decomposition and load balancing for crack and fracture mechanics code
 * **Abstract:** Peridynamics is used to model cracks and fractures in materials. In recent years there have been several numerical approximations proposed for peridynamics. Peridynamics is a nonlocal model, i.e. to compute force/strain/energy at a point, one has to look at the neighbors of a point within a finite radius. A code utilizing the parallel algorithms and futurization within HPX for a single shared memory node is available. This code should be extended with a domain decomposition for computations on several nodes. Here, the challenge would be an efficient load balancing of the domain partitions. In case of damage, the computational costs in the domain where the damage occurs in the material decreases. In this project, an efficient algorithm which detects where the computational costs are decreasing and how to redistribute the domains such that load is balanced should be developed. 
 * **Difficulty:** Medium 
@@ -75,16 +68,6 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Mentor:** Patrick Diehl (![diehl](https://cloud.githubusercontent.com/assets/322657/24816188/61b68656-1b9d-11e7-852b-84c99d3aea49.gif)), Prashant Jha (![6722ace35608528b1c2128bbba68d6ca](https://user-images.githubusercontent.com/3922435/36113109-a331b08a-1023-11e8-8797-a2db97784d9b.png)
 ), and Robert Lipton
 
-### Applying Machine Learning Techniques on HPX Parallel Algorithms
-* **Abstract:** Runtime information is often speculative, solely relying on it doesn’t guarantee maximizing parallelization performance. The parallelization performance of an application depends on the values measured at runtime and the related transformations performed at compile time. Collecting the outcome of the static analysis performed by the compiler could significantly improve HPX runtime performance. 
-These information are needed to be analyzed for choosing optimizations to be implemented with runtime system. Manually tuning the parameters becomes ineffective and almost impossible when there are too many features are given to the program. Hence, we rely on **_online_** machine learning algorithms to predict the optimization method. This strategy is chosen for this project since it is able to update our predictor for future data.
-The aim of the project is to implementing these algorithms on HPX to enable it to contribute with compiler and to utilize both static and dynamic analysis information. The performance of this project will be specially studied on HPX for_each algorithm to efficiently determine its chunk sizes and execution policies.
-* **Difficulty:** Medium
-* **Expected result:** Analyzing performance of the implemented ML algorithms in HPX and studying their results on different benchmarks. 
-* **Knowledge Prerequisite:** C++, STL
-* **Mentor:**  Patrick Diehl (![diehl](https://cloud.githubusercontent.com/assets/322657/24816188/61b68656-1b9d-11e7-852b-84c99d3aea49.gif)), Zahra Khatami (![07454c4741c855faa93d6fe9ec97632a](https://user-images.githubusercontent.com/3922435/36113174-e1dd72a6-1023-11e8-964d-9752cfdf5ffa.png)), Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Marcin Copik (![mcopik](https://cloud.githubusercontent.com/assets/322657/24816196/61cac15c-1b9d-11e7-8264-9a6b09ef7ddf.gif)).
-* See [Compiler and Runtime Optimization Techniques for Implementation Scalable Parallel Application](https://digitalcommons.lsu.edu/cgi/viewcontent.cgi?article=5092&context=gradschool_dissertations)
- 
 ### Conflict (Range-Based) Locks
 * **Abstract:** Some multi-threaded algorithms may require resources that must be held using a lock, but the locking mechanism may be range-based rather than absolute. Consider a large array of N items where a task requires some small subset of the items to be locked whilst a a second task requires a second range. If these tasks are placed into a DAG so that task2 can only run once task1 has completed, it will be inefficient when the range of items used by task2 does not overlap the range from task1. When many tasks operate on the range, with randomly overlapping or non-overlapping regions, DAG based task scheduling leads to a highly inefficient strategy. We need a range based lock that can be templated over \<items\> and that can then be locked/unlocked on ranges (of those items) and interact with our future<> based scheduling so that items will become _ready_ when the range they need has no locks outstanding, and so that when a task releases a lock, any other tasks that overlap the range are in turn signaled as possibly ready. (For an example of how this is used in conventional HPC programming, look up Byte Range locks in MPI for Parallel IO to a single file). A successful implementation can be extended to multi-dimensional locking *2D/3D etc, ideally templated over dimensions and types).
 * **Difficulty:** Medium/Hard
@@ -161,14 +144,6 @@ The aim of the project is to implementing these algorithms on HPX to enable it t
 * **Knowledge Prerequisite:** Good C++ knowledge
 * **Mentor:** Alireza Kheirkhahan (![kheirkhahan](https://cloud.githubusercontent.com/assets/322657/24816193/61c7bb88-1b9d-11e7-91bf-2c61cc7b5cd7.gif)), Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif))
 
-### Dynamic Load Balancing Using HPX Migration for LibGeoDecomp and STORM Project
-* **Abstract:** The STORM project is a collaborative effort to use HPX and LibGeoDecomp to enable the hurricane storm surge forecasting application ADCIRC to efficiently run on large HPC systems. Currently, the ADCIRC code uses Fortran and MPI, and uses no load balancing at all. We now have a C++ application code that runs on LibGeoDecomp with an HPX backend for parallelization. A dynamic load balancing module for LibGeoDecomp that uses HPX's migration feature would greatly improve performance of this critical application.
-* **Difficulty:** Medium
-* **Expected result:** Dynamic load balancing for LibGeoDecomp that employs HPX migration
-* **Knowledge Prerequisite:** Good C++ knowledge
-* **Mentor:** Zach Byerly (![zbyerly](https://cloud.githubusercontent.com/assets/322657/24816199/61d5d9e8-1b9d-11e7-862f-37c251a39b02.gif))
-* See [LibGeoDecomp](https://github.com/gentryx/libgeodecomp) and [the STORM project](http://storm.stellar-group.org/)
-
 ### Port HPX to iOS
 * **Abstract:** HPX has already proven to run efficiently on ARM based systems. This has been demonstrated with an [application written for Android tablet devices](https://www.youtube.com/watch?v=IwCJpzMi1jc "VanDouken Demo: Using Supercomputer Tech to Animate Paintings"). A port to handheld devices running with iOS would be the next logical steps! In order to be able to run HPX efficiently on there, we need to adapt our build system to be able to cross compile for iOS and add a code to interface with the iOS GUI and other system services.
 * **Difficulty:** Easy-Medium
@@ -210,13 +185,6 @@ The aim of the project is to implementing these algorithms on HPX to enable it t
 * **Expected result:** Provide at least one policy which automatically creates components in the global address space
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Thomas Heller (![thom heller](https://cloud.githubusercontent.com/assets/322657/24816200/61dc106a-1b9d-11e7-9464-55257b7072b2.gif)) and Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif))
-
-### A C++ Runtime Replacement
-* **Abstract:** Turn HPX into a replacement for the C++ runtime. We currently need to manually "lift" regular functions to HPX threads in order to have all the information for user-level threading available. This project should research the steps that need to be taken to implement a HPX C++ runtime replacement and provide a first proof of concept implementation for a platform of choice.
-* **Difficulty:** Easy-Medium
-* **Expected result:** A proof of concept implementation and documentation on how to run HPX application without the need of an hpx_main
-* **Knowledge Prerequisite:** C++, Dynamic Linker, Your favorite OS ABI to start programs/link executables
-* **Mentor:** Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Thomas Heller (![thom heller](https://cloud.githubusercontent.com/assets/322657/24816200/61dc106a-1b9d-11e7-9464-55257b7072b2.gif))
 
 ### Resumable Function Implementation
 * **Abstract:** Implement resumable functions either in GNU g++ or Clang. This should be based on the corresponding proposal to the C++ standardization committee (see [N4286](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4286.pdf). While this is not a project which directly related HPX, having resumable functions available and integrated with `hpx::future` would allow to improve the performance and readability of asynchronous code. This project sounds to be huge - but it actually should not be too difficult to realize.
