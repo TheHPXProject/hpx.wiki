@@ -3,8 +3,6 @@
 1. ***[Introduction](#introduction)***
 2. ***[Requirements](#requirements)***
 3. ***[Vanguard Project Ideas (New or Revamped Ideas for GSOC 2018)](#vanguard-project-ideas)***
- * [HPX Backend for OpenCV](#hpx-backend-for-opencv)
- * [Applying Machine Learning Techniques on HPX Parallel Algorithms](#applying-machine-learning-techniques-on-hpx-parallel-algorithms)
  * [Conflict (range-based) Locks](#conflict-range-based-locks)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
  * [Concurrent Data Structure Support](#concurrent-data-structure-support)
@@ -12,14 +10,11 @@
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [Dynamic Load Balancing Using HPX Migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
  * [Graphical and Terminal User Interface for Scimitar](#graphical-and-terminal-user-interface-for-scimitar)
- * [SYCL backend for HPX Compute](#sycl-backend-for-hpx-compute)
  * [Extend the Blaze math library by data structures suited for sparse solvers, like MUMPS, SuperLU, etc](#extend-the-blaze-math-library-by-data-structures-suited-for-sparse-solvers-like-mumps-superlu-etc)
 * [Domain decomposition and load balancing for a crack and fracture mechanics code](#domain-decomposition-and-load-balancing-for-crack-and-fracture-mechanics-code)
 
 4. ***[Classic Project Ideas (Legacy Projects That Still Need Doing)](#classic-project-ideas)***
- * [Extension/Evaluation of `LibGeoDecomp::Region` As An Alternative Adjacency Container to Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-to-boost-graph-library)
  * [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
- * [Newtonian Physics Sandbox](#newtonian-physics-sandbox)
  * [Implement Your Favorite Parcelport Backend](#implement-your-favorite-parcelport-backend)
  * [Implement A Faster Associative Container for GIDs](#implement-a-faster-associative-container-for-gids)
  * [HPX in the Cloud](#hpx-in-the-cloud)
@@ -55,43 +50,6 @@ Students must submit a proposal. A template for the proposal can be found [[here
 We strongly suggest that students interested in developing a proposal for HPX discuss their ideas on the mailing list in order to help refine the requirements and goals. Students who actively discuss projects on the mailing list are also ranked before those that do not.
 
 If the descriptions of these projects seem a little vague... Well, that is intentional. We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community on the HPX mailing list (![hpx-users](https://cloud.githubusercontent.com/assets/322657/24816191/61c0803e-1b9d-11e7-86e3-2dd508380658.gif)) to help identify expectations.
-
-## Vanguard Project Ideas
-* [HPX Backend for OpenCV](#hpx-backend-for-opencv)
-* [Applying Machine Learning Techniques on HPX Parallel Algorithms](#applying-machine-learning-techniques-on-hpx-parallel-algorithms)
-* [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
-* [Concurrent Data Structure Support](#concurrent-data-structure-support)
-* [More Arithmetic Performance Counters](#more-arithmetic-performance-counters)
-* [Re-Implementation of `hpx::util::unwrapped`](#re-implementation-of-hpxutilunwrapped)
-* [Parallel Algorithms for HPX](#parallel-algorithms-for-hpx)
-* [Vectorizing `par_unseq` Implementations of Parallel Algorithms](#vectorizing-par_unseq-implementations-of-the-parallel-algorithms)
-* [Dynamic Load balancing using HPX migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
-* [SYCL backend for HPX Compute](#sycl-backend-for-hpx-compute)
-* [Extend the Blaze math library by data structures suited for sparse solvers, like MUMPS, SuperLU, etc](#extend-the-blaze-math-library-by-data-structures-suited-for-sparse-solvers-like-mumps-superlu-etc)
-* [Domain decomposition and load balancing for a crack and fracture mechanics code](#domain-decomposition-and-load-balancing-for-crack-and-fracture-mechanics-code)
-
-## Classic Project Ideas
-* [Extension/Evaluation of `LibGeoDecomp::Region` as an alternative adjacency container for Boost Graph Library](#extensionevaluation-of-libgeodecompregion-as-an-alternative-adjacency-container-to-boost-graph-library)
-* [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
-* [Newtonian Physics Sandbox](#newtonian-physics-sandbox)
-* [Implement Your Favorite Parcelport Backend](#implement-your-favorite-parcelport-backend)
-* [Implement a Faster Associative Container for GIDs](#implement-a-faster-associative-container-for-gids)
-* [HPX in the Cloud](#hpx-in-the-cloud)
-* [Hybrid Cloud-Batch-Scheduling](#hybrid-cloud-batch-scheduling)
-* [Port HPX to iOS](#port-hpx-to-ios)
-* [Augment CSV Files](#augment-csv)
-* [Create A Parcelport Based on WebSockets](#create-parcelport-based-on-websockets)
-* [Script Language Bindings](#script-language-bindings)
-* [All to All Communications](#all-to-all-communications)
-* [Distributed Component Placement](#distributed-component-placement)
-* [A C++ Runtime Replacement](#a-c-runtime-replacement)
-* [Resumable Function Implementation](#resumable-function-implementation)
-* [Coroutine like Interface](#coroutine-like-interface)
-* [Bug Hunter](#bug-hunter)
-* [Port Graph500 to HPX](#port-graph500-to-hpx)
-* [Port Mantevo MiniApps to HPX](#port-mantevo-miniapps-to-hpx)
-* [Create an HPX Communicator for Trilinos project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
-* [Project Template](#project-template)
 
 ### Extend the Blaze math library by data structures suited for sparse solvers, like MUMPS, SuperLU, etc
 * **Abstract:** The [Blaze](https://bitbucket.org/blaze-lib/blaze) math library is the linear algebra package used in the [Phylanx](https://github.com/STEllAR-GROUP/phylanx) project. It provides unified arithmetics, which means that it is possible to combine dense and sparse arithmetic very conveniently and it uses HPX as parallelization backend. However, the data structures for sparse matrices are currently proprietary and optimized for basic linear algebra. Thus they are unfortunately incompatible with common formats, as for instance CRS or CCS. As there are many common sparse solver libraries that require these classical formats, it is highly desirable to also provide data structures for being able to combine Blaze with these libraries. The task of this project is to extend Blaze by the data structures needed by sparse solvers like MUMPS, SuperLU, etc.
