@@ -249,29 +249,6 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Knowledge Prerequisite:** basic C++, vectorization via SSE, AVX/AVX2/AVX512
 * **Mentor:** Andreas Schaefer (![gentryx](https://cloud.githubusercontent.com/assets/322657/24816190/61bf5268-1b9d-11e7-824a-a7fb0263e740.gif))
 
-### Newtonian Physics Sandbox
-* **Abstract:** Develop a tool that allows users to create physical
-  simulations of simple interacting solid objects (spheres,
-  tetrahedrons) with little effort. A force-based, time discrete
-  algorithm would be best suited for this. Ideally users could model a
-  scene in Blender, export it to a text file, import that file in the
-  tool and simulate it with LibGeoDecomp. LibGeoDecomp
-  (https://www.libgeodecomp.org "LibGeoDecomp - Petascale Computer Simulations") is a library for scalable computer
-  simulations. It can leverage HPX for parallelization, which is
-  extremely relevant in this context to even out the computational
-  load. LibGeoDecomp has been used in a number of science projects,
-  but the complexity of these means they're not good to introduce new
-  users. The purpose of this project is to show the capabilities of
-  LibGeoDecomp as well as to provide a non-trivial, yet manageable
-  example code. The focus of this project is the physical modelling
-  (not too hard) and embedding it in LibGeoDecomp. Stretch goals could
-  be in situ visualization via the existing VisIt interface, more
-  complicated object geometries, or output to POVRay. A rudimentary sketch of what we'd like to accomplish can be seen in this video: https://www.youtube.com/watch?v=x8tQGzJQmbo
-* **Difficulty:** Easy-Medium
-* **Expected result:** Command line tool for force-based. time-discrete simulation of Newtonian physics of simple solids based on LibGeoDecomp
-* **Knowledge Prerequisite:** physical modeling, basic C++
-* **Mentor:** Andreas Schaefer (![gentryx](https://cloud.githubusercontent.com/assets/322657/24816190/61bf5268-1b9d-11e7-824a-a7fb0263e740.gif))
-
 ### Implement Your Favorite Parcelport Backend
 * **Abstract:** The HPX runtime system uses a module called Parcelport to deliver packages over the network. An efficient implementation of this layer is indispensable and we are searching for new backend implementations based on [CCI](https://github.com/CCI/cci), [ucx](https://github.com/openucx/ucx "Unified Communication X") or [libfabric](https://github.com/ofiwg/libfabric "Open Fabric Interfaces"). All of these mentioned abstractions over various network transport layers offer the ability to do fast, one-sided RDMA transfers. The purpose of
 this project is to explore one of these and implement a parcelport using it.
