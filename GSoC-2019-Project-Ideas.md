@@ -25,7 +25,6 @@
  * [Script Language Bindings](#script-language-bindings)
  * [All to All Communications](#all-to-all-communications)
  * [Distributed Component Placement](#distributed-component-placement)
- * [A C++ Runtime Replacement](#a-c-runtime-replacement)
  * [Resumable Function Implementation](#resumable-function-implementation)
  * [Coroutine-like Interface](#coroutine-like-interface)
  * [Bug Hunter](#bug-hunter)
@@ -277,13 +276,6 @@ this project is to explore one of these and implement a parcelport using it.
 * **Expected result:** An extensible open source meta scheduler for the concurrent use of cloud middleware (e.g., OpenNebula or Open Stack) on top of batch systems.
 * **Knowledge Prerequisite:** Basic knowledge on virtualization (e.g. [libvirt](https://libvirt.org "libvirt: The virtualization API")), software engineering and scripting language(s) - e.g., Python
 * **Mentor:** Alexander Ditter (![alexander ditter](https://cloud.githubusercontent.com/assets/322657/24816185/61b3c3ee-1b9d-11e7-9468-939bd6bfa18d.gif))
-
-### SYCL backend for HPX Compute
-* **Abstract:** HPX.Compute provides a new approach to work and data distribution for parallel algorithms. The existing implementation supports execution on CUDA-enabled GPUs and we have worked on alternative backends for AMD HCC and Khronos SYCL. In this project a preliminary implementation of SYCL backend should be extended with new features. An example of missing feature and good starting point is an implementation of a tuple which is C++ standard layout. Having that would vastly simplify the implementation of executor and allow to integrate an index-based for loop. Other tasks involve implementing and testing other parallel algorithms, implementing a concurrent executor or supporting work dispatch to multiple devices
-* **Difficulty:** Medium-Hard
-* **Expected result:** The backend is comparable with CUDA in terms of supported features and can schedule at least few algorithms, including index-based for loop
-* **Knowledge Prerequisite:** Basic knowledge in either OpenCL or SYCL, good knowledge in C++
-* **Mentor:** Marcin Copik (![mcopik](https://cloud.githubusercontent.com/assets/322657/24816196/61cac15c-1b9d-11e7-8264-9a6b09ef7ddf.gif))
 
 * * *
 
