@@ -155,7 +155,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Difficulty:** Easy
 * **Expected result:** Augment CSV files with user defined parameters and fix hpx-counters for multiple OS threads and interval, perform statistics and plot capabilites.
 * **Knowledge Prerequisite:** familiarity and willingness to work with C++, python and pandas
-* **Mentors:** Patricia Grubel (![pagrubel](https://cloud.githubusercontent.com/assets/322657/24816198/61cfd6ba-1b9d-11e7-8b33-e046d02de72d.gif)), Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Mikael Simberg (mikael.simberg@cscs.ch)
+* **Mentors:** Bibek Wagle (![Bibek Wagle](https://raw.githubusercontent.com/justwagle/justwagle.github.io/master/email.png)) , Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Mikael Simberg (mikael.simberg@cscs.ch)
 
 ### Create A Parcelport Based on WebSockets
 * **Abstract:** Create a new parcelport which is based on WebSockets. The [WebSockets++](http://www.zaphoyd.com/websocketpp "C++ WebSocket Client/Server Library") library seems to be a perfect starting point to avoid having to dig into the WebSocket protocol too deeply.
