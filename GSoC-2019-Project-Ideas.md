@@ -4,8 +4,8 @@
 2. ***[Requirements](#requirements)***
 3. ***[Vanguard Project Ideas (New or Revamped Ideas for GSOC 2018)](#vanguard-project-ideas)***
  * [Conflict (range-based) Locks](#conflict-range-based-locks)
- * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
  * [Concurrent Data Structure Support](#concurrent-data-structure-support)
+ * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
  * [Add More Arithmetic Performance Counters](#add-more-arithmetic-performance-counters)
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [Dynamic Load Balancing Using HPX Migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
