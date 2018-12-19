@@ -12,6 +12,7 @@
  * [Graphical and Terminal User Interface for Scimitar](#graphical-and-terminal-user-interface-for-scimitar)
  * [Extend the Blaze math library by data structures suited for sparse solvers, like MUMPS, SuperLU, etc](#extend-the-blaze-math-library-by-data-structures-suited-for-sparse-solvers-like-mumps-superlu-etc)
 * [Domain decomposition and load balancing for a crack and fracture mechanics code](#domain-decomposition-and-load-balancing-for-crack-and-fracture-mechanics-code)
+* [ROCm backend for HPX.Compute](#rocm-backend-for-hpxcompute)
 
 4. ***[Classic Project Ideas (Legacy Projects That Still Need Doing)](#classic-project-ideas)***
  * [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
@@ -134,6 +135,13 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Knowledge Prerequisite:** Vectorization, parallel algorithms.
 * **Mentor:** Marcin Copik (![mcopik](https://cloud.githubusercontent.com/assets/322657/24816196/61cac15c-1b9d-11e7-8264-9a6b09ef7ddf.gif))
 * See [issue #2271 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2271)
+
+### ROCm backend for HPX.Compute
+* **Abstract:** HPX.Compute is a layer on top of HPX which provides a way to distribute work and data for parallel algorithms on accelerators. The existing implementation supports execution on CUDA-enabled GPUs. In this project a ROCm backend for AMD GPUs should be implemented based on the existing CUDA backend. The work could involve either implementing a completely new backend optimized for AMD GPUs or the existing CUDA backend could be ported to use HIP which would allow a single implementation to be used for both AMD and NVidia GPUs. Other tasks involve implementing and testing additional parallel algorithms, implementing a concurrent executor, supporting work dispatch to multiple devices, or optimizing and comparing the performance of different backends.
+* **Difficulty:** Medium-Hard
+* **Expected result:** The backend is comparable with CUDA in terms of supported features and can schedule at least few algorithms, including the index-based parallel for-loop.
+* **Knowledge Prerequisite:** Basic knowledge in CUDA or ROCm, good knowledge in C++.
+* **Mentor:** Mikael Simberg (mikael.simberg@cscs.ch), Thomas Heller (![thom heller](https://cloud.githubusercontent.com/assets/322657/24816200/61dc106a-1b9d-11e7-9464-55257b7072b2.gif))
 
 ### Adding Lustre Backend to hpxio
 * **Abstract:** 
