@@ -2,7 +2,7 @@
 
 1. ***[Introduction](#introduction)***
 2. ***[Requirements](#requirements)***
-3. ***[Vanguard Project Ideas (New or Revamped Ideas for GSOC 2018)](#vanguard-project-ideas)***
+3. ***[Vanguard Project Ideas (New or Revamped Ideas for GSoC 2019)](#vanguard-project-ideas)***
  * [Conflict (range-based) Locks](#conflict-range-based-locks)
  * [Concurrent Data Structure Support](#concurrent-data-structure-support)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
