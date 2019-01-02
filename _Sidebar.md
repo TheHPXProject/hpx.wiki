@@ -14,8 +14,8 @@
   * [[Building HPX on Stampede]]
   * [[Building HPX on Windows]]
 * Google Summer of Code
-  * [[GSoC 2018 Project Ideas]]
-  * [[GSoC 2018 Organization Application]]
+  * [[GSoC 2019 Project Ideas]]
+  * [[GSoC 2019 Organization Application]]
   * [[GSoC Submission Template]]
   * [[Hints for Successful Proposals]]
   * [[GSoC Archive]]
