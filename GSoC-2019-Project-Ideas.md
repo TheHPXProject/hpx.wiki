@@ -10,7 +10,6 @@
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [Dynamic Load Balancing Using HPX Migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
  * [Graphical and Terminal User Interface for Scimitar](#graphical-and-terminal-user-interface-for-scimitar)
- * [Extend the Blaze math library by data structures suited for sparse solvers, like MUMPS, SuperLU, etc](#extend-the-blaze-math-library-by-data-structures-suited-for-sparse-solvers-like-mumps-superlu-etc)
 * [Domain decomposition and load balancing for a crack and fracture mechanics code](#domain-decomposition-and-load-balancing-for-crack-and-fracture-mechanics-code)
 * [ROCm backend for HPX.Compute](#rocm-backend-for-hpxcompute)
 * [Charting Support for HPX OTF2 Trace Visualization](#charting-support-for-hpx-otf2-trace-visualization)
@@ -52,13 +51,6 @@ Students must submit a proposal. A template for the proposal can be found [[here
 We strongly suggest that students interested in developing a proposal for HPX discuss their ideas on the mailing list in order to help refine the requirements and goals. Students who actively discuss projects on the mailing list are also ranked before those that do not.
 
 If the descriptions of these projects seem a little vague... Well, that is intentional. We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community on the HPX mailing list (![hpx-users](https://cloud.githubusercontent.com/assets/322657/24816191/61c0803e-1b9d-11e7-86e3-2dd508380658.gif)) to help identify expectations.
-
-### Extend the Blaze math library by data structures suited for sparse solvers, like MUMPS, SuperLU, etc
-* **Abstract:** The [Blaze](https://bitbucket.org/blaze-lib/blaze) math library is the linear algebra package used in the [Phylanx](https://github.com/STEllAR-GROUP/phylanx) project. It provides unified arithmetics, which means that it is possible to combine dense and sparse arithmetic very conveniently and it uses HPX as parallelization backend. However, the data structures for sparse matrices are currently proprietary and optimized for basic linear algebra. Thus they are unfortunately incompatible with common formats, as for instance CRS or CCS. As there are many common sparse solver libraries that require these classical formats, it is highly desirable to also provide data structures for being able to combine Blaze with these libraries. The task of this project is to extend Blaze by the data structures needed by sparse solvers like MUMPS, SuperLU, etc.
-* **Difficulty:**  Medium
-* **Expected result:** Blaze sparse matrices can be converted to formats required by sparse solvers (e.g. MUMPS, SuperLU, …)
-* **Knowledge Prerequisite:** C++, knowledge about MUMPS and SuperLU, possible other sparse solver libraries.
-* **Mentor:** Klaus Iglberger (![iglberger](https://user-images.githubusercontent.com/3922435/36112956-26bd721e-1023-11e8-97a9-21038f5a2f58.png))
 
 ### Domain decomposition and load balancing for crack and fracture mechanics code
 * **Abstract:** Peridynamics is used to model cracks and fractures in materials. In recent years there have been several numerical approximations proposed for peridynamics. Peridynamics is a nonlocal model, i.e. to compute force/strain/energy at a point, one has to look at the neighbors of a point within a finite radius. A code utilizing the parallel algorithms and futurization within HPX for a single shared memory node is available. This code should be extended with a domain decomposition for computations on several nodes. Here, the challenge would be an efficient load balancing of the domain partitions. In case of damage, the computational costs in the domain where the damage occurs in the material decreases. In this project, an efficient algorithm which detects where the computational costs are decreasing and how to redistribute the domains such that load is balanced should be developed. 
