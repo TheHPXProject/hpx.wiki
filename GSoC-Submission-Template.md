@@ -8,11 +8,11 @@ All Google Summer of Code Submissions should include the following information. 
 * Degree Program (B.Sc., M, Sc., PhD, etc.) 
 * Email: 
 * Homepage: 
+* Github/Bitbucket
 * Availability: 
   * How much time do you plan to spend on your GSoC? 
   * What are your intended start and end dates? 
   * What other factors affect your availability (exams, courses, moving, work, etc.)?
-* Please provide your email address, home mailing address, and phone number. This is a requirement and provides for accountability on both your side and ours. 
  
 ## Background Information
  
@@ -34,6 +34,9 @@ Please rate, from 0 to 5 (0 being no experience, 5 being expert), your knowledge
 * Boost C++ Libraries 
 * Git distributed source code control system
 * CUDA (Only if required by the project)
+* Python (Only if required by the project)
+
+To show your expertise, we kindly ask you to submit a link to a github repo containg a parallel matrix multiplication implemented in HPX and one CMake project file compiling the executable.
 
 What software development environments are you most familiar with (Visual Studio, Eclipse, KDevelop, etc.)?
  
@@ -48,4 +51,4 @@ Your proposal should contain following topics
 
 ## Proposed Milestones and Schedule
  
-Please provide estimated milestones and schedule for completing the proposed work. Your schedule should be align with the time line of Google Summer of Code. Thus, we can see what you will plan to deliver before every evaluation.
+Please provide estimated milestones and schedule for completing the proposed work. Your schedule should be align with the time line of Google Summer of Code. Thus, we can see what you will plan to deliver before every evaluation. Please provide a table listing the proposed milestones and a [Gantt chart](https://en.wikipedia.org/wiki/Gantt_chart) within your proposal.

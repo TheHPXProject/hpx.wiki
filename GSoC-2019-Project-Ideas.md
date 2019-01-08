@@ -37,7 +37,7 @@
  * [Project Template](#project-template)
 
 ## Introduction
-Welcome to the HPX home page for Google Summer of Code (GSoC). This page provides information about student projects, proposal submission templates, advice on writing good proposals, and links to information on getting started writing with HPX. This page is also used to collect project ideas for the Google Summer of Code 2019. [The STE||AR Group](http://stellar.cct.lsu.edu "The STE||AR Group: Systems Technology, Emergent Parallelism, and Algorithm Research") will apply as an organization and our goal is to get at least two students funded.
+Welcome to the HPX home page for Google Summer of Code (GSoC). This page provides information about student projects, proposal submission templates, advice on writing good proposals, and links to information on getting started writing with HPX. This page is also used to collect project ideas for the Google Summer of Code 2019. [The STE||AR Group](http://stellar.cct.lsu.edu "The STE||AR Group: Systems Technology, Emergent Parallelism, and Algorithm Research") will apply as an organization and our goal is to get at least five students funded.
 
 We are looking to fund work on a number of different kinds of proposals (for more details about concrete project ideas, see below):
 * Extensions to existing library features,
