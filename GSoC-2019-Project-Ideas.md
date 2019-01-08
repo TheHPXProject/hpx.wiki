@@ -33,7 +33,6 @@
  * [Port Graph500 to HPX](#port-graph500-to-hpx)
  * [Port Mantevo MiniApps to HPX](#port-mantevo-miniapps-to-hpx)
  * [Create an HPX Communicator for Trilinos Project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
- * [Re-implement `hpx::util::unwrapped`](#re-implement-hpxutilunwrapped)
  * [Project Template](#project-template)
 
 ## Introduction
@@ -53,10 +52,10 @@ We strongly suggest that students interested in developing a proposal for HPX di
 If the descriptions of these projects seem a little vague... Well, that is intentional. We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community on the HPX mailing list (![hpx-users](https://cloud.githubusercontent.com/assets/322657/24816191/61c0803e-1b9d-11e7-86e3-2dd508380658.gif)) to help identify expectations.
 
 ### Domain decomposition and load balancing for crack and fracture mechanics code
-* **Abstract:** Peridynamics is used to model cracks and fractures in materials. In recent years there have been several numerical approximations proposed for peridynamics. Peridynamics is a nonlocal model, i.e. to compute force/strain/energy at a point, one has to look at the neighbors of a point within a finite radius. A code utilizing the parallel algorithms and futurization within HPX for a single shared memory node is available. This code should be extended with a domain decomposition for computations on several nodes. Here, the challenge would be an efficient load balancing of the domain partitions. In case of damage, the computational costs in the domain where the damage occurs in the material decreases. In this project, an efficient algorithm which detects where the computational costs are decreasing and how to redistribute the domains such that load is balanced should be developed. 
-* **Difficulty:** Medium 
-* **Expected result:** 
-1. Extend the existing implementation with domain decomposition for multiple nodes 
+* **Abstract:** Peridynamics is used to model cracks and fractures in materials. In recent years there have been several numerical approximations proposed for peridynamics. Peridynamics is a nonlocal model, i.e. to compute force/strain/energy at a point, one has to look at the neighbors of a point within a finite radius. A code utilizing the parallel algorithms and futurization within HPX for a single shared memory node is available. This code should be extended with a domain decomposition for computations on several nodes. Here, the challenge would be an efficient load balancing of the domain partitions. In case of damage, the computational costs in the domain where the damage occurs in the material decreases. In this project, an efficient algorithm which detects where the computational costs are decreasing and how to redistribute the domains such that load is balanced should be developed.
+* **Difficulty:** Medium
+* **Expected result:**
+1. Extend the existing implementation with domain decomposition for multiple nodes
 2. Provide an efficient load balancing algorithms which redistribute the domains after damage.
 * **Knowledge Prerequisite:** C++, STL
 * **Mentor:** Patrick Diehl (![diehl](https://cloud.githubusercontent.com/assets/322657/24816188/61b68656-1b9d-11e7-852b-84c99d3aea49.gif)), Prashant Jha (![6722ace35608528b1c2128bbba68d6ca](https://user-images.githubusercontent.com/3922435/36113109-a331b08a-1023-11e8-8797-a2db97784d9b.png)
@@ -66,7 +65,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Abstract:** Some multi-threaded algorithms may require resources that must be held using a lock, but the locking mechanism may be range-based rather than absolute. Consider a large array of N items where a task requires some small subset of the items to be locked whilst a a second task requires a second range. If these tasks are placed into a DAG so that task2 can only run once task1 has completed, it will be inefficient when the range of items used by task2 does not overlap the range from task1. When many tasks operate on the range, with randomly overlapping or non-overlapping regions, DAG based task scheduling leads to a highly inefficient strategy. We need a range based lock that can be templated over \<items\> and that can then be locked/unlocked on ranges (of those items) and interact with our future<> based scheduling so that items will become _ready_ when the range they need has no locks outstanding, and so that when a task releases a lock, any other tasks that overlap the range are in turn signaled as possibly ready. (For an example of how this is used in conventional HPC programming, look up Byte Range locks in MPI for Parallel IO to a single file). A successful implementation can be extended to multi-dimensional locking *2D/3D etc, ideally templated over dimensions and types).
 * **Difficulty:** Medium/Hard
 * **Expected result:** A test application that creates arrays of items and randomly assigns tasks to operate on regions of those items with locking and schedules the tasks to operate in a non conflicting way.
-* **Knowledge Prerequisite:** Thread safe programming. Futures. 
+* **Knowledge Prerequisite:** Thread safe programming. Futures.
 * **Mentor:** John Biddiscombe (![biddisco](https://cloud.githubusercontent.com/assets/322657/24816187/61b597a0-1b9d-11e7-86c9-eb44b16ea477.gif))
 
 ### Concurrent Data structure Support
@@ -85,7 +84,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
   other given performance at given time intervals and calculates a histogram for those values.
   This project could be combined with [Add more arithmetic performance counters](#add-more-arithmetic-performance-counters).
 * **Difficulty:** Medium
-* **Expected result:** Implement a functioning performance counter which returns the histogram for any 
+* **Expected result:** Implement a functioning performance counter which returns the histogram for any
   other given performance counter as collected at given time intervals.
 * **Knowledge Prerequisite:** Minimal knowledge of statistical analysis is required.
 * **Mentor:** Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Mikael Simberg (mikael.simberg@cscs.ch)
@@ -104,20 +103,6 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Knowledge Prerequisite:** Minimal knowledge of statistical analysis is required.
 * **Mentor:** Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Marcin Copik (![mcopik](https://cloud.githubusercontent.com/assets/322657/24816196/61cac15c-1b9d-11e7-8264-9a6b09ef7ddf.gif))
 * See [issue #2455 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2455)
-
-### Re-implement `hpx::util::unwrapped`
-* **Abstract:** Our helper facility [`hpx::util::unwrapped`](https://github.com/STEllAR-GROUP/hpx/blob/master/hpx/util/unwrapped.hpp)
-  exposes a couple of undesired problems
-  (see for instance the tickets [#1404](https://github.com/STEllAR-GROUP/hpx/issues/1404),
-  [#1400](https://github.com/STEllAR-GROUP/hpx/issues/1400)), and [#1126](https://github.com/STEllAR-GROUP/hpx/issues/1126).
-  A (partial) re-implementation/refactoring of this facility will help solving these issues.
-* **Difficulty:** Medium/Hard
-* **Expected result:** A new implementation of `hpx::util::unwrapped` which does not expose the
-  problems described and a set of tests verifying it's functionality.
-* **Knowledge Prerequisite:** This project requires sufficient knowledge in using C++ templates and
-  might also require some meta-template programming experience.
-* **Mentor:** Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) 
-* See [issue #2456 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2456)
 
 ### Add Vectorization to `par_unseq` Implementations of Parallel Algorithms
 * **Abstract:** Our parallel algorithms currently don't support the [`par_unseq` execution policy](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.parallel.execution.par_unseq).
@@ -140,7 +125,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 ### Charting Support for HPX OTF2 Trace Visualization
 * **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. The Gantt chart visualization provides difficult information but is quite large, making it difficult to navigate. Integration of this visualization with summary charts, such as histograms which show the distribution of thread types, status, or counter information, could be created to help users understand the global picture of the trace. Through linked (Javascript) interactions, they could help users further filter the trace data to a more manageable, less-cluttered size. Collecting information for these charts will require manipulating the trace file itself (C++). This project will also require some iterations of interface design.
 * **Difficulty:** Medium
-* **Expected result:** The interactive Gantt chart is complimented with interactive histograms which can be queried in dynamic time ranges. 
+* **Expected result:** The interactive Gantt chart is complimented with interactive histograms which can be queried in dynamic time ranges.
 * **Knowledge Prerequisite:** C++, Javascript.
 * **Mentor:** Kate Isaacs (https://raw.githubusercontent.com/wiki/diehlpk/hpx/images/kate.png)
 
@@ -154,7 +139,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 
 
 ### Adding Lustre Backend to hpxio
-* **Abstract:** 
+* **Abstract:**
 [hpxio](https://github.com/STEllAR-GROUP/hpxio) is a side project to HPX which tries to uses HPX’s facilities to achieve asynchronous I/O on top of POSIX libraries as well as [OrangeFS distributed file system](http://www.orangefs.org "OrangeFS Home Page"). [Lustre](http://lustre.org) is parallel distributed file system that is used in many clusters. Adding a Lustre backend to hpxio will be a great addition hpxio since many clusters already use Lustre file system.
 * **Difficulty:** Easy/Medium
 * **Expected result:** hpxio library will be able to lustre file system as backend.
