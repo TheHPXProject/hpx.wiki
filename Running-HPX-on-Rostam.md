@@ -8,7 +8,7 @@ Rostam is a heterogeneous cluster with a wide variety of machine architectures a
   * **lyra**: Two nodes with eight AMD Opteron Processor 8431s (48 cores in total) with 96 GB of RAM each
   * **trillian**: Two nodes with four AMD Opteron Processor 6272s (64 cores in total) with 128 GB of RAM each
   * **sc13**: Two nodes (**carson** and **reno**) with two 10-core Intel Ivybridge CPUs with 128 GB of RAM each. reno has a NVidia K40. Hyper-threading is on for the reno and off for carson.
-* **k40**: **reno**, A node with NVidia K40.
+  * **k40**: **reno**, A node with NVidia K40.
   * **phi**: Nodes with Intel Xeon Phi co-processors, currently **carson** and **reno**. Discontinued, The driver is no longer updated.
   * **cuda**: Nodes with Nvidia GPUs: currently three nodes (**bahram**, **geev**, **reno**, **tycho**)
   * **k80**: **bahram**, A node with two Intel Haswell CPUs (20 cores in total) with 128 GB of memory; Bahram has two NVidia K80s. Hyper-threading is off on this node.
