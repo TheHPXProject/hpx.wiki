@@ -14,6 +14,8 @@
 * [ROCm backend for HPX.Compute](#rocm-backend-for-hpxcompute)
 * [Charting Support for HPX OTF2 Trace Visualization](#charting-support-for-hpx-otf2-trace-visualization)
 * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
+* [Test Framework for Phylanx Algorithms](#test-framework-for-phylanx-algorithms)
+* [Providing a pip package for Phylanx](#providing-a-pip-package-for-phylanx)
 
 4. ***[Classic Project Ideas (Legacy Projects That Still Need Doing)](#classic-project-ideas)***
  * [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
