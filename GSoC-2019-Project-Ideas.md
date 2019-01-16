@@ -51,6 +51,20 @@ We strongly suggest that students interested in developing a proposal for HPX di
 
 If the descriptions of these projects seem a little vague... Well, that is intentional. We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community on the HPX mailing list (![hpx-users](https://cloud.githubusercontent.com/assets/322657/24816191/61c0803e-1b9d-11e7-86e3-2dd508380658.gif)) to help identify expectations.
 
+### Project: Test Framework for Phylanx Algorithms
+* **Abstract:** [Phylanx](http://phylanx.stellar-group.org/) is a platform for computations on distributed arrays for applied statistics and machine learning on commodity cloud systems. Currently, it has optimized implementations for some algorithms. The idea of this project is to apply one of the ALS (Alternating Least Squares), LDA (Latent Dirichlet Allocation) or k-means clustering algorithms on a real-world dataset to make a real-world application (which is not implemented there before). You can find a dataset on Kaggle or use any open dataset.
+* **Difficulty:** Easy-Medium
+* **Expected result:** An integrated [Phylanx](https://github.com/STEllAR-GROUP/phylanx) test for one of the mentioned algorithms on a real-world dataset
+* **Knowledge Prerequisite:** Basic knowledge of Data Science using Python, C++
+* **Mentor:**
+
+### Project: Providing a pip package for Phylanx
+* **Abstract:** Phylanx relies on many external libraries which makes the building process tedious and error prone, especially to the target audience of the software- domain scientist. The goal of this project is to automate the build process of Phylanx by creating distribution package. The distribution package should build and install Phylanx and it's requirements through Python's pip package manager.
+* **Difficulty:** Easy-Medium
+* **Expected result:** Phylanx can be installed vi pip
+* **Knowledge Prerequisite:** Python, CMake
+* **Mentor:** 
+
 ### Domain decomposition and load balancing for crack and fracture mechanics code
 * **Abstract:** Peridynamics is used to model cracks and fractures in materials. In recent years there have been several numerical approximations proposed for peridynamics. Peridynamics is a nonlocal model, i.e. to compute force/strain/energy at a point, one has to look at the neighbors of a point within a finite radius. A code utilizing the parallel algorithms and futurization within HPX for a single shared memory node is available. This code should be extended with a domain decomposition for computations on several nodes. Here, the challenge would be an efficient load balancing of the domain partitions. In case of damage, the computational costs in the domain where the damage occurs in the material decreases. In this project, an efficient algorithm which detects where the computational costs are decreasing and how to redistribute the domains such that load is balanced should be developed.
 * **Difficulty:** Medium
