@@ -1,21 +1,21 @@
 ## Introduction
 
-Rostam is a heterogeneous cluster with a wide variety of machine architectures and has a total of 47 computing nodes.  Rostam uses [SLURM](https://computing.llnl.gov/linux/slurm/) for job scheduling. Rostam's compute nodes are partitioned into the following groups:
+Rostam is a heterogeneous cluster with a wide variety of machine architectures and has a total of 26 computing nodes.  Rostam uses [SLURM](https://computing.llnl.gov/linux/slurm/) for job scheduling. Rostam's compute nodes are partitioned into the following groups:
 
   * **rostam**: All compute nodes
-  * **tycho**: Special purpose node with a K20 and Intel Xeon Phi 7120P accelerator
+  * **k20**: **tycho**, Special purpose node with a K20
   * **ariel**: Two nodes with two Intel Xeon CPU E5-2690s (16 cores in total) with 64 GB of RAM each
-  * **beowulf**: 11 nodes with two Intel Xeon CPU X3430s (4 cores in total) with 12 GB of RAM each
   * **lyra**: Two nodes with eight AMD Opteron Processor 8431s (48 cores in total) with 96 GB of RAM each
   * **trillian**: Two nodes with four AMD Opteron Processor 6272s (64 cores in total) with 128 GB of RAM each
-  * **sc13**: Two nodes (**carson** and **reno**) with two 10-core Intel Ivybridge CPUs with 128 GB of RAM each. Reno has a NVidia K40 and an Intel Xeon Phi 7120P. Carson has 2 Intel Xeon Phi 7120P accelerators installed. Hyper-threading is on for the reno and off for carson.
+  * **sc13**: Two nodes (**carson** and **reno**) with two 10-core Intel Ivybridge CPUs with 128 GB of RAM each. reno has a NVidia K40. Hyper-threading is on for the reno and off for carson.
+* **k40**: **reno**, A node with NVidia K40.
   * **phi**: Nodes with Intel Xeon Phi co-processors, currently **carson** and **reno**. Discontinued, The driver is no longer updated.
-  * **cuda**: Nodes with Nvidia GPUs: currently three nodes (**bahram**, **reno**, **tycho**)
-  * **bahram**: A node with two Intel Haswell CPUs (20 cores in total) with 128 GB of memory; Bahram has two NVidia K80s. Hyper-threading is off on this node.
-  * **ati**: Nodes with AMD/ATI GPU, currently just one node: **geev**, with two Radeon R9 Nano, otherwise the node is identical to **bahram**
+  * **cuda**: Nodes with Nvidia GPUs: currently three nodes (**bahram**, **geev**, **reno**, **tycho**)
+  * **k80**: **bahram**, A node with two Intel Haswell CPUs (20 cores in total) with 128 GB of memory; Bahram has two NVidia K80s. Hyper-threading is off on this node.
+  * **v100**: *geev**, A node with two Intel Haswell CPUs (20 cores in total) with 128 GB of memory; geev has NVidia v100., otherwise the node is identical to **bahram**
   * **sc15**: Two nodes: **bahram** and **geev**
   * **Marvin**: 16 nodes, each with 16 cores and 48GB memory.
-      * **Marvin_HT**: 8 nodes from Marvin nodes that have Hyperthreading enabled.
+      * **Marvin_HT**: 8 nodes from Marvin nodes that have Hyperthreading disabled.
       * **Marvin_NoHT**: 8 nodes from Marvin nodes that have Hyperthreading disabled.
 
 >**Note**
