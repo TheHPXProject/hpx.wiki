@@ -4,7 +4,7 @@
 A fundamental goal of the STE||AR Group is to build an international community of developers focused on improving application scalability. Google Summer of Code has provided us with a platform to reach out across the world and interest young developers in solving the challenges faced by an increasingly parallel world. In the past, we have had great success engaging and nurturing students which has produced several long-term, fruitful relationships. We look forward to the opportunity to engage new students who are interested in tackling programming challenges of the future.
 
 ### How many potential mentors have agreed to mentor this year?
-1-5
+6-10
 
 ### How will you keep mentors engaged with their students?
 Before the program starts, we encourage applicants to discuss their proposals with their potential mentors. This ensures that there is a clear understanding and interest in the project from both parties. Additionally, our mentors are required to get at least a weekly update of the student's progress and upcoming issues. If the mentor does not hear from the student, the mentor is responsible for contacting the student and inquiring what is leading to the lack of communication. The mentor will then, if necessary, try to work with the student to guarantee the success of the project. At the end the mentors do their best to engage students and provide the most convenient atmosphere for the work on the project.
@@ -22,7 +22,7 @@ We have discovered that a major factor that influences whether or not a student 
 Yes
 
 ### Which years did your org participate in GSoC?
-2017, 2016, 2015, 2014
+2018,2017, 2016, 2015, 2014
 
 ### What year was your project started?
 2008
@@ -58,36 +58,26 @@ https://github.com/STEllAR-GROUP
 
 ### Technology Tags
 
- C++, Boost, HPX
+ C++, Boost, python, javascript
 
 ### Topic Tags
 
- Runtime systems, C++ standardization, Algorithms
+algorithms, parallel computing, machine learning, hpc, boost 
 
 ### Ideas list
 
- https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-2017-Project-Ideas
+ https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-2019-Project-Ideas
 
 ### Short Description
 
- HPX is shaking up HPC through a unique combination of C++ language 
-development and parallelism research. Join the STE||AR Group this 
+ HPX is shaking up HPC through a unique combination of C++ language development and parallelism research. Join the STE||AR Group this 
 summer to help push the bar on what's possible.
 
 ### Long Description
 
- The STE||AR Group is an international team of researchers who understand 
-that a new approach to parallel computation is needed.  Our work is crafted 
-around the idea that we need to invent new ways to more efficiently use 
-the resources that we have and use the knowledge that we gain to help 
-guide the creation of the machines of tomorrow.  While we develop several 
-software products, the library which is most heavily developed and core 
-to our team is HPX. 
+ The STE||AR Group is an international team of researchers who understand that a new approach to parallel computation is needed.  Our work is crafted around the idea that we need to invent new ways to more efficiently use the resources that we have and use the knowledge that we gain to help guide the creation of the machines of tomorrow.  While we develop several software products, the library which is most heavily developed and core to our team is HPX. 
 
- HPX (High Performance ParalleX) is a general purpose C++ runtime system 
-for parallel and distributed applications of any scale. It strives to 
-provide a unified programming model which transparently utilizes the 
-available resources to achieve unprecedented levels of scalability.  
+ HPX (High Performance ParalleX) is a general purpose C++ runtime system for parallel and distributed applications of any scale. It strives to provide a unified programming model which transparently utilizes the available resources to achieve unprecedented levels of scalability.  
 This library strictly adheres to the C++11 Standard and leverages the 
 Boost C++ Libraries which makes HPX easy to use, highly optimized, and 
 very portable.  HPX is developed for conventional architectures including 
@@ -104,7 +94,7 @@ that touch our everyday lives.
  If you are looking for a project which incorporates cutting edge HPC 
 research, runtime library development, and C++ standardization check 
 out our [ideas page](https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-2017-Project-Ideas) 
-and contact us either though the #ste||ar channel on IRC (Freenode) 
+and contact us either through the #ste||ar channel on IRC (Freenode) 
 or via an email at <hpx-users@stellar.cct.lsu.edu>
 
 ### Application Instructions
@@ -114,7 +104,7 @@ or via an email at <hpx-users@stellar.cct.lsu.edu>
 
 ### Proposal Tags
 
- HPX, LibGeoDecomp, Parallel Algorithms, Application, Optimization, Library
+ HPX, Machine Learning, Parallel Algorithms, Application, Optimization, Library
 
 ### Chat
 
@@ -127,10 +117,6 @@ or via an email at <hpx-users@stellar.cct.lsu.edu>
 ### General Email
 
  hpx-users@stellar.cct.lsu.edu
-
-### Google+ URL (optional)
-
- N/A
 
 ### Twitter URL (optional)
 
