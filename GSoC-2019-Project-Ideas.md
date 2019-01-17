@@ -103,7 +103,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Expected result:** Implement a functioning performance counter which returns the histogram for any
   other given performance counter as collected at given time intervals.
 * **Knowledge Prerequisite:** Minimal knowledge of statistical analysis is required.
-* **Mentor:** Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Mikael Simberg ([mikael simberg]!())
+* **Mentor:** Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Mikael Simberg ([mikael simberg]!(https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael.png))
 * See [issue #2237 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2327)
 
 ### Add More Arithmetic Performance Counters
@@ -136,7 +136,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Difficulty:** Medium-Hard
 * **Expected result:** The backend is comparable with CUDA in terms of supported features and can schedule at least few algorithms, including the index-based parallel for-loop.
 * **Knowledge Prerequisite:** Basic knowledge in CUDA or ROCm, good knowledge in C++.
-* **Mentor:** Mikael Simberg (mikael.simberg@cscs.ch), Thomas Heller (![thom heller](https://cloud.githubusercontent.com/assets/322657/24816200/61dc106a-1b9d-11e7-9464-55257b7072b2.gif))
+* **Mentor:** Mikael Simberg ([mikael simberg]!(https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael.png)), Thomas Heller (![thom heller](https://cloud.githubusercontent.com/assets/322657/24816200/61dc106a-1b9d-11e7-9464-55257b7072b2.gif))
 
 ### Charting Support for HPX OTF2 Trace Visualization
 * **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. The Gantt chart visualization provides difficult information but is quite large, making it difficult to navigate. Integration of this visualization with summary charts, such as histograms which show the distribution of thread types, status, or counter information, could be created to help users understand the global picture of the trace. Through linked (Javascript) interactions, they could help users further filter the trace data to a more manageable, less-cluttered size. Collecting information for these charts will require manipulating the trace file itself (C++). This project will also require some iterations of interface design.
@@ -174,7 +174,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Difficulty:** Easy
 * **Expected result:** Augment CSV files with user defined parameters and fix hpx-counters for multiple OS threads and interval, perform statistics and plot capabilites.
 * **Knowledge Prerequisite:** familiarity and willingness to work with C++, python and pandas
-* **Mentors:** Bibek Wagle (![Bibek Wagle](https://raw.githubusercontent.com/justwagle/justwagle.github.io/master/email.png)) , Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Mikael Simberg (mikael.simberg@cscs.ch)
+* **Mentors:** Bibek Wagle (![Bibek Wagle](https://raw.githubusercontent.com/justwagle/justwagle.github.io/master/email.png)) , Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Mikael Simberg ([mikael simberg]!(https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael.png))
 
 ### Create A Parcelport Based on WebSockets
 * **Abstract:** Create a new parcelport which is based on WebSockets. The [WebSockets++](http://www.zaphoyd.com/websocketpp "C++ WebSocket Client/Server Library") library seems to be a perfect starting point to avoid having to dig into the WebSocket protocol too deeply.
