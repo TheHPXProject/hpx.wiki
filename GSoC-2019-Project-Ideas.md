@@ -74,7 +74,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 1. Extend the existing implementation with domain decomposition for multiple nodes
 2. Provide an efficient load balancing algorithms which redistribute the domains after damage.
 * **Knowledge Prerequisite:** C++, STL
-* **Mentor:** Patrick Diehl (![diehl](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael.png)), Prashant Jha (![6722ace35608528b1c2128bbba68d6ca](https://user-images.githubusercontent.com/3922435/36113109-a331b08a-1023-11e8-8797-a2db97784d9b.png)
+* **Mentor:** Patrick Diehl (![diehl](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/patrick.png)), Prashant Jha (![6722ace35608528b1c2128bbba68d6ca](https://user-images.githubusercontent.com/3922435/36113109-a331b08a-1023-11e8-8797-a2db97784d9b.png)
 ), and Robert Lipton
 
 ### Conflict (Range-Based) Locks
