@@ -103,7 +103,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Expected result:** Implement a functioning performance counter which returns the histogram for any
   other given performance counter as collected at given time intervals.
 * **Knowledge Prerequisite:** Minimal knowledge of statistical analysis is required.
-* **Mentor:** Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Mikael Simberg (mikael.simberg@cscs.ch)
+* **Mentor:** Hartmut Kaiser (![hartmut kaiser](https://cloud.githubusercontent.com/assets/322657/24816192/61c1473a-1b9d-11e7-8cb7-60ecc98134b3.gif)) and Mikael Simberg ([mikael simberg]!())
 * See [issue #2237 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2327)
 
 ### Add More Arithmetic Performance Counters
