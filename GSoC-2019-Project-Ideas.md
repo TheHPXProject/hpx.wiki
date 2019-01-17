@@ -58,14 +58,14 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Difficulty:** Easy-Medium
 * **Expected result:** An integrated [Phylanx](https://github.com/STEllAR-GROUP/phylanx) test for one of the mentioned algorithms on a real-world dataset
 * **Knowledge Prerequisite:** Basic knowledge of Data Science using Python, C++
-* **Mentor:**
+* **Mentor:** Bita Hasheminezhad (![bita](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/bita.png))
 
 ### Providing a pip package for Phylanx
 * **Abstract:** Phylanx relies on many external libraries which makes the building process tedious and error prone, especially to the target audience of the software- domain scientist. The goal of this project is to automate the build process of Phylanx by creating distribution package. The distribution package should build and install Phylanx and it's requirements through Python's pip package manager.
 * **Difficulty:** Easy-Medium
 * **Expected result:** Phylanx can be installed vi pip
 * **Knowledge Prerequisite:** Python, CMake
-* **Mentor:** 
+* **Mentor:** Patrick Diehl (![diehl](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/patrick.png))
 
 ### Domain decomposition and load balancing for crack and fracture mechanics code
 * **Abstract:** Peridynamics is used to model cracks and fractures in materials. In recent years there have been several numerical approximations proposed for peridynamics. Peridynamics is a nonlocal model, i.e. to compute force/strain/energy at a point, one has to look at the neighbors of a point within a finite radius. A code utilizing the parallel algorithms and futurization within HPX for a single shared memory node is available. This code should be extended with a domain decomposition for computations on several nodes. Here, the challenge would be an efficient load balancing of the domain partitions. In case of damage, the computational costs in the domain where the damage occurs in the material decreases. In this project, an efficient algorithm which detects where the computational costs are decreasing and how to redistribute the domains such that load is balanced should be developed.
@@ -74,7 +74,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 1. Extend the existing implementation with domain decomposition for multiple nodes
 2. Provide an efficient load balancing algorithms which redistribute the domains after damage.
 * **Knowledge Prerequisite:** C++, STL
-* **Mentor:** Patrick Diehl (![diehl](https://cloud.githubusercontent.com/assets/322657/24816188/61b68656-1b9d-11e7-852b-84c99d3aea49.gif)), Prashant Jha (![6722ace35608528b1c2128bbba68d6ca](https://user-images.githubusercontent.com/3922435/36113109-a331b08a-1023-11e8-8797-a2db97784d9b.png)
+* **Mentor:** Patrick Diehl (![diehl](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael.png)), Prashant Jha (![6722ace35608528b1c2128bbba68d6ca](https://user-images.githubusercontent.com/3922435/36113109-a331b08a-1023-11e8-8797-a2db97784d9b.png)
 ), and Robert Lipton
 
 ### Conflict (Range-Based) Locks
