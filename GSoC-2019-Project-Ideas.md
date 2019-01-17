@@ -143,7 +143,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Difficulty:** Medium
 * **Expected result:** The interactive Gantt chart is complimented with interactive histograms which can be queried in dynamic time ranges.
 * **Knowledge Prerequisite:** C++, Javascript.
-* **Mentor:** Kate Isaacs (https://raw.githubusercontent.com/wiki/diehlpk/hpx/images/kate.png)
+* **Mentor:** Kate Isaacs (![kate](https://raw.githubusercontent.com/wiki/diehlpk/hpx/images/kate.png))
 
 
 ### Large File Support for HPX OTF2 Trace Visualization
@@ -151,7 +151,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Difficulty:** Medium
 * **Expected result:** Files requiring more memory than a single machine can be run from that machine. The time from program-start to visualization is decreased due to the use of large file features.
 * **Knowledge Prerequisite:** C++, Javascript.
-* **Mentor:** Kate Isaacs ((https://raw.githubusercontent.com/wiki/diehlpk/hpx/images/kate.png)
+* **Mentor:** Kate Isaacs (![kate](https://raw.githubusercontent.com/wiki/diehlpk/hpx/images/kate.png)
 
 
 ### Adding Lustre Backend to hpxio
