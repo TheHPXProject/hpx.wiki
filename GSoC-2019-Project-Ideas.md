@@ -53,15 +53,28 @@ We strongly suggest that students interested in developing a proposal for HPX di
 
 If the descriptions of these projects seem a little vague... Well, that is intentional. We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community on the HPX mailing list (![hpx-users](https://cloud.githubusercontent.com/assets/322657/24816191/61c0803e-1b9d-11e7-86e3-2dd508380658.gif)) to help identify expectations.
 
+
+### Optimizers implementation for Phylanx
+
+Abstract: [Phylanx](http://phylanx.stellar-group.org/) is a platform for computations on distributed arrays for applied statistics and machine learning on commodity cloud systems. This project will require the student to implement at least three of the following optimizers for [Phylanx](https://github.com/STEllAR-GROUP/phylanx):
+
+Stochastic gradient descent, RMSProp, Adagrad, Adadelta, Adam, Adamax and Nesterov Adam optimizers.
+
+Difficulty: Medium-Hard
+Expected result: Performance results with the implemented optimizers.
+Knowledge Prerequisite: C++, Python
+Mentor: Bita Hasheminezhad (![bita](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/bita.png))
+, Bibek Wagle.
+
 ### Test Framework for Phylanx Algorithms
 * **Abstract:** [Phylanx](http://phylanx.stellar-group.org/) is a platform for computations on distributed arrays for applied statistics and machine learning on commodity cloud systems. Currently, it has optimized implementations for some algorithms. The idea of this project is to apply one of the ALS (Alternating Least Squares), LDA (Latent Dirichlet Allocation) or k-means clustering algorithms on a real-world dataset to make a real-world application (which is not implemented there before). You can find a dataset on Kaggle or use any open dataset.
 * **Difficulty:** Easy-Medium
 * **Expected result:** An integrated [Phylanx](https://github.com/STEllAR-GROUP/phylanx) test for one of the mentioned algorithms on a real-world dataset
 * **Knowledge Prerequisite:** Basic knowledge of Data Science using Python, C++
-* **Mentor:** Bita Hasheminezhad (![bita](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/bita.png))
+* **Mentor:** Bita Hasheminezhad (![bita](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/bita.png)), Bibek Wagle (![Bibek Wagle](https://raw.githubusercontent.com/justwagle/justwagle.github.io/master/email.png))
 
 ### Providing a pip package for Phylanx
-* **Abstract:** Phylanx relies on many external libraries which makes the building process tedious and error prone, especially to the target audience of the software- domain scientist. The goal of this project is to automate the build process of Phylanx by creating distribution package. The distribution package should build and install Phylanx and it's requirements through Python's pip package manager.
+* **Abstract:** Phylanx relies on many external libraries which makes the building process tedious and error prone, especially to the target audience of the software- domain scientist. The goal of this project is to automate the build process of Phylanx by creating a distribution package. The distribution package should build and install Phylanx and it's requirements through Python's pip package manager.
 * **Difficulty:** Easy-Medium
 * **Expected result:** Phylanx can be installed vi pip
 * **Knowledge Prerequisite:** Python, CMake
@@ -78,9 +91,9 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 ), and Robert Lipton
 
 ### Conflict (Range-Based) Locks
-* **Abstract:** Some multi-threaded algorithms may require resources that must be held using a lock, but the locking mechanism may be range-based rather than absolute. Consider a large array of N items where a task requires some small subset of the items to be locked whilst a a second task requires a second range. If these tasks are placed into a DAG so that task2 can only run once task1 has completed, it will be inefficient when the range of items used by task2 does not overlap the range from task1. When many tasks operate on the range, with randomly overlapping or non-overlapping regions, DAG based task scheduling leads to a highly inefficient strategy. We need a range based lock that can be templated over \<items\> and that can then be locked/unlocked on ranges (of those items) and interact with our future<> based scheduling so that items will become _ready_ when the range they need has no locks outstanding, and so that when a task releases a lock, any other tasks that overlap the range are in turn signaled as possibly ready. (For an example of how this is used in conventional HPC programming, look up Byte Range locks in MPI for Parallel IO to a single file). A successful implementation can be extended to multi-dimensional locking *2D/3D etc, ideally templated over dimensions and types).
+* **Abstract:** Some multi-threaded algorithms may require resources that must be held using a lock, but the locking mechanism may be range-based rather than absolute. Consider a large array of N items where a task requires some small subset of the items to be locked whilst a second task requires a second range. If these tasks are placed into a DAG so that task2 can only run once task1 has completed, it will be inefficient when the range of items used by task2 does not overlap the range from task1. When many tasks operate on the range, with randomly overlapping or non-overlapping regions, DAG based task scheduling leads to a highly inefficient strategy. We need a range based lock that can be templated over \<items\> and that can then be locked/unlocked on ranges (of those items) and interact with our future<> based scheduling so that items will become _ready_ when the range they need has no locks outstanding, and so that when a task releases a lock, any other tasks that overlap the range are in turn signaled as possibly ready. (For an example of how this is used in conventional HPC programming, look up Byte Range locks in MPI for Parallel IO to a single file). A successful implementation can be extended to multi-dimensional locking *2D/3D etc, ideally templated over dimensions and types).
 * **Difficulty:** Medium/Hard
-* **Expected result:** A test application that creates arrays of items and randomly assigns tasks to operate on regions of those items with locking and schedules the tasks to operate in a non conflicting way.
+* **Expected result:** A test application that creates arrays of items and randomly assigns tasks to operate on regions of those items with locking and schedules the tasks to operate in a non-conflicting way.
 * **Knowledge Prerequisite:** Thread safe programming. Futures.
 * **Mentor:** John Biddiscombe (![biddisco](https://cloud.githubusercontent.com/assets/322657/24816187/61b597a0-1b9d-11e7-86c9-eb44b16ea477.gif))
 
@@ -94,8 +107,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 
 ### Create Generic Histogram Performance Counter
 * **Abstract:** HPX supports [performance counters](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.manual.performance_counters) that return a set of values for each invocation.
-  We have used this to implement performance counters collecting histograms for various characteristics
-  related to parcel coalescing (such as the histogram of the time intervals between parcels). The idea of
+  We have used this to implement performance counters collecting histograms for various characteristics related to parcel coalescing (such as the histogram of the time intervals between parcels). The idea of
   this project is to create a general purpose performance counter which collects the value of any
   other given performance at given time intervals and calculates a histogram for those values.
   This project could be combined with [Add more arithmetic performance counters](#add-more-arithmetic-performance-counters).
