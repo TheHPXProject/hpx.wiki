@@ -58,11 +58,10 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 ### Optimizers implementation for Phylanx
 
 * **Abstract:** [Phylanx](http://phylanx.stellar-group.org/) is a platform for computations on distributed arrays for applied statistics and machine learning on commodity cloud systems. This project will require the student to implement at least three of the following optimizers for [Phylanx](https://github.com/STEllAR-GROUP/phylanx):
-
 Stochastic gradient descent, RMSProp, Adagrad, Adadelta, Adam, Adamax and Nesterov Adam optimizers.
 
 * **Difficulty:** Medium-Hard
-Expected result: Performance results with the implemented optimizers.
+* **Expected result:** Performance results with the implemented optimizers.
 * **Knowledge Prerequisite:** C++, Python
 * **Mentor:** Bita Hasheminezhad (![bita](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/bita.png)),
 Bibek Wagle (![Bibek Wagle](https://raw.githubusercontent.com/justwagle/justwagle.github.io/master/email.png))
