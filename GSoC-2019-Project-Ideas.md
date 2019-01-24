@@ -57,22 +57,22 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 
 ### Optimizers implementation for Phylanx
 
-Abstract: [Phylanx](http://phylanx.stellar-group.org/) is a platform for computations on distributed arrays for applied statistics and machine learning on commodity cloud systems. This project will require the student to implement at least three of the following optimizers for [Phylanx](https://github.com/STEllAR-GROUP/phylanx):
+* **Abstract:** [Phylanx](http://phylanx.stellar-group.org/) is a platform for computations on distributed arrays for applied statistics and machine learning on commodity cloud systems. This project will require the student to implement at least three of the following optimizers for [Phylanx](https://github.com/STEllAR-GROUP/phylanx):
 
 Stochastic gradient descent, RMSProp, Adagrad, Adadelta, Adam, Adamax and Nesterov Adam optimizers.
 
-Difficulty: Medium-Hard
+* **Difficulty:** Medium-Hard
 Expected result: Performance results with the implemented optimizers.
-Knowledge Prerequisite: C++, Python
-Mentor: Bita Hasheminezhad (![bita](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/bita.png))
-, Bibek Wagle.
+* **Knowledge Prerequisite:** C++, Python
+* **Mentor:** Bita Hasheminezhad (![bita](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/bita.png)),
+Bibek Wagle (![Bibek Wagle](https://raw.githubusercontent.com/justwagle/justwagle.github.io/master/email.png))
 
 ### Test Framework for Phylanx Algorithms
 * **Abstract:** [Phylanx](http://phylanx.stellar-group.org/) is a platform for computations on distributed arrays for applied statistics and machine learning on commodity cloud systems. Currently, it has optimized implementations for some algorithms. The idea of this project is to apply one of the ALS (Alternating Least Squares), LDA (Latent Dirichlet Allocation) or k-means clustering algorithms on a real-world dataset to make a real-world application (which is not implemented there before). You can find a dataset on Kaggle or use any open dataset.
 * **Difficulty:** Easy-Medium
 * **Expected result:** An integrated [Phylanx](https://github.com/STEllAR-GROUP/phylanx) test for one of the mentioned algorithms on a real-world dataset
 * **Knowledge Prerequisite:** Basic knowledge of Data Science using Python, C++
-* **Mentor:** Bita Hasheminezhad (![bita](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/bita.png)), Bibek Wagle (![Bibek Wagle](https://raw.githubusercontent.com/justwagle/justwagle.github.io/master/email.png))
+* **Mentor:** Bita Hasheminezhad (![bita](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/bita.png))
 
 ### Providing a pip package for Phylanx
 * **Abstract:** Phylanx relies on many external libraries which makes the building process tedious and error prone, especially to the target audience of the software- domain scientist. The goal of this project is to automate the build process of Phylanx by creating a distribution package. The distribution package should build and install Phylanx and it's requirements through Python's pip package manager.
