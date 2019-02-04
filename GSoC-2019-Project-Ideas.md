@@ -17,6 +17,7 @@
 * [Test Framework for Phylanx Algorithms](#test-framework-for-phylanx-algorithms)
 * [Providing a pip package for Phylanx](#providing-a-pip-package-for-phylanx)
 * [Optimizer implementation for Phylanx](#optimizers-implementation-for-phylanx)
+* [Modularization of HPX](#modularization-of-hpx)
 
 4. ***[Classic Project Ideas (Legacy Projects That Still Need Doing)](#classic-project-ideas)***
  * [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
@@ -308,11 +309,18 @@ this project is to explore one of these and implement a parcelport using it.
 * **Knowledge Prerequisite:** Basic knowledge on virtualization (e.g. [libvirt](https://libvirt.org "libvirt: The virtualization API")), software engineering and scripting language(s) - e.g., Python
 * **Mentor:** Alexander Ditter (![alexander ditter](https://cloud.githubusercontent.com/assets/322657/24816185/61b3c3ee-1b9d-11e7-9468-939bd6bfa18d.gif))
 
+### Modularization of HPX
+* **Abstract:** HPX is currently built (mostly) as a single, monolithic library with strong dependencies between modules. For the long-term sustainability of HPX it would be important to untangle those dependencies to ensure that modules don't have unnecessary dependencies. This would allow users to more selectively use parts of the HPX project, and allow developers to more easily test and develop new functionality. Work has been started to separate HPX into smaller modules (https://github.com/STEllAR-GROUP/hpx/issues/3636), and this project would continue from there. This project can be tuned from easy (simply separating parts of HPX into separate modules) to difficult (restructuring HPX to be easier to manage).
+* **Difficulty:** Easy-Hard
+* **Expected result:** Ideally all of HPX split into suitable modules but
+* **Knowledge Prerequisite:** CMake and C++ 
+* **Mentor:**  Mikael Simberg (![mikael simberg](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael.png)) and  Thomas Heller (![thom heller](https://cloud.githubusercontent.com/assets/322657/24816200/61dc106a-1b9d-11e7-9464-55257b7072b2.gif))
+
 * * *
 
 ### Project: Template
 * **Abstract:**
 * **Difficulty:**
 * **Expected result:**
-* **Knowledge Prerequisite:**
+* **Knowledge Prerequisite:** 
 * **Mentor:**
