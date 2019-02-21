@@ -18,6 +18,7 @@
 * [Providing a pip package for Phylanx](#providing-a-pip-package-for-phylanx)
 * [Optimizer implementation for Phylanx](#optimizers-implementation-for-phylanx)
 * [Modularization of HPX](#modularization-of-hpx)
+* [Working on Blaze Tensor](#blaze-tensor)
 
 4. ***[Classic Project Ideas (Legacy Projects That Still Need Doing)](#classic-project-ideas)***
  * [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
@@ -309,6 +310,13 @@ this project is to explore one of these and implement a parcelport using it.
 * **Expected result:** Ideally all of HPX split into suitable modules but
 * **Knowledge Prerequisite:** CMake and C++ 
 * **Mentor:**  Mikael Simberg (![mikael%20simberg](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael%20simberg.png)) and  Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
+
+### Working on Blaze Tensor
+* **Abstract:** [Blaze Tensor](https://github.com/STEllAR-GROUP/blaze_tensor) implements 3D data structures (tensors) that integrate well with the [Blaze library](https://bitbucket.org/blaze-lib/blaze/src). From the Blaze website: Blaze is an open-source, high-performance C++ math library for dense and sparse arithmetic. With its state-of-the-art Smart Expression Template implementation Blaze combines the elegance and ease of use of a domain-specific language with HPC-grade performance, making it one of the most intuitive and fastest C++ math libraries available. Blaze Tensor follows the design goals of Blaze, so all of the above applies to it as well. There are many tasks one could work on for Blaze Tensor. For an initial list, [please see here](https://github.com/STEllAR-GROUP/blaze_tensor/issues/2).
+* **Difficulty:** Medium-Hard
+* **Expected result:** Finish implementation (and corresponding doxygen based API documentation) for the selected set of features
+* **Knowledge Prerequisite:** CMake and C++ 
+* **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 
 * * *
 
