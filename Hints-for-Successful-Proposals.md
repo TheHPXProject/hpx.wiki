@@ -8,7 +8,7 @@ Students who will have the best chances to get awarded engage the community - pa
  
 Writing good proposals can be difficult and takes practice. Remember to be precise, concise, and professional in your proposal.
 
-* Write Precisely - Be very specific about the project you are proposing. Don't be vague. Say what you're proposing to do early the text of your submission. Demonstrate that you understand the requirements, design space, and solution space of you proposal by seeing what others have done before. Including notes on related projects and their potential impact on your work will convince
+* Write Precisely - Be very specific about the project you are proposing. Don't be vague. Say what you're proposing to do early in the text of your submission. Demonstrate that you understand the requirements, design space, and solution space of you proposal by seeing what others have done before. Including notes on related projects and their potential impact on your work will convince
 * Write Concisely - Only write about the work you are proposing to do and work related to your proposal. Telling us that you placed highly in a programming competition doesn't necessarily demonstrate your qualifications with respect to your project.
 * Write Professionally - Writing a GSoC proposal is no different than applying for a job. Emoticons do not belong in job applications.
  
