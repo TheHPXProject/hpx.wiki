@@ -46,7 +46,7 @@ https://github.com/STEllAR-GROUP
 
 ### Logo
 
- ![STE||AR-Group](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/stellar256px.png | width=100)
+ <img src="https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/stellar256px.png" width="256" title="STE||AR-Group">
 
 ### Primary Open Source License
 
