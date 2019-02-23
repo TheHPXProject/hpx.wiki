@@ -22,7 +22,7 @@ We have discovered that a major factor that influences whether or not a student 
 Yes
 
 ### Which years did your org participate in GSoC?
-2018,2017, 2016, 2015, 2014
+2018, 2017, 2016, 2015, 2014
 
 ### What year was your project started?
 2008
