@@ -6,20 +6,18 @@
  * [Conflict (range-based) Locks](#conflict-range-based-locks)
  * [Concurrent Data Structure Support](#concurrent-data-structure-support)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
- * [Add More Arithmetic Performance Counters](#add-more-arithmetic-performance-counters)
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
- * [Dynamic Load Balancing Using HPX Migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
  * [Graphical and Terminal User Interface for Scimitar](#graphical-and-terminal-user-interface-for-scimitar)
-* [Domain decomposition and load balancing for a crack and fracture mechanics code](#domain-decomposition-and-load-balancing-for-crack-and-fracture-mechanics-code)
-* [ROCm backend for HPX.Compute](#rocm-backend-for-hpxcompute)
-* [Charting Support for HPX OTF2 Trace Visualization](#charting-support-for-hpx-otf2-trace-visualization)
-* [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
-* [Test Framework for Phylanx Algorithms](#test-framework-for-phylanx-algorithms)
-* [Providing a pip package for Phylanx](#providing-a-pip-package-for-phylanx)
-* [Optimizer implementation for Phylanx](#optimizers-implementation-for-phylanx)
-* [Modularization of HPX](#modularization-of-hpx)
-* [Working on Blaze Tensor](#working-on-blaze-tensor)
-* [Parallel Algorithms and Ranges](#parallel-algorithms-and-ranges)
+ * [Domain decomposition and load balancing for a crack and fracture mechanics code](#domain-decomposition-and-load-balancing-for-crack-and-fracture-mechanics-code)
+ * [Charting Support for HPX OTF2 Trace Visualization](#charting-support-for-hpx-otf2-trace-visualization)
+ * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
+ * [Test Framework for Phylanx Algorithms](#test-framework-for-phylanx-algorithms)
+ * [Providing a pip package for Phylanx](#providing-a-pip-package-for-phylanx)
+ * [Optimizer implementation for Phylanx](#optimizers-implementation-for-phylanx)
+ * [Modularization of HPX](#modularization-of-hpx)
+ * [Working on Blaze Tensor](#working-on-blaze-tensor)
+ * [Parallel Algorithms and Ranges](#parallel-algorithms-and-ranges)
+ * [Range based Parallel Algorithms](#range-based-parallel-algorithms)
 
 4. ***[Classic Project Ideas (Legacy Projects That Still Need Doing)](#classic-project-ideas)***
  * [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
@@ -39,6 +37,9 @@
  * [Port Graph500 to HPX](#port-graph500-to-hpx)
  * [Port Mantevo MiniApps to HPX](#port-mantevo-miniapps-to-hpx)
  * [Create an HPX Communicator for Trilinos Project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
+ * [Dynamic Load Balancing Using HPX Migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
+ * [ROCm backend for HPX.Compute](#rocm-backend-for-hpxcompute)
+ * [Add More Arithmetic Performance Counters](#add-more-arithmetic-performance-counters)
  * [Project Template](#project-template)
 
 ## Introduction
@@ -323,6 +324,13 @@ this project is to explore one of these and implement a parcelport using it.
 * **Abstract:** Our parallel algorithms currently expect for the begin iterators to have the same type as the corresponding end iterators. The latest changes to the C++ Standard allow for those to be different. This enables the use of the algorithms with more general range abstractions (i.e. begin-iterator/sentinel pairs such as C-style strings). We have created a list of algorithms that need to be changed to support different types for the begin/end iterator pairs ([see here](https://github.com/STEllAR-GROUP/hpx/issues/3646)). There you can also see what algorithms have already been adapted, which may help in understanding the task.
 * **Difficulty:** Medium-Hard
 * **Expected result:** Make as many parallel algorithms as possible compatible with ranges
+* **Knowledge Prerequisite:** CMake and C++ 
+* **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
+
+### Range based Parallel Algorithms
+* **Abstract:** This project is different from the project [Parallel Algorithms and Ranges](#parallel-algorithms-and-ranges) as it does not require to modify the existing iterator-based parallel algorithms but requires to create new algorithm implementations that expose a range based interface as proposed by the [Ranges-TS](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4685.pdf). We have already added several range-based parallel algorithms, but many are still missing (see [here](https://github.com/STEllAR-GROUP/hpx/issues/1668) for a list of what algorithms require work). Usually, the range-based algorithms are almost trivial to implement as they can just forward to the existing iterator-based versions, especially after those have been adapted to support ranges (see [Parallel Algorithms and Ranges](#parallel-algorithms-and-ranges)).
+* **Difficulty:** Medium-Hard
+* **Expected result:** Implement as many range-based parallel algorithms as possible
 * **Knowledge Prerequisite:** CMake and C++ 
 * **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 
