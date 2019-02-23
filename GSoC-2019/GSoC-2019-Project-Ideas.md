@@ -19,6 +19,7 @@
 * [Optimizer implementation for Phylanx](#optimizers-implementation-for-phylanx)
 * [Modularization of HPX](#modularization-of-hpx)
 * [Working on Blaze Tensor](#blaze-tensor)
+* [Parallel Algorithms and Ranges](#parallel-algorithms-ranges)
 
 4. ***[Classic Project Ideas (Legacy Projects That Still Need Doing)](#classic-project-ideas)***
  * [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
@@ -315,6 +316,13 @@ this project is to explore one of these and implement a parcelport using it.
 * **Abstract:** [Blaze Tensor](https://github.com/STEllAR-GROUP/blaze_tensor) implements 3D data structures (tensors) that integrate well with the [Blaze library](https://bitbucket.org/blaze-lib/blaze/src). From the Blaze website: Blaze is an open-source, high-performance C++ math library for dense and sparse arithmetic. With its state-of-the-art Smart Expression Template implementation Blaze combines the elegance and ease of use of a domain-specific language with HPC-grade performance, making it one of the most intuitive and fastest C++ math libraries available. Blaze Tensor follows the design goals of Blaze, so all of the above applies to it as well. There are many tasks one could work on for Blaze Tensor. For an initial list, [please see here](https://github.com/STEllAR-GROUP/blaze_tensor/issues/2).
 * **Difficulty:** Medium-Hard
 * **Expected result:** Finish implementation (and corresponding doxygen based API documentation) for the selected set of features
+* **Knowledge Prerequisite:** CMake and C++ 
+* **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
+
+### Parallel Algorithms and Ranges
+* **Abstract:** Our parallel algorithms currently expect for the begin iterators to have the same type as the corresponding end iterators. The latest changes to the C++ Standard allow for those to be different. This enables the use of the algorithms with more general range abstractions (i.e. begin-iterator/sentinel pairs such as C-style strings). We have created a list of algorithms that need to be changed to support different types for the begin/end iterator pairs ([see here](https://github.com/STEllAR-GROUP/hpx/issues/3646)). There you can also see what algorithms have already been adapted, which may help in understanding the task.
+* **Difficulty:** Medium-Hard
+* **Expected result:** Make as many parallel algorithms as possible compatible with ranges
 * **Knowledge Prerequisite:** CMake and C++ 
 * **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 
