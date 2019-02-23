@@ -18,8 +18,8 @@
 * [Providing a pip package for Phylanx](#providing-a-pip-package-for-phylanx)
 * [Optimizer implementation for Phylanx](#optimizers-implementation-for-phylanx)
 * [Modularization of HPX](#modularization-of-hpx)
-* [Working on Blaze Tensor](#blaze-tensor)
-* [Parallel Algorithms and Ranges](#parallel-algorithms-ranges)
+* [Working on Blaze Tensor](#workin-on-blaze-tensor)
+* [Parallel Algorithms and Ranges](#parallel-algorithms-and-ranges)
 
 4. ***[Classic Project Ideas (Legacy Projects That Still Need Doing)](#classic-project-ideas)***
  * [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
