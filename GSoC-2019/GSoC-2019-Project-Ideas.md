@@ -18,6 +18,7 @@
  * [Working on Blaze Tensor](#working-on-blaze-tensor)
  * [Parallel Algorithms and Ranges](#parallel-algorithms-and-ranges)
  * [Range based Parallel Algorithms](#range-based-parallel-algorithms)
+ * [Implement missing Parallel Algorithms](#implement-missing-parallel-algorithms)
 
 4. ***[Classic Project Ideas (Legacy Projects That Still Need Doing)](#classic-project-ideas)***
  * [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
@@ -331,6 +332,13 @@ this project is to explore one of these and implement a parcelport using it.
 * **Abstract:** This project is different from the project [Parallel Algorithms and Ranges](#parallel-algorithms-and-ranges) as it does not require to modify the existing iterator-based parallel algorithms but requires to create new algorithm implementations that expose a range based interface as proposed by the [Ranges-TS](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4685.pdf). We have already added several range-based parallel algorithms, but many are still missing (see [here](https://github.com/STEllAR-GROUP/hpx/issues/1668) for a list of what algorithms require work). Usually, the range-based algorithms are almost trivial to implement as they can just forward to the existing iterator-based versions, especially after those have been adapted to support ranges (see [Parallel Algorithms and Ranges](#parallel-algorithms-and-ranges)).
 * **Difficulty:** Easy-Medium
 * **Expected result:** Implement as many range-based parallel algorithms as possible
+* **Knowledge Prerequisite:** CMake and C++ 
+* **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
+
+### Implement missing Parallel Algorithms
+* **Abstract:** C++17 has added a set of [parallel algorithms](https://en.cppreference.com/w/cpp/algorithm) to the standard library. In HPX we have implemented almost all of those, however we still miss a handful. Please see the corresponding [ticket](https://github.com/STEllAR-GROUP/hpx/issues/1141) that lists the algorithms that have been implemented and those that are still up for grabs. For this project a student would work on implementing one or more of the remaining parallel algorithms in HPX. 
+* **Difficulty:** Medium-Hard
+* **Expected result:** Implement some or all of the missing parallel algorithms
 * **Knowledge Prerequisite:** CMake and C++ 
 * **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 
