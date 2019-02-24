@@ -21,7 +21,7 @@
 
 6. Install boost (This may take a long time ~ 2hrs).
 ```
-> .\vcpkg.exe install hwloc:x64-windows
+> .\vcpkg.exe install boost:x64-windows
 ```
 
 7. Clone HPX
