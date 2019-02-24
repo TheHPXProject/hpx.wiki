@@ -45,8 +45,8 @@ You can sign up for these mailing lists here:
 The HPX-Users and HPX-Devel list archives are also available on GMANE. 
 This allows users to browse the archives with advanced search features 
 not available with our listserv software. You can find the archives here:
-* [HPX-Users Archive](http://dir.gmane.org/gmane.comp.lib.hpx.user)
-* [HPX-Devel Archive](http://dir.gmane.org/gmane.comp.lib.hpx.devel)
+* [HPX-Users Archive](https://www.mail-archive.com/hpx-users@stellar.cct.lsu.edu/)
+* [HPX-Devel Archive](https://www.mail-archive.com/hpx-devel@stellar.cct.lsu.edu/)
 
 The final major form of communication in the group is the use of tickets 
 and comments hosted on the [GitHub](https://github.com/STEllAR-GROUP/hpx)
@@ -63,14 +63,13 @@ features of GitHub in later sections.
 
 ## Machines
 
-HPX experiments are set up to run on many machines including Babbage, 
+HPX experiments are set up to run on many machines including Cori, 
 Edison, SuperMIC, and other Top500 machines. Currently, however, 
 most of our development work is done on a local development cluster 
-called Hermione. Hermione is a heterogeneous machine with several 
+called Rostam. Rostam is a heterogeneous machine with several 
 generations, architectures, and manufactures all used in the same 
 cluster. You can read more about the machine on the Wiki page 
-[Running HPX on Hermione]
-(https://github.com/STEllAR-GROUP/hpx/wiki/Running-HPX-on-Hermione).
+[Running HPX on Rostam](https://github.com/STEllAR-GROUP/hpx/wiki/Running-HPX-on-Rostam).
 
 ## Tools
 
@@ -80,9 +79,8 @@ GitHub, Buildbot, CircleCI, and Docker.
 GitHub is the most important tool of HPX development. GitHub 
 provides the home of the [HPX repository](https://github.com/STEllAR-GROUP/hpx) 
 and is where all changes made to the repository are made, reviewed, and 
-accepted. GitHub provides a ticketing system for [issues]
-(https://github.com/STEllAR-GROUP/hpx/issues) and a [Wiki]
-(https://github.com/STEllAR-GROUP/hpx/wiki) 
+accepted. GitHub provides a ticketing system for [issues](https://github.com/STEllAR-GROUP/hpx/issues) 
+and a [Wiki](https://github.com/STEllAR-GROUP/hpx/wiki) 
 from which this document was retrieved. In order to understand the 
 procedures that the group uses please read some of the other documents 
 in the Wiki. They explain how the outline of the codebase, standards 
@@ -92,8 +90,8 @@ The next most often used tool is Buildbot. This tool is a platform
 designed to support a distributed test bed for software development. 
 With every commit to the HPX master branch Buildbot will launch a 
 series of tests on different platform configurations. The results 
-of these test are then posted in a [web interface] 
-(http://hermione.cct.lsu.edu/) that quickly points our errors 
+of these test are then posted in a [web interface](http://rostam.cct.lsu.edu/) 
+that quickly points our errors 
 that have been introduced into the code base. As mentioned above, 
 this tool has been integrated with the IRC channel. Whenever 
 builds start and are finished, the Buildbot will post an 
@@ -110,8 +108,7 @@ hello_world, and runs the inspect tool. This simple test
 suite helps us keep obvious errors out of the master branch. 
 CircleCI works closely with two other tools: the inspect 
 tool and Docker. The inspect tool is derived from the 
-[Boost Inspect Tool] 
-(http://www.boost.org/doc/libs/1_59_0/tools/inspect/). 
+[Boost Inspect Tool](http://www.boost.org/doc/libs/1_69_0/tools/inspect/). 
 This software package checks for guideline violations 
 such as no license, excessive line length, and trailing 
 whitespaces. Docker is a virtual image loader which 
@@ -121,8 +118,7 @@ load a container with all of the prerequisites for
 building HPX. CircleCI then does all of its work inside 
 of the container. Each time there is a successful build 
 of HPX Master branch we also create a new docker image 
-which is uploaded to the [HPX CircleCI site] 
-(https://circleci.com/gh/STEllAR-GROUP/hpx/tree/master).
+which is uploaded to the [HPX CircleCI site](https://circleci.com/gh/STEllAR-GROUP/hpx/tree/master).
 
 ## Documentation
 
@@ -131,14 +127,12 @@ documentation in the code base, the HPX wiki, and the
 Doxygen documentation.
 
 HPX has documentation which can be built from the code 
-base. The same documents can be accessed [online] 
-(http://stellar-group.org/libraries/hpx/docs/). With 
+base. The same documents can be accessed [online](http://stellar-group.org/libraries/hpx/docs/). With 
 each release, we post the associated document online 
 and nightly we generate a new document built from the 
 current state of the documentation in the master branch.
 
-The HPX community also heavily uses the [HPX Wiki] 
-(https://github.com/STEllAR-GROUP/hpx/wiki). Several 
+The HPX community also heavily uses the [HPX Wiki](https://github.com/STEllAR-GROUP/hpx/wiki). Several 
 different documents are maintained in the Wiki including 
 instructions on how to contribute to the project, 
 information about running HPX on specific machines, 
@@ -149,8 +143,7 @@ code documentation. Users can build Doxygen documentation
 in order to search the HPX codebase more easily. Doxygen 
 will provide information such as the file names and line 
 numbers where header objects are instantiated. You can read more 
-about genetrating Doxygen documentation on their [website]
-(http://www.stack.nl/~dimitri/doxygen/). 
+about genetrating Doxygen documentation on their [website](http://www.stack.nl/~dimitri/doxygen/). 
 
 ## Websites
 
