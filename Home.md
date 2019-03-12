@@ -22,6 +22,5 @@
   * [[GSoC Archive]]
 * Documentation Projects
   * [[Numa Awareness in Performance Test]]
-  * [[Setting Up the HPX Documentation Chain]]
   * [[HPX Messaging Document]]
   * [[HPX Procedures]]
