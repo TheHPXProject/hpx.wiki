@@ -24,3 +24,4 @@
   * [[Numa Awareness in Performance Test]]
   * [[HPX Messaging Document]]
   * [[HPX Procedures]]
+  * [[Publication Opportunities]]
