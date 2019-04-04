@@ -20,6 +20,9 @@
   * [[GSoC Submission Template]]
   * [[Hints for Successful Proposals]]
   * [[GSoC Archive]]
+* Google Season of Documentation
+  * [[GSoD 2019 Project Ideas]]
+  * [[GSoD 2019 Organization Application]]
 * Documentation Projects
   * [[Numa Awareness in Performance Test]]
   * [[HPX Messaging Document]]
