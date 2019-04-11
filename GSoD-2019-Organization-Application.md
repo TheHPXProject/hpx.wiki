@@ -44,6 +44,8 @@ Mikael Simberg
 
 ## What previous experience has your organization had mentoring individuals?
 
+Our organization was selected for Google Summer of Code five times and we mentored around 25 students. In addition, some of our organization members work in academia and have plenty of experience supervising/mentor undergraduate and  graduate students.
+
 ## How many technical writers does your organization want to mentor this yea
 
 1 or 2 -> 1
