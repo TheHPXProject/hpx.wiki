@@ -42,6 +42,9 @@ Mikael Simberg
 
 ## What previous experience has your organization had in documentation or collaborating with technical writers?
 
+Our organization has experience in writing documentation for [HPX](https://stellar-group.github.io/hpx/docs/sphinx/latest/html/index.html). We have documentation for the [API](https://stellar-group.github.io/hpx/docs/sphinx/latest/html/api.html), for [Developers](https://stellar-group.github.io/hpx/docs/sphinx/latest/html/contributing.html), and some [Quickstart](https://stellar-group.github.io/hpx/docs/sphinx/latest/html/quickstart.html) for using HPX. However, the documentation was written by our open source contributors and none of them has any professional experience in technical writing. We got feedback, mostly via github issues, from users and tried to improve the documentation using their user experience. We never had the chance to collaborate with professional technical writers, since none of them joined our open source community and we never had funding to hire them.  
+
+
 ## What previous experience has your organization had mentoring individuals?
 
 Our organization was selected for Google Summer of Code five times and we mentored around 25 students. In addition, some of our organization members work in academia and have plenty of experience supervising/mentoring undergraduate and  graduate students.
