@@ -21,9 +21,3 @@
   - **Abstract:** There are several HPX tutorials (e.g. [HPX Workshop at CSCS - 2017](https://github.com/STEllAR-GROUP/tutorials/tree/master/cscs2017)) that implement example applications that are useful beginners. Some of these examples (e.g. Fibonacci, 1D Stencil) are included in the HPX documentation, some are not. The objective of this project is to add these tutorials to the HPX documentation.
   - **Deliverable:** New tutorials in HPX documentation based on existing code and other presentation material
   - **Mentors:** Parsa Amini (![parsa%20amini](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/parsa%20amini.png)), Mikael Simberg (![mikael%20simberg](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael%20simberg.png))
-
-  ## Write a tutorial for X
-
-  - **Abstract:** Do we want to do this? Ideas for X (that are not too difficult to get into for the technical writer)?
-  - **Deliverable:**
-  - **Mentors:**
