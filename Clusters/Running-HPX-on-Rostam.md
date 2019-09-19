@@ -7,17 +7,15 @@ Rostam is a heterogeneous cluster with a wide variety of machine architectures a
   * **ariel**: One node with two Intel Xeon CPU E5-2690s (16 cores in total) with 64 GB of RAM
   * **lyra**: Two nodes with eight AMD Opteron Processor 8431s (48 cores in total) with 96 GB of RAM each
   * **trillian**: Two nodes with four AMD Opteron Processor 6272s (64 cores in total) with 128 GB of RAM each
-  * **sc13**: Two nodes (**carson** and **reno**) with two 10-core Intel Ivybridge CPUs with 128 GB of RAM each. reno has a NVidia K40. Hyper-threading is on for the reno and off for carson.
+  * **sc13**: Two nodes (**carson** and **reno**) with two 10-core Intel *Ivybridge* CPUs with 128 GB of RAM each. reno has a NVidia K40. Hyper-threading is on for the reno and off for carson.
   * **k40**: **reno**, A node with NVidia K40.
   * **cuda**: Nodes with Nvidia GPUs (**diablo**, **bahram**, **geev**, **reno**, **tycho**)
-  * **4xV100**: **diablo**, A node with two Intel Skylake CPUs (40 cores in total) with 384 GB of memory; diablo has four NVidia V100s. Hyper-threading is off on this node.
-  * **K80**: **bahram**, A node with two Intel Haswell CPUs (20 cores in total) with 128 GB of memory; Bahram has two NVidia K80s. Hyper-threading is off on this node.
-  * **V100**: *geev**, A node with two Intel Haswell CPUs (20 cores in total) with 128 GB of memory; geev has two NVidia v100s., otherwise the node is identical to **bahram**
+  * **4xV100**: **diablo**, A node with two Intel *Skylake* CPUs (40 cores in total) with 384 GB of memory; diablo has four NVidia V100s. Hyper-threading is off on this node.
+  * **K80**: **bahram**, A node with two Intel *Haswell* CPUs (20 cores in total) with 128 GB of memory; Bahram has two NVidia K80s. Hyper-threading is off on this node.
+  * **V100**: *geev**, A node with two Intel *Haswell* CPUs (20 cores in total) with 128 GB of memory; geev has two NVidia v100s., otherwise the node is identical to **bahram**
   * **sc15**: Two nodes: **bahram** and **geev**
-  * **marvin**: 16 nodes, each with 16 cores and 48GB memory.
-      * **marvin_th**: 8 nodes from Marvin nodes that have Hyperthreading disabled. (same as marvin_noht)
-      * **marvin_noht**: 8 nodes from Marvin nodes that have Hyperthreading disabled. (same as marvin_ht)
-  * **medusa**: 16 nodes, each with 40 cores Skylake CPUs and 96GB memory.
+  * **marvin**: 16 nodes, each with 16 cores *Sandy Bridge* CPUs sand 48GB memory.
+  * **medusa**: 16 nodes, each with 40 cores *Skylake* CPUs and 96GB memory.
 
 >**Note**
 >
