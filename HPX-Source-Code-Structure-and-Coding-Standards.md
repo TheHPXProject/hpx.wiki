@@ -5,6 +5,7 @@
 * [Commit Message Standards](#commit-message-standards)
 * [File Structure](#file-structure)
 * [Thread Stuff](#thread-stuff)
+* [Documentation Style Guide](#documentation-style-guide)
 
 ***
 
@@ -154,3 +155,20 @@ These are other places that may be of interest to you, listed from least scary t
 * [`hpx/runtime/threads/coroutines`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/runtime/threads/coroutines) and [`src/runtime/threads/coroutines`](https://github.com/STEllAR-GROUP/hpx/tree/master/src/runtime/threads/coroutines) - low-level threading implementation.
 
 The thread scheduler subsystem isn't as pluggable as it could be - there are a few places where you will need to copy/paste boilerplate code. 
+
+***
+# Documentation Style Guide
+The following guidelines have been created to help standardize the look of the documentation. These guidelines are still being updated and may expand or change, so please revisit them before creating new content. 
+
+Capitalization
+* _HPX_ should always be rendered in ALL CAPS and _italics_. 
+* All other terms should be capitalized according to their standard spelling (try googling a term if you are uncertain of its standard spelling). For example, CMake should always be written with both a capital "C" and "M". 
+
+Headings
+* All headings should be written in **bold**.
+* When writing for the manual, only capitalize the first letter of the first word in the heading and any names that are normally capitalized (like CMake). For example: **Welcome to the _HPX_ documentation!**
+* When writing for the wiki, capitalize the first letter of all important words. For example: **Thread Stuff**
+
+Hyperlinks
+* Internal hyperlinks (links to other areas within the documentation) should be used every time a relevant term is mentioned. For example, you will use a hyperlink every time you mention locality in the documentation. 
+* External hyperlinks (links to areas outside the documentation) should only be used the first time a relevant term is mentioned on a page. For example, you will only need to include a hyperlink for CMake the first time the term is used on a page. 
