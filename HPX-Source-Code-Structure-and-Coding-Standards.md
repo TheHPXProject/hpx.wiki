@@ -157,7 +157,7 @@ These are other places that may be of interest to you, listed from least scary t
 The thread scheduler subsystem isn't as pluggable as it could be - there are a few places where you will need to copy/paste boilerplate code. 
 
 ***
-# Documentation Style Guide
+### Documentation Style Guide
 The following guidelines have been created to help standardize the look of the documentation. These guidelines are still being updated and may expand or change, so please revisit them before creating new content. 
 
 Capitalization
