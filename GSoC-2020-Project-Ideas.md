@@ -73,7 +73,8 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Difficulty:** Easy-Medium
 * **Expected result:** Implement at least one solver 
 * **Knowledge Prerequisite:** C++ 
-* **Mentor:**  Nanmiao Wu (nanmiaowu@gmail.com) and Patrick Diehl (![patrick%20diehl](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/patrick%20diehl.png))
+* **Mentor:**  Nanmiao Wu (![nanmiao%20wu](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/nanmiao%20wu.png))
+ and Patrick Diehl (![patrick%20diehl](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/patrick%20diehl.png))
 
 ### pip package for Phylanx
 * **Abstract:** Phylanx relies on many external libraries which makes the building process tedious and error prone, especially to the target audience of the software- domain scientist. The goal of this project is to automate the build process of Phylanx by creating a distribution package. The distribution package should build and install Phylanx and its requirements through Python's pip package manager.
