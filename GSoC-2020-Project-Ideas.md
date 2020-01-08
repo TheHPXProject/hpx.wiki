@@ -61,17 +61,6 @@ We strongly suggest that students interested in developing a proposal for HPX di
 If the descriptions of these projects seem a little vague... Well, that is intentional. We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community on the HPX mailing list (![hpx%20mailing%20list](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hpx%20mailing%20list.png)) to help identify expectations.
 
 
-### Optimizers implementation for Phylanx
-
-* **Abstract:** [Phylanx](http://phylanx.stellar-group.org/) is a platform for computations on distributed arrays for applied statistics and machine learning on commodity cloud systems. This project will require the student to implement at least three of the following optimizers for [Phylanx](https://github.com/STEllAR-GROUP/phylanx):
-Stochastic gradient descent, RMSProp, Adagrad, Adadelta, Adam, Adamax and Nesterov Adam optimizers.
-
-* **Difficulty:** Medium-Hard
-* **Expected result:** Performance results with the implemented optimizers.
-* **Knowledge Prerequisite:** C++, Python
-* **Mentor:** Bita Hasheminezhad (![bita%20hasheminezhad](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/bita%20hasheminezhad.png)),
-Bibek Wagle (![bibek%20wagle](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/bibek%20wagle.png))
-
 ### Test Framework for Phylanx Algorithms
 * **Abstract:** [Phylanx](http://phylanx.stellar-group.org/) is a platform for computations on distributed arrays for applied statistics and machine learning on cloud systems. Currently, it has optimized implementations for some algorithms. The idea of this project is to apply one of the ALS (Alternating Least Squares), [LDA (Latent Dirichlet Allocation)](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation) or [k-means clustering](https://en.wikipedia.org/wiki/K-means_clustering) algorithms on a real-world dataset to make a real-world application (which is not implemented before). You can find a dataset on [Kaggle](https://www.kaggle.com/datasets) or use any desired open dataset.
 * **Difficulty:** Easy-Medium
