@@ -68,6 +68,13 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Knowledge Prerequisite:** Basic knowledge of Data Science, Python, and C++
 * **Mentor:** Bita Hasheminezhad (![bita%20hasheminezhad](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/bita%20hasheminezhad.png))
 
+### Implement Iterative Solvers
+* **Abstract:** In Phylanx we have implemented a set of iterative linear system solvers intended for use,  including conjugate gradient (CG), preconditioned (CG), BiCGSTAB, preconditioned BiCGSTAB, Arnoldi, Lanczos, and GMRES with the blaze library, a high-performance C++ linear algebra library. For this project, a student can implement more iterative solvers. See  https://github.com/STEllAR-GROUP/BlazeIterative for more information on the existing solvers.
+* **Difficulty:** Easy-Medium
+* **Expected result:** Implement at least one solver 
+* **Knowledge Prerequisite:** C++ 
+* **Mentor:**  Nanmiao Wu (nanmiaowu@gmail.com) and Patrick Diehl (pdiehl@cct.lsu.edu)
+
 ### pip package for Phylanx
 * **Abstract:** Phylanx relies on many external libraries which makes the building process tedious and error prone, especially to the target audience of the software- domain scientist. The goal of this project is to automate the build process of Phylanx by creating a distribution package. The distribution package should build and install Phylanx and its requirements through Python's pip package manager.
 * **Difficulty:** Easy-Medium
