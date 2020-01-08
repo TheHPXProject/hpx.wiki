@@ -23,6 +23,7 @@
 * Google Season of Documentation
   * [[GSoD 2019 Project Ideas]]
   * [[GSoD 2019 Organization Application]]
+  * [[GSoD Archive]]
 * Documentation Projects
   * [[Numa Awareness in Performance Test]]
   * [[HPX Messaging Document]]
