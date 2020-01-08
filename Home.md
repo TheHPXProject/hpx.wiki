@@ -15,14 +15,14 @@
   * [[Building HPX on Stampede]]
   * [[Building HPX on Windows]]
 * Google Summer of Code
-  * [[GSoC 2019 Project Ideas]]
-  * [[GSoC 2019 Organization Application]]
+  * [[GSoC 2020 Project Ideas]]
+  * [[GSoC 2020 Organization Application]]
   * [[GSoC Submission Template]]
   * [[Hints for Successful Proposals]]
   * [[GSoC Archive]]
 * Google Season of Documentation
-  * [[GSoD 2020 Project Ideas]]
-  * [[GSoD 2020 Organization Application]]
+  * [[GSoD 2019 Project Ideas]]
+  * [[GSoD 2019 Organization Application]]
   * [[GSoD Archive]]
 * Documentation Projects
   * [[Numa Awareness in Performance Test]]
