@@ -21,8 +21,8 @@
   * [[Hints for Successful Proposals]]
   * [[GSoC Archive]]
 * Google Season of Documentation
-  * [[GSoD 2019 Project Ideas]]
-  * [[GSoD 2019 Organization Application]]
+  * [[GSoD 2020 Project Ideas]]
+  * [[GSoD 2020 Organization Application]]
   * [[GSoD Archive]]
 * Documentation Projects
   * [[Numa Awareness in Performance Test]]
