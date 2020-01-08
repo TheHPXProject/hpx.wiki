@@ -15,3 +15,4 @@
   * [[GSoC 2018 Project Ideas]]
 * Google Summer of Code 2019 (Not accepted)
   * [[GSoC 2019 Organization Application]]
+  * [[GSoD 2019 Project Ideas]]
