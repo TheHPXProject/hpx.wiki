@@ -73,7 +73,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Difficulty:** Easy-Medium
 * **Expected result:** Implement at least one solver 
 * **Knowledge Prerequisite:** C++ 
-* **Mentor:**  Nanmiao Wu (![nanmiao%20wu](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/nanmiao%20wu.png))
+* **Mentor:**  Nanmiao Wu (![nanmiao%20wu](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/nanmiao%20wu.jpg))
  and Patrick Diehl (![patrick%20diehl](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/patrick%20diehl.png))
 
 ### pip package for Phylanx
