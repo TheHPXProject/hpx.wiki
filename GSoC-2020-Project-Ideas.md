@@ -41,6 +41,7 @@
  * [Dynamic Load Balancing Using HPX Migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
  * [ROCm backend for HPX.Compute](#rocm-backend-for-hpxcompute)
  * [Add More Arithmetic Performance Counters](#add-more-arithmetic-performance-counters)
+ * [Add More Iterative Solvers in Phylanx](#add-more-iterative-solvers-in-Phylanx)
  * [Project Template](#project-template)
 
 ## Introduction
