@@ -7,14 +7,12 @@
  * [Concurrent Data Structure Support](#concurrent-data-structure-support)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
- * [Graphical and Terminal User Interface for Scimitar](#graphical-and-terminal-user-interface-for-scimitar)
  * [Domain decomposition and load balancing for a crack and fracture mechanics code](#domain-decomposition-and-load-balancing-for-crack-and-fracture-mechanics-code)
  * [Charting Support for HPX OTF2 Trace Visualization](#charting-support-for-hpx-otf2-trace-visualization)
  * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
  * [Test Framework for Phylanx Algorithms](#test-framework-for-phylanx-algorithms)
  * [Providing a pip package for Phylanx](#providing-a-pip-package-for-phylanx)
  * [Optimizer implementation for Phylanx](#optimizers-implementation-for-phylanx)
- * [Modularization of HPX](#modularization-of-hpx)
  * [Working on Blaze Tensor](#working-on-blaze-tensor)
  * [Parallel Algorithms and Ranges](#parallel-algorithms-and-ranges)
  * [Range based Parallel Algorithms](#range-based-parallel-algorithms)
@@ -24,25 +22,21 @@
  * [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
  * [Implement Your Favorite Parcelport Backend](#implement-your-favorite-parcelport-backend)
  * [Implement A Faster Associative Container for GIDs](#implement-a-faster-associative-container-for-gids)
- * [HPX in the Cloud](#hpx-in-the-cloud)
- * [Hybrid Cloud-Batch-Scheduling](#hybrid-cloud-batch-scheduling)
  * [Port HPX to iOS](#port-hpx-to-ios)
- * [Augment CSV Files](#augment-csv-files)
  * [Create A Parcelport Based on WebSockets](#create-a-parcelport-based-on-websockets)
  * [Script Language Bindings](#script-language-bindings)
  * [All to All Communications](#all-to-all-communications)
  * [Distributed Component Placement](#distributed-component-placement)
  * [Resumable Function Implementation](#resumable-function-implementation)
  * [Coroutine-like Interface](#coroutine-like-interface)
- * [Bug Hunter](#bug-hunter)
  * [Port Graph500 to HPX](#port-graph500-to-hpx)
  * [Port Mantevo MiniApps to HPX](#port-mantevo-miniapps-to-hpx)
  * [Create an HPX Communicator for Trilinos Project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
- * [Dynamic Load Balancing Using HPX Migration for LibGeoDecomp and STORM Project](#dynamic-load-balancing-using-hpx-migration-for-libgeodecomp-and-storm-project)
  * [ROCm backend for HPX.Compute](#rocm-backend-for-hpxcompute)
  * [Add More Arithmetic Performance Counters](#add-more-arithmetic-performance-counters)
  * [Add More Iterative Solvers in Phylanx](#add-more-iterative-solvers-in-Phylanx)
  * [Project Template](#project-template)
+ * [Bug Hunter](#bug-hunter)
 
 ## Introduction
 Welcome to the HPX home page for Google Summer of Code (GSoC). This page provides information about student projects, proposal submission templates, advice on writing good proposals, and links to information on getting started writing with HPX. This page is also used to collect project ideas for the Google Summer of Code 2019. [The STE||AR Group](http://stellar-group.org "The STE||AR Group: Systems Technology, Emergent Parallelism, and Algorithm Research") will apply as an organization and our goal is to get at least five students funded.
@@ -59,7 +53,6 @@ Students must submit a proposal. A template for the proposal can be found [[here
 We strongly suggest that students interested in developing a proposal for HPX discuss their ideas on the mailing list in order to help refine the requirements and goals. Students who actively discuss projects on the mailing list are also ranked before those that do not.
 
 If the descriptions of these projects seem a little vague... Well, that is intentional. We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community on the HPX mailing list (![hpx%20mailing%20list](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hpx%20mailing%20list.png)) to help identify expectations.
-
 
 ### Test Framework for Phylanx Algorithms
 * **Abstract:** [Phylanx](http://phylanx.stellar-group.org/) is a platform for computations on distributed arrays for applied statistics and machine learning on cloud systems. Currently, it has optimized implementations for some algorithms. The idea of this project is to apply one of the ALS (Alternating Least Squares), [LDA (Latent Dirichlet Allocation)](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation) or [k-means clustering](https://en.wikipedia.org/wiki/K-means_clustering) algorithms on a real-world dataset to make a real-world application (which is not implemented before). You can find a dataset on [Kaggle](https://www.kaggle.com/datasets) or use any desired open dataset.
@@ -147,10 +140,10 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 
 ### ROCm backend for HPX.Compute
 * **Abstract:** HPX.Compute is a layer on top of HPX which provides a way to distribute work and data for parallel algorithms on accelerators. The existing implementation supports execution on CUDA-enabled GPUs. In this project a ROCm backend for AMD GPUs should be implemented based on the existing CUDA backend. The work could involve either implementing a completely new backend optimized for AMD GPUs or the existing CUDA backend could be ported to use HIP which would allow a single implementation to be used for both AMD and NVidia GPUs. Other tasks involve implementing and testing additional parallel algorithms, implementing a concurrent executor, supporting work dispatch to multiple devices, or optimizing and comparing the performance of different backends.
-* **Difficulty:** Medium-Hard
+* **Difficulty:** Medium
 * **Expected result:** The backend is comparable with CUDA in terms of supported features and can schedule at least few algorithms, including the index-based parallel for-loop.
 * **Knowledge Prerequisite:** Basic knowledge in CUDA or ROCm, good knowledge in C++.
-* **Mentor:** Mikael Simberg (![mikael%20simberg](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael%20simberg.png)), Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
+* **Mentor:** Mikael Simberg (![mikael%20simberg](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael%20simberg.png))
 
 ### Charting Support for HPX OTF2 Trace Visualization
 * **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. The Gantt chart visualization provides difficult information but is quite large, making it difficult to navigate. Integration of this visualization with summary charts, such as histograms which show the distribution of thread types, status, or counter information, could be created to help users understand the global picture of the trace. Through linked (Javascript) interactions, they could help users further filter the trace data to a more manageable, less-cluttered size. Collecting information for these charts will require manipulating the trace file itself (C++). This project will also require some iterations of interface design.
@@ -178,13 +171,6 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Knowledge Prerequisite:** C++, Objective-C, iOS
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
 
-### Augment CSV Files
-* **Abstract:** A counter destination .csv file with header that contains small counter labels such that results of multiple samples with multiple input parameters can be logged with counters, but does not work correctly when counters are queried for multiple OS threads. This should be a simple fix and should be extended to multiple localities as well. Make additions to HPX that would add user define parameters to the counter destination file. This would enable a user to have their information along with the HPX counter info in one CSV file. This could include input parameters as well as output such as Execution Time, or other pertinent output from the application, or the runtime (i.e. number of threads etc.). Then write some python/pandas or R to do statistical processing and/or plots.  Database ideas welcome, or get familiar with the APEX and Tau interfaces with HPX to do some data processing visualization using them and write up examples for users.
-* **Difficulty:** Easy
-* **Expected result:** Augment CSV files with user defined parameters and fix hpx-counters for multiple OS threads and interval, perform statistics and plot capabilites.
-* **Knowledge Prerequisite:** familiarity and willingness to work with C++, python and pandas
-* **Mentors:** Bibek Wagle (![bibek%20wagle](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/bibek%20wagle.png)) , Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Mikael Simberg (![mikael%20simberg](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael%20simberg.png))
-
 ### Create A Parcelport Based on WebSockets
 * **Abstract:** Create a new parcelport which is based on WebSockets. The [WebSockets++](http://www.zaphoyd.com/websocketpp "C++ WebSocket Client/Server Library") library seems to be a perfect starting point to avoid having to dig into the WebSocket protocol too deeply.
 * **Difficulty:** Medium-Hard
@@ -197,7 +183,7 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Difficulty:** Medium
 * **Expected result:** Demonstrate functioning bindings by implementing small example scripts for different simple use cases
 * **Knowledge Prerequisite:** C++, Python
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Adrian Serio (![adrian%20serio](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/adrian%20serio.png))
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 
 ### All to All Communications
 * **Abstract:** Design and implement efficient all-to-all communication LCOs. While MPI provides mechanisms for [broadcasting](https://www.open-mpi.org/doc/v1.8/man3/MPI_Bcast.3.php), [scattering](http://www.open-mpi.org/doc/v1.5/man3/MPI_Scatter.3.php) and [gathering](https://www.open-mpi.org/doc/v1.8/man3/MPI_Gather.3.php) with all MPI processes inside a communicator, HPX currently misses this feature. It should be possible to exploit the Active Global Address Space to mimic global all-to-all communications without the need to actually communicate with every participating locality. Different strategies should be implemented and tested. A first and very basic [implementation of broadcast](https://github.com/STEllAR-GROUP/hpx/blob/master/hpx/lcos/broadcast.hpp) already exists which tries to tackle the above described problem, however, more strategies to granularity control and locality exploitation need to be investigated an implemented. We also have a first version of a [gather utility](https://github.com/STEllAR-GROUP/hpx/blob/master/hpx/lcos/gather.hpp) implemented.
@@ -227,20 +213,6 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
 
-### Bug Hunter
-* **Abstract:** In addition to our extensive ideas list, there are several active tickets listed in our [issue tracker](https://github.com/STEllAR-GROUP/hpx/issues) which are worth tackling as a separate project. Feel free to talk to us if you find something which is interesting to you. A prospective student should pick at least one ticket with medium to hard difficulty and discuss how it could be solved
-* **Difficulty:** Medium-Hard
-* **Expected result:** The selected issues need to be fixed
-* **Knowledge Prerequisite:** C++
-* **Mentor:** Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
-
-### Graphical and Terminal User Interface for Scimitar
-* **Abstract:** [Scimitar, the HPX debugger](https://github.com/STEllAR-GROUP/scimitar) is a distributed front-end for GDB with HPX support. In its current form it is a command-line application and in order to make the tool easier to use it needs a graphical interface and a terminal interface. This is not a difficult task but is expected to be very time consuming.
-* **Difficulty:** Easy-Medium
-* **Expected result:** A GUI and terminal interface (ncurses, etc) for Scimitar.
-* **Knowledge Prerequisite:** Python, C++, Qt or a comparable library, and possibly x86 Assembly
-* **Mentor:** Parsa Amini (![parsa%20amini](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/parsa%20amini.png))
-
 ### Port Graph500 to HPX
 * **Abstract:** Implement Graph500 using the HPX Runtime System. Graph500 is the benchmark used by HPC industry to model important factors of many modern parallel analytical workloads. The Graph500 list is a performance list of systems using the benchmark and was designed to augment the Top 500 list. The current Graph500 benchmarks are implemented using OpenMP and MPI. HPX is well suited for the fine-grain and irregular workloads of graph applications. Porting Graph500 to HPX would require replacing the inherent barrier synchronization with asynchronous communications of HPX, producing a new benchmark for the HPC community as well as an addition to the HPX benchmark suite. See http://www.graph500.org/ for information on the present Graph500 implementations.
 * **Difficulty:** Medium
@@ -261,13 +233,6 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 * **Expected result:** A demo application for partitioning meshes using HPX and Zoltan.
 * **Knowledge Prerequisite:** C, C++, (MPI)
 * **Mentor:** John Biddiscombe (![john%20biddiscombe](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/john%20biddiscombe.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
-
-### Extension/Evaluation of `LibGeoDecomp::Region` As An Alternative Adjacency Container to Boost Graph Library
-* **Abstract:** The Boost Graph Library (BGL) offers a set of data structures to store various kinds of graphs, together with generic algorithms to operate on these. For certain classes of graphs, which are relevant to high performance computing (HPC), the adjacency information could be stored more efficiently via a data structure we have developed for LibGeoDecomp: the Region class. Region stores basically a set of 1D/2D/3D coordinates with run-length compression. A set of 2D coordinates is equivalent to a set of directed edges of a graph. For this project we'd be interested in an adaptation of the Region interface to make it usable within BGL. The expected interface of adjacency classes is well defined within BGL.
-* **Difficulty:** Medium
-* **Expected result:** Adapter class or extended Region class for use in BGL, evaluation via set of relevant benchmarks
-* **Knowledge Prerequisite:** basic C++ and basic graph theory
-* **Mentor:** Andreas Schaefer (![andreas%20schaefer](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/andreas%20schaefer.png))
 
 ### Add Mask Move/Assign Wrappers for Vectorization Intrinsics
 * **Abstract:** Vectorization is a key technique to leverage the full potential of modern CPUs. LibFlatArray is a C++ library which helps with transitioning scalar numerical algorithms on objects to vectorized implementations. It comes with expression templates that enable the user to write code that encapsulate vector intrinsics but appear to the user like standard mathematical datatypes and operations. These templates (dubbed `short_vec` in LibFlatArray) currently lack a mechanism to selectively set certain lanes of the vector registers via conditional masks. If we had this functionality we'd be able to represent if/then/else constructs way more idiomatically. Intrinsics for mask generation/application are readily available in all current vector instruction sets (Intel/ARM/IBM), we simply lack convenient/efficient wrappers to utilize them.
@@ -291,27 +256,6 @@ this project is to explore one of these and implement a parcelport using it.
 * **Knowledge Prerequisite:** C++, Algorithms
 * **Mentor:** Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
 
-### HPX in the Cloud
-* **Abstract:** The HPX runtime system permits the dynamic (re-)allocation of computing resources during execution. This feature is especially interesting for dynamic execution environments, i.e., Cloud Computing, as the availability of resources is not necessarily statically defined before the deployment of a computational task. Yet, the implementation of a demonstrator is not merely restricted to writing source code, but as there is currently little experience with dynamic resizing and redistribution of tasks during runtime we also want to develop a set of heuristics for HPX on dynamic execution environments.
-* **Difficulty:** Medium-Hard
-* **Expected result:** Sample Benchmarks and Implementations for dynamic scaling using HPX
-* **Knowledge Prerequisite:** C++, MPI, virtualization technologies (VMs and containers)
-* **Mentor:** Alexander Ditter (![alexander%20ditter](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/alexander%20ditter.png))
-
-### Hybrid Cloud-Batch-Scheduling
-* **Abstract:** Currently HPX is mostly executed on conventional batch scheduled HPC systems, using tools like SLURM, TORQUE or PBS for the deployment of jobs. Along with the trend towards more dynamic execution environments, i.e., Cloud Computing, grows the need to supply available resources from existing cluster systems in order deploy software in virtual machines or containers. For this reason, we want to provide an intermediate scheduler that allows the concurrent use of batch scheduling and cloud middleware on the same physical infrastructure. This meta scheduler receives requests for the deployment of virtual machines and maps them onto the batch scheduling systems that manages the cluster infrastructure. An existing approach may be extended, refactored or just considered for inspirational purposes.
-* **Difficulty:** Medium-Hard
-* **Expected result:** An extensible open source meta scheduler for the concurrent use of cloud middleware (e.g., OpenNebula or Open Stack) on top of batch systems.
-* **Knowledge Prerequisite:** Basic knowledge on virtualization (e.g. [libvirt](https://libvirt.org "libvirt: The virtualization API")), software engineering and scripting language(s) - e.g., Python
-* **Mentor:** Alexander Ditter (![alexander%20ditter](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/alexander%20ditter.png))
-
-### Modularization of HPX
-* **Abstract:** HPX is currently built (mostly) as a single, monolithic library with strong dependencies between modules. For the long-term sustainability of HPX it would be important to untangle those dependencies to ensure that modules don't have unnecessary dependencies. This would allow users to more selectively use parts of the HPX project, and allow developers to more easily test and develop new functionality. Work has been started to separate HPX into smaller modules (https://github.com/STEllAR-GROUP/hpx/issues/3636), and this project would continue from there. This project can be tuned from easy (simply separating parts of HPX into separate modules) to difficult (restructuring HPX to be easier to manage).
-* **Difficulty:** Easy-Hard
-* **Expected result:** Ideally all of HPX split into suitable modules but
-* **Knowledge Prerequisite:** CMake and C++ 
-* **Mentor:**  Mikael Simberg (![mikael%20simberg](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael%20simberg.png)) and  Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
-
 ### Working on Blaze Tensor
 * **Abstract:** [Blaze Tensor](https://github.com/STEllAR-GROUP/blaze_tensor) implements 3D data structures (tensors) that integrate well with the [Blaze library](https://bitbucket.org/blaze-lib/blaze/src). From the Blaze website: Blaze is an open-source, high-performance C++ math library for dense and sparse arithmetic. With its state-of-the-art Smart Expression Template implementation Blaze combines the elegance and ease of use of a domain-specific language with HPC-grade performance, making it one of the most intuitive and fastest C++ math libraries available. Blaze Tensor follows the design goals of Blaze, so all of the above applies to it as well. There are many tasks one could work on for Blaze Tensor. For an initial list, [please see here](https://github.com/STEllAR-GROUP/blaze_tensor/issues/2).
 * **Difficulty:** Medium-Hard
@@ -327,7 +271,7 @@ this project is to explore one of these and implement a parcelport using it.
 * **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 
 ### Range based Parallel Algorithms
-* **Abstract:** This project is different from the project [Parallel Algorithms and Ranges](#parallel-algorithms-and-ranges) as it does not require to modify the existing iterator-based parallel algorithms but requires to create new algorithm implementations that expose a range based interface as proposed by the [Ranges-TS](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4685.pdf) - **Edit**: these have been added to [C++20 (latest draft)](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/n4800.pdf) just last week. We have already added several range-based parallel algorithms, but many are still missing (see [here](https://github.com/STEllAR-GROUP/hpx/issues/1668) for a list of what algorithms require work). Usually, the range-based algorithms are almost trivial to implement as they can just forward to the existing iterator-based versions, especially after those have been adapted to support ranges (see [Parallel Algorithms and Ranges](#parallel-algorithms-and-ranges)). There are however some algorithms that will require API changes to the existing iterator-based code (adding projections, mostly).
+* **Abstract:** This project is different from the project [Parallel Algorithms and Ranges](#parallel-algorithms-and-ranges) as it does not require to modify the existing iterator-based parallel algorithms but requires to create new algorithm implementations that expose a range based interface as proposed by the [Ranges-TS](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4685.pdf) - **Edit**: these have been added to [C++20 (latest draft)](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/n4800.pdf). We have already added several range-based parallel algorithms, but many are still missing (see [here](https://github.com/STEllAR-GROUP/hpx/issues/1668) for a list of what algorithms require work). Usually, the range-based algorithms are almost trivial to implement as they can just forward to the existing iterator-based versions, especially after those have been adapted to support ranges (see [Parallel Algorithms and Ranges](#parallel-algorithms-and-ranges)). There are however some algorithms that will require API changes to the existing iterator-based code (adding projections, mostly).
 * **Difficulty:** Easy-Medium
 * **Expected result:** Implement as many range-based parallel algorithms as possible
 * **Knowledge Prerequisite:** CMake and C++ 
@@ -339,6 +283,13 @@ this project is to explore one of these and implement a parcelport using it.
 * **Expected result:** Implement some or all of the missing parallel algorithms
 * **Knowledge Prerequisite:** CMake and C++ 
 * **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
+
+### Bug Hunter
+* **Abstract:** In addition to our extensive ideas list, there are several active tickets listed in our [issue tracker](https://github.com/STEllAR-GROUP/hpx/issues) which are worth tackling as a separate project. Feel free to talk to us if you find something which is interesting to you. A prospective student should pick at least one ticket with medium to hard difficulty and discuss how it could be solved
+* **Difficulty:** Medium-Hard
+* **Expected result:** The selected issues need to be fixed
+* **Knowledge Prerequisite:** C++
+* **Mentor:** Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
 
 * * *
 
