@@ -10,13 +10,13 @@ A fundamental goal of the STE||AR Group is to build an international community o
 Before the program starts, we encourage applicants to discuss their proposals with their potential mentors. This ensures that there is a clear understanding and interest in the project from both parties. Additionally, our mentors are required to get at least a weekly update of the student's progress and upcoming issues. If the mentor does not hear from the student, the mentor is responsible for contacting the student and inquiring what is leading to the lack of communication. The mentor will then, if necessary, try to work with the student to guarantee the success of the project. At the end the mentors do their best to engage students and provide the most convenient atmosphere for the work on the project.
 
 ### How will you help your students stay on schedule to complete their projects?
-One key feature we require in a student's application is a project plan. We ask them to lay out milestones and estimate the time it will take to deliver these milestones. This provides a road map for the mentor and the student to gauge their progress. The students are also required to setup a weekly meeting with their mentors where the student reports the progress. It is in these meetings where progress and schedule slippage can be addressed.
+One key feature we require in a student's application is a project plan. We ask them to lay out milestones and estimate the time it will take to deliver these milestones. This provides a road map for the mentor and the student to gauge their progress. An ideal project plan also includes alternative approaches. This helps the student and mentor easily change course during the program if necessary. The students are also required to setup a weekly meeting with their mentors where the student reports the progress. It is in these meetings where progress and schedule slippage can be addressed.
 
 ### How will you get your students involved in your community during GSoC?
-In order to engage students with the broader community, we encourage students to interact with their mentors using our organization's standard communication methods (mailing lists and IRC). Through these channels students have access to all of the members of the STE||AR Group. During our last GSoC, we had several discussions in our IRC channel and the mailing list initialed by students asking the community about HPX and challenges that they encountered. In addition to their project related questions, the students participate in community discussions and decisions which include feature requests, design feedback, and code review.
+In order to engage students with the broader community, we encourage students to interact with their mentors using our organization's standard communication methods (mailing lists and IRC). Through these channels students have access to all of the members of the STE||AR Group. During our last GSoC, we had several discussions in our IRC channel and the mailing list initialed by students asking the community (including other students) about HPX and challenges that they encountered. In addition to their project related questions, the students participate in community discussions and decisions which include feature requests, design feedback, and code review.
 
 ### How will you keep students involved with your community after GSoC?
-We have discovered that a major factor that influences whether or not a student will stay involved in the community is the personal ties developed during the program. To encourage a tighter connection with the community, we encourage our students to post questions and submit work in the same public forums that the rest of the community uses. This enables other members of our team to interact with the participants and increases the sense of community which is central to open source projects. We have had several students over the last 3 years who have continued development after the end of GSoC, they continue to contribute to the project with Pull Requests to our github project.
+We have discovered that a major factor that influences whether or not a student will stay involved in the community is the personal ties developed during the program. To encourage a tighter connection with the community, we encourage our students to post questions and submit work in the same public forums that the rest of the community uses. This enables other members of our team to interact with the participants and increases the sense of community which is central to open source projects. We have had several students over the last 3 years who have continued development after the end of GSoC, they continue to contribute to the project with Pull Requests to our GitHub project.
 
 ### Has your org been accepted as a mentor org in Google Summer of Code before?
 Yes
@@ -29,6 +29,9 @@ Yes
 
 ### Where does your source code live?
 https://github.com/STEllAR-GROUP
+
+### Is your organization part of any government?
+No
 
 ## Organization Profile
 
