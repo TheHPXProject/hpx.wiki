@@ -5,6 +5,7 @@
 * [[How to Get Involved in Developing HPX]]
 * [[How to Report Bugs in HPX]]
 * [[Known issues in HPX V1.0.0]]
+* [[HPX continuous integration build configurations]]
 * How to run HPX on various Cluster environments
   * [[Running HPX on Rostam]]
   * [[Running HPX on Hermione]]
