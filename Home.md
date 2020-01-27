@@ -16,7 +16,6 @@
   * [[Building HPX on Stampede]]
   * [[Building HPX on Windows]]
 * Google Summer of Code
-  * [[GSoC 2020 Project Ideas]]
   * [[GSoC 2020 Organization Application]]
   * [[GSoC Submission Template]]
   * [[Hints for Successful Proposals]]
