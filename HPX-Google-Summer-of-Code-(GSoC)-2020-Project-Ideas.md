@@ -9,15 +9,22 @@ We strongly suggest that students interested in developing a proposal for HPX di
 
 If the descriptions of these projects seem a little vague... Well, that is intentional. We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community. **In addition, it is important to note that the suggested projects on this page are not binding** - if you have an interest in parallel task-based programming and have an idea for a project that would either improve HPX or demonstrate how well it can be applied to your problem, then feel free to suggest your idea as a project and write a proposal for it. We will be glad to help you with project goals to improve your proposal if you have ideas and do not leave them until the last minute.
 
-## 2020 GSoC Project Ideas (New projects this year, or ones revamped from previous years that are still of interest)
- ### Core HPX projects
-These are project ideas that involve making changes/improvements to the core HPX library
+## 2020 HPX Project Ideas 
+New projects for this year, or ones revamped from previous years that are still of interest. These projects have mentors ready and waiting to help students with.
+
+### Core HPX projects
+These are projects that involve making changes/improvements/extensions to the core HPX library
  * [Conflict (range-based) Locks](#conflict-range-based-locks)
  * [Concurrent Data Structure Support](#concurrent-data-structure-support)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
+ * [Parallel Algorithms and Ranges](#parallel-algorithms-and-ranges)
+ * [Range based Parallel Algorithms](#range-based-parallel-algorithms)
+ * [Implement missing Parallel Algorithms](#implement-missing-parallel-algorithms)
+ * [ROCm backend for HPX.Compute](#rocm-backend-for-hpxcompute)
+
 ### HPX User Projects
-These are project that improve code that uses HPX. In general the primary goal with these projects is to improve user uptake of HPX by demonstrating its use in other projects and only minor fixes/changes should be necessary in HPX itself.
+These are project that improve code that uses HPX. In general the primary goal with these projects is to improve user uptake of HPX by demonstrating its use in other projects and only minor fixes/changes/extensions should be necessary in the main HPX library itself.
  * [Domain decomposition and load balancing for a crack and fracture mechanics code](#domain-decomposition-and-load-balancing-for-crack-and-fracture-mechanics-code)
  * [Charting Support for HPX OTF2 Trace Visualization](#charting-support-for-hpx-otf2-trace-visualization)
  * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
@@ -25,12 +32,9 @@ These are project that improve code that uses HPX. In general the primary goal w
  * [Providing a pip package for Phylanx](#providing-a-pip-package-for-phylanx)
  * [Optimizer implementation for Phylanx](#optimizers-implementation-for-phylanx)
  * [Working on Blaze Tensor](#working-on-blaze-tensor)
- * [Parallel Algorithms and Ranges](#parallel-algorithms-and-ranges)
- * [Range based Parallel Algorithms](#range-based-parallel-algorithms)
- * [Implement missing Parallel Algorithms](#implement-missing-parallel-algorithms)
- * [ROCm backend for HPX.Compute](#rocm-backend-for-hpxcompute)
 
-4. ***[Classic Project Ideas (Legacy Projects That Still Need Doing)](#classic-project-ideas)***
+## Legacy Project Ideas 
+These are project ideas from previous Summer of Code years that we are still interested in working on, but it might be harder to find a mentor willing to supervise a student. We would therefore expect only very self motivated and capable students to select a project from the legacy category.
  * [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
  * [Implement Your Favorite Parcelport Backend](#implement-your-favorite-parcelport-backend)
  * [Implement A Faster Associative Container for GIDs](#implement-a-faster-associative-container-for-gids)
@@ -48,7 +52,6 @@ These are project that improve code that uses HPX. In general the primary goal w
  * [Add More Iterative Solvers in Phylanx](#add-more-iterative-solvers-in-Phylanx)
  * [Project Template](#project-template)
  * [Bug Hunter](#bug-hunter)
-
 
 We are looking to fund work on a number of different kinds of proposals (for more details about concrete project ideas, see below):
 * Extensions to existing library features,
