@@ -1,12 +1,23 @@
-***Table of Contents:***
+## Introduction
+Welcome to the Google Summer of Code (GSoC) page for the HPX project. Here you can find information about student projects, proposal submission templates, advice on writing good proposals, and links to information on getting started with HPX. [The STE||AR Group](http://stellar-group.org "The STE||AR Group: Systems Technology, Emergent Parallelism, and Algorithm Research") will apply as an organization and our goal is to have at least five funded students working on HPX related projects.
 
-1. ***[Introduction](#introduction)***
-2. ***[Requirements](#requirements)***
-3. ***[Vanguard Project Ideas (New or Revamped Ideas for GSoC 2019)](#vanguard-project-ideas)***
+## Requirements
+
+Students must submit a proposal. A template for the proposal can be found [[here|GSoC Submission Template]]. Hints for writing a good proposal can be found [[here|Hints for Successful Proposals]].
+
+We strongly suggest that students interested in developing a proposal for HPX discuss their ideas on the IRC channel or the mailing list in order to help refine the requirements and goals. For information on how to access IRC or the mailing list please see [this page](http://stellar.cct.lsu.edu/support/). Students who actively plan and discuss projects with developers are generally ranked before those that do not.
+
+If the descriptions of these projects seem a little vague... Well, that is intentional. We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community. **In addition, it is important to note that the suggested projects on this page are not binding** - if you have an interest in parallel task-based programming and have an idea for a project that would either improve HPX or demonstrate how well it can be applied to your problem, then feel free to suggest your idea as a project and write a proposal for it. We will be glad to help you with project goals to improve your proposal if you have ideas and do not leave them until the last minute.
+
+## 2020 GSoC Project Ideas (New projects this year, or ones revamped from previous years that are still of interest)
+ ### Core HPX projects
+These are project ideas that involve making changes/improvements to the core HPX library
  * [Conflict (range-based) Locks](#conflict-range-based-locks)
  * [Concurrent Data Structure Support](#concurrent-data-structure-support)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
+### HPX User Projects
+These are project that improve code that uses HPX. In general the primary goal with these projects is to improve user uptake of HPX by demonstrating its use in other projects and only minor fixes/changes should be necessary in HPX itself.
  * [Domain decomposition and load balancing for a crack and fracture mechanics code](#domain-decomposition-and-load-balancing-for-crack-and-fracture-mechanics-code)
  * [Charting Support for HPX OTF2 Trace Visualization](#charting-support-for-hpx-otf2-trace-visualization)
  * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
@@ -38,21 +49,12 @@
  * [Project Template](#project-template)
  * [Bug Hunter](#bug-hunter)
 
-## Introduction
-Welcome to the HPX home page for Google Summer of Code (GSoC). This page provides information about student projects, proposal submission templates, advice on writing good proposals, and links to information on getting started writing with HPX. This page is also used to collect project ideas for the Google Summer of Code 2019. [The STE||AR Group](http://stellar-group.org "The STE||AR Group: Systems Technology, Emergent Parallelism, and Algorithm Research") will apply as an organization and our goal is to get at least five students funded.
 
 We are looking to fund work on a number of different kinds of proposals (for more details about concrete project ideas, see below):
 * Extensions to existing library features,
 * New distributed data structures and algorithms
 * Multiple competing proposals for the same project
 
-## Requirements
-
-Students must submit a proposal. A template for the proposal can be found [[here|GSoC Submission Template]]. Hints for writing a good proposal can be found [[here|Hints for Successful Proposals]].
-
-We strongly suggest that students interested in developing a proposal for HPX discuss their ideas on the mailing list in order to help refine the requirements and goals. Students who actively discuss projects on the mailing list are also ranked before those that do not.
-
-If the descriptions of these projects seem a little vague... Well, that is intentional. We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community on the HPX mailing list (![hpx%20mailing%20list](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hpx%20mailing%20list.png)) to help identify expectations.
 
 ### Test Framework for Phylanx Algorithms
 * **Abstract:** [Phylanx](http://phylanx.stellar-group.org/) is a platform for computations on distributed arrays for applied statistics and machine learning on cloud systems. Currently, it has optimized implementations for some algorithms. The idea of this project is to apply one of the ALS (Alternating Least Squares), [LDA (Latent Dirichlet Allocation)](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation) or [k-means clustering](https://en.wikipedia.org/wiki/K-means_clustering) algorithms on a real-world dataset to make a real-world application (which is not implemented before). You can find a dataset on [Kaggle](https://www.kaggle.com/datasets) or use any desired open dataset.
