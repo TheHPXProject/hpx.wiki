@@ -16,13 +16,13 @@ New projects for this year, or ones revamped from previous years that are still 
 
 ### Core HPX projects
 These are projects that involve making changes/improvements/extensions to the core HPX library
- * [Conflict (range-based) Locks](#conflict-range-based-locks)
+ * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [Concurrent Data Structure Support](#concurrent-data-structure-support)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
- * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [Parallel Algorithms and Ranges](#parallel-algorithms-and-ranges)
  * [Range based Parallel Algorithms](#range-based-parallel-algorithms)
  * [Implement missing Parallel Algorithms](#implement-missing-parallel-algorithms)
+ * [Conflict (range-based) Locks](#conflict-range-based-locks)
  * [ROCm backend for HPX.Compute](#rocm-backend-for-hpxcompute)
 
 ### HPX User Projects
