@@ -9,6 +9,8 @@ We strongly suggest that students interested in developing a proposal for HPX di
 
 If the descriptions of these projects seem a little vague... Well, that is intentional. We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community. **In addition, it is important to note that the suggested projects on this page are not binding** - if you have an interest in parallel task-based programming and have an idea for a project that would either improve HPX or demonstrate how well it can be applied to your problem, then feel free to suggest your idea as a project and write a proposal for it. We will be glad to help you with project goals to improve your proposal if you have ideas and do not leave them until the last minute.
 
+We will expect students to demonstrate that they have the required level of C++ and CMake knowledge by showing us some of their previous work (e.g. a github repository), or preferably, by them making a small demonstration program using HPX that shows a simple example of something they have created themselves.
+
 ## 2020 HPX Project Ideas 
 New projects for this year, or ones revamped from previous years that are still of interest. These projects have mentors ready and waiting to help students with.
 
@@ -35,7 +37,7 @@ These are project that improve code that uses HPX. In general the primary goal w
  * [Working on Blaze Tensor](#working-on-blaze-tensor)
 
 ## Legacy Project Ideas 
-These are project ideas from previous Summer of Code years that we are still interested in working on, but it might be harder to find a mentor willing to supervise a student. We would therefore expect only very self motivated and capable students to select a project from the legacy category.
+These are project ideas from previous Summer of Code years that we are still interested in working on, but it might be harder to find a mentor willing to supervise a student. We would therefore expect only very self motivated and capable students to select a project from the legacy category and we cannot guarantee that we will select a project from this list unless we are quite satisfied that the student is capable of completing the work.
  * [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
  * [Implement Your Favorite Parcelport Backend](#implement-your-favorite-parcelport-backend)
  * [Implement A Faster Associative Container for GIDs](#implement-a-faster-associative-container-for-gids)
