@@ -25,6 +25,7 @@ These are projects that involve making changes/improvements/extensions to the co
 
 ### HPX User Projects
 These are project that improve code that uses HPX. In general the primary goal with these projects is to improve user uptake of HPX by demonstrating its use in other projects and only minor fixes/changes/extensions should be necessary in the main HPX library itself.
+ * [Task Bench: A Parameterized Benchmark for Evaluating Parallel Runtime Performance](task-bench--a-parameterized-benchmark-for-evaluating-parallel-runtime-performance)
  * [Domain decomposition and load balancing for a crack and fracture mechanics code](#domain-decomposition-and-load-balancing-for-crack-and-fracture-mechanics-code)
  * [Charting Support for HPX OTF2 Trace Visualization](#charting-support-for-hpx-otf2-trace-visualization)
  * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
@@ -80,6 +81,9 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * **Expected result:** Phylanx can be installed with pip
 * **Knowledge Prerequisite:** Python, CMake
 * **Mentor:** Patrick Diehl (![patrick%20diehl](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/patrick%20diehl.png))
+
+### Task Bench : A Parameterized Benchmark for Evaluating Parallel Runtime Performance
+* * **Abstract:** The aim of this project is to add HPX to the suite of runtimes examined in the [Task Bench: A Parameterized Benchmark for Evaluating Parallel Runtime Performance](paper https://arxiv.org/abs/1908.05790). A comparison of HPX with other runtimes is useful for our own benchmarking to see how well we compare to other runtimes, and it is also useful for publicity and attracting users if the numbers show that HPX performs well. This project has an [issue](https://github.com/STEllAR-GROUP/hpx/issues/4274) on github. The student should not only integrate HPX into the benchmarking suite, but ideally, should create a "Superproject" capable of downloading, building, running, testing, benchmarking all (or as many as possible/reasonable) of the runtimes in one go. This might involve use of a CMake superproject capable of fetching versions of each runtim from the web, performing the build etc etc. The student will need to optimize the benchmark for HPX by chosing/testing the right executors, parallel algorithms and suchlike to get the best performance possible.
 
 ### Domain decomposition and load balancing for crack and fracture mechanics code
 * **Abstract:** Peridynamics is used to model cracks and fractures in materials. In recent years there have been several numerical approximations proposed for peridynamics. Peridynamics is a nonlocal model, i.e. to compute force/strain/energy at a point, one has to look at the neighbors of a point within a finite radius. A code utilizing the parallel algorithms and futurization within HPX for a single shared memory node is available. This code should be extended with a domain decomposition for computations on several nodes. Here, the challenge would be to perform an efficient load balancing of the domain partitions. In case of damage, the computational costs in the domain where the damage occurs in the material decreases. In this project, an efficient algorithm which detects where the computational costs are decreasing and how to redistribute the domains such that load is balanced should be developed.
