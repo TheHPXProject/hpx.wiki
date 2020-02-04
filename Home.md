@@ -16,7 +16,7 @@
   * [[Building HPX on Stampede]]
   * [[Building HPX on Windows]]
 * Google Summer of Code
-  * [[HPX-Google-Summer-of-Code-(GSoC)-2020]]
+  * [[Google-Summer-of-Code-(GSoC)-2020]]
   * [[GSoC 2020 Organization Application]]
   * [[GSoC Submission Template]]
   * [[Hints for Successful Proposals]]
