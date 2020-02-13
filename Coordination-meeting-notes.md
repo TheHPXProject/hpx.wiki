@@ -4,7 +4,7 @@ This page contains meeting notes for the (currently) bi-weekly coordination meet
 
 # Meeting notes
 
-## 2020-02-19
+## 2020-02-20
 
 ### Agenda
 
