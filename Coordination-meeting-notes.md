@@ -15,5 +15,11 @@ This page contains meeting notes for the (currently) bi-weekly coordination meet
 ### Agenda
 
 - Governance: merge open PRs and announce governance document
+- Create a dedicated web-home for the HPX project (extend http://stellar-group.org/libraries/hpx/ ?)
+  - Contact information for PMC (contact@stellar-group.org ?), list PMC members
+  - meeting notes of PMC/coordination meetings
+  - voting results
+  - sponsors
+  - other documents (planning, guidelines, etc.)
 
 ### Notes
