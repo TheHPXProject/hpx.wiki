@@ -21,5 +21,8 @@ This page contains meeting notes for the (currently) bi-weekly coordination meet
   - voting results
   - sponsors
   - other documents (planning, guidelines, etc.)
+- PRs:
+  - Plugins are not really plugins?
+  - RP init: API decisions
 
 ### Notes
