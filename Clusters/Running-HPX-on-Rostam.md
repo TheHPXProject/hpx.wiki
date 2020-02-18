@@ -1,6 +1,6 @@
 ## Introduction
 
-Rostam is a heterogeneous cluster with a wide variety of machine architectures and has a total of 26 computing nodes.  Rostam uses [SLURM](https://computing.llnl.gov/linux/slurm/) for job scheduling. Rostam's compute nodes are partitioned into the following groups:
+Rostam is a heterogeneous cluster with a wide variety of machine architectures and has a total of 26 computing nodes.  Rostam uses [SLURM](https://computing.llnl.gov/linux/slurm/) for job scheduling. Rostam's compute nodes are grouped into the following partitions:
 
   * **rostam**: All compute nodes
   * **k20**: **tycho**, Special purpose node with a K20
@@ -12,58 +12,66 @@ Rostam is a heterogeneous cluster with a wide variety of machine architectures a
   * **cuda**: Nodes with Nvidia GPUs (**diablo**, **bahram**, **geev**, **reno**, **tycho**)
   * **4xV100**: **diablo**, A node with two Intel *Skylake* CPUs (40 cores in total) with 384 GB of memory; diablo has four NVidia V100s. Hyper-threading is off on this node.
   * **K80**: **bahram**, A node with two Intel *Haswell* CPUs (20 cores in total) with 128 GB of memory; Bahram has two NVidia K80s. Hyper-threading is off on this node.
-  * **V100**: *geev**, A node with two Intel *Haswell* CPUs (20 cores in total) with 128 GB of memory; geev has two NVidia v100s., otherwise the node is identical to **bahram**
+  * **V100**: **geev**, A node with two Intel *Haswell* CPUs (20 cores in total) with 128 GB of memory; geev has two NVidia v100s., otherwise the node is identical to **bahram**
   * **sc15**: Two nodes: **bahram** and **geev**
   * **marvin**: 16 nodes, each with 16 cores *Sandy Bridge* CPUs sand 48GB memory.
   * **medusa**: 16 nodes, each with 40 cores *Skylake* CPUs and 96GB memory.
 
->**Note**
+> **Note**
 >
->This information can also be queried from the machine itself using `sinfo`.
+> This information can also be queried from the machine itself using `sinfo`.
 
 ---
 
 ## Software
 
-Rostam comes with a set of preinstalled software that can be used with HPX. Different compilers and libraries are available on Rostam by using the modules system to configure the environment.
+Rostam comes with a set of pre-installed software that can be used with HPX. Different compilers and libraries are available on Rostam by using the modules system to configure the environment.
 
 ### Modules System
 **Usage**
 
 * `module avail` - List all available modules
-* `module load gcc/5.4` - Loads GCC 5.4 compiler in this terminal
-* `module unload gcc/5.4` - Unload GCC 5.4 compiler in this terminal
+* `module load gcc/8.3.0` - Loads GCC 8.3.0 compiler in this terminal
+* `module unload gcc/8.3.0` - Unload GCC 8.3.0 compiler in this terminal
 * `module list` - Lists all loaded module in this session
 * `module purge` - Unload all loaded module in this session
 
 ### Software Versions
 
-In many cases Rostam has multiple versions of some software installed (e.g. GCC, Boost). When a `-debug` extension is present at the end of a module name, it indicates that the package is a debug version of the software (was compiled with debug symbols). Most software has been compiled with GCC 4.8.5, which is RedHat Enterprise Linux 7's default compiler. In cases where a different compiler was used the compiler name and version is included in the package name. If the software comes by RedHat but it is not the default version of the software letter `s` appears at the end of the module name.
+In many cases Rostam has multiple versions of some software installed (e.g. GCC, Boost). When a `-debug` extension is present at the end of a module name, it indicates that the package is a debug version of the software (was compiled with debug symbols). Most software has been compiled with GCC 4.8.5, which is Red Hat Enterprise Linux 7's default compiler. In cases where a different compiler was used the compiler name and version is included in the package name. If the software comes by Red Hat but it is not the default version of the software letter `s` appears at the end of the module name.
 
 ### Default Modules
 
-RedHat Enterprise Linux comes with many pre-compiled libraries, which all installed in `/usr`. These default packages have the PATH and everything set up, so there is no need for loading a module or specify the path for these packages. These default packages are what you get when loading no modules. All these default packages are compiler with GCC 4.8, therefor the only support the old ABI. 
+Red Hat Enterprise Linux comes with many pre-compiled libraries that are installed in `/usr`. These software can be used directly, without the users needing to load modules or manually alter the environment variables. All of these default packages are compiled with GCC 4.8, and therefore they only support the old C++ ABI. 
 
 ### Compiler Modules
 
 * GCC
-    * `gcc/4.8.5s` - The default compiler, comes with RedHat Enterprise Linux 7 itself
-    * `gcc/4.9.2s` - Provided by RedHat,
+    * `gcc/4.8.5s` - The default compiler, comes with Red Hat Enterprise Linux 7 itself
+    * `gcc/4.9.2s` - Provided by Red Hat, uses GCC 4 compatible ABI
     * `gcc/4.9.3`
     * `gcc/4.9.4`
-    * `gcc/5.3.1s` - Provided by RedHat, uses GCC 4 compatible ABI
+    * `gcc/5.3.1s` - Provided by Red Hat, uses GCC 4 compatible ABI
     * `gcc/5.4.0`
+    * `gcc/5.5.0`
     * `gcc/6.1.0`
     * `gcc/6.2.0`
-    * `gcc/6.2.1s` - Provided by RedHat, uses GCC 4 compatible ABI
     * `gcc/6.3.0`
+    * `gcc/6.3.1s` - Provided by Red Hat, uses GCC 4 compatible ABI
+    * `gcc/6.4.0`
+    * `gcc/6.5.0`
     * `gcc/7.1.0`
     * `gcc/7.2.0`
     * `gcc/7.3.0`
-    * `gcc/7.3.1s` - Provided by RedHat, uses GCC 4 compatible ABI
+    * `gcc/7.3.1s` - Provided by Red Hat, uses GCC 4 compatible ABI
+    * `gcc/7.4.0`
     * `gcc/8.1.0`
+    * `gcc/8.2.0`
+    * `gcc/8.3.0`
+    * `gcc/8.3.1s` - Provided by Red Hat, uses GCC 4 compatible ABI
+    * `gcc/9.1.0`
+    * `gcc/10.0.1`
 * Clang
-    * `clang/3.6.2`
     * `clang/3.7.1`
     * `clang/3.8.1`
     * `clang/3.9.0`
@@ -73,16 +81,20 @@ RedHat Enterprise Linux comes with many pre-compiled libraries, which all instal
     * `clang/5.0.0`
     * `clang/5.0.1`
     * `clang/6.0.0`
+    * `clang/6.0.1`
+    * `clang/7.0.0`
+    * `clang/7.0.1`
+    * `clang/8.0.0`
 
 ### Boost
 
-Boost from v 1.56 and upward are installed in `/opt/boost`, the newer version are compiled with several compilers. Boost v 1.53 is the pre-compiled default package, this is what you get when loading no modules.
+Boost versions 1.58.0 and upward are installed in `/opt/boost`, the newer version are compiled with several compilers. Boost v 1.53 is the pre-compiled default package, this is what you get when loading no modules.
 
 
 #### Example: HPX with GCC 6.3.0 and Boost 1.63.0
-Load CMake 3.7.2,  GCC 6.3.0 and boost 1.63.0:
+Load CMake 3.14.2, GCC 8.3.0 and Boost 1.70.0 compiled in Debug mode:
 ```sh
-module load cmake/3.7.2 gcc/6.3.0 boost/1.63.0-gcc6.3.0
+module load cmake/3.14.2 gcc/8.3.0 boost/1.70.0-gcc8.3.0-release
 ```
 Run CMake:
 ```sh
