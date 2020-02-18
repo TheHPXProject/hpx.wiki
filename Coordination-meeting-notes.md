@@ -24,5 +24,6 @@ This page contains meeting notes for the (currently) bi-weekly coordination meet
 - PRs:
   - Plugins are not really plugins?
   - RP init: API decisions
+  - hpxMP
 
 ### Notes
