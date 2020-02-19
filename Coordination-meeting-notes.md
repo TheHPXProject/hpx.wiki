@@ -25,5 +25,6 @@ This page contains meeting notes for the (currently) bi-weekly coordination meet
   - Plugins are not really plugins?
   - RP init: API decisions
   - hpxMP
+  - module naming schemes
 
 ### Notes
