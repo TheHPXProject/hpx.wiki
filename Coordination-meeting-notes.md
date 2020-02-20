@@ -28,3 +28,30 @@ This page contains meeting notes for the (currently) bi-weekly coordination meet
   - module naming schemes
 
 ### Notes
+
+- Governance: no more comments on governance document. Decided to merge remaining PRs and make document public (see next point about website)
+- HPX website would be focal point for project
+  - Content as described in agenda above
+  - Hartmut will set up a wordpress site on hpx.stellar-group.org
+- Must decide on first PMC
+  - Mikael sends email to discuss first members of PMC
+  - Odd number of people, no problems with ties
+    - Prefer this, 3 or 5 people, avoid CSCS majority
+  - Even number, PMC Chair special position
+    - Avoid this option
+  - First decision for PMC is to select a chair
+- On voting/feature proposals/decisions:
+  - Keep doing what we're doing with pull requests
+  - Silence is agreement, speak up in disagreement
+  - If situation requires it use voting procedures, but default is to discuss things as we have done so far
+- Hartmut creates hpx-pmc@stellar-group.org mailing list for PMC
+- Plugins not plugins?
+  - IO counters true plugin (does not affect application code, shared library can be removed without consequences to applications)
+  - Consider enabling parcel coalescing for everything and making it part of main library (not 100% plugin because requires changes in user code to use it)
+  - Consider removing compression plugins
+    - Moving out of main library guarantees that they will be forgotten and unmaintained, but should set expectations on maintenance of them (i.e. noone has tried them for a long time)
+    - PMC could vote on this
+  - hpxMP another candidate for removal or moving out of HPX build
+    - Currently built with HPX for convenience (no need to link to separate library)
+    - Performance results not as good as hoped, potentially abandon project
+- Set clear expectations on maintained/experimental features of HPX library
