@@ -1,12 +1,14 @@
 # Overview
 
-This page contains meeting notes for the (currently) bi-weekly coordination meetings held by the HPX development team.
+This page contains meeting notes for the bi-weekly coordination meetings held by the HPX Project Management Committee (PMC).
 
 # Meeting notes
 
 ## 2020-03-05
 
 ### Agenda
+
+- Decide on PMC members. Hartmut, Thomas, Mikael already agreed. John most likely agrees. Adrian or Augustin as fifth member.
 
 ### Notes
 
