@@ -29,6 +29,7 @@ These are projects that involve making changes/improvements/extensions to the co
 These are project that improve code that uses HPX. In general the primary goal with these projects is to improve user uptake of HPX by demonstrating its use in other projects and only minor fixes/changes/extensions should be necessary in the main HPX library itself.
  * [Task Bench: A Parameterized Benchmark for Evaluating Parallel Runtime Performance](#task-bench-a-parameterized-benchmark-for-evaluating-parallel-runtime-performance)
  * [Domain decomposition and load balancing for a crack and fracture mechanics code](#domain-decomposition-and-load-balancing-for-crack-and-fracture-mechanics-code)
+ * [UI Improvements for Performance Visualization](#ui-improvements-for-performance-visualization)
  * [Charting Support for HPX OTF2 Trace Visualization](#charting-support-for-hpx-otf2-trace-visualization)
  * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
  * [Test Framework for Phylanx Algorithms](#test-framework-for-phylanx-algorithms)
@@ -149,6 +150,13 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * **Mentor:** Marcin Copik (![marcin%20copik](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/marcin%20copik.png))
 * See [issue #2271 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2271)
 
+### UI Improvements for Performance Visualization
+* **Abstract:** [Traveler-Integrated](https://github.com/hdc-arizona/traveler-integrated) is a platform for performance visualization of parallel runtimes such as HPX. The interface allows accessing multiple datasets, from different executions. However, there are several improvements that can be made to the interface in terms of managing large numbers of files (e.g., from historical regression runs) and organizing windows to handle comparison of runs. In this project you will work on the Javascript front end to implement this interface, refining the design through user feedback.
+* **Difficulty:** Easy-Medium
+* **Expected result:** Traveler-Integrated will have a newly designed interface for managing data of multiple runs.
+* **Knowledge Prerequisite:** Javascript.
+* **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png))
+
 ### Charting Support for HPX OTF2 Trace Visualization
 * **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. The Gantt chart visualization provides difficult information but is quite large, making it difficult to navigate. Integration of this visualization with summary charts, such as histograms which show the distribution of thread types, status, or counter information, could be created to help users understand the global picture of the trace. Through linked (Javascript) interactions, they could help users further filter the trace data to a more manageable, less-cluttered size. Collecting information for these charts will require manipulating the trace file itself (C++). This project will also require some iterations of interface design.
 * **Difficulty:** Medium
@@ -162,7 +170,10 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * **Difficulty:** Medium
 * **Expected result:** Files requiring more memory than a single machine can be run from that machine. The time from program-start to visualization is decreased due to the use of large file features.
 * **Knowledge Prerequisite:** C++, Javascript.
-* **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) is a side project to HPX which tries to uses HPX's facilities to achieve asynchronous I/O on top of POSIX libraries as well as [OrangeFS distributed file system](http://www.orangefs.org "OrangeFS Home Page"). [Lustre](http://lustre.org) is parallel distributed file system that is used in many clusters. Adding a Lustre backend to hpxio will be a great addition hpxio since many clusters already use Lustre file system.
+* **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
+
+### ???
+is a side project to HPX which tries to uses HPX's facilities to achieve asynchronous I/O on top of POSIX libraries as well as [OrangeFS distributed file system](http://www.orangefs.org "OrangeFS Home Page"). [Lustre](http://lustre.org) is parallel distributed file system that is used in many clusters. Adding a Lustre backend to hpxio will be a great addition hpxio since many clusters already use Lustre file system.
 * **Difficulty:** Easy/Medium
 * **Expected result:** hpxio library will be able to lustre file system as backend.
 * **Knowledge Prerequisite:** Good C++ knowledge
