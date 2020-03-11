@@ -4,6 +4,12 @@ This page contains meeting notes for the bi-weekly coordination meetings held by
 
 # Meeting notes
 
+## 2020-03-19
+
+### Agenda
+
+- Public calendar (does stellar have a google account?)
+
 ## 2020-03-05
 
 ### Agenda
