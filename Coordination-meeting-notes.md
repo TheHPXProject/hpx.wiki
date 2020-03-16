@@ -9,6 +9,7 @@ This page contains meeting notes for the bi-weekly coordination meetings held by
 ### Agenda
 
 - Public calendar (does stellar have a google account?)
+- Modularization of distributed runtime (components, actions, agas, etc.)
 
 ## 2020-03-05
 
