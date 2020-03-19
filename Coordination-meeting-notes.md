@@ -11,6 +11,7 @@ This page contains meeting notes for the bi-weekly coordination meetings held by
 - Public calendar (does stellar have a google account?)
 - Modularization of distributed runtime (components, actions, agas, etc.)
 - future refactoring PR (future_then_result? future_then_executor_result?)
+- CMake targets PR, all ok in Phylanx?
 
 ## 2020-03-05
 
