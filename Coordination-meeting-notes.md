@@ -12,6 +12,7 @@ This page contains meeting notes for the bi-weekly coordination meetings held by
 - Modularization of distributed runtime (components, actions, agas, etc.)
 - future refactoring PR (future_then_result? future_then_executor_result?)
 - CMake targets PR, all ok in Phylanx?
+- buildbot update?
 
 ## 2020-03-05
 
