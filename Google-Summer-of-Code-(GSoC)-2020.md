@@ -112,6 +112,16 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * **Mentor:** John Biddiscombe (![john%20biddiscombe](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/john%20biddiscombe.png)), Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Marcin Copik (![marcin%20copik](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/marcin%20copik.png))
 * See [issue #2235 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2235)
 
+Note that this project was started by a previous GSoC student, but unfortunately, did not progress far due to other commitments that took the student away from the project. Anyone considering taking up this project may benefit from reading the following blog articles written by the student
+* [GSoC-01-HPX-and-libcds](https://stmatengss.github.io/blog/2018/05/15/GSoC-01-HPX-and-libcds/)
+* [GSoC-02-Deployment-and-Configuration](https://stmatengss.github.io/blog/2018/05/27/GSoC-02-Deployment-and-Configuration/)
+
+And also to look at commit [f25d57c35de7d05](https://github.com/stmatengss/hpx/commits/master) made by the student to start integrating flat-combining into hpx.
+
+A good first step to demonstrate ability to begin this project, would be to update the commit in that reository to work with current HPX master and work on a simple test to check the code. Ideally the student working on this project would 
+* Add libcds as a subdirectory in HPX by making use of CMake `FetchContent` and put together a build that allows HPX to download libcds, build it and then access libcds algorithms and utilities from HPX. The other appraoch would be to have HPX `find_package` libcds from a previously installed libcds, but combining the two into a single build setup would be prefereable - this step will require familiarity with CMake.
+* As noted in the blog articles, libcds makes heavy use of hazard pointers and Read/Copy/Update (RCU) methods in its approach to concurrency. Modifying some of the utilities in libcds to use HPX types where possible and/or integrating some of these utilities in HPX directly (and making changes to libcds where necessary) so that basic tools are shared between libcds and HPX. (Example, Hazard pointers have been proposed for standardization in C++ and we would like a single implementation shared between libcds and HPX, libcds should therefore be integrated cleanly into HPX so that other ancillary structures are not duplicated between the two libraries).
+
 ### Create Generic Histogram Performance Counter
 * **Abstract:** HPX supports [performance counters](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.manual.performance_counters) that return a set of values for each invocation.
   We have used this to implement performance counters collecting histograms for various characteristics related to parcel coalescing (such as the histogram of the time intervals between parcels). The idea of
