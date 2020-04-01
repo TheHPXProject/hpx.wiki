@@ -4,6 +4,14 @@ This page contains meeting notes for the bi-weekly coordination meetings held by
 
 # Meeting notes
 
+## 2020-04-02
+
+### Agenda
+
+- GSoC
+- pragma once
+- local runtime
+
 ## 2020-03-19
 
 ### Agenda
