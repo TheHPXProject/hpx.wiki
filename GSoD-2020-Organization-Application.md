@@ -57,10 +57,11 @@ for using HPX. However, the documentation was written by our
 open source contributors and none of them has any professional 
 experience in technical writing. We got feedback, mostly via GitHub 
 issues, from users and tried to improve the documentation using their 
-user experience. We never had the chance to collaborate with professional 
-technical writers, since none of them joined our open source community 
-and we never had funding to hire them.  
+user experience.
 
+We had the chance to work with one technical writer, who worked with us on Google Season of Docs last year, on the project [Edit and streamline the content of the existing HPX documentation](https://github.com/STEllAR-GROUP/hpx/wiki/GSoD-2019-Project-Ideas#edit-and-streamline-the-content-of-the-existing-hpx-documentation). She was supposed to two work on one or two sections of the documentation. However, she was able to go through all existing documentation since the technical writer decided to work after GSoD finished and contributed 7 pull requests (4 merged) in total.
+
+Due to this very good experience, since we learned a lot how to improve our documentation, we apply again to work with a technical writer since we believe that the technical writer improves his skills, our documentation gets improved, and we learn how to writer better documentation. 
 
 ## What previous experience has your organization had mentoring individuals?
 
