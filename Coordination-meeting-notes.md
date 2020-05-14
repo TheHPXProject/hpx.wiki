@@ -4,6 +4,13 @@ This page contains meeting notes for the bi-weekly coordination meetings held by
 
 # Meeting notes
 
+## 2020-05-14
+
+### Agenda
+
+- public API, namespaces, headers
+- exporting symbols on windows
+
 ## 2020-04-16
 
 ### Agenda
