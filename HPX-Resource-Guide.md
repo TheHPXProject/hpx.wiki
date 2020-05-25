@@ -26,14 +26,14 @@ at [http://irclog.cct.lsu.edu/](http://irclog.cct.lsu.edu/).
 
 In order to send out announcements, discuss more complex problems, and 
 field general questions we have setup several mailing list around HPX 
-development. HPX-Users (hpx-users@stellar.cct.lsu.edu) is a mailing list 
+development. HPX-Users (hpx-users@stellar-group.org) is a mailing list 
 set up to disseminate announcements, updates, breaking changes to the HPX 
 user community. This list is most commonly used and most useful to new 
 users. Our developer’s mailing list, 
-HPX-Devel (hpx-devel@stellar.cct.lsu.edu), is focused on technical discussions 
+HPX-Devel (hpx-devel@stellar-group.org), is focused on technical discussions 
 about issues, changes, and decisions that are internal to HPX. The list, 
 however, is open to all of those interested in joining. Finally, our 
-last mailing list is the HPX-Commits (hpx-commits@stellar.cct.lsu.edu) 
+last mailing list is the HPX-Commits (hpx-commits@stellar-group.org) 
 list. This listserv provides an email for all commits to the HPX master 
 branch.
 
@@ -45,8 +45,8 @@ You can sign up for these mailing lists here:
 The HPX-Users and HPX-Devel list archives are also available on GMANE. 
 This allows users to browse the archives with advanced search features 
 not available with our listserv software. You can find the archives here:
-* [HPX-Users Archive](https://www.mail-archive.com/hpx-users@stellar.cct.lsu.edu/)
-* [HPX-Devel Archive](https://www.mail-archive.com/hpx-devel@stellar.cct.lsu.edu/)
+* [HPX-Users Archive](https://www.mail-archive.com/hpx-users@stellar-group.org/)
+* [HPX-Devel Archive](https://www.mail-archive.com/hpx-devel@stellar-group.org/)
 
 The final major form of communication in the group is the use of tickets 
 and comments hosted on the [GitHub](https://github.com/STEllAR-GROUP/hpx)
