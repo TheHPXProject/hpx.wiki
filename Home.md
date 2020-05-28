@@ -8,7 +8,7 @@
 * [[HPX continuous integration build configurations]]
 * How to run HPX on various Cluster environments
   * [[Running HPX on Rostam]]
-  * [[RUnning HPX on Rostam's Raspberry PIs]]
+  * [[Running HPX on Rostam's Raspberry PIs]]
   * [[Running HPX on Hermione]]
   * [[Running HPX on SuperMIC]]
   * [[Running HPX on an MPI Cluster]]
