@@ -30,7 +30,6 @@ These are project that improve code that uses HPX. In general the primary goal w
  * [Task Bench: A Parameterized Benchmark for Evaluating Parallel Runtime Performance](#task-bench-a-parameterized-benchmark-for-evaluating-parallel-runtime-performance)
  * [Domain decomposition and load balancing for a crack and fracture mechanics code](#domain-decomposition-and-load-balancing-for-crack-and-fracture-mechanics-code)
  * [UI Improvements for Performance Visualization](#ui-improvements-for-performance-visualization)
- * [Charting Support for HPX OTF2 Trace Visualization](#charting-support-for-hpx-otf2-trace-visualization)
  * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
  * [Test Framework for Phylanx Algorithms](#test-framework-for-phylanx-algorithms)
  * [Providing a pip package for Phylanx](#providing-a-pip-package-for-phylanx)
@@ -166,14 +165,6 @@ A good first step to demonstrate ability to begin this project, would be to upda
 * **Expected result:** Traveler-Integrated will have a newly designed interface for managing data of multiple runs.
 * **Knowledge Prerequisite:** Javascript.
 * **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png))
-
-### Charting Support for HPX OTF2 Trace Visualization
-* **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. The Gantt chart visualization provides difficult information but is quite large, making it difficult to navigate. Integration of this visualization with summary charts, such as histograms which show the distribution of thread types, status, or counter information, could be created to help users understand the global picture of the trace. Through linked (Javascript) interactions, they could help users further filter the trace data to a more manageable, less-cluttered size. Collecting information for these charts will require manipulating the trace file itself (C++/Python). This project will also require some iterations of interface design.
-* **Difficulty:** Medium
-* **Expected result:** The interactive Gantt chart is complimented with interactive histograms which can be queried in dynamic time ranges.
-* **Knowledge Prerequisite:** C++, Python, Javascript.
-* **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png))
-
 
 ### Large File Support for HPX OTF2 Trace Visualization
 * **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. The present implementation reads the entirety of the trace file before generating the visualization. However, the OTF2 interface has support for partial reading of the file as well as using a parallel backend. This project would modify the Gantt chart backend (C++) to utilize these features, thus supporting larger files. The project could also modify the front end to use WebGL (Javascript) when the number of data items is large.
