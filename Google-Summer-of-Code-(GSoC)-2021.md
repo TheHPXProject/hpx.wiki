@@ -61,14 +61,6 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * New distributed data structures and algorithms
 * Multiple competing proposals for the same project
 
-
-### Test Framework for Phylanx Algorithms
-* **Abstract:** [Phylanx](http://phylanx.stellar-group.org/) is a platform for computations on distributed arrays for applied statistics and machine learning on cloud systems. Currently, it has optimized implementations for some algorithms. The idea of this project is to apply one of the ALS (Alternating Least Squares), [LDA (Latent Dirichlet Allocation)](https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation) or [k-means clustering](https://en.wikipedia.org/wiki/K-means_clustering) algorithms on a real-world dataset to make a real-world application (which is not implemented before). You can find a dataset on [Kaggle](https://www.kaggle.com/datasets) or use any desired open dataset.
-* **Difficulty:** Easy-Medium
-* **Expected result:** An integrated [Phylanx](https://github.com/STEllAR-GROUP/phylanx) test for one of the mentioned algorithms on a real-world dataset
-* **Knowledge Prerequisite:** Basic knowledge of Data Science, Python, and C++
-* **Mentor:** Bita Hasheminezhad (![bita%20hasheminezhad](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/bita%20hasheminezhad.png))
-
 ### Implement Iterative Solvers
 * **Abstract:** In Phylanx we have implemented a set of iterative linear system solvers intended for use,  including conjugate gradient (CG), preconditioned CG, BiCGSTAB, preconditioned BiCGSTAB, Arnoldi, Lanczos, and GMRES with the blaze library, a high-performance C++ linear algebra library. For this project, a student can implement more iterative solvers. See [BlazeIterative](https://github.com/STEllAR-GROUP/BlazeIterative) for more information on the existing solvers.
 * **Difficulty:** Easy-Medium
