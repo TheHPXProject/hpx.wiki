@@ -17,9 +17,7 @@ New projects for this year, or ones revamped from previous years that are still 
 ### Core HPX projects
 These are projects that involve making changes/improvements/extensions to the core HPX library
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
- * [Concurrent Data Structure Support](#concurrent-data-structure-support)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
- * [Parallel Algorithms and Ranges](#parallel-algorithms-and-ranges)
  * [Range based Parallel Algorithms](#range-based-parallel-algorithms)
  * [Implement missing Parallel Algorithms](#implement-missing-parallel-algorithms)
  * [Conflict (range-based) Locks](#conflict-range-based-locks)
@@ -28,11 +26,9 @@ These are projects that involve making changes/improvements/extensions to the co
 ### HPX User Projects
 These are project that improve code that uses HPX. In general the primary goal with these projects is to improve user uptake of HPX by demonstrating its use in other projects and only minor fixes/changes/extensions should be necessary in the main HPX library itself.
  * [Task Bench: A Parameterized Benchmark for Evaluating Parallel Runtime Performance](#task-bench-a-parameterized-benchmark-for-evaluating-parallel-runtime-performance)
- * [Domain decomposition and load balancing for a crack and fracture mechanics code](#domain-decomposition-and-load-balancing-for-crack-and-fracture-mechanics-code)
  * [UI Improvements for Performance Visualization](#ui-improvements-for-performance-visualization)
  * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
  * [Test Framework for Phylanx Algorithms](#test-framework-for-phylanx-algorithms)
- * [Providing a pip package for Phylanx](#providing-a-pip-package-for-phylanx)
  * [Optimizer implementation for Phylanx](#optimizers-implementation-for-phylanx)
  * [Working on Blaze Tensor](#working-on-blaze-tensor)
 
@@ -69,24 +65,8 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * **Mentor:**  Nanmiao Wu (![nanmiao%20wu](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/nanmiao%20wu.jpg))
  and Patrick Diehl (![patrick%20diehl](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/patrick%20diehl.png))
 
-### pip package for Phylanx
-* **Abstract:** Phylanx relies on many external libraries which makes the building process tedious and error prone, especially to the target audience of the software- domain scientist. The goal of this project is to automate the build process of Phylanx by creating a distribution package. The distribution package should build and install Phylanx and its requirements through Python's pip package manager.
-* **Difficulty:** Easy-Medium
-* **Expected result:** Phylanx can be installed with pip
-* **Knowledge Prerequisite:** Python, CMake
-* **Mentor:** Patrick Diehl (![patrick%20diehl](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/patrick%20diehl.png))
-
 ### Task Bench A Parameterized Benchmark for Evaluating Parallel Runtime Performance
-* **Abstract:** The aim of this project is to add HPX to the suite of runtimes examined in the [Task Bench: A Parameterized Benchmark for Evaluating Parallel Runtime Performance](paper https://arxiv.org/abs/1908.05790). A comparison of HPX with other runtimes is useful for our own benchmarking to see how well we compare to other runtimes, and it is also useful for publicity and attracting users if the numbers show that HPX performs well. This project has an [issue](https://github.com/STEllAR-GROUP/hpx/issues/4274) on github. The student should not only integrate HPX into the benchmarking suite, but ideally, should create a "Superproject" capable of downloading, building, running, testing, benchmarking all (or as many as possible/reasonable) of the runtimes in one go. This might involve use of a CMake superproject capable of fetching versions of each runtime from the web, performing the build etc etc. The student will need to optimize the benchmark for HPX by chosing/testing the right executors, parallel algorithms and suchlike to get the best performance possible.
-
-### Domain decomposition and load balancing for crack and fracture mechanics code
-* **Abstract:** Peridynamics is used to model cracks and fractures in materials. In recent years there have been several numerical approximations proposed for peridynamics. Peridynamics is a nonlocal model, i.e. to compute force/strain/energy at a point, one has to look at the neighbors of a point within a finite radius. A code utilizing the parallel algorithms and futurization within HPX for a single shared memory node is available. This code should be extended with a domain decomposition for computations on several nodes. Here, the challenge would be to perform an efficient load balancing of the domain partitions. In case of damage, the computational costs in the domain where the damage occurs in the material decreases. In this project, an efficient algorithm which detects where the computational costs are decreasing and how to redistribute the domains such that load is balanced should be developed.
-* **Difficulty:** Medium
-* **Expected result:**
-1. Extend the existing implementation with domain decomposition for multiple nodes
-2. Provide an efficient load balancing algorithms which redistribute the domains after damage.
-* **Knowledge Prerequisite:** C++, STL
-* **Mentor:** Patrick Diehl (![patrick%20diehl](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/patrick%20diehl.png))
+* **Abstract:** The aim of this project is to add HPX to the suite of runtimes examined in the [Task Bench: A Parameterized Benchmark for Evaluating Parallel Runtime Performance](paper https://arxiv.org/abs/1908.05790). A comparison of HPX with other runtimes is useful for our own benchmarking to see how well we compare to other runtimes, and it is also useful for publicity and attracting users if the numbers show that HPX performs well. This project has an [issue](https://github.com/STEllAR-GROUP/hpx/issues/4274) on github. The student should not only integrate HPX into the benchmarking suite, but ideally, should create a "Superproject" capable of downloading, building, running, testing, benchmarking all (or as many as possible/reasonable) of the runtimes in one go. This might involve use of a CMake superproject capable of fetching versions of each runtime from the web, performing the build etc. The student will need to optimize the benchmark for HPX by choosing/testing the right executors, parallel algorithms and suchlike to get the best performance possible.
 
 ### Conflict (Range-Based) Locks
 * **Abstract:** Some multi-threaded algorithms may require resources that must be held using a lock, but the locking mechanism may be range-based rather than absolute. Consider a large array of `N` items where a task requires some small subset of the items to be locked whilst a second task requires a second range. If these tasks are placed into a DAG so that `task2` can only run once `task1` has completed, it will be inefficient when the range of items used by task2 does not overlap the range from `task1`. When many tasks operate on the range, with randomly overlapping or non-overlapping regions, DAG based task scheduling leads to a highly inefficient strategy. We need a range based lock that can be templated over `<items>` and that can then be locked/unlocked on ranges (of those items) and interact with our `future<>` based scheduling so that items will become _ready_ when the range they need has no locks outstanding, and so that when a task releases a lock, any other tasks that overlap the range are in turn signaled as possibly ready. (For an example of how this is used in conventional HPC programming, look up Byte Range locks in MPI for Parallel IO to a single file). A successful implementation can be extended to multi-dimensional locking *2D/3D etc, ideally templated over dimensions and types).
@@ -94,24 +74,6 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * **Expected result:** A test application that creates arrays of items and randomly assigns tasks to operate on regions of those items with locking and schedules the tasks to operate in a non-conflicting way.
 * **Knowledge Prerequisite:** Thread safe programming. Futures.
 * **Mentor:** John Biddiscombe (![john%20biddiscombe](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/john%20biddiscombe.png))
-
-### Concurrent Data structure Support
-* **Abstract:** STL containers such as vectors/maps/sets/etc are not thread safe. One cannot safely add or remove elements from one of these containers in one thread, whilst iterating or adding/removing in another thread without potentially catastrophic consequences (usually segmentation faults leading to eventual program failure). Some work has begun on implementing concurrent structures in HPX, a concurrent unordered map with reader/writer lock and a partial implementation of concurrent vector exist, but they have not all been completed, do not have unit tests and need to be unified into an `hpx::concurrent` namespace. A number of libraries implementing thread safe (sometimes lockfree) containers already exist that can be used for ideas and where code uses a boost compatible license can be integrated into HPX. The aim of the project is to collect as much information and as many implementations of threads safe containers and create or integrate them into the HPX library.
-* **Difficulty:** Medium/Hard
-* **Expected result:** A contribution of an `hpx::concurrent` namespace including as many STL compatible containers (and/or helper structures) as possible, with unit testing and examples that use them.
-* **Knowledge Prerequisite:** Thread safe programming.
-* **Mentor:** John Biddiscombe (![john%20biddiscombe](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/john%20biddiscombe.png)), Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Marcin Copik (![marcin%20copik](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/marcin%20copik.png))
-* See [issue #2235 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2235)
-
-Note that this project was started by a previous GSoC student, but unfortunately, did not progress far due to other commitments that took the student away from the project. Anyone considering taking up this project may benefit from reading the following blog articles written by the student
-* [GSoC-01-HPX-and-libcds](https://stmatengss.github.io/blog/2018/05/15/GSoC-01-HPX-and-libcds/)
-* [GSoC-02-Deployment-and-Configuration](https://stmatengss.github.io/blog/2018/05/27/GSoC-02-Deployment-and-Configuration/)
-
-And also to look at commit [f25d57c35de7d05](https://github.com/stmatengss/hpx/commits/master) made by the student to start integrating flat-combining into hpx.
-
-A good first step to demonstrate ability to begin this project, would be to update the commit in that repository to work with current HPX master and work on a simple test to check the code. Ideally the student working on this project would 
-* Add libcds as a subdirectory in HPX by making use of CMake `FetchContent` and put together a build that allows HPX to download libcds, build it and then access libcds algorithms and utilities from HPX. The other approach would be to have HPX `find_package` libcds from a previously installed libcds, but combining the two into a single build setup would be preferable - this step will require familiarity with CMake.
-* As noted in the blog articles, libcds makes heavy use of hazard pointers and Read/Copy/Update (RCU) methods in its approach to concurrency. Modifying some of the utilities in libcds to use HPX types where possible and/or integrating some of these utilities in HPX directly (and making changes to libcds where necessary) so that basic tools are shared between libcds and HPX. (Example, Hazard pointers have been proposed for standardization in C++ and we would like a single implementation shared between libcds and HPX, libcds should therefore be integrated cleanly into HPX so that other ancillary structures are not duplicated between the two libraries).
 
 ### Create Generic Histogram Performance Counter
 * **Abstract:** HPX supports [performance counters](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.manual.performance_counters) that return a set of values for each invocation.
@@ -166,7 +128,7 @@ A good first step to demonstrate ability to begin this project, would be to upda
 * **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
 
 ### ???
-is a side project to HPX which tries to uses HPX's facilities to achieve asynchronous I/O on top of POSIX libraries as well as [OrangeFS distributed file system](http://www.orangefs.org "OrangeFS Home Page"). [Lustre](http://lustre.org) is parallel distributed file system that is used in many clusters. Adding a Lustre backend to hpxio will be a great addition hpxio since many clusters already use Lustre file system.
+is a side project to HPX which tries to use HPX's facilities to achieve asynchronous I/O on top of POSIX libraries as well as [OrangeFS distributed file system](http://www.orangefs.org "OrangeFS Home Page"). [Lustre](http://lustre.org) is a parallel distributed file system that is used in many clusters. Adding a Lustre backend to hpxio will be a great addition to hpxio since many clusters already use Lustre file system.
 * **Difficulty:** Easy/Medium
 * **Expected result:** hpxio library will be able to lustre file system as backend.
 * **Knowledge Prerequisite:** Good C++ knowledge
@@ -275,13 +237,6 @@ this project is to explore one of these and implement a parcelport using it.
 * **Abstract:** [Blaze Tensor](https://github.com/STEllAR-GROUP/blaze_tensor) implements 3D data structures (tensors) that integrate well with the [Blaze library](https://bitbucket.org/blaze-lib/blaze/src). From the Blaze website: Blaze is an open-source, high-performance C++ math library for dense and sparse arithmetic. With its state-of-the-art Smart Expression Template implementation Blaze combines the elegance and ease of use of a domain-specific language with HPC-grade performance, making it one of the most intuitive and fastest C++ math libraries available. Blaze Tensor follows the design goals of Blaze, so all of the above applies to it as well. There are many tasks one could work on for Blaze Tensor. For an initial list, [please see here](https://github.com/STEllAR-GROUP/blaze_tensor/issues/2).
 * **Difficulty:** Medium-Hard
 * **Expected result:** Finish implementation (and corresponding doxygen based API documentation) for the selected set of features
-* **Knowledge Prerequisite:** CMake and C++ 
-* **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
-
-### Parallel Algorithms and Ranges
-* **Abstract:** Our parallel algorithms currently expect for the begin iterators to have the same type as the corresponding end iterators. The latest changes to the C++ Standard allow for those to be different. This enables the use of the algorithms with more general range abstractions (i.e. begin-iterator/sentinel pairs such as C-style strings). We have created a list of algorithms that need to be changed to support different types for the begin/end iterator pairs ([see here](https://github.com/STEllAR-GROUP/hpx/issues/3646)). There you can also see what algorithms have already been adapted, which may help in understanding the task.
-* **Difficulty:** Medium-Hard
-* **Expected result:** Make as many parallel algorithms as possible compatible with ranges
 * **Knowledge Prerequisite:** CMake and C++ 
 * **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 
