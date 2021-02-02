@@ -22,9 +22,22 @@ We have discovered that a major factor that influences whether or not a student 
 Yes
 
 ### Which years did your org participate in GSoC?
-2018, 2017, 2016, 2015, 2014
+2020, 2018, 2017, 2016, 2015, 2014
 
-### What year was your project started?
+### How many students did your org accept for 2020
+
+5
+
+### How many of your orgs 2020 students have been active in your community in the last 60 days
+
+3 
+
+### If your org has applied for GSoC before but not been accepted, select the years:
+
+2019
+
+### What year was your project started
+
 2008
 
 ### Where does your source code live?
