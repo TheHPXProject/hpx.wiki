@@ -88,6 +88,21 @@ We envision HPX as a library which provides services to applications which makes
  Please see our complete instructions for proposal submission 
 [here](https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-Submission-Template)
 
+### Proposals
+
+Guidance for students on how to apply to your organization. Should include any prerequisites or requirements. You may wish to include a template or tips for their proposals. May include limited Markdown.
+
+Enter tags that students can select (one) from and apply to their own proposals to help organize them. Examples: New Feature, Optimization. You can also use these to designate "sub-organizations" if you are an umbrella organization.
+
+### Application Instructions
+
+Students must submit a proposal. A template for the proposal can be found [here](https://github.com/STEllAR-GROUP/hpx/wiki/GSoC-Submission-Template). Hints for writing a good proposal can be found [here](https://github.com/STEllAR-GROUP/hpx/wiki/Hints-for-Successful-Proposals).
+
+We strongly suggest that students interested in developing a proposal for HPX discuss their ideas on the IRC channel or the mailing list in order to help refine the requirements and goals. For information on how to access IRC, the mailing list, or any other means available to reach us please see [this page](https://github.com/STEllAR-GROUP/hpx/blob/master/.github/SUPPORT.md). Students who actively plan and discuss projects with developers are generally ranked before those that do not.
+
+If the descriptions of these projects seem a little vague... Well, that is intentional. We are looking for students to develop requirements for their proposals by doing initial background research on the topic, and interacting with the community. **In addition, it is important to note that the suggested projects on this page are not binding** - if you have an interest in parallel task-based programming and have an idea for a project that would either improve HPX or demonstrate how well it can be applied to your problem, then feel free to suggest your idea as a project and write a proposal for it. We will be glad to help you with project goals to improve your proposal if you have ideas and do not leave them until the last minute.
+
+We will expect students to demonstrate that they have the required level of C++ and CMake knowledge by showing us some of their previous work.
 ### Proposal Tags
 
  HPX, Machine Learning, Parallel Algorithms, Application, Optimization, Library
