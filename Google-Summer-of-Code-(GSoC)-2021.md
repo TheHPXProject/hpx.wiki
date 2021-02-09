@@ -11,10 +11,14 @@ If the descriptions of these projects seem a little vague... Well, that is inten
 
 We will expect students to demonstrate that they have the required level of C++ and CMake knowledge by showing us some of their previous work (e.g. a github repository), or preferably, by them making a small demonstration program using HPX that shows a simple example of something they have created themselves.
 
+## Potential Additional Funding
+
+For students who perform at or above expectations on both GSoC evaluations, LSU may fund students up to an additional 4 weeks’ work on the project for no more than the GSoC rate of pay. This funding is not guaranteed and is independent of the GSoC program. Students accepted for additional funding will be paid through and affiliated with LSU.  Additional paperwork through LSU will be required.
+
 ## 2021 HPX Project Ideas 
 New projects for this year, or ones revamped from previous years that are still of interest. These projects have mentors ready and waiting to help students.
 
-### Core HPX projects
+### Core HPX Projects
 These are projects that involve making changes/improvements/extensions to the core HPX library
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
