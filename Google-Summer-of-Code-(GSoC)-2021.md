@@ -20,6 +20,8 @@ New projects for this year, or ones revamped from previous years that are still 
 
 ### Core HPX Projects
 These are projects that involve making changes/improvements/extensions to the core HPX library
+ * [Disentangle segmented algorithms](#disentangle-segmented-algorithms)
+ * [Separate the datapar algorithms](#separate-the-datapar-algorithms)
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
  * [Range based Parallel Algorithms](#range-based-parallel-algorithms)
@@ -105,6 +107,24 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * **Knowledge Prerequisite:** Minimal knowledge of statistical analysis is required.
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Marcin Copik (![marcin%20copik](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/marcin%20copik.png))
 * See [issue #2455 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2455)
+
+### Disentangle segmented algorithms
+* **Abstract:** Currently the segmented algorithms are part and parcel of the implementation of the parallel algorithms.
+  This project is centered around the idea of separating the segmented algorithms from the base parallel algorithms.
+* **Difficulty:** Medium/Hard
+* **Expected result:** The result should be functioning segmented parallel algorithms separated from the core algorithms.
+* **Knowledge Prerequisite:** Parallel algorithms, iterators.
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
+* See [issue #5156 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/5156)
+
+### Separate the datapar algorithms
+* **Abstract:** Currently parallel algorithms support being used with the `datapar` execution policy.
+  This project is meant to separate the datapar implementations and expose them through separate algorithm specializations and adapt the implementation to support (and rely on) the data-parallel Types introduced by [N4755](https://wg21.link/n4755), section 9.
+* **Difficulty:** Medium/Hard
+* **Expected result:** The result should be functioning vectorized parallel algorithms separated from the core algorithms.
+* **Knowledge Prerequisite:** Parallel algorithms, iterators, vectorization.
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
+* See [issue #5157 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/5157)
 
 ### Add Vectorization to `par_unseq` Implementations of Parallel Algorithms
 * **Abstract:** Our parallel algorithms currently don't support the [`par_unseq` execution policy](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.parallel.execution.par_unseq).
