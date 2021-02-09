@@ -55,8 +55,8 @@ These are project ideas from previous Summer of Code years that we are still int
  * [Port Mantevo MiniApps to HPX](#port-mantevo-miniapps-to-hpx)
  * [Create an HPX Communicator for Trilinos Project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
  * [Add More Iterative Solvers in Phylanx](#add-more-iterative-solvers-in-Phylanx)
- * [Project Template](#project-template)
  * [Bug Hunter](#bug-hunter)
+ * [Project Template](#project-template)
 
 We are looking to fund work on a number of different kinds of proposals (for more details about concrete project ideas, see below):
 * Extensions to existing library features,
