@@ -13,7 +13,7 @@ We will expect students to demonstrate that they have the required level of C++ 
 
 ## Potential Additional Funding
 
-For students who perform at or above expectations on both GSoC evaluations, the Center of Computation and Technology (CCT) at Louisiana State University (LSU) may fund up to an additional four weeks’ work on the project for no more than the GSoC rate of pay. This funding is not guaranteed and is independent of the GSoC program. Students accepted for additional funding will be paid through LSU for the additional weeks and will be affiliated with LSU. Additional paperwork through LSU will be required.
+For students who perform at or above expectations on both GSoC evaluations, the Center of Computation and Technology (CCT) at Louisiana State University (LSU) may fund up to an additional four weeks’ work on the project for no more than the GSoC rate of pay. This funding is not guaranteed and is independent of the GSoC program. Students accepted for additional funding will be paid through LSU for the additional weeks and will be affiliated with LSU during that time. Additional paperwork through LSU will be required.
 
 ## 2021 HPX Project Ideas 
 New projects for this year, or ones revamped from previous years that are still of interest. These projects have mentors ready and waiting to help students.
