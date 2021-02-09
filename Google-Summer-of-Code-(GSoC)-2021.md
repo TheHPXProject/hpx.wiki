@@ -22,6 +22,7 @@ New projects for this year, or ones revamped from previous years that are still 
 These are projects that involve making changes/improvements/extensions to the core HPX library
  * [Disentangle segmented algorithms](#disentangle-segmented-algorithms)
  * [Separate the datapar algorithms](#separate-the-datapar-algorithms)
+ * [Implement `shift_left` and `shift_right` parallel algorithms](#)
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
  * [Range based Parallel Algorithms](#range-based-parallel-algorithms)
