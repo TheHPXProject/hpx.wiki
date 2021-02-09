@@ -22,7 +22,7 @@ New projects for this year, or ones revamped from previous years that are still 
 These are projects that involve making changes/improvements/extensions to the core HPX library
  * [Disentangle segmented algorithms](#disentangle-segmented-algorithms)
  * [Separate the datapar algorithms](#separate-the-datapar-algorithms)
- * [Implement `shift_left` and `shift_right` parallel algorithms](#)
+ * [Implement `shift_left` and `shift_right` parallel algorithms](#implement-shift_left-and-shift_right-parallel-algorithms)
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
  * [Range based Parallel Algorithms](#range-based-parallel-algorithms)
@@ -54,7 +54,6 @@ These are project ideas from previous Summer of Code years that we are still int
  * [Port Graph500 to HPX](#port-graph500-to-hpx)
  * [Port Mantevo MiniApps to HPX](#port-mantevo-miniapps-to-hpx)
  * [Create an HPX Communicator for Trilinos Project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
- * [Add More Arithmetic Performance Counters](#add-more-arithmetic-performance-counters)
  * [Add More Iterative Solvers in Phylanx](#add-more-iterative-solvers-in-Phylanx)
  * [Project Template](#project-template)
  * [Bug Hunter](#bug-hunter)
@@ -95,20 +94,6 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Mikael Simberg (![mikael%20simberg](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael%20simberg.png))
 * See [issue #2237 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2327)
 
-### Add More Arithmetic Performance Counters
-* **Abstract:** HPX already supports [performance counters](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.manual.performance_counters) that can be used to dynamically calculate
-  the result of addition, subtraction, multiplication, and division of values gathered from a set
-  of other given performance counters. The idea of this project is to create more performance counters
-  which are very similar to the existing ones, except that those calculate various other statistical
-  results, such as minimum/maximum, mean, and median value (more are possible).
-  This project could be combined with [Create generic histogram performance counter](#create-generic-histogram-performance-counter).
-* **Difficulty:** Easy/Medium
-* **Expected result:** Implement a set of functioning performance counters which return the result
-  of various statistical operations for a set of other given performance counters.
-* **Knowledge Prerequisite:** Minimal knowledge of statistical analysis is required.
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Marcin Copik (![marcin%20copik](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/marcin%20copik.png))
-* See [issue #2455 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2455)
-
 ### Disentangle segmented algorithms
 * **Abstract:** Currently the segmented algorithms are part and parcel of the implementation of the parallel algorithms.
   This project is centered around the idea of separating the segmented algorithms from the base parallel algorithms.
@@ -128,6 +113,12 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * See [issue #5157 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/5157)
 
 ### Implement `shift_left` and `shift_right` parallel algorithms
+* **Abstract:** [P0766](https://wg21.link/p0769) was accepted for C++20. This adds the shift_left and shift_right algorithms. We should implement those as part of our parallel algorithm module.
+* **Difficulty:** Medium
+* **Expected result:** The result should be functioning parallel `shift_left` and `shift_right` algorithms.
+* **Knowledge Prerequisite:** Parallel algorithms.
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Marcin Copik (![marcin%20copik](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/marcin%20copik.png))
+* See [issue #3706 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/3706)
 
 ### Add Vectorization to `par_unseq` Implementations of Parallel Algorithms
 * **Abstract:** Our parallel algorithms currently don't support the [`par_unseq` execution policy](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.parallel.execution.par_unseq).
