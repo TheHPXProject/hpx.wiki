@@ -115,7 +115,7 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * **Difficulty:** Medium/Hard
 * **Expected result:** The result should be functioning segmented parallel algorithms separated from the core algorithms.
 * **Knowledge Prerequisite:** Parallel algorithms, iterators.
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Marcin Copik (![marcin%20copik](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/marcin%20copik.png))
 * See [issue #5156 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/5156)
 
 ### Separate the datapar algorithms
@@ -124,8 +124,10 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * **Difficulty:** Medium/Hard
 * **Expected result:** The result should be functioning vectorized parallel algorithms separated from the core algorithms.
 * **Knowledge Prerequisite:** Parallel algorithms, iterators, vectorization.
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Marcin Copik (![marcin%20copik](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/marcin%20copik.png))
 * See [issue #5157 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/5157)
+
+### Implement `shift_left` and `shift_right` parallel algorithms
 
 ### Add Vectorization to `par_unseq` Implementations of Parallel Algorithms
 * **Abstract:** Our parallel algorithms currently don't support the [`par_unseq` execution policy](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.parallel.execution.par_unseq).
