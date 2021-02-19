@@ -17,16 +17,16 @@ For students who perform at or above expectations on both GSoC evaluations, the 
 
 ## Tips for Prospective Students
 
-The following list has been put together by some of our former GSoC students that still contribute to our projects. All of them had to go through the same learning experience. Prospective students most probably face this challenge now, so the list will provide some help to get into HPX smoothly.
+The following list has been put together by some of our former GSoC students that still contribute to our projects. All of them had to go through the same learning experience. Prospective students most probably face this challenge now, so the list provides pointwise help to get into HPX smoothly.
 
- 1. Study our [docs/wiki](https://hpx-docs.stellar-group.org/latest/html/index.html) and try to get acquainted with basic terminology (e.g. _locality_, _LCO_, _futurization_, etc.).
- 2. Watch HPX related [talks](https://www.youtube.com/results?search_query=HPX+cpp) on the web and learn about our vision.
- 3. Read, understand, and try to reproduce the [mini-examples](https://github.com/STEllAR-GROUP/hpx/tree/master/examples) we provide.
- 4. Ask all questions you might have in the IRC channel, #ste||ar on [freenode](https://freenode.net/)! Questions are the key to start contributing.
- 5. Dig into our currently active [GSoC issues](https://github.com/STEllAR-GROUP/hpx/issues?q=is%3Aissue+is%3Aopen+label%3A%22project%3A+GSoC%22) and  study pull requests relevant to your proposed project. Leave comments and discuss with the corresponding authors.
- 6. Try getting familiarized with our way of writing code through this important [series of lectures](https://www.diehlpk.de/blog/cpp-lectures/) (hint: pay attention to *Lecture #4*).
- 7. Spend time on learning how to compile our code from source. You will explore compilation options that will provide you with a better insight on our projects. Building from source is always a challenge that a GSoC student should be willing to take on.
-
+ 1. The first thing we suggest is to build HPX from the source using the CMake build system. Steps to build HPX can be found [here](https://hpx-docs.stellar-group.org/latest/html/manual/building_hpx.html). Various ways of building HPX (e.g., memory allocators, OTF2 traces, CUDA support) will enable you to understand the capabilities of HPX as a runtime.
+ 2. Once you're acquainted with the build system, we suggest you read our [docs/wiki](https://hpx-docs.stellar-group.org/latest/html/index.html) and try to familiarize yourself with the basic terminology (e.g., _locality_, _LCO_, _futurization_, etc.).
+ 3. Next, we suggest you watch talks on [HPX](https://www.youtube.com/results?search_query=HPX+cpp) on YouTube. This should give you a brief overview of the motivations and implementation design of the components within HPX.
+ 4. At this point, try building and playing with the [examples](https://github.com/STEllAR-GROUP/hpx/tree/master/examples) in HPX. Furthermore, we have a [basic tutorial](https://hpx-docs.stellar-group.org/latest/html/examples.html) that takes you through the features and their usage with code examples.
+ 5. Going through the examples may come as an overwhelming experience. We suggest you familiarize our way of writing code through our [summer lecture series](https://www.diehlpk.de/blog/cpp-lectures/). (Hint: Pay attention to *Lecture #4*)
+ 6. Now that you're familiar with basic usage, we suggest you try writing demo HPX programs (e.g., matrix-matrix multiplication). Go through our [Issue tracker](https://github.com/STEllAR-GROUP/hpx/issues) and see if there's a bug you'd like to work on. Working on bugs is the easiest way to dive into the code base and contribute to HPX.
+ 7. Dig into our currently active [GSoC issues](https://github.com/STEllAR-GROUP/hpx/issues?q=is%3Aissue+is%3Aopen+label%3A%22project%3A+GSoC%22) and Pull Requests relevant to them. Furthermore, leave comments and discuss with the corresponding authors.
+ 8. It is **highly recommended** to join our IRC channel, #ste||ar, on [freenode](https://freenode.net/). Here, you can ask questions, discuss issues, pull requests, and your potential GSoC project. Remember, questions are the key to start contributing!
 
 ## 2021 HPX Project Ideas 
 New projects for this year, or ones revamped from previous years that are still of interest. These projects have mentors ready and waiting to help students.
