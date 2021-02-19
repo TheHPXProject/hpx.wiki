@@ -17,7 +17,7 @@ For students who perform at or above expectations on both GSoC evaluations, the 
 
 ## Tips to speed-up familiarization from former successful GSoC students
 
-1. Study our [docs/wiki](https://hpx-docs.stellar-group.org/latest/html/index.html) and try to get aqcuanted with basic terminology (e.g. _locality_, _LCO_, _futurization_ etc.).
+1. Study our [docs/wiki](https://hpx-docs.stellar-group.org/latest/html/index.html) and try to get aqcuanted with basic terminology (e.g. _locality_, _LCO_, _futurization_).
 2. Watch HPX related [talks](https://www.youtube.com/results?search_query=HPX+cpp) on the web and learn about our vision.
 3. Read, understand and try to reproduce the [mini-examples](https://github.com/STEllAR-GROUP/hpx/tree/master/examples) we provide.
 4. Ask everything in the IRC channel, #ste||ar on [freenode](https://freenode.net/)! Questions are your key to start contributing.
