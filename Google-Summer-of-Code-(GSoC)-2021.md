@@ -15,6 +15,17 @@ We will expect students to demonstrate that they have the required level of C++ 
 
 For students who perform at or above expectations on both GSoC evaluations, the Center of Computation and Technology (CCT) at Louisiana State University (LSU) may fund up to an additional four weeks’ work on the project for no more than the GSoC rate of pay. This funding is not guaranteed and is independent of the GSoC program. Students accepted for additional funding will be paid through LSU for the additional weeks and will be affiliated with LSU during that time. Additional paperwork through LSU will be required.
 
+## Tips to speed-up familiarization from former successful GSoC students
+
+1. Study our [docs/wiki](https://hpx-docs.stellar-group.org/latest/html/index.html) and try to get aqcuanted with basic terminology (e.g. _locality_, _LCO_, _futurization_ etc.).
+2. Watch HPX related [talks](https://www.youtube.com/results?search_query=HPX+cpp) on the web and learn about our vision.
+3. Read, understand and try to reproduce the [mini-examples](https://github.com/STEllAR-GROUP/hpx/tree/master/examples) we provide.
+4. Ask everything in the IRC channel, #ste||ar on [freenode](https://freenode.net/)! Questions are your key to start contributing.
+5. Dig into our current running [GSoC issues](https://github.com/STEllAR-GROUP/hpx/issues?q=is%3Aissue+is%3Aopen+label%3A%22project%3A+GSoC%22) and  and study relevant to your proposed project pull requests while trying to imitate them. Leave comments and discuss with the corresponding authors.
+6. Try getting familiarized with our way of writing code through this important [series of lectures](https://www.diehlpk.de/blog/cpp-lectures/) (hint: _pay attention to Lecture #4_).
+7. Spend time on learning how to compile our code from source. You will explore compilation options that will provide you with a better insight on our projects. Building from source is always a challenge that a GSoC student should be willing to take on.
+
+
 ## 2021 HPX Project Ideas 
 New projects for this year, or ones revamped from previous years that are still of interest. These projects have mentors ready and waiting to help students.
 
