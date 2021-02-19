@@ -17,7 +17,7 @@ For students who perform at or above expectations on both GSoC evaluations, the 
 
 ## Tips for Prospective Students
 
-The following list has been put together by some of our former GSoC students that still contribute to our projects. All of them had to go through the same learning experience. Prospective students most probably face this challenge now, so the list will provide some help to smoothly get into HPX.
+The following list has been put together by some of our former GSoC students that still contribute to our projects. All of them had to go through the same learning experience. Prospective students most probably face this challenge now, so the list will provide some help to get into HPX smoothly.
 
  1. Study our [docs/wiki](https://hpx-docs.stellar-group.org/latest/html/index.html) and try to get acquainted with basic terminology (e.g. _locality_, _LCO_, _futurization_, etc.).
  2. Watch HPX related [talks](https://www.youtube.com/results?search_query=HPX+cpp) on the web and learn about our vision.
