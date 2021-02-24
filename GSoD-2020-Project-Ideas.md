@@ -4,12 +4,6 @@ The HPX documentation is written using [reStructuredText](http://docutils.source
 
 # Projects
 
-## Edit and streamline the content of the existing HPX documentation
-
-- **Abstract:**  The HPX documentation contains a lot of information, however, the content one needs can be hard to find, inconsistent, duplicated, or outdated. The aim of this project is to edit the existing content both in terms of language and structure to make it easier for users to find the essential information quickly.
-- **Deliverable:** The goal of this project is open-ended, but the technical writer should at least focus on one or two sections of the manual in our documentation. No new content has to be added in this project, but duplicated and inconsistent content should be regrouped and pruned.
-- **Mentors:** Parsa Amini (![parsa%20amini](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/parsa%20amini.png)), Mikael Simberg (![mikael%20simberg](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael%20simberg.png))
-
 ## Document standard facilities
 
 - **Abstract:** HPX is largely modeled on existing or proposed C++ standard library functionality. While it's often enough to point users to standard library documentation (e.g. [cppreference](https://en.cppreference.com/w/)) as the HPX implementations usually follow the standard, it makes for a less than ideal experience for users as they have to jump between two different sites to learn about the HPX APIs. In some cases the HPX APIs extend the standard facilities and the standard documentation is not sufficient for users. This project aims to document such functionality within HPX for easier access for users. Examples of such un- or underdocumented features are `future`, `async`, `tuple`, `optional`, `any`. Presenting our API documentation in a better way can be combined with this project.
