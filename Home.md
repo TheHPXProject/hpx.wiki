@@ -23,7 +23,7 @@
   * [[Hints for Successful Proposals]]
   * [[GSoC Archive]]
 * Google Season of Documentation
-  * [[GSoD 2020 Project Ideas]]
+  * [[GSoD 2021 Project Ideas]]
   * [[GSoD 2020 Organization Application]]
   * [[GSoD Archive]]
 * Documentation Projects
