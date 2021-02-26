@@ -59,7 +59,7 @@ experience in technical writing. We got feedback, mostly via GitHub
 issues, from users and tried to improve the documentation using their 
 user experience.
 
-We had the chance to work with one technical writer, who worked with us on Google Season of Docs last year, on the project [Edit and streamline the content of the existing HPX documentation](https://github.com/STEllAR-GROUP/hpx/wiki/GSoD-2019-Project-Ideas#edit-and-streamline-the-content-of-the-existing-hpx-documentation). She was supposed to two work on one or two sections of the documentation. She was able to edit all of our existing documentation and even continued her contributions after the GSoD period and contributed 7 pull requests (of which 4 were merged).
+We had the chance to work with one technical writer, who worked with us during Google Season of Docs 2019, on the project [Edit and streamline the content of the existing HPX documentation](https://github.com/STEllAR-GROUP/hpx/wiki/GSoD-2019-Project-Ideas#edit-and-streamline-the-content-of-the-existing-hpx-documentation). She was supposed to two work on one or two sections of the documentation. She was able to edit all of our existing documentation and even continued her contributions after the GSoD period and contributed 7 pull requests (of which 4 were merged).
 
 We had a very good experience and learned a lot how to improve our documentation. We apply again to work with a technical writer since we believe that the technical writer improves his skills, our documentation gets improved, and we learn how to writer better documentation. 
 
