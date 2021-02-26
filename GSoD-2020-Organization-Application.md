@@ -61,11 +61,11 @@ user experience.
 
 We had the chance to work with one technical writer, who worked with us during Google Season of Docs 2019, on the project [Edit and streamline the content of the existing HPX documentation](https://github.com/STEllAR-GROUP/hpx/wiki/GSoD-2019-Project-Ideas#edit-and-streamline-the-content-of-the-existing-hpx-documentation). She was supposed to two work on a couple sections of the documentation. She was able to edit all of our existing documentation and even continued her contributions after the GSoD period and contributed 7 pull requests (of which 4 were merged).
 
-We had a very good experience and learned a lot on how to improve our documentation. We apply again to cooperate with a technical writer since we believe that the technical writer improves their skills by getting to work on a completely new project/codebase, our documentation has lots of room for improvement, and we learn how to better document our code. 
+We had a very good experience and learned a lot on how to improve our documentation. We apply again to cooperate with a technical writer since we believe that the technical writer improves their skills by getting to work on a completely new project/codebase, our documentation has lots of room for improvement and we learn how to better document our code. 
 
 ## What previous experience has your organization had mentoring individuals?
 
-Our organization was selected for Google Summer of Code six times, and we mentored around 25 students. We also participated in Google Season of Documentation on 2019 and got acquainted on how to work with technical writers. Additionally, some of our organization members work in academia and have plenty of experience supervising/mentoring undergraduate and graduate students.
+Our organization was selected for Google Summer of Code six times and we mentored around 25 students. We also participated in Google Season of Documentation on 2019 and got acquainted on how to work with technical writers. Additionally, some of our organization members work in academia and have plenty of experience supervising/mentoring undergraduate and graduate students.
 
 ## How many technical writers does your organization want to mentor this year
 
