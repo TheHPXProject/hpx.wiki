@@ -24,7 +24,7 @@
   * [[GSoC Archive]]
 * Google Season of Documentation
   * [[GSoD 2021 Project Ideas]]
-  * [[GSoD 2020 Organization Application]]
+  * [[GSoD 2021 Organization Application]]
   * [[GSoD Archive]]
 * Documentation Projects
   * [[Numa Awareness in Performance Test]]
