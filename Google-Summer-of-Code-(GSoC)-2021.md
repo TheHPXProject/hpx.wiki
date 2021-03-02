@@ -36,6 +36,7 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Disentangle segmented algorithms](#disentangle-segmented-algorithms)
  * [Separate the datapar algorithms](#separate-the-datapar-algorithms)
  * [Implement `shift_left` and `shift_right` parallel algorithms](#implement-shift_left-and-shift_right-parallel-algorithms)
+ * [(Re-)Implement executor API on top of sender/receiver infrastructure](#)
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
  * [Range based Parallel Algorithms](#range-based-parallel-algorithms)
@@ -123,6 +124,14 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * **Knowledge Prerequisite:** Parallel algorithms, iterators, vectorization.
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Marcin Copik (![marcin%20copik](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/marcin%20copik.png))
 * See [issue #5157 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/5157)
+
+### (Re-)Implement executor API on top of sender/receiver infrastructure
+* **Abstract:** [P0443](https://wg21.link/p0443) will most likely be accepted for C++23. Currently our executor API (customization points) dispatch to an executor interface that was defined by wg21.link/p0443R3. All HPX facilities related to scheduling tasks (algorithms, future, dataflow, async etc.) rely on the executor customization points to perform their operations.
+* **Difficulty:** Medium
+* **Expected result:** The result should be functioning executor customization points that build upon senders/receivers.
+* **Knowledge Prerequisite:** Parallel algorithms.
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Marcin Copik (![marcin%20copik](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/marcin%20copik.png))
+* See [issue #5219 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/5219)
 
 ### Implement `shift_left` and `shift_right` parallel algorithms
 * **Abstract:** [P0766](https://wg21.link/p0769) was accepted for C++20. This adds the shift_left and shift_right algorithms. We should implement those as part of our parallel algorithm module.
