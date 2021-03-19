@@ -51,7 +51,7 @@ These are projects that improve code that uses HPX. In general, the primary goal
  * [Test Framework for Phylanx Algorithms](#test-framework-for-phylanx-algorithms)
  * [Optimizer implementation for Phylanx](#optimizers-implementation-for-phylanx)
  * [Working on Blaze Tensor](#working-on-blaze-tensor)
- * [Distributed solver and load balancing for peridynamics using asynchronous parallelism]
+ * [Distributed solver and load balancing for peridynamics using asynchronous parallelism](#distributed-solver-and-load-balancing-for-peridynamics-using-asynchronous-parallelism)
  
 ## Legacy Project Ideas 
 These are project ideas from previous Summer of Code years that we are still interested in working on, but it might be harder to find a mentor willing to supervise a student. We would therefore expect only very self-motivated and capable students to select a project from the legacy category and we cannot guarantee that we will select a project from this list unless we are quite satisfied that the student is capable of completing the work.
