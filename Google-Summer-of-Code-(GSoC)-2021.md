@@ -298,7 +298,7 @@ Peridynamics is a reformulation of classical continuum mechanics (e.g., linear e
 * **Difficulty:** Medium-Hard
 * **Expected result:** Extend the existing shared memory code to a distributd code
 * **Knowledge Prerequisite:** C++
-* **Mentor:** Patrick Diehl (![patrick%20diehl](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/patrick%20diehl.png)) and Prashant K. Jha (![prashantk%jha](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/prashant%20jha.png))
+* **Mentor:** Patrick Diehl (![patrick%20diehl](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/patrick%20diehl.png)) and Prashant K. Jha (![prashantk%jha](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/Prashant.png))
 
 * * *
 
