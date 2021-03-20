@@ -86,6 +86,7 @@ involved in the project past the end of the project as well.
 ## Project budget
 
 | Item                                        | Amount |
+|---------------------------------------------|--------|
 | Technical writer restructures documentation | 5000   |
 
 ## Additional information
