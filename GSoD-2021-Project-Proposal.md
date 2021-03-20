@@ -1,5 +1,7 @@
 # Improve discoverability of content
 
+Technical writers interested in this project see [contact](#contact).
+
 ## About STE||AR Group and HPX
 
 The goal of the STE||AR Group is to promote the development of scalable parallel
@@ -112,3 +114,7 @@ Our organization has also taken part in Google Summer of Code six times
 mentoring around 25 students in total, which has given the organization
 significant experience in helping people get going with the project, and in
 making sure they achieve their goals during the project.
+
+## Contact
+
+If you're a technical writer interested in working with the STE||AR Group on improving HPX's documentation [get in contact with us](https://hpx.stellar-group.org/contact/). IRC and Matrix are recommended since those see the most activity. Please be patient if you do not receive a reply immediately as we are all spread across different timezones and it may take some time for a Season of Docs admin/mentor to see your message.
