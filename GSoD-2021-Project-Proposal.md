@@ -90,6 +90,8 @@ involved in the project past the end of the project as well.
 | Item                                        | Amount |
 |---------------------------------------------|--------|
 | Technical writer restructures documentation | 5000   |
+| Swag for volunteer proof-reading            | 200    |
+| TOTAL                                       | 5200   |
 
 ## Additional information
 
