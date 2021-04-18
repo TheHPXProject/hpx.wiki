@@ -23,24 +23,24 @@ The short version of the guidelines:
 * Use expressive identifiers.
 * Exceptions for error handling instead of C-style error codes.
 
-There is a `.editorconfig` file in the HPX root directory which can be used for almost any widely available editor. Please see http://editorconfig.org to download plugins for your favorite editor.
+There is a `.editorconfig` file in the HPX root directory, which can be used for almost any widely available editor. Please see http://editorconfig.org to download plugins for your favorite editor.
 
-There is also a `.clang-format` file in the HPX root directory which you can use to manually format the code you contribute. This configuration file can be used with [clang-format](https://clang.llvm.org/docs/ClangFormat.html), a tool created by the [Clang](https://clang.llvm.org/) project.
+There is also a `.clang-format` file in the HPX root directory, which you can use to manually format the code you contribute. This configuration file can be used with [clang-format](https://clang.llvm.org/docs/ClangFormat.html), a tool created by the [Clang](https://clang.llvm.org/) project.
 
-All of HPX (and we mean _all_ of it) is released under the [Boost Software License V1.0](http://www.boost.org/LICENSE_1_0.txt) (see: http://www.boost.org/LICENSE_1_0.txt). We insist in all contributions being released under the same license to simplify the life of our users. No sane lawyer will ever agree to use an external piece of software which does not follow a clear licensing policy. Since HPX relies on [Boost](http://www.boost.org/) we decided to keep HPX itself under the Boost license as well. Learn more about the Boost Software License at: http://www.boost.org/users/license.html .
+All of HPX (and we mean _all_ of it) is released under the [Boost Software License V1.0](http://www.boost.org/LICENSE_1_0.txt) (see: http://www.boost.org/LICENSE_1_0.txt). We insist on all contributions being released under the same license to simplify the life of our users. No sane lawyer will ever agree to use an external piece of software that does not follow a clear licensing policy. Since HPX relies on [Boost](http://www.boost.org/) we decided to keep HPX itself under the Boost license as well. Learn more about the Boost Software License at: http://www.boost.org/users/license.html .
 
 A few additional ones:
 
-* Use doxygen style comments to document API functions.
-* Before writing a piece of utility code, see if there is something in `hpx::util`, Boost or the C++ standard library that can be used to save time.
+* Use Doxygen-style comments to document API functions.
+* Before writing a piece of utility code, see if there is something in `hpx::util`, Boost, or the C++ standard library that can be used to save time.
 
-We use a tool call `inspect` (derived from a tool in Boost with the same name) to check for a list of guidelines for every commit. This tool is run as part of our [CircleCI](https://circleci.com/gh/STEllAR-GROUP/hpx) continuous integration tests. The test will fail if any of the guidelines are violated. Here is a list of things checked by `inspect`:
+We use a tool called `inspect` (derived from a tool in Boost with the same name) to check for a list of guidelines for every commit. This tool is run as part of our [CircleCI](https://circleci.com/gh/STEllAR-GROUP/hpx) continuous integration tests. The test will fail if any of the guidelines are violated. Here is a list of things checked by `inspect`:
 
 * Every file has to contain the Boost license info
 * Every file has to contain a copyright notice
 * Files should contain only 'proper' file endings (i.e. `'\n'` on Linux, `'\r\n'` on Windows, etc.)
 * Files should end with a newline
-* File and directory name should not be longer than 32 characters, overall file names shouldn't be longer than 255 characters
+* File and directory name should not be longer than 32 characters; overall file names shouldn't be longer than 255 characters
 * No tabs!
 * No non-ASCII chars
 * Certain Apple macros are used
@@ -70,7 +70,7 @@ For those who are doing work on the HPX core, you may inevitably have to delve i
 
 ### Commit Message Standards
 
-Whenever commits are made to the HPX repository we ask that they adhere to the following guidelines (derived from http://chris.beams.io/posts/git-commit/):
+Whenever commits are made to the HPX repository, we ask that they adhere to the following guidelines (derived from http://chris.beams.io/posts/git-commit/):
 
 1. Separate subject from body with a blank line
 2. Limit the subject line to 50 characters
@@ -93,14 +93,14 @@ An example of a properly formatted commit message is below:
     
     Explain the problem that this commit is solving. Focus on why you
     are making this change as opposed to how (the code explains that).
-    Are there side effects or other unintuitive consequenses of this
+    Are there side effects or other unintuitive consequences of this
     change? Here's the place to explain them.
     
     Further paragraphs come after blank lines.
     
      - Bullet points are okay, too
     
-     - Typically a hyphen or asterisk is used for the bullet, preceded
+     - Typically, a hyphen or asterisk is used for the bullet, preceded
        by a single space, with blank lines in between, but conventions
        vary here
 
@@ -115,15 +115,15 @@ An example of a properly formatted commit message is below:
 
 ## File Structure
 
-HPX has a couple major subsystems. Most of them are listed below, by header path (replace [`hpx/`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/) with [`src/`](https://github.com/STEllAR-GROUP/hpx/tree/master/src/) to get the path to the `.cpp` files):
+HPX has a couple of major subsystems. Most of them are listed below, by header path (replace [`hpx/`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/) with [`src/`](https://github.com/STEllAR-GROUP/hpx/tree/master/src/) to get the path to the `.cpp` files):
 
 * [`hpx/lcos`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/lcos) - LCOs
 * [`hpx/lcos/local`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/lcos/local) - LCOs optimized for shared memory usage
 * [`hpx/runtime`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/runtime) - The guts
-* [`hpx/runtime/parcelset`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/runtime/parcelset) - The parcel transport layer. Consists of two elements: the parcel port (an object that receives parcels) and parcel handlers (objects that process parcels). There are currently two parcelhandlers in use: the early parcel handler, which handles bootstrap, and the primary parcel handler, which passes parcels on to the action manager, where they are decoded, and then scheduled with the thread manager. 
+* [`hpx/runtime/parcelset`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/runtime/parcelset) - The parcel transport layer. Consists of two elements: the parcel port (an object that receives parcels) and parcel handlers (objects that process parcels). There are currently two parcelhandlers in use: the early parcel handler, which handles bootstrap, and the primary parcel handler, which passes parcels on to the action manager, where they are decoded and then scheduled with the thread manager. 
 * [`hpx/runtime/applier`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/runtime/applier) - The code which implements `hpx::apply()` (its location is due to historical reasons). Previously, contained interfaces to the runtime. This directory is liable to get moved at some point. 
-* [`hpx/runtime/actions`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/runtime/actions) - The implementation of HPX actions (e.g. the active message; the contents of a parcel). Also contains the `action_manager`, which is invoked by the primary parcelhandler. (**Warning**: Highly technical).
-* [`hpx/runtime/components`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/runtime/components) - Implementation of HPX components (e.g. globally named objects; anything that has a GID and can be acted upon remotely). Contains a good bit of allocation related code. Also contains implementations of special-case components: remote logging, remote error handling, the remotable interface to the runtime system and memory blocks. Highly technical.
+* [`hpx/runtime/actions`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/runtime/actions) - The implementation of HPX actions (e.g. the active message; the contents of a parcel). It also contains the `action_manager`, which is invoked by the primary parcelhandler. (**Warning**: Highly technical).
+* [`hpx/runtime/components`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/runtime/components) - Implementation of HPX components (e.g. globally named objects; anything that has a GID and can be acted upon remotely). Contains a good bit of allocation-related code. Also contains implementations of special-case components: remote logging, remote error handling, the remotable interface to the runtime system, and memory blocks. Highly technical.
 * [`hpx/runtime/agas`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/runtime/agas) and [`hpx/runtime/naming`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/runtime/naming) - Implementation of AGAS, including the software cache and large chunks of the bootstrap code. Extraordinarily technical in some places. This subsystem is largely transparent to the end-user, aside from `hpx::id_type`.
 * [`hpx/runtime/threads`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/runtime/threads) and [`hpx/util/coroutine`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/util/coroutine) - Contains the threadmanager, NUMA/CPU affinity code, scheduling code and related data structures and classes.
 * [`hpx/config`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/config) - Preprocessor configuration code (boring).
@@ -149,7 +149,7 @@ These are other places that may be of interest to you, listed from least scary t
 * [`src/runtime/threads/threadmanager.cpp`](https://github.com/STEllAR-GROUP/hpx/tree/master/src/runtime/threads/threadmanager.cpp) - main thread scheduling loop (calls into the schedulers), `tfunc` and `tfunc_impl`.
 * [`hpx/runtime/threads/topology.hpp`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/runtime/threads/topology.hpp) and [`src/runtime/threads/topology.cpp`](https://github.com/STEllAR-GROUP/hpx/tree/master/src/runtime/threads/topology.cpp) - NUMA/CPU affinity code.
 * [`hpx/hpx_fwd.hpp`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/hpx_fwd.hpp) - new thread schedulers need to be forward declared in this file. 
-* [`src/runtime_impl.cpp`](https://github.com/STEllAR-GROUP/hpx/tree/master/src/runtime_impl.cpp) - new thread schedulers currently need to be manually instantiated in this file (see the last few lines, it's self explanatory).
+* [`src/runtime_impl.cpp`](https://github.com/STEllAR-GROUP/hpx/tree/master/src/runtime_impl.cpp) - new thread schedulers currently need to be manually instantiated in this file (see the last few lines, it's self-explanatory).
 * [`src/hpx_init.cpp`](https://github.com/STEllAR-GROUP/hpx/tree/master/src/hpx_init.cpp) - new thread schedulers need to be added to the command line options here.
 * [`CMakeLists.txt`](https://github.com/STEllAR-GROUP/hpx/tree/master/CMakeLists.txt) - new thread schedulers need to be added to the CMakeLists.txt file.
 * [`hpx/runtime/threads/coroutines`](https://github.com/STEllAR-GROUP/hpx/tree/master/hpx/runtime/threads/coroutines) and [`src/runtime/threads/coroutines`](https://github.com/STEllAR-GROUP/hpx/tree/master/src/runtime/threads/coroutines) - low-level threading implementation.
@@ -166,7 +166,7 @@ Capitalization
 
 Headings
 * All headings should be written in **bold**.
-* When writing for the manual, only capitalize the first letter of the first word in the heading and any names that are normally capitalized (like CMake). For example: **Welcome to the _HPX_ documentation!**
+* When writing for the manual, only capitalize the first letter of the first word in the heading and any normally capitalized names (like CMake). For example: **Welcome to the _HPX_ documentation!**
 * When writing for the wiki, capitalize the first letter of all important words. For example: **Thread Stuff**
 
 Hyperlinks
