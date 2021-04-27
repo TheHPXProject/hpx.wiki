@@ -1,22 +1,22 @@
 # Organization application
 
-## Open source organization's email address
+## Open-source organization's email address
 
 fellows at stellar-group dot org
 
-## Open source project name
+## Open-source project name
 
 HPX
 
-## Link to the open source project
+## Link to the open-source project
 
 https://github.com/STEllAR-GROUP/hpx
 
-## Open source project description
+## Open-source project description
 
 HPX is a distributed C++ library for concurrency and parallelism. 
 It implements APIs defined in the C++ Standard Library and extends them 
-to work in a distributed memory space. In this way 
+to work in a distributed memory space. In this way, 
 HPX exposes a unified programming model which transparently utilizes
 available resources. Our work is closely aligned with the C++ Standard
 and the ongoing C++ standardization process. 
@@ -55,7 +55,7 @@ We have documentation for the
 and some
 [Quickstart](https://stellar-group.github.io/hpx/docs/sphinx/latest/html/quickstart.html)
 for using HPX. However, the documentation was written by our open source
-contributors and none of them has any professional experience in technical
+contributors, and none of them has any professional experience in technical
 writing. We got feedback, mostly via GitHub issues, from users and tried to
 improve the documentation using their user experience.
 
@@ -73,14 +73,14 @@ previous year's GSoD student. We are applying based on our previous experience
 to cooperate with a technical writer. We believe that the technical writer
 improves their skills by working on a completely new project/codebase, while we
 benefit from the improvements in our documentation. Furthermore, our open-source
-contributors learn to write cogent documentation from the technical know-how
+contributors learn to write effective documentation from the technical know-how
 that the writer brings to the table.
 
 ## What previous experience has your organization had mentoring individuals?
 
-Our organization was selected for Google Summer of Code six times and we mentored approximately 25 students. We also participated in Google Season of Documentation in 2019 and got acquainted with how to work with technical writers. Additionally, some of our organization members work in academia and have plenty of experience supervising/mentoring undergraduate and graduate students.
+Our organization was selected for Google Summer of Code six times, and we mentored approximately 25 students. We also participated in Google Season of Documentation in 2019 and got acquainted with how to work with technical writers. Additionally, some of our organization members work in academia and have plenty of experience supervising/mentoring undergraduate and graduate students.
 
-## How many technical writers does your organization want to mentor this year
+## How many technical writers does your organization want to mentor this year?
 
 1 or 2 -> 1
 
