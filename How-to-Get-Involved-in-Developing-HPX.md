@@ -20,23 +20,23 @@ If the task is really quick and easy, 'just do it.' However, if you think it wil
  
 If a task has an owner without an update in a week, feel free to notify them that you're taking that on yourself, and of course, if you realize you can't complete a task - please update it in the [ticket system](https://github.com/STEllAR-GROUP/hpx/issues).
  
-Even if you are deeply skilled, please consider doing one little easy hack to get used to the process. After that, you are invited to move on up to the more difficult tasks, leaving some of the easy tasks to others so they can get involved and achieve change themselves. The quicker you move up the pile, the more quickly you can be making large-scale, user-visible changes and improvements to HPX - of which these easy hacks are just the tip of a very interesting iceberg.
+Even if you are deeply skilled, please consider doing one easy little hack to get used to the process. After that, you are invited to move on up to the more difficult tasks, leaving some of the easy tasks to others so they can get involved and achieve change themselves. The quicker you move up the pile, the more quickly you can be making large-scale, user-visible changes and improvements to HPX - of which these easy hacks are just the tip of a very interesting iceberg.
 
-Before we get to the list of possible tasks, here is some additional information to get you started.
+Here is some additional information to get you started before we get to the list of possible tasks.
  
 ## Getting Started
  
 ### Get a login on Github [here](https://github.com/) and fork the HPX repository to your Github account. 
  
-All new and old bugs in HPX can be found in [our ticket system](https://github.com/STEllAR-GROUP/hpx/issues). Especially with new incoming bugs, it is helpful to test the bug on your own computer/operating system and comment in the bug entry whether you can or cannot confirm the bug and under what circumstances it affects you.
+For a list of new and old HPX bugs, look at [our ticket system](https://github.com/STEllAR-GROUP/hpx/issues). Especially with new incoming bugs, it is helpful to test the bug on your own computer/operating system and comment in the bug entry whether you can or cannot confirm the bug and under what circumstances it affects you.
  
 ### Getting a build - if necessary
  
-Some but not all tasks require you to have built HPX. Even if that is not required, your feedback can be helpful to us - so - please try. The master build instructions are [here](http://stellar.cct.lsu.edu/files/hpx_0.9.5/html/hpx/tutorial/getting_started.html) with more stuff under development.
+Some but not all tasks require you to have built HPX. Even if that is not required, your feedback can be helpful to us - so - please try. The master build instructions are [here](http://stellar.cct.lsu.edu/files/hpx_0.9.5/html/hpx/tutorial/getting_started.html), with more stuff under development.
  
 ### Hacking help
  
-If you need to search constructs in the code, there is a code search engine at the [Ohloh HPX page](http://code.ohloh.net/project?pid=&ipid=309791) or simply at the top of this page.
+~~If you need to search constructs in the code, there is a code search engine at the [Ohloh HPX page](http://code.ohloh.net/project?pid=&ipid=309791) or simply at the top of this page.~~
 
 ## A Taster Selection of Tasks
  
@@ -48,7 +48,7 @@ http://lintian.debian.org/ looks for suspicious misspellings in binaries. To hel
  1. Checkout the HPX source code
  2. git grep for the wrong spelling found by lintian
  3. if found, correct the spelling
- 4. if not found, it might be just a false positive (e.g., something binary looking like text but not being one). Don't bother too much about it, but leave a comment on the bug so that others do not search again for the string.
+ 4. if not found, it might be just a false positive (e.g., something binary looking like text but not being one). Don't bother too much about it, but leave a comment on the bug. Doing so may help others so that they do not have to search again for the string.
  
 Skills: git grep
  
@@ -56,10 +56,10 @@ Skills: git grep
 #### Verify a Bugfix
  
  1. Download and install an HPX daily build at ...
- 2. Open the page listing the [closed tickets](https://github.com/STEllAR-GROUP/hpx/issues?page=1&sort=updated&state=closed)
- 3. Select one ticket, read the description and check if the problem is gone in the daily build now (it should be)
- 4. If the problem is gone, add a quick comment on what you tested
- 5. If the problem is _still_ there, add a comment about this and ask the developer for clarification. If the developer does not reply after a week, reopen the ticket to get this to the attention of the developer.
+ 2. Open the page listing the [closed tickets](https://github.com/STEllAR-GROUP/hpx/issues?page=1&sort=updated&state=closed).
+ 3. Select one ticket, read the description and check if the problem is gone in the daily build now (it should be).
+ 4. If the problem is gone, add a quick comment on what you tested.
+ 5. If the problem is _still_ there, add a comment about this and ask the developer for clarification. If the developer does not reply after a week, reopen the ticket to get the developer's attention.
  
 Skills: Installing a daily build
 
@@ -80,7 +80,7 @@ Skills: Using a debugger, creating a build
 Background: please see:
  http://wiki.documentfoundation.org/QA/HowToBibisect
  
-on how to bisect regressions in HPX with prebuild installations. Doing so helps developers quickly fix issues that were introduced with a new version of HPX.
+On how to bisect regressions in HPX with prebuild installations. Doing so helps developers quickly fix issues that were introduced with a new version of HPX.
  
 Skills: testing, git
 
