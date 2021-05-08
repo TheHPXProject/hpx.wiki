@@ -11,41 +11,41 @@
 
 ### Coding Standards 
 
-Coding standards used can be found at: http://www.boost.org/development/requirements.html#Guidelines
+Coding standards used can be found at: https://www.boost.org/development/requirements.html#Guidelines
 
 The short version of the guidelines:
 
 * 80-character lines.
-* Absolutely no tabs (use spaces instead of tabs).
+* Tabs are forbidden—use spaces instead of tabs.
 * No whitespace at line endings
-* Because we use git, UNIX line endings.
-* Identifiers are C++ STL style: no CamelCase. E.g. `my_class` instead of `MyClass`.
+* Because we use Git, use UNIX line endings.
+Identifiers are C++ STL style. (No CamelCase. e.g., `my_class` instead of `MyClass`.)
 * Use expressive identifiers.
-* Exceptions for error handling instead of C-style error codes.
+* Use exceptions for error handling instead of C-style error codes.
 
-There is a `.editorconfig` file in the HPX root directory, which can be used for almost any widely available editor. Please see http://editorconfig.org to download plugins for your favorite editor.
+There is a `.editorconfig` file in the HPX root directory, which almost any widely available editor can use. Visit <https://editorconfig.org> to download plugins for your favorite editor.
 
-There is also a `.clang-format` file in the HPX root directory, which you can use to manually format the code you contribute. This configuration file can be used with [clang-format](https://clang.llvm.org/docs/ClangFormat.html), a tool created by the [Clang](https://clang.llvm.org/) project.
+There is also a `.clang-format` file in the HPX root directory, which you can use to format the code you contribute manually. [clang-format](https://clang.llvm.org/docs/ClangFormat.html), a tool created by the [Clang](https://clang.llvm.org/) project, uses this configuration file.
 
-All of HPX (and we mean _all_ of it) is released under the [Boost Software License V1.0](http://www.boost.org/LICENSE_1_0.txt) (see: http://www.boost.org/LICENSE_1_0.txt). We insist on all contributions being released under the same license to simplify the life of our users. No sane lawyer will ever agree to use an external piece of software that does not follow a clear licensing policy. Since HPX relies on [Boost](http://www.boost.org/) we decided to keep HPX itself under the Boost license as well. Learn more about the Boost Software License at: http://www.boost.org/users/license.html .
+All of HPX (and we mean _all_ of it) is released under the [Boost Software License V1.0](http://www.boost.org/LICENSE_1_0.txt) (see: https://www.boost.org/LICENSE_1_0.txt). We insist on all contributions being released under the same license to simplify the life of our users. No sane lawyer will ever agree to use an external piece of software that does not follow a clear licensing policy. Since HPX relies on [Boost](https://www.boost.org/), we decided to keep HPX itself under the Boost license as well. Learn more about the Boost Software License at: <https://www.boost.org/users/license.html>.
 
 A few additional ones:
 
 * Use Doxygen-style comments to document API functions.
-* Before writing a piece of utility code, see if there is something in `hpx::util`, Boost, or the C++ standard library that can be used to save time.
+* Before writing a piece of utility code, see if there is something in `hpx::util`, Boost, or the C++ standard library that can help save you time.
 
 We use a tool called `inspect` (derived from a tool in Boost with the same name) to check for a list of guidelines for every commit. This tool is run as part of our [CircleCI](https://circleci.com/gh/STEllAR-GROUP/hpx) continuous integration tests. The test will fail if any of the guidelines are violated. Here is a list of things checked by `inspect`:
 
-* Every file has to contain the Boost license info
-* Every file has to contain a copyright notice
-* Files should contain only 'proper' file endings (i.e. `'\n'` on Linux, `'\r\n'` on Windows, etc.)
-* Files should end with a newline
-* File and directory name should not be longer than 32 characters; overall file names shouldn't be longer than 255 characters
+* Every file has to contain the Boost license info.
+* Every file has to contain a copyright notice.
+* Files should contain only 'proper' file endings. (i.e., `'\n'` on Linux, `'\r\n'` on Windows, etc.)
+* Files should end with a newline.
+* File and directory name should not be longer than 32 characters; overall file names shouldn't be longer than 255 characters.
 * No tabs!
 * No non-ASCII chars
-* Certain Apple macros are used
-* C-style assert macro is used
-* The Boost min/max guidelines have been violated
+* Certain Apple macros are used.
+* C-style assert macro is used.
+* The Boost min/max guidelines have been violated.
 * Usages of unnamed namespaces in headers (including .ipp files)
 * Endline whitespace
 * Lines exceeding the character limit (soft limit: 80 characters, hard limit: 90 characters)
@@ -62,9 +62,7 @@ Likewise, anything in a namespace called detail is an implementation detail. Thi
 
 The `hpx/util` (`hpx::util`) code is utilities and implementation details.
 
-We tell users, whenever possible, to avoid looking at implementation details. These implementation details tend to be highly technical. This is why we try to abstract them away.
-
-For those who are doing work on the HPX core, you may inevitably have to delve into these sections of the code, though.
+We tell users, whenever possible, to avoid looking at implementation details. These implementation details tend to be highly technical. This is why we try to abstract them away. However, if you work on the HPX core, you may inevitably have to delve into these sections of the code.
 
 ***
 
