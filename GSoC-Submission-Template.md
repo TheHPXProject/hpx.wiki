@@ -1,11 +1,11 @@
-All Google Summer of Code Submissions should include the following information. Submissions without all of the following information may be excluded from review. Hints for more information about writing SoC proposals see [this page](https://github.com/STEllAR-GROUP/hpx/wiki/Hints-for-Successful-Proposals). Another good source for generic information is the [Google Summer of Code student manual](http://en.flossmanuals.net/GSoCStudentGuide/).
+All Google Summer of Code Submissions should include the following information. Submissions without all of the following information may be excluded from the review process. Hints for more information about writing SoC proposals see [this page](https://github.com/STEllAR-GROUP/hpx/wiki/Hints-for-Successful-Proposals). Another good source for general information is the [Google Summer of Code student manual](http://en.flossmanuals.net/GSoCStudentGuide/).
  
 ## Personal Details
 
 * Name: 
 * College/University: 
 * Course/Major: 
-* Degree Program (B.Sc., M, Sc., PhD, etc.) 
+* Degree Program (B.Sc., M.Sc., Ph.D., etc.) 
 * Email: 
 * Homepage: 
 * Github/Bitbucket
@@ -36,7 +36,7 @@ Please rate, from 0 to 5 (0 being no experience, 5 being expert), your knowledge
 * CUDA (Only if required by the project)
 * Python (Only if required by the project)
 
-To show your expertise, we kindly ask you to submit a link to a github repo containg a parallel matrix multiplication implemented in HPX and one CMake project file compiling the executable.
+To show your expertise, we kindly ask you to submit a link to a GitHub repo containing a parallel matrix multiplication implemented in HPX and one CMake project file compiling the executable.
 
 What software development environments are you most familiar with (Visual Studio, Eclipse, KDevelop, etc.)?
  
@@ -44,11 +44,11 @@ What software documentation tool are you most familiar with (Doxygen, DocBook, Q
  
 ## Project Proposal
  
-Your proposal should contain following topics
+Your proposal should contain the following topics
 * Description of the problem
 * Description of your solution
 * Describe how you want to implement your solution
 
 ## Proposed Milestones and Schedule
  
-Please provide estimated milestones and schedule for completing the proposed work. Your schedule should be align with the time line of Google Summer of Code. Thus, we can see what you will plan to deliver before every evaluation. Please provide a table listing the proposed milestones and a [Gantt chart](https://en.wikipedia.org/wiki/Gantt_chart) within your proposal.
+Please provide estimated milestones and a schedule for completing the proposed work. Your schedule should align with the timeline of Google Summer of Code. Thus, we can see what you will plan to deliver before every evaluation. Please provide a table listing the proposed milestones and a [Gantt chart](https://en.wikipedia.org/wiki/Gantt_chart) within your proposal.
