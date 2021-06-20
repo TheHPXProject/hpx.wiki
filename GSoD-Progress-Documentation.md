@@ -2,11 +2,11 @@ This wiki is to share the progress of the GSoD project, includes weekly updates 
 
 ***
 # Project overview
-The STE||AR has extensive documentation existing for it's project HPX.
+The STE||AR has extensive documentation existing for its project HPX.
 
 HPX is a C++ Standard Library for Concurrency and Parallelism. It implements all of the corresponding facilities as defined by the C++ Standard. Additionally, in HPX we implement functionalities proposed as part of the ongoing C++ standardization process. We also extend the C++ Standard APIs to the distributed case. HPX is developed by the STE||AR group (see People).
 
-The goal of HPX is to create a high quality, freely available, open source implementation of a new programming model for conventional systems, such as classic Linux based Beowulf clusters or multi-socket highly parallel SMP nodes. At the same time, we want to have a very modular and well designed runtime system architecture which would allow us to port our implementation onto new computer system architectures. We want to use real-world applications to drive the development of the runtime system, coining out required functionalities and converging onto a stable API which will provide a smooth migration path for developers.
+The goal of HPX is to create a high-quality, freely available, open-source implementation of a new programming model for conventional systems, such as classic Linux-based Beowulf clusters or multi-socket highly parallel SMP nodes. At the same time, we want to have a very modular and well-designed runtime system architecture that would allow us to port our implementation onto new computer system architectures. We want to use real-world applications to drive the development of the runtime system, coining out required functionalities and converging onto a stable API that will provide a smooth migration path for developers.
 
 ## GSoD team 
 Writer - Rachitt Shah
@@ -17,9 +17,9 @@ Mentors - Mikael Simberg, Hartmut Kaiser.
 
 The team currently identified [API Documentation](https://hpx-docs.stellar-group.org/latest/html/api.html) as the first actionable task that needed fixing. 
 <br>Here's why was this identified -
-1. Currently, the indentation style for is improper and less readable for users.
-2. Users have trouble identify codeblocks and need to go over the complete documentation. The search function is also broken in some cases for APIs, which leads to users spending more time on looking for documentation than learning/solving their queries on the platform.
-3. The current theme was identified as an possible reason, and is currently being fixed upon by the HPX docs team.
+1. Currently, the indentation style is improper and less readable for users.
+2. Users have trouble identify codeblocks and need to go over the complete documentation. The search function is also broken in some cases for APIs, which leads to users spending more time looking for documentation than learning/solving their queries on the platform.
+3. The current theme was identified as a possible reason and is currently being fixed upon by the HPX docs team.
 
 ### Week One 
 
@@ -27,14 +27,15 @@ Writer on-boarding and formalities for the hiring were executed. This week invol
 
 ### Week two
 
-The documentation team and the writer has their first standup. Agenda includes a proposed roadmap, and feature identification. API documentation was given the highest preference according to the HPX team, and it was agreed to work on API documentation.
+The documentation team and the writer has their first standup. The agenda includes a proposed roadmap and feature identification. API documentation was given the highest preference according to the HPX team, and it was agreed to work on API documentation.
 
 ### Week three
 
-The docs team and the writer performed installation of couple of themes for the Sphinx platform. Included testing 2 themes, with more being tested alongside for getting better results for the docs.
+The docs team and the writer performed the installation of a couple of themes for the Sphinx platform. Included testing 2 themes, with more being tested alongside for getting better results for the docs.
 
 ### Week four
-Ongoing with the API themes for Sphinx documentation. The docs team also increased frequency of the meeting, so as to improve efficency of the process. The team also floated a feedback form for our users to give the team an idea where should we improve from an end-user point of view. This would be the agenda for the coming weeeks, alongside fixing the APIs which carries higher importance.
+Ongoing with the API themes for Sphinx documentation. The docs team also increased the frequency of the meeting, so as to improve the efficiency of the process. The team also floated a feedback form for our users to give the team an idea of where should we improve from an end-user point of view. This would be the agenda for the coming weeks, alongside fixing the APIs which carry higher importance.
+Also proposed was to improve the Windows OS installation documentation, however, it has lower priority than overall documentation improvement.
 
 ## Feedback
 
