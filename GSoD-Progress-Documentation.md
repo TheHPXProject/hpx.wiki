@@ -37,6 +37,17 @@ The docs team and the writer performed the installation of a couple of themes fo
 Ongoing with the API themes for Sphinx documentation. The docs team also increased the frequency of the meeting, so as to improve the efficiency of the process. The team also floated a feedback form for our users to give the team an idea of where should we improve from an end-user point of view. This would be the agenda for the coming weeks, alongside fixing the APIs which carry higher importance.
 Also proposed was to improve the Windows OS installation documentation, however, it has lower priority than overall documentation improvement.
 
+### Week Five
+The docs team was showcased 3 Proof of Concepts for the new API themes as decided in the prior weeks(three and four). Attaching each sample below, and the pros and cons of each theme.
+
+[Insegel](https://sphinx-themes.org/sample-sites/insegel/)
+<br>
+[Homepage](https://drive.google.com/file/d/1yNiOlFcoD0zg7AlQXqS9lIgAtlm2Z_hO/view?usp=sharing)
+<br>
+[API examples](https://drive.google.com/file/d/1n-eMB5Hgfpc7GYa79j4AWlfymWqkKMxe/view?usp=sharing)
+
+The team wanted to work on [AstroPy's theme](https://github.com/astropy/astropy-sphinx-theme) and would be working on fixing the APIs docs on these themes for this week.
+
 ## Feedback
 
 The team also conducts feedback sessions from the users, and is looking to expand the time investmemt in this area for further fine-tuning of the docs.
