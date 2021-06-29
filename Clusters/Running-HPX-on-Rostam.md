@@ -2,7 +2,7 @@
 
 Rostam is a heterogeneous cluster with a wide variety of machine architectures and has 26 computing nodes.  Rostam uses [SLURM](https://computing.llnl.gov/linux/slurm/) for job scheduling. Rostam's compute nodes are grouped into the following partitions:
 
-  * **sc13**: Two nodes (**Carson** and **Reno**) with two 10-core Intel Xeon E5-2670 *Ivy Bridge* CPUs with 128 GB of RAM each. Reno has an NVIDIA K40m. Hyper-threading is on for Reno and off for Carson.
+  * **sc13**: Two nodes (**Carson** and **Reno**) with two 10-core Intel Xeon E5-2670 *Ivy Bridge* CPUs with 128 GB of RAM each. Reno has an NVIDIA K40m and an AMD Radeon R9 Nano *Fury series*. Hyper-threading is on for Reno and off for Carson.
   * **k40**: **Reno**, a node with an NVIDIA K40m.
   * **cuda**: Nodes with Nvidia GPUs (**Diablo**, **Bahram**, **Geev**, **Reno**, **Tycho**)
   * **4xV100**: **Diablo**, A node with two 20-core Intel Xeon Gold 6148 *Skylake* CPUs, 384 GB of memory, and four NVIDIA Tesla V100 SXM2s. Hyper-threading is off on this node.
