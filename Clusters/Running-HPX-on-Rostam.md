@@ -1,25 +1,20 @@
 ## Introduction
 
-Rostam is a heterogeneous cluster with a wide variety of machine architectures and has a total of 26 computing nodes.  Rostam uses [SLURM](https://computing.llnl.gov/linux/slurm/) for job scheduling. Rostam's compute nodes are grouped into the following partitions:
+Rostam is a heterogeneous cluster with a wide variety of machine architectures and has 26 computing nodes.  Rostam uses [SLURM](https://computing.llnl.gov/linux/slurm/) for job scheduling. Rostam's compute nodes are grouped into the following partitions:
 
-  * **rostam**: All compute nodes
-  * **k20**: **tycho**, Special purpose node with a K20
-  * **ariel**: One node with two Intel Xeon CPU E5-2690s (16 cores in total) with 64 GB of RAM
-  * **lyra**: Two nodes with eight AMD Opteron Processor 8431s (48 cores in total) with 96 GB of RAM each
-  * **trillian**: Two nodes with four AMD Opteron Processor 6272s (64 cores in total) with 128 GB of RAM each
-  * **sc13**: Two nodes (**carson** and **reno**) with two 10-core Intel *Ivybridge* CPUs with 128 GB of RAM each. reno has a NVidia K40. Hyper-threading is on for the reno and off for carson.
-  * **k40**: **reno**, A node with NVidia K40.
-  * **cuda**: Nodes with Nvidia GPUs (**diablo**, **bahram**, **geev**, **reno**, **tycho**)
-  * **4xV100**: **diablo**, A node with two Intel *Skylake* CPUs (40 cores in total) with 384 GB of memory; diablo has four NVidia V100s. Hyper-threading is off on this node.
-  * **K80**: **bahram**, A node with two Intel *Haswell* CPUs (20 cores in total) with 128 GB of memory; Bahram has two NVidia K80s. Hyper-threading is off on this node.
-  * **V100**: **geev**, A node with two Intel *Haswell* CPUs (20 cores in total) with 128 GB of memory; geev has two NVidia v100s., otherwise the node is identical to **bahram**
-  * **sc15**: Two nodes: **bahram** and **geev**
-  * **marvin**: 16 nodes, each with 16 cores *Sandy Bridge* CPUs sand 48GB memory.
-  * **medusa**: 16 nodes, each with 40 cores *Skylake* CPUs and 96GB memory.
+  * **sc13**: Two nodes (**Carson** and **Reno**) with two 10-core Intel Xeon E5-2670 *Ivy Bridge* CPUs with 128 GB of RAM each. Reno has an NVIDIA K40. Hyper-threading is on for Reno and off for Carson.
+  * **k40**: **Reno**, A node with two 10-core Intel Xeon E5-2670 CPUs *Ivy Bridge*, 128 GB of memory, and an NVIDIA K40m.
+  * **cuda**: Nodes with Nvidia GPUs (**Diablo**, **Bahram**, **Geev**, **Reno**, **Tycho**)
+  * **4xV100**: **Diablo**, A node with two 20-core Intel Xeon Gold 6148 *Skylake* CPUs, 384 GB of memory, and four NVIDIA Tesla V100 SXM2s. Hyper-threading is off on this node.
+  * **k80**: **Bahram**, a node with two Intel Xeon E5-2660 *Haswell* CPUs (20 cores in total) with 128 GB of memory, and two NVIDIA K80s. Hyper-threading is off on this node.
+  * **v100**: **Geev**, A node with two 10-core Intel Xeon E5-2660 *Haswell* CPUs with 128 GB of memory and two NVIDIA V100s. Except for the V100s, this node is identical to **Bahram**
+  * **sc15**: Two nodes: **Bahram** and **Geev**
+  * **marvin**: 16 nodes, each with two 8-core Intel Xeon E5-2450 *Sandy Bridge* CPUs and 48 GB of memory.
+  * **medusa**: 16 nodes, each with two 20-core Intel Xeon Gold 6148 *Skylake* CPUs and 96 GB of memory.
 
 > **Note**
 >
-> This information can also be queried from the machine itself using `sinfo`.
+> The list of available partitions can be queried on Rostam using `sinfo`.
 
 ---
 
@@ -33,16 +28,16 @@ Rostam comes with a set of pre-installed software that can be used with HPX. Dif
 * `module avail` - List all available modules
 * `module load gcc/8.3.0` - Loads GCC 8.3.0 compiler in this terminal
 * `module unload gcc/8.3.0` - Unload GCC 8.3.0 compiler in this terminal
-* `module list` - Lists all loaded module in this session
-* `module purge` - Unload all loaded module in this session
+* `module list` - Lists all loaded modules in this session
+* `module purge` - Unload all loaded modules in this session
 
 ### Software Versions
 
-In many cases Rostam has multiple versions of some software installed (e.g. GCC, Boost). When a `-debug` extension is present at the end of a module name, it indicates that the package is a debug version of the software (was compiled with debug symbols). Most software has been compiled with GCC 4.8.5, which is Red Hat Enterprise Linux 7's default compiler. In cases where a different compiler was used the compiler name and version is included in the package name. If the software comes by Red Hat but it is not the default version of the software letter `s` appears at the end of the module name.
+Rostam has multiple versions of some software installed (e.g., GCC, Boost). When a `-debug` extension is present at the end of a module name, it indicates that the package is a debug version of the software (was compiled with debug symbols). Most software has been compiled with GCC 4.8.5, Red Hat Enterprise Linux 7's default compiler. When a different compiler was used, the compiler name and version are included in the package name. If the software comes by Red Hat but is not the default version of the software, the letter `s` appears at the end of the module name.
 
 ### Default Modules
 
-Red Hat Enterprise Linux comes with many pre-compiled libraries that are installed in `/usr`. These software can be used directly, without the users needing to load modules or manually alter the environment variables. All of these default packages are compiled with GCC 4.8, and therefore they only support the old C++ ABI. 
+Red Hat Enterprise Linux comes with many pre-compiled libraries that are installed in `/usr`. This software can be used directly, without the users needing to load modules or manually alter the environment variables. These default packages are compiled with GCC 4.8, and they only support the old C++ ABI. 
 
 ### Compiler Modules
 
@@ -88,7 +83,7 @@ Red Hat Enterprise Linux comes with many pre-compiled libraries that are install
 
 ### Boost
 
-Boost versions 1.58.0 and upward are installed in `/opt/boost`, the newer version are compiled with several compilers. Boost v 1.53 is the pre-compiled default package, this is what you get when loading no modules.
+Boost versions 1.58.0 and upward are installed in `/opt/boost`. The newer versions are compiled with several compilers. Boost v 1.53 is the pre-compiled default package; this is what you get when loading no modules.
 
 
 #### Example: HPX with GCC 6.3.0 and Boost 1.63.0
@@ -165,7 +160,7 @@ Version | Compiler | Module | Path
 * `2.6.1` - default
 * `gperftools/2.7`
 >**Note:**
-> There is a problem with system provided tcmalloc which causes `Attempt to free invalid pointer` error in gcc 7 and 8, to be safe load newer version.
+> There is a problem with the system-provided tcmalloc, which causes an `Attempt to free invalid pointer` error in GCC 7 and 8. To be safe, load the newer version.
 
 ### debugger
 * gdb:
@@ -186,22 +181,22 @@ srun -p <partition> -N <number-of-nodes> <path-hpx-application> [-n <number-of-p
 
 * `<partition>`: One of the partitions (see [Introduction](#introduction)).
 * `<number-of-nodes>`: Number of compute nodes. Default is 1.
-* `<number-of-processes>`: Overall number of processes. Number of processes per node will be `<number-of-processes>/<number-of-nodes>`. Optional.
+* `<number-of-processes>`: Overall number of processes. The number of processes per node will be `<number-of-processes>/<number-of-nodes>`. Optional.
 * `<number-of-cores-per-processor>`: Number of cores SLURM will tell each process to use. Optional.
 
 >Note:
 >
 >You can change the number of localities per node by specifying the `-n` option.
->We recommend always supplying `-n <number-of-instances>`, even when the number of instances is `1`. The number of cores per locality can be set with `-c`.
+>We recommend you always to supply `-n <number-of-instances>`, even when the number of instances is `1`. The number of cores per locality can be set with `-c`.
 
 
 #### Example:
 
-The following examples assume that you successfully built HPX on Hermione and the your current working directory is the HPX install directory.
+The following examples assume that you successfully built HPX on Hermione and the current working directory is the HPX install directory.
 
-Running `hello_world` on one of Trillian nodes on all cores:
+Running `hello_world` on one of Medusa nodes on all cores:
 ```sh
-srun -p trillian -N 1 ./bin/hello_world
+srun -p medusa -N 1 ./bin/hello_world
 ```
 Running `hello_world` on two Marvin nodes on all cores:
 ```sh
@@ -221,7 +216,7 @@ To acquire an interactive session on one of the compute nodes you can issue the 
 ```sh
 srun -p <partition> -N <number-of-nodes> --pty /bin/bash -l
 ```
-After a job is acquired, you can run your HPX application. By default, it will use all available cores. Note that if you requested one node, you do not need to do `srun` again. However, if you requested more than one nodes, and want to run your distributed application, use `srun` to start the HPX application which will use the resources that have been requested for the interactive shell.
+After a job is acquired, you can run your HPX application. By default, it will use all available cores. Note that if you requested one node, you do not need to do `srun` again. However, if you requested more than one node and want to run your distributed application, use `srun` to start the HPX application, which will use the resources that have been requested for the interactive shell.
 
 > **Note**
 >
@@ -238,9 +233,9 @@ After a job is acquired, you can run your HPX application. By default, it will u
 
 ### Scheduling Batch Jobs
 
-The above mentioned method of running HPX applications is fine for development purposes. However, `srun`'s disadvantage is that it's lifetime depends on the user's session. This may not be appropriate for longer running applications (for example benchmarks or larger scale simulations). In order to cope with that limitation you can use the [sbatch](https://computing.llnl.gov/linux/slurm/sbatch.html) command.
+The method mentioned above of running HPX applications is fine for development purposes. However, `srun`'s disadvantage is that its lifetime depends on the user's session. This setup may not be appropriate for long-running applications (for example, benchmarks or larger scale simulations). To cope with that limitation, you can use the [sbatch](https://computing.llnl.gov/linux/slurm/sbatch.html) command.
 
-`sbatch` expects a script that it can run once the requested resources are available. In order to request resources you need to add `#SBATCH` comments in your script or provide the necessary parameters to `sbatch` directly. The parameters are the same as with srun. The commands you can execute are the same command you can execute in interactive shells.
+`sbatch` expects a script that it can run once the requested resources are available. To request resources, you need to add `#SBATCH` comments in your script or provide the necessary parameters to `sbatch` directly. The parameters are the same as with `srun`. The commands you can execute are the same command you can execute in interactive shells.
 
 #### Example batch job:
 We have a script named `example.sbatch` which runs the `hello_world` HPX application. It contains the following:
