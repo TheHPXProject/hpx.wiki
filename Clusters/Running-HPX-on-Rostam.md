@@ -7,10 +7,10 @@ Rostam is a heterogeneous cluster with a wide variety of machine architectures a
   * **cuda**: Nodes with Nvidia GPUs (**Diablo**, **Bahram**, **Geev**, **Reno**, **Tycho**)
   * **4xV100**: **Diablo**, A node with two 20-core Intel Xeon Gold 6148 *Skylake* CPUs, 384 GB of memory, and four NVIDIA Tesla V100 SXM2s. Hyper-threading is off on this node.
   * **k80**: **Bahram**, a node with two Intel Xeon E5-2660 *Haswell* CPUs (20 cores in total) with 128 GB of memory, and two NVIDIA K80s. Hyper-threading is off on this node.
-  * **v100**: **Geev**, A node with two 10-core Intel Xeon E5-2660 *Haswell* CPUs with 128 GB of memory and two NVIDIA V100s. Except for the V100s, this node is identical to **Bahram**
-  * **sc15**: Two nodes: **Bahram** and **Geev**
-  * **marvin**: 16 nodes, each with two 8-core Intel Xeon E5-2450 *Sandy Bridge* CPUs and 48 GB of memory.
-  * **medusa**: 16 nodes, each with two 20-core Intel Xeon Gold 6148 *Skylake* CPUs and 96 GB of memory.
+  * **v100**: **Geev**, A node with two 10-core Intel Xeon E5-2660 *Haswell* CPUs with 128 GB of memory and two NVIDIA V100s. Except for the V100s, this node is identical to **Bahram**.
+  * **sc15**: It consists of two node: **Bahram** and **Geev**.
+  * **marvin**: It has 16 nodes, each with two 8-core Intel Xeon E5-2450 *Sandy Bridge* CPUs and 48 GB of memory.
+  * **medusa**: It has 16 nodes, each with two 20-core Intel Xeon Gold 6148 *Skylake* CPUs and 96 GB of memory.
 
 > **Note**
 >
