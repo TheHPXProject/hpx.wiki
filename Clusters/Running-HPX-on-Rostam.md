@@ -5,7 +5,7 @@ Rostam is a heterogeneous cluster with a wide variety of machine architectures a
   * **sc13**: It consists of two nodes: (**Carson** and **Reno**). Each has two 10-core Intel Xeon E5-2670 *Ivy Bridge* CPUs with 128 GB of RAM each. Reno has an NVIDIA K40m and an AMD Radeon R9 Nano *Fury* GPU. Carson has two AMD Radeon R9 Nano *Fury* GPUs. Hyper-threading is on for Reno and off for Carson.
   * **k40**: Contains **Reno**.
   * **cuda**: Nodes with Nvidia GPUs (**Diablo**, **Bahram**, **Geev**, **Reno**, **Tycho**)
-  * **4xV100**: **Diablo**, A node with two 20-core Intel Xeon Gold 6148 *Skylake* CPUs, 384 GB of memory, and four NVIDIA Tesla V100 SXM2s. Hyper-threading is off on this node.
+  * **QxV100**: **Diablo**, A node with two 20-core Intel Xeon Gold 6148 *Skylake* CPUs, 384 GB of memory, and four NVIDIA Tesla V100 SXM2s. Hyper-threading is off on this node.
   * **k80**: **Bahram**, a node with two Intel Xeon E5-2660 *Haswell* CPUs (20 cores in total) with 128 GB of memory, and four NVIDIA K80s. Hyper-threading is off on this node.
   * **v100**: **Geev**, a node with two 10-core Intel Xeon E5-2660 *Haswell* CPUs with 128 GB of memory and two NVIDIA V100s. Except for the V100s, this node is identical to **Bahram**.
   * **sc15**: It consists of two nodes: **Bahram** and **Geev**.
