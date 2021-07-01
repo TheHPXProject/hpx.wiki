@@ -48,6 +48,9 @@ The docs team was showcased 3 Proof of Concepts for the new API themes as decide
 
 The team wanted to work on [AstroPy's theme](https://github.com/astropy/astropy-sphinx-theme) and would be working on fixing the APIs docs on these themes for this week.
 
+## Week Seven
+This week was largely involved with bettering and testing newer themes, and playing with Insegel's CSS. Insegel's CSS didn't respond as well as expected, however there have been several promising new themes that could be a good addition. Exhale themes were tried out as well,alongside the research on how can doxygen be improved, mostly by looking at examples.
+
 ## Feedback
 
 The team also conducts feedback sessions from the users, and is looking to expand the time investmemt in this area for further fine-tuning of the docs.
