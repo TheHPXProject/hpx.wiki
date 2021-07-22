@@ -11,4 +11,5 @@ This plan is assuming dates/timelines to be flexible, but the deliverables are c
 - Create FAQ section for installation(mainly for windows)
 - Structure the Terminology page to make it more inviting/readable.
 - Add more details to troubleshooting, we if have errors.
-- Starting to work on a design document that would define the language of how should the docs be added.
+- Starting to work on a design document that would define the language of how should the docs be added. 
+- Move things from Build instructions into a newer page.
