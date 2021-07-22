@@ -51,6 +51,23 @@ The team wanted to work on [AstroPy's theme](https://github.com/astropy/astropy-
 ## Week Seven
 This week was largely involved with bettering and testing newer themes, and playing with Insegel's CSS. Insegel's CSS didn't respond as well as expected, however there have been several promising new themes that could be a good addition. Exhale themes were tried out as well,alongside the research on how can doxygen be improved, mostly by looking at examples.
 
+## Week Eight
+Week eight was a non productive week with the team deciding the writer to spend more time with the product and build a strong conviction about building the project.
+
+## Week Nine
+The complete week was spent in revisiting the documentation and here are some proposed ideas, alongside the need for scaling up PRs.
+
+    Contributing to HPX
+    Building HPX documentation
+    Building HPX on Windows, shifting build instructions from Manual to User Documentation.
+    Writing test cases for Windows
+    Create FAQ section for installation(mainly for windows)
+    Structure the Terminology page to make it more inviting/readable.
+    Add more details to troubleshooting, we if have errors.
+    Starting to work on a design document that would define the language of how should the docs be added.
+    Move things from Build instructions into a newer page.
+
+
 ## Feedback
 
 The team also conducts feedback sessions from the users, and is looking to expand the time investmemt in this area for further fine-tuning of the docs.
