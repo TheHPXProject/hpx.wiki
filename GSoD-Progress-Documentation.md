@@ -67,6 +67,10 @@ The complete week was spent in revisiting the documentation and here are some pr
     Starting to work on a design document that would define the language of how should the docs be added.
     Move things from Build instructions into a newer page.
 
+### Week Ten
+Had 3 proof of concepts for doxygen and one theme for sphinx, with the graphic updation moving fast, the team hopes to work on the content agreement if everyone agrees upon the look of the theme.
+
+Works in progress are a design document and the content agreement, which are the core of the project, and the writer would be picking this up. 
 
 ## Feedback
 
