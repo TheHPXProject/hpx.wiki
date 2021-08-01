@@ -72,6 +72,13 @@ Had 3 proof of concepts for doxygen and one theme for sphinx, with the graphic u
 
 Works in progress are a design document and the content agreement, which are the core of the project, and the writer would be picking this up. 
 
+### Week Eleven
+
+Work in progress, would update later
+
+Insegel deployment - http://stellar.cct.lsu.edu/files/docs/exhale/insegel/html/index.html
+Doxygen awesome deployment - http://stellar.cct.lsu.edu/files/docs/doxygen/doxygen-awesome/doxygen_awesome_hpx/html/
+
 ## Feedback
 
 The team also conducts feedback sessions from the users, and is looking to expand the time investmemt in this area for further fine-tuning of the docs.
