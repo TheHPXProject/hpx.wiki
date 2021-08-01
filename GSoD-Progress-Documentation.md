@@ -77,6 +77,7 @@ Works in progress are a design document and the content agreement, which are the
 Work in progress, would update later
 
 Insegel deployment - http://stellar.cct.lsu.edu/files/docs/exhale/insegel/html/index.html
+<br>
 Doxygen awesome deployment - http://stellar.cct.lsu.edu/files/docs/doxygen/doxygen-awesome/doxygen_awesome_hpx/html/
 
 ## Feedback
