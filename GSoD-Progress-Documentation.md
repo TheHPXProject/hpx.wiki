@@ -80,6 +80,8 @@ Insegel deployment - http://stellar.cct.lsu.edu/files/docs/exhale/insegel/html/i
 <br>
 Doxygen awesome deployment - http://stellar.cct.lsu.edu/files/docs/doxygen/doxygen-awesome/doxygen_awesome_hpx/html/
 
+The week was mainly focused on getting the writer up to speed with things, alongside working on conf.py.in for working on a mix build of sphinx and doxygen
+
 ## Feedback
 
 The team also conducts feedback sessions from the users, and is looking to expand the time investmemt in this area for further fine-tuning of the docs.
