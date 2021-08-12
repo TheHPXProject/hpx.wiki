@@ -82,6 +82,9 @@ Doxygen awesome deployment - http://stellar.cct.lsu.edu/files/docs/doxygen/doxyg
 
 The week was mainly focused on getting the writer up to speed with things, alongside working on conf.py.in for working on a mix build of sphinx and doxygen
 
+### Week Twelve 
+A working and clean doxygen build were created, the only changes remaining were the addition of a new readme for the doxygen build, and testing the build with a sphinx build in a hybrid combiantion. On the content side, a draft PR was made for the build instruction.
+
 ## Feedback
 
 The team also conducts feedback sessions from the users, and is looking to expand the time investmemt in this area for further fine-tuning of the docs.
