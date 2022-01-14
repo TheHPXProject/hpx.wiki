@@ -19,3 +19,6 @@
 * Google Summer of Code 2020
   * [[GSoC 2020 Organization Application]]
   * [[Google Summer of Code (GSoC) 2020]]
+* Google Summer of Code 2021
+  * [[GSoC 2021 Organization Application]]
+  * [[Google Summer of Code (GSoC) 2021]]
