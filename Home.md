@@ -17,8 +17,8 @@
   * [[Building HPX on Stampede]]
   * [[Building HPX on Windows]]
 * Google Summer of Code
-  * [[Google Summer of Code (GSoC) 2021]]
-  * [[GSoC 2021 Organization Application]]
+  * [[Google Summer of Code (GSoC) 2022]]
+  * [[GSoC 2022 Organization Application]]
   * [[GSoC Submission Template]]
   * [[Hints for Successful Proposals]]
   * [[GSoC Archive]]
