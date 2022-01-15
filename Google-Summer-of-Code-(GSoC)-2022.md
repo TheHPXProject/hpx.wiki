@@ -28,7 +28,7 @@ Some of our former GSoC students that still contribute to our projects have put 
  7. Dig into our currently active [GSoC issues](https://github.com/STEllAR-GROUP/hpx/issues?q=is%3Aissue+is%3Aopen+label%3A%22project%3A+GSoC%22) and Pull Requests relevant to them. Furthermore, leave comments and discuss with the corresponding authors.
  8. We **highly recommended** joining our IRC channel, #ste||ar, on [Freenode](https://freenode.net/), where you can ask questions, discuss issues, pull requests, and your potential GSoC project. Remember, questions are the key to start contributing!
 
-## 2021 HPX Project Ideas 
+## 2022 HPX Project Ideas 
 There are new projects this year, and also ones revamped from previous years that are still of interest. These projects have mentors ready and waiting to help students.
 
 ### Core HPX Projects
