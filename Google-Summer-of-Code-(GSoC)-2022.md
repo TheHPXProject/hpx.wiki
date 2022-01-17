@@ -33,14 +33,7 @@ There are new projects this year, and also ones revamped from previous years tha
 
 ### Core HPX Projects
 These are projects that involve making changes/improvements/extensions to the core HPX library.
- * [Disentangle segmented algorithms](#disentangle-segmented-algorithms)
- * [Separate the datapar algorithms](#separate-the-datapar-algorithms)
- * [Implement `shift_left` and `shift_right` parallel algorithms](#implement-shift_left-and-shift_right-parallel-algorithms)
- * [(Re-)Implement executor API on top of sender/receiver infrastructure](#re-implement-executor-api-on-top-of-senderreceiver-infrastructure)
- * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
- * [Range based Parallel Algorithms](#range-based-parallel-algorithms)
- * [Implement missing Parallel Algorithms](#implement-missing-parallel-algorithms)
  * [Conflict (range-based) Locks](#conflict-range-based-locks)
 
 ### HPX User Projects
@@ -107,50 +100,6 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * **Knowledge Prerequisite:** Minimal knowledge of statistical analysis is required.
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Mikael Simberg (![mikael%20simberg](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael%20simberg.png))
 * See [issue #2237 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2327)
-
-### Disentangle segmented algorithms
-* **Abstract:** Currently, the segmented algorithms are part and parcel of implementing the parallel algorithms.
-  This project is centered around the idea of separating the segmented algorithms from the base parallel algorithms.
-* **Difficulty:** Medium/Hard
-* **Expected result:** The result should be functioning segmented parallel algorithms separated from the core algorithms.
-* **Knowledge Prerequisite:** Parallel algorithms, iterators.
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Marcin Copik (![marcin%20copik](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/marcin%20copik.png))
-* See [issue #5156 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/5156)
-
-### Separate the `datapar` algorithms
-* **Abstract:** Currently, parallel algorithms support being used with the `datapar` execution policy.
-  This project is meant to separate the `datapar` implementations and expose them through separate algorithm specializations and adapt the implementation to support (and rely on) the data-parallel Types introduced by [N4755](https://wg21.link/n4755), section 9.
-* **Difficulty:** Medium/Hard
-* **Expected result:** The result should be functioning vectorized parallel algorithms separated from the core algorithms.
-* **Knowledge Prerequisite:** Parallel algorithms, iterators, vectorization.
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Marcin Copik (![marcin%20copik](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/marcin%20copik.png))
-* See [issue #5157 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/5157)
-
-### (Re-)Implement executor API on top of sender/receiver infrastructure
-* **Abstract:** [P0443](https://wg21.link/p0443) will most likely be accepted for C++23. Our executor API (customization points) currently dispatch to an executor interface defined by wg21.link/p0443R3. All HPX facilities related to scheduling tasks (algorithms, future, dataflow, async, etc.) rely on the executor customization points to perform their operations.
-* **Difficulty:** Medium
-* **Expected result:** The result should be functioning executor customization points built upon senders/receivers.
-* **Knowledge Prerequisite:** Parallel algorithms.
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Marcin Copik (![marcin%20copik](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/marcin%20copik.png))
-* See [issue #5219 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/5219)
-
-### Implement `shift_left` and `shift_right` parallel algorithms
-* **Abstract:** [P0766](https://wg21.link/p0769) was accepted for C++20. This adds the shift_left and shift_right algorithms. We should implement those as part of our parallel algorithm module.
-* **Difficulty:** Medium
-* **Expected result:** The result should be functioning parallel `shift_left` and `shift_right` algorithms.
-* **Knowledge Prerequisite:** Parallel algorithms.
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Marcin Copik (![marcin%20copik](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/marcin%20copik.png))
-* See [issue #3706 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/3706)
-
-### Add Vectorization to `par_unseq` Implementations of Parallel Algorithms
-* **Abstract:** Our parallel algorithms currently don't support the [`par_unseq` execution policy](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.parallel.execution.par_unseq).
-  This project is centered around the idea to implement this execution policy for at least some of the existing algorithms (such as `for_each` and similar).
-* **Difficulty:** Medium/Hard
-* **Expected result:** The result should be functioning parallel algorithms when used with the
-  `par_unseq` execution policy. The loop body should end up being vectorized.
-* **Knowledge Prerequisite:** Vectorization, parallel algorithms.
-* **Mentor:** Marcin Copik (![marcin%20copik](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/marcin%20copik.png))
-* See [issue #2271 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2271)
 
 ### UI Improvements for Performance Visualization
 * **Abstract:** [Traveler-Integrated](https://github.com/hdc-arizona/traveler-integrated) is a platform for visualization of parallel runtimes performance, such as HPX. The interface allows accessing multiple datasets from different executions. However, several improvements can be made to the interface in managing large numbers of files (e.g., from historical regression runs) and organizing windows to handle the comparison of runs. In this project, you will work on the Javascript front end to implement this interface, refining the design through user feedback.
@@ -262,20 +211,6 @@ this project is to explore one of these and implement a parcelport using it.
 * **Abstract:** [Blaze Tensor](https://github.com/STEllAR-GROUP/blaze_tensor) implements 3D data structures (tensors) that integrate well with the [Blaze library](https://bitbucket.org/blaze-lib/blaze/src). From the Blaze website: "Blaze is an open-source, high-performance C++ math library for dense and sparse arithmetic." With its state-of-the-art Smart Expression Template implementation, Blaze combines the elegance and ease of use of a domain-specific language with HPC-grade performance, making it one of the most intuitive and fastest C++ math libraries available. Blaze Tensor follows the design goals of Blaze, so all of the above applies to it as well. There are many tasks one could work on for Blaze Tensor. For an initial list, [please see here](https://github.com/STEllAR-GROUP/blaze_tensor/issues/2).
 * **Difficulty:** Medium-Hard
 * **Expected result:** Finish implementation (and corresponding Doxygen based API documentation) for the selected set of features
-* **Knowledge Prerequisite:** CMake and C++ 
-* **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
-
-### Range based Parallel Algorithms
-* **Abstract:** This project requires creating new algorithm implementations that expose a range-based interface as proposed by the [Ranges-TS](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4685.pdf) - **Edit**: these have been added to [C++20 (latest draft)](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2019/n4800.pdf). We have already added several range-based parallel algorithms, but many are still missing (see [here](https://github.com/STEllAR-GROUP/hpx/issues/1668) for a list of what algorithms require work). Usually, the range-based algorithms are almost trivial to implement as they can just forward to the existing iterator-based versions, especially after those have been adapted to support ranges (see [Parallel Algorithms and Ranges](#parallel-algorithms-and-ranges)). However, some algorithms will require API changes to the existing iterator-based code (adding projections and providing sentinels as end iterators, mostly).
-* **Difficulty:** Easy-Medium
-* **Expected result:** Implement as many range-based parallel algorithms as possible
-* **Knowledge Prerequisite:** CMake and C++ 
-* **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
-
-### Implement missing Parallel Algorithms
-* **Abstract:** C++17 has added a set of [parallel algorithms](https://en.cppreference.com/w/cpp/algorithm) to the standard library. In HPX, we have implemented almost all of those; however, we still miss a handful. Please see the corresponding [ticket](https://github.com/STEllAR-GROUP/hpx/issues/1141) that lists the algorithms that have been implemented and those still up for grabs. For this project, a student would implement one or more of the remaining parallel algorithms in HPX. 
-* **Difficulty:** Medium-Hard
-* **Expected result:** Implement some or all of the missing parallel algorithms
 * **Knowledge Prerequisite:** CMake and C++ 
 * **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 
