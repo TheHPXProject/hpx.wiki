@@ -38,13 +38,6 @@ These are projects that involve making changes/improvements/extensions to the co
 
 ### HPX User Projects
 These are projects that improve code that uses HPX. In general, the primary goal with these projects is to improve user uptake of HPX by demonstrating its use in other projects, and only minor fixes/changes/extensions should be necessary for the main HPX library itself.
- * [Task Bench: A Parameterized Benchmark for Evaluating Parallel Runtime Performance](#task-bench-a-parameterized-benchmark-for-evaluating-parallel-runtime-performance)
- * [UI Improvements for Performance Visualization](#ui-improvements-for-performance-visualization)
- * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
- * [Test Framework for Phylanx Algorithms](#test-framework-for-phylanx-algorithms)
- * [Optimizer implementation for Phylanx](#optimizers-implementation-for-phylanx)
- * [Working on Blaze Tensor](#working-on-blaze-tensor)
- * [Distributed solver and load balancing for Peridynamics using asynchronous parallelism](#distributed-solver-and-load-balancing-for-peridynamics-using-asynchronous-parallelism)
  
 ## Legacy Project Ideas 
 These are project ideas from previous Summer of Code years that we are still interested in working on, but it might be harder to find a mentor willing to supervise a student. Therefore, we would expect only very self-motivated and capable students to select a project from the legacy category. We cannot guarantee that we will select a project from this list unless we are quite satisfied that the student can complete the work.
