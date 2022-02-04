@@ -3,9 +3,9 @@ Welcome to the Google Summer of Code (GSoC) page for the HPX project. Here you c
 
 ## Requirements
 
-Students must submit a proposal and. A template for the proposal is available [[here|GSoC Submission Template]]. Find hints for writing a good proposal [[here|Hints for Successful Proposals]].
+Students must submit a proposal. A template for the proposal is available [[here|GSoC Submission Template]]. Find hints for writing a good proposal [[here|Hints for Successful Proposals]].
 
-We strongly suggest that students interested in developing a proposal for HPX discuss their ideas on the IRC channel or the mailing list to help refine the requirements and goals. Please see [this page] for information on how to access IRC or the mailing list [this page](http://stellar.cct.lsu.edu/support/). Students who actively plan and discuss projects with developers are generally ranked before those that do not.
+We strongly suggest that students interested in developing a proposal for HPX discuss their ideas on the IRC channel ([librera](https://web.libera.chat/)) or the mailing list to help refine the requirements and goals. Please see [this page] for information on how to access IRC or the mailing list [this page](http://stellar.cct.lsu.edu/support/). Students who actively plan and discuss projects with developers are generally ranked before those that do not.
 
 We have intentionally left the descriptions of these projects vague and open to interpretation because we expect students to develop their proposals' requirements by doing initial background research on the topic and interacting with the community. **In addition, it is important to note that the suggested projects on this page are not binding** -- if you have an interest in parallel task-based programming and have an idea for a project that would either improve HPX or demonstrate how well it applies to your problem, then feel free to suggest your idea as a project and write a proposal for it. We will be glad to help you with project goals to improve your proposal if you have ideas, so do not leave them until the last minute.
 
@@ -29,27 +29,39 @@ Some of our former GSoC students that still contribute to our projects have put 
  8. We **highly recommended** joining our IRC channel, #ste||ar, on [Freenode](https://freenode.net/), where you can ask questions, discuss issues, pull requests, and your potential GSoC project. Remember, questions are the key to start contributing!
 
 ## 2022 HPX Project Ideas 
-There are new projects this year, and also ones revamped from previous years that are still of interest. These projects have mentors ready and waiting to help students.
+There are new projects this year, and also ones revamped from previous years (legacy) that are still of interest. These projects have mentors ready and waiting to help students.
 
 ### Core HPX Projects
 These are projects that involve making changes/improvements/extensions to the core HPX library.
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
  * [Conflict (range-based) Locks](#conflict-range-based-locks)
+ * [Port HPX to iOS and Mac](#port-hpx-to-ios-and-mac)
+ * [Pythonize HPX!](#pythonize-hpx)
+
+### Port HPX to iOS and Mac (M1 architecture)
+* **Abstract:** HPX has already proven to run efficiently on ARM-based systems. This has been demonstrated with an [application written for Android tablet devices](https://www.youtube.com/watch?v=IwCJpzMi1jc "VanDouken Demo: Using Supercomputer Tech to Animate Paintings"). A port to handheld devices running with iOS would be the next logical step! On top of that since the new Apple M1 ARM-based processors have proven to be very efficient the student should consider providing an HPX version for this architecture as well. To run HPX efficiently on there, we need to adapt our build system to be able to cross-compile for iOS and Mac and add a code to interface with the iOS GUI and other system services. A preexisting Mac support infrastructure exists but the student will need to adapt and update it to current releases.
+* **Difficulty:** Easy-Medium
+* **Expected result:** Provide a prototype HPX application running on an iPhone or iPad
+* **Knowledge Prerequisite:** C++, Objective-C, iOS
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
+
+### Pythonize HPX!
+* **Abstract:** Python is a widely adopted language due to its simplicity. Providing performant HPX functionality written in C++ with Pythonic APIs would facilitate both usage and ease of learning HPX. The student shall design and implement Python bindings for HPX, exposing all or parts of the HPX functionality with a 'Pythonic' API. This should be possible as Python has a much more dynamic type system than C++. Using [Boost.Python](http://www.boost.org/doc/libs/1_55_0/libs/python/doc/) and/or [Pybind11](https://pybind11.readthedocs.io/en/stable/) seem to be good choices for this.
+* **Difficulty:** Medium
+* **Expected result:** Demonstrate functioning bindings by implementing small example scripts for different simple use cases
+* **Knowledge Prerequisite:** C++, Python
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 
 ### HPX User Projects
 These are projects that improve code that uses HPX. In general, the primary goal with these projects is to improve user uptake of HPX by demonstrating its use in other projects, and only minor fixes/changes/extensions should be necessary for the main HPX library itself.
  
-## Legacy Project Ideas 
+### Legacy Project Ideas 
 These are project ideas from previous Summer of Code years that we are still interested in working on, but it might be harder to find a mentor willing to supervise a student. Therefore, we would expect only very self-motivated and capable students to select a project from the legacy category. We cannot guarantee that we will select a project from this list unless we are quite satisfied that the student can complete the work.
- * [Add Mask Move/Assign Wrappers for Vectorization Intrinsics](#add-mask-moveassign-wrappers-for-vectorization-intrinsics)
  * [Implement Your Favorite Parcelport Backend](#implement-your-favorite-parcelport-backend)
  * [Implement A Faster Associative Container for GIDs](#implement-a-faster-associative-container-for-gids)
- * [Port HPX to iOS](#port-hpx-to-ios)
  * [Create A Parcelport Based on WebSockets](#create-a-parcelport-based-on-websockets)
- * [Script Language Bindings](#script-language-bindings)
  * [All to All Communications](#all-to-all-communications)
  * [Distributed Component Placement](#distributed-component-placement)
- * [Resumable Function Implementation](#resumable-function-implementation)
  * [Coroutine-like Interface](#coroutine-like-interface)
  * [Port Graph500 to HPX](#port-graph500-to-hpx)
  * [Port Mantevo MiniApps to HPX](#port-mantevo-miniapps-to-hpx)
@@ -108,26 +120,12 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * **Knowledge Prerequisite:** C++, Javascript.
 * **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
 
-### Port HPX to iOS
-* **Abstract:** HPX has already proven to run efficiently on ARM-based systems. This has been demonstrated with an [application written for Android tablet devices](https://www.youtube.com/watch?v=IwCJpzMi1jc "VanDouken Demo: Using Supercomputer Tech to Animate Paintings"). A port to handheld devices running with iOS would be the next logical step! To run HPX efficiently on there, we need to adapt our build system to be able to cross-compile for iOS and add a code to interface with the iOS GUI and other system services.
-* **Difficulty:** Easy-Medium
-* **Expected result:** Provide a prototype HPX application running on an iPhone or iPad
-* **Knowledge Prerequisite:** C++, Objective-C, iOS
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
-
 ### Create A Parcelport Based on WebSockets
 * **Abstract:** Create a new parcelport that is based on WebSockets. The [WebSockets++](http://www.zaphoyd.com/websocketpp "C++ WebSocket Client/Server Library") library seems to be a perfect starting point to avoid having to dig into the WebSocket protocol too deeply.
 * **Difficulty:** Medium-Hard
 * **Expected result:** A proof of concept parcelport based on WebSockets with benchmark results
 * **Knowledge Prerequisite:** C++, knowing WebSockets is a plus
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
-
-### Script Language Bindings
-* **Abstract:** Design and implement Python bindings for HPX, exposing all or parts of the HPX functionality with a 'Pythonic' API. This should be possible as Python has a much more dynamic type system than C++. Using [Boost.Python](http://www.boost.org/doc/libs/1_55_0/libs/python/doc/) seems to be a good choice for this.
-* **Difficulty:** Medium
-* **Expected result:** Demonstrate functioning bindings by implementing small example scripts for different simple use cases
-* **Knowledge Prerequisite:** C++, Python
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 
 ### All to All Communications
 * **Abstract:** Design and implement efficient all-to-all communication LCOs. While MPI provides mechanisms for [broadcasting](https://www.open-mpi.org/doc/v1.8/man3/MPI_Bcast.3.php), [scattering](http://www.open-mpi.org/doc/v1.5/man3/MPI_Scatter.3.php) and [gathering](https://www.open-mpi.org/doc/v1.8/man3/MPI_Gather.3.php) with all MPI processes inside a communicator, HPX currently misses this feature. It should be possible to exploit the Active Global Address Space to mimic global all-to-all communications without actually communicating with every participating locality. Different strategies should be implemented and tested. A first and very basic [implementation of broadcast](https://github.com/STEllAR-GROUP/hpx/blob/master/hpx/lcos/broadcast.hpp) already exists which tries to tackle the above-described problem. However, more strategies for granularity control and locality exploitation need to be investigated and implemented. We also have the first version of a [gather utility](https://github.com/STEllAR-GROUP/hpx/blob/master/hpx/lcos/gather.hpp) implemented.
@@ -143,12 +141,6 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png)) and Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 
-### Resumable Function Implementation
-* **Abstract:** Implement resumable functions either in GNU g++ or Clang. This should be based on the corresponding proposal to the C++ standardization committee (see [N4286](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4286.pdf). While this is not a project directly related to HPX, having resumable functions available and integrated with `hpx::future` would improve the performance and readability of asynchronous code. This project sounds to be huge - but it actually should not be too difficult to realize.
-* **Difficulty:** Medium-Hard
-* **Expected result:** Demonstrating the `await` functionality with appropriate tests
-* **Knowledge Prerequisite:** C++, knowledge of how to extend Clang or GCC is advantageous
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 
 ### Coroutine-like Interface
 * **Abstract:** HPX is an excellent runtime system for doing task-based parallelism. In its current form, however, the results of tasks can only be expressed in terms of returning from a function. However, there are scenarios where this is not sufficient. One example would be lazy ranges of integers (For example, Fibonacci, 0 to n, etc.). For those, a generator/yield construct would be perfect!
@@ -178,13 +170,6 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * **Knowledge Prerequisite:** C, C++, (MPI)
 * **Mentor:** John Biddiscombe (![john%20biddiscombe](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/john%20biddiscombe.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
 
-### Add Mask Move/Assign Wrappers for Vectorization Intrinsics
-* **Abstract:** Vectorization is a key technique to leverage the full potential of modern CPUs. LibFlatArray is a C++ library that helps with transitioning scalar numerical algorithms on objects to vectorized implementations. It comes with expression templates that enable the user to write code that encapsulates vector intrinsics but appear to the user like standard mathematical data types and operations. These templates (dubbed `short_vec` in LibFlatArray) currently lack a mechanism to selectively set certain lanes of the vector registers via conditional masks. With this functionality, we can represent if/then/else constructs more idiomatically. Intrinsics for mask generation/application are readily available in all current vector instruction sets (Intel/ARM/IBM); we simply lack convenient/efficient wrappers to utilize them.
-* **Difficulty:** Medium
-* **Expected result:** Wrapper functions for comparison (to generate masks) and conditional assignment (using masks)
-* **Knowledge Prerequisite:** basic C++, vectorization via SSE, AVX/AVX2/AVX512
-* **Mentor:** Andreas Schaefer (![andreas%20schaefer](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/andreas%20schaefer.png))
-
 ### Implement Your Favorite Parcelport Backend
 * **Abstract:** The HPX runtime system uses a module called Parcelport to deliver packages over the network. An efficient implementation of this layer is indispensable and we are searching for new backend implementations based on [CCI](https://github.com/CCI/cci), [ucx](https://github.com/openucx/ucx "Unified Communication X") or [libfabric](https://github.com/ofiwg/libfabric "Open Fabric Interfaces"). These mentioned abstractions over various network transport layers offer the ability to do fast, one-sided RDMA transfers. The purpose of
 this project is to explore one of these and implement a parcelport using it.
@@ -199,13 +184,6 @@ this project is to explore one of these and implement a parcelport using it.
 * **Expected result:** Various container approaches to choose from together with realistic benchmarks to show the performance properties
 * **Knowledge Prerequisite:** C++, Algorithms
 * **Mentor:** Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
-
-### Working on Blaze Tensor
-* **Abstract:** [Blaze Tensor](https://github.com/STEllAR-GROUP/blaze_tensor) implements 3D data structures (tensors) that integrate well with the [Blaze library](https://bitbucket.org/blaze-lib/blaze/src). From the Blaze website: "Blaze is an open-source, high-performance C++ math library for dense and sparse arithmetic." With its state-of-the-art Smart Expression Template implementation, Blaze combines the elegance and ease of use of a domain-specific language with HPC-grade performance, making it one of the most intuitive and fastest C++ math libraries available. Blaze Tensor follows the design goals of Blaze, so all of the above applies to it as well. There are many tasks one could work on for Blaze Tensor. For an initial list, [please see here](https://github.com/STEllAR-GROUP/blaze_tensor/issues/2).
-* **Difficulty:** Medium-Hard
-* **Expected result:** Finish implementation (and corresponding Doxygen based API documentation) for the selected set of features
-* **Knowledge Prerequisite:** CMake and C++ 
-* **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 
 ### Bug Hunter
 * **Abstract:** In addition to our extensive ideas list, several active tickets are listed in our [issue tracker](https://github.com/STEllAR-GROUP/hpx/issues) which are worth tackling as a separate project. Feel free to talk to us if you find something interesting. A prospective student should pick at least one ticket with medium to hard difficulty and discuss how to resolve it.
