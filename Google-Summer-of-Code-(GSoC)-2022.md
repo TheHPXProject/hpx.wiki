@@ -35,7 +35,7 @@ There are new projects this year, and also ones revamped from previous years (le
 These are projects that involve making changes/improvements/extensions to the core HPX library.
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
  * [Conflict (range-based) Locks](#conflict-range-based-locks)
- * [Port HPX to iOS and Mac](#port-hpx-to-ios-and-mac)
+ * [Port HPX to iOS and Mac (M1 architecture)](#port-hpx-to-ios-and-mac-(M1-architecture))
  * [Pythonize HPX!](#pythonize-hpx)
 
 ### Port HPX to iOS and Mac (M1 architecture)
