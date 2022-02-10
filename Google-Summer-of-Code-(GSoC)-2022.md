@@ -38,10 +38,11 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Port HPX to iOS and Mac (M1 architecture)](#port-hpx-to-ios-and-mac-m1-architecture)
  * [Pythonize HPX!](#pythonize-hpx)
  * [Coroutine-like Interface](#coroutine-like-interface)
+ * [Improve Build System usability by adding fetching options on HPX dependencies](#improve-build-system-usability-by-adding-fetching-options-on-hpx-dependencies)
 
 ### Port HPX to iOS and Mac (M1 architecture)
 * **Abstract:** HPX has already proven to run efficiently on ARM-based systems. This has been demonstrated with an [application written for Android tablet devices](https://www.youtube.com/watch?v=IwCJpzMi1jc "VanDouken Demo: Using Supercomputer Tech to Animate Paintings"). A port to handheld devices running with iOS would be the next logical step! On top of that since the new Apple M1 ARM-based processors have proven to be very efficient the student should consider providing an HPX version for this architecture as well. To run HPX efficiently on there, we need to adapt our build system to be able to cross-compile for iOS and Mac and add a code to interface with the iOS GUI and other system services. A preexisting Mac support infrastructure exists but the student will need to adapt and update it to current releases.
-* **Difficulty:** Easy-Medium
+* **Difficulty:** Easy/Medium
 * **Expected result:** Provide a prototype HPX application running on an iPhone or iPad
 * **Knowledge Prerequisite:** C++, Objective-C, iOS
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
@@ -80,6 +81,12 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
 
+### Improve Build System usability by adding fetching options on HPX dependencies
+* **Abstract:** HPX currently [depends on three libraries](https://hpx-docs.stellar-group.org/branches/master/html/manual/building_hpx.html#software-and-libraries). Althgouh our build system supports a CMake [flag](https://hpx-docs.stellar-group.org/branches/master/html/manual/building_hpx.html#cmdoption-arg-HPX_WITH_FETCH_ASIO-BOOL) to fetch and use a default Asio version, there are no options for Boost and HWLOC. Adding these options would make HPX building easier and would attract more prospective users. Further improvements and automations on the build system may be proposed. The student should be able to adjust the HPX Build System documentation accordingly. Writing or recording tutorial-like content on how to buld HPX in various platforms and resovle common problems would also be an option.
+* **Difficulty:** Easy/Medium
+* **Expected result:** Provide a renewed user-friendly build system environment.
+* **Knowledge Prerequisite:** CMake, C++
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Nikunj Gupta (nikunj *[at]* illinois.edu) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
 
 ## HPX User Projects
 These are projects that improve code that uses HPX. In general, the primary goal with these projects is to improve user uptake of HPX by demonstrating its use in other projects, and only minor fixes/changes/extensions should be necessary for the main HPX library itself.
