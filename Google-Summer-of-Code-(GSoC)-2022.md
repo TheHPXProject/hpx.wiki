@@ -74,7 +74,7 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Knowledge Prerequisite:** Thread-safe programming. Futures.
 * **Mentor:** John Biddiscombe (![john%20biddiscombe](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/john%20biddiscombe.png))
 
-### Coroutine-like Interface (Implement the cowaitables p2300)
+### Coroutine-like Interface
 * **Abstract:** HPX is an excellent runtime system for doing task-based parallelism. In its current form, however, the results of tasks can only be expressed in terms of returning from a function. However, there are scenarios where this is not sufficient. One example would be lazy ranges of integers (for example, Fibonacci, 0 to n, etc.). For those, a generator/yield construct would be perfect (more on [coroutines](https://en.cppreference.com/w/cpp/language/coroutines))! Addiotionaly, an option would be to rely on top of the <b>senders/receivers</b> [proposed](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/p2300r4.html) facilities, a completely new interface for execution in standad C++ that may (or not) revolutionize the way we implement concurrency.
 * **Difficulty:** Medium
 * **Expected result:** Implement yield and demonstrate on at least one example
@@ -101,7 +101,7 @@ An extensive [list of use-case examples](https://github.com/STEllAR-GROUP/hpx/tr
  and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
 
 ### Conduct a thorough Performance Analysis on HPX Parallel Algorithms (and optimize)
-* **Abstract:** HPX implements all the C++ standard [algorithms](https://en.cppreference.com/w/cpp/algorithm) along with their [ranges](https://en.cppreference.com/w/cpp/ranges) counterparts. Conducting extensive performance analysis on the existing implementations and coming up with possible optimizations would improve the efficiency of our parallel algorithms and boost HPX performance in general. The student shall expect to work both on top of HPX by writing custom benchmarks for [weak and strong scaling](https://en.wikipedia.org/wiki/Scalability#Weak_versus_strong_scaling), evaluate the results and perform source optimizations under the hood (core development).
+* **Abstract:** HPX [implements](https://github.com/STEllAR-GROUP/hpx/tree/master/libs/core/algorithms/include/hpx/parallel/algorithms) all the C++ standard [algorithms](https://en.cppreference.com/w/cpp/algorithm) along with their [ranges](https://en.cppreference.com/w/cpp/ranges) counterparts. Conducting extensive performance analysis on the existing implementations and coming up with possible optimizations would improve the efficiency of our parallel algorithms and boost HPX performance in general. The student shall expect to work both on top of HPX by writing custom benchmarks for [weak and strong scaling](https://en.wikipedia.org/wiki/Scalability#Weak_versus_strong_scaling), evaluate the results and perform source optimizations under the hood (core development).
 * **Difficulty:** Medium
 * **Expected result:** Boost the performance of at least one C++ standard algorithm in HPX. 
 * **Knowledge Prerequisite:** C++
