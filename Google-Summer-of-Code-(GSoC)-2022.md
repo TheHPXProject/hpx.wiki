@@ -100,6 +100,14 @@ An extensive [list of use-case examples](https://github.com/STEllAR-GROUP/hpx/tr
 * **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
  and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
 
+### Conduct a thorough Performance Analysis on HPX Parallel Algorithms (and optimize)
+* **Abstract:** HPX implements all the C++ standard [algorithms](https://en.cppreference.com/w/cpp/algorithm) along with their [ranges](https://en.cppreference.com/w/cpp/ranges) counterparts. Conducting extensive performance analysis on the existing implementations and coming up with possible optimizations would improve the efficiency of our parallel algorithms and boost HPX performance in general. The student shall expect to work both on top of HPX by writing custom benchmarks for [weak and strong scaling](https://en.wikipedia.org/wiki/Scalability#Weak_versus_strong_scaling), evaluate the results and perform source optimizations under the hood (core development).
+* **Difficulty:** Medium
+* **Expected result:** Boost the performance of at least one C++ standard algorithm in HPX. 
+* **Knowledge Prerequisite:** C++
+* **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
+ and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
+
  
 ## Legacy Project Ideas 
 These are project ideas from previous Summer of Code years that we are still interested in working on, but it might be harder to find a mentor willing to supervise a student. Therefore, we would expect only very self-motivated and capable students to select a project from the legacy category. We cannot guarantee that we will select a project from this list unless we are quite satisfied that the student can complete the work.
