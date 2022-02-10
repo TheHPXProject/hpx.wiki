@@ -91,6 +91,15 @@ These are projects that involve making changes/improvements/extensions to the co
 ## HPX User Projects
 These are projects that improve code that uses HPX. In general, the primary goal with these projects is to improve user uptake of HPX by demonstrating its use in other projects, and only minor fixes/changes/extensions should be necessary for the main HPX library itself.
 
+### Implement your favorite Computational Algorithm in HPX 
+* **Abstract:** This is an open project for prospective students who don't want to get their hands dirty into core HPX development. The student shall utilize HPX to implement a short independent project that will utilize HPX for performance boost. The program can implement any given problem that requires heavy computational effort from the literature. [Efficient matrix multiplication](https://en.wikipedia.org/wiki/Matrix_multiplication_algorithm#Parallel_and_distributed_algorithms), sorting, [stencil variations](https://en.wikipedia.org/wiki/Stencil_(numerical_analysis)#See_also) or any AI, Physics related problem would be a good candidate.
+An extensive [list of use-case examples](https://github.com/STEllAR-GROUP/hpx/tree/master/examples) is already available in our source code. The goal of this project is for the student to get acquainted with HPX development and contribute to our vast range of applications.
+* **Difficulty:** Easy
+* **Expected result:** Implement a standalone program that utilizes HPX for performance. 
+* **Knowledge Prerequisite:** C++ 
+* **Mentor:**  Hartmut Kaiser (![nanmiao%20wu](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/nanmiao%20wu.jpg))
+ and Giannis Gonidelis(gonidelis *[at]* hotmail.com)
+
  
 ## Legacy Project Ideas 
 These are project ideas from previous Summer of Code years that we are still interested in working on, but it might be harder to find a mentor willing to supervise a student. Therefore, we would expect only very self-motivated and capable students to select a project from the legacy category. We cannot guarantee that we will select a project from this list unless we are quite satisfied that the student can complete the work.
