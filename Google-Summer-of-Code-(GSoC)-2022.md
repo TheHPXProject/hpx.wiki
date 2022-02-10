@@ -97,7 +97,7 @@ An extensive [list of use-case examples](https://github.com/STEllAR-GROUP/hpx/tr
 * **Difficulty:** Easy
 * **Expected result:** Implement a standalone program that utilizes HPX for performance. 
 * **Knowledge Prerequisite:** C++ 
-* **Mentor:**  Hartmut Kaiser (![nanmiao%20wu](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/nanmiao%20wu.jpg))
+* **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
  and Giannis Gonidelis(gonidelis *[at]* hotmail.com)
 
  
