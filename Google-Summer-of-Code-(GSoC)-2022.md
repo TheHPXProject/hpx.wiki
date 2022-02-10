@@ -81,12 +81,12 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
 
-### Improve Build System usability by adding fetching options on HPX dependencies
-* **Abstract:** HPX currently [depends on three libraries](https://hpx-docs.stellar-group.org/branches/master/html/manual/building_hpx.html#software-and-libraries). Althgouh our build system supports a CMake [flag](https://hpx-docs.stellar-group.org/branches/master/html/manual/building_hpx.html#cmdoption-arg-HPX_WITH_FETCH_ASIO-BOOL) to fetch and use a default Asio version, there are no options for Boost and HWLOC. Adding these options would make HPX building easier and would attract more prospective users. Further improvements and automations on the build system may be proposed. The student should be able to adjust the HPX Build System documentation accordingly. Writing or recording tutorial-like content on how to buld HPX in various platforms and resovle common problems would also be an option. Feel free to check on the related issues  [#3440](https://github.com/STEllAR-GROUP/hpx/issues/3440), [#5728](https://github.com/STEllAR-GROUP/hpx/issues/5728).
-* **Difficulty:** Easy/Medium
+### Update Build System to automatically fetch HPX dependencies when not available
+* **Abstract:** HPX currently [depends on three libraries](https://hpx-docs.stellar-group.org/branches/master/html/manual/building_hpx.html#software-and-libraries). Although our build system supports a CMake [flag](https://hpx-docs.stellar-group.org/branches/master/html/manual/building_hpx.html#cmdoption-arg-HPX_WITH_FETCH_ASIO-BOOL) to fetch and use a default Asio version, there are no analogous options for Boost and HWLOC. Adding these options would make building HPX easier and would attract more prospective users. The idea is to fetch and install these dependencies with HPX if the user does not have them installed. Further improvements and automation on the build system may be proposed. Updates to the HPX documentation wrt build changes are expected. Feel free to check on the related issues  [#3440](https://github.com/STEllAR-GROUP/hpx/issues/3440), [#5728](https://github.com/STEllAR-GROUP/hpx/issues/5728).
+* **Difficulty:** Medium
 * **Expected result:** Provide a renewed user-friendly build system environment.
-* **Knowledge Prerequisite:** CMake, C++
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Nikunj Gupta (nikunj *[at]* illinois.edu) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
+* **Knowledge Prerequisite:** CMake
+* **Mentor:** Nikunj Gupta (nikunj *[at]* illinois.edu), Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
 
 ## HPX User Projects
 These are projects that improve code that uses HPX. In general, the primary goal with these projects is to improve user uptake of HPX by demonstrating its use in other projects, and only minor fixes/changes/extensions should be necessary for the main HPX library itself.
