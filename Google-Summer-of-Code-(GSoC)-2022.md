@@ -31,12 +31,13 @@ Some of our former GSoC students that still contribute to our projects have put 
 ## 2022 HPX Project Ideas 
 There are new projects this year, and also ones revamped from previous years (legacy) that are still of interest. These projects have mentors ready and waiting to help students.
 
-### Core HPX Projects
+## Core HPX Projects
 These are projects that involve making changes/improvements/extensions to the core HPX library.
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
  * [Conflict (range-based) Locks](#conflict-range-based-locks)
  * [Port HPX to iOS and Mac (M1 architecture)](#port-hpx-to-ios-and-mac-m1-architecture)
  * [Pythonize HPX!](#pythonize-hpx)
+ * [Coroutine-like Interface](#coroutine-like-interface)
 
 ### Port HPX to iOS and Mac (M1 architecture)
 * **Abstract:** HPX has already proven to run efficiently on ARM-based systems. This has been demonstrated with an [application written for Android tablet devices](https://www.youtube.com/watch?v=IwCJpzMi1jc "VanDouken Demo: Using Supercomputer Tech to Animate Paintings"). A port to handheld devices running with iOS would be the next logical step! On top of that since the new Apple M1 ARM-based processors have proven to be very efficient the student should consider providing an HPX version for this architecture as well. To run HPX efficiently on there, we need to adapt our build system to be able to cross-compile for iOS and Mac and add a code to interface with the iOS GUI and other system services. A preexisting Mac support infrastructure exists but the student will need to adapt and update it to current releases.
@@ -52,20 +53,47 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Knowledge Prerequisite:** C++, Python
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 
-### HPX User Projects
+### Create Generic Histogram Performance Counter
+* **Abstract:** HPX supports [performance counters](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.manual.performance_counters) that return a set of values for each invocation.
+  We have used this to implement performance counters collecting histograms for various characteristics related to parcel coalescing (such as the histogram of the time intervals between parcels). The idea of
+  this project is to create a general-purpose performance counter which collects the value of any
+  other given performance at given time intervals and calculates a histogram for those values.
+  This project could be combined with [Add more arithmetic performance counters](#add-more-arithmetic-performance-counters).
+* **Difficulty:** Medium
+* **Expected result:** Implement a functioning performance counter which returns the histogram for any
+  other given performance counter as collected at given time intervals.
+* **Knowledge Prerequisite:** Minimal knowledge of statistical analysis is required.
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Mikael Simberg (![mikael%20simberg](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael%20simberg.png))
+* See [issue #2237 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2327)
+
+### Conflict (Range-Based) Locks
+* **Abstract:** Some multi-threaded algorithms may require resources that must be held using a lock, but the locking mechanism may be range-based rather than absolute. Consider a large array of `N` items where a task requires some small subset of the items to be locked while a second task requires a second range. If these tasks are placed into a DAG so that `task2` can only run once `task1` has been completed, it will be inefficient when the range of items used by task2 does not overlap the range from `task1`. When many tasks operate on the range, with randomly overlapping or non-overlapping regions, DAG-based task scheduling leads to a highly inefficient strategy. We need a range based lock that can be templated over `<items>`, and that can then be locked/unlocked on ranges (of those items) and interact with our `future<>` based scheduling so that items will become _ready_ when the range they need has no locks outstanding, and so that when a task releases a lock, any other tasks that overlap the range are in turn signaled as possibly ready. (For an example of how this is used in conventional HPC programming, look up Byte Range locks in MPI for Parallel IO to a single file). A successful implementation can be extended to multi-dimensional locking *2D/3D etc., ideally templated over dimensions and types).
+* **Difficulty:** Medium/Hard
+* **Expected result:** A test application that creates arrays of items and randomly assigns tasks to operate on regions of those items with locking and schedules the tasks to operate in a non-conflicting way.
+* **Knowledge Prerequisite:** Thread-safe programming. Futures.
+* **Mentor:** John Biddiscombe (![john%20biddiscombe](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/john%20biddiscombe.png))
+
+### Coroutine-like Interface
+* **Abstract:** HPX is an excellent runtime system for doing task-based parallelism. In its current form, however, the results of tasks can only be expressed in terms of returning from a function. However, there are scenarios where this is not sufficient. One example would be lazy ranges of integers (for example, Fibonacci, 0 to n, etc.). For those, a generator/yield construct would be perfect (more on [coroutines](https://en.cppreference.com/w/cpp/language/coroutines))! Addiotionaly, an option would be to rely on top of the <b>senders/receivers</b> [proposed](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/p2300r4.html) facilities, a completely new interface for execution in standad C++ that may (or not) revolutionize the way we implement concurrency.
+* **Difficulty:** Medium
+* **Expected result:** Implement yield and demonstrate on at least one example
+* **Knowledge Prerequisite:** C++
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
+
+
+## HPX User Projects
 These are projects that improve code that uses HPX. In general, the primary goal with these projects is to improve user uptake of HPX by demonstrating its use in other projects, and only minor fixes/changes/extensions should be necessary for the main HPX library itself.
+
  
-### Legacy Project Ideas 
+## Legacy Project Ideas 
 These are project ideas from previous Summer of Code years that we are still interested in working on, but it might be harder to find a mentor willing to supervise a student. Therefore, we would expect only very self-motivated and capable students to select a project from the legacy category. We cannot guarantee that we will select a project from this list unless we are quite satisfied that the student can complete the work.
  * [Implement Your Favorite Parcelport Backend](#implement-your-favorite-parcelport-backend)
  * [Implement A Faster Associative Container for GIDs](#implement-a-faster-associative-container-for-gids)
  * [Create A Parcelport Based on WebSockets](#create-a-parcelport-based-on-websockets)
  * [All to All Communications](#all-to-all-communications)
  * [Distributed Component Placement](#distributed-component-placement)
- * [Coroutine-like Interface](#coroutine-like-interface)
  * [Port Graph500 to HPX](#port-graph500-to-hpx)
  * [Port Mantevo MiniApps to HPX](#port-mantevo-miniapps-to-hpx)
- * [Create an HPX Communicator for Trilinos Project](#create-an-hpx-communicator-for-trilinos-project-teuchos-subpackage)
  * [Add More Iterative Solvers in Phylanx](#add-more-iterative-solvers-in-Phylanx)
  * [Bug Hunter](#bug-hunter)
  * [Project Template](#project-template)
@@ -85,26 +113,6 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 
 ### Task Bench A Parameterized Benchmark for Evaluating Parallel Runtime Performance
 * **Abstract:** This project aims to add HPX to the suite of runtimes examined in the [Task Bench: A Parameterized Benchmark for Evaluating Parallel Runtime Performance](paper https://arxiv.org/abs/1908.05790). A comparison of HPX with other runtimes is useful for our own benchmarking to see how well we compare to other runtimes, and it is also useful for publicity and attracting users if the numbers show that HPX performs well. This project has an [issue](https://github.com/STEllAR-GROUP/hpx/issues/4274) on GitHub. The student should integrate HPX into the benchmarking suite and ideally create a "Superproject" capable of downloading, building, running, testing, benchmarking all (or as many as possible/reasonable) of the runtimes in one go. This might involve using a CMake super-project capable of fetching versions of each runtime from the web, performing the build, etc. The student will need to optimize the benchmark for HPX by choosing/testing the right executors, parallel algorithms, and the like to get the best performance possible.
-
-### Conflict (Range-Based) Locks
-* **Abstract:** Some multi-threaded algorithms may require resources that must be held using a lock, but the locking mechanism may be range-based rather than absolute. Consider a large array of `N` items where a task requires some small subset of the items to be locked while a second task requires a second range. If these tasks are placed into a DAG so that `task2` can only run once `task1` has been completed, it will be inefficient when the range of items used by task2 does not overlap the range from `task1`. When many tasks operate on the range, with randomly overlapping or non-overlapping regions, DAG-based task scheduling leads to a highly inefficient strategy. We need a range based lock that can be templated over `<items>`, and that can then be locked/unlocked on ranges (of those items) and interact with our `future<>` based scheduling so that items will become _ready_ when the range they need has no locks outstanding, and so that when a task releases a lock, any other tasks that overlap the range are in turn signaled as possibly ready. (For an example of how this is used in conventional HPC programming, look up Byte Range locks in MPI for Parallel IO to a single file). A successful implementation can be extended to multi-dimensional locking *2D/3D etc., ideally templated over dimensions and types).
-* **Difficulty:** Medium/Hard
-* **Expected result:** A test application that creates arrays of items and randomly assigns tasks to operate on regions of those items with locking and schedules the tasks to operate in a non-conflicting way.
-* **Knowledge Prerequisite:** Thread-safe programming. Futures.
-* **Mentor:** John Biddiscombe (![john%20biddiscombe](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/john%20biddiscombe.png))
-
-### Create Generic Histogram Performance Counter
-* **Abstract:** HPX supports [performance counters](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.manual.performance_counters) that return a set of values for each invocation.
-  We have used this to implement performance counters collecting histograms for various characteristics related to parcel coalescing (such as the histogram of the time intervals between parcels). The idea of
-  this project is to create a general-purpose performance counter which collects the value of any
-  other given performance at given time intervals and calculates a histogram for those values.
-  This project could be combined with [Add more arithmetic performance counters](#add-more-arithmetic-performance-counters).
-* **Difficulty:** Medium
-* **Expected result:** Implement a functioning performance counter which returns the histogram for any
-  other given performance counter as collected at given time intervals.
-* **Knowledge Prerequisite:** Minimal knowledge of statistical analysis is required.
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Mikael Simberg (![mikael%20simberg](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael%20simberg.png))
-* See [issue #2237 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2327)
 
 ### UI Improvements for Performance Visualization
 * **Abstract:** [Traveler-Integrated](https://github.com/hdc-arizona/traveler-integrated) is a platform for visualization of parallel runtimes performance, such as HPX. The interface allows accessing multiple datasets from different executions. However, several improvements can be made to the interface in managing large numbers of files (e.g., from historical regression runs) and organizing windows to handle the comparison of runs. In this project, you will work on the Javascript front end to implement this interface, refining the design through user feedback.
@@ -141,14 +149,6 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png)) and Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 
-
-### Coroutine-like Interface
-* **Abstract:** HPX is an excellent runtime system for doing task-based parallelism. In its current form, however, the results of tasks can only be expressed in terms of returning from a function. However, there are scenarios where this is not sufficient. One example would be lazy ranges of integers (For example, Fibonacci, 0 to n, etc.). For those, a generator/yield construct would be perfect!
-* **Difficulty:** Easy-Medium
-* **Expected result:** Implement yield and demonstrate on at least one example
-* **Knowledge Prerequisite:** C++
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
-
 ### Port Graph500 to HPX
 * **Abstract:** Implement Graph500 using the HPX Runtime System. Graph500 is the benchmark used by the HPC industry to model important factors of many modern parallel analytical workloads. The Graph500 list is a performance list of systems using the benchmark and was designed to augment the Top 500 list. The current Graph500 benchmarks are implemented using OpenMP and MPI. HPX is well suited for the fine-grain and irregular workloads of graph applications. Porting Graph500 to HPX would require replacing the inherent barrier synchronization with asynchronous communications of HPX, producing a new benchmark for the HPC community as well as an addition to the HPX benchmark suite. See http://www.graph500.org/ for information on the present Graph500 implementations.
 * **Difficulty:** Medium
@@ -163,12 +163,6 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * **Knowledge Prerequisite:** C, C++
 * **Mentor:** Patricia Grubel (![patricia%20grubel](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/patricia%20grubel.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
 
-### Create An HPX Communicator for Trilinos Project Teuchos Subpackage
-* **Abstract:** The Trilinos project (http://trilinos.org/) consists of many libraries for HPC applications in several capability areas (http://trilinos.org/capability-areas/). Communication between parallel processes is handled by an abstract communication API (http://trilinos.org/docs/dev/packages/teuchos/doc/html/index.html#TeuchosComm_src) which currently has implementations for MPI and serial only. Extending the implementation with an HPX backend would permit any of the Teuchos enabled Trilinos libraries to run in parallel using HPX in place of MPI. Of particular interest is the mesh partitioning library Zoltan2 (http://trilinos.org/packages/zoltan2/ "Zoltan2 - A Package for Load Balancing and Combinatorial Scientific Computing") which would be used as a test case for the new communications interface. Some new collective HPX algorithms may be required to fulfill the API requirements (see all-to-all-communications project above).
-* **Difficulty:** Medium-Hard
-* **Expected result:** A demo application for partitioning meshes using HPX and Zoltan.
-* **Knowledge Prerequisite:** C, C++, (MPI)
-* **Mentor:** John Biddiscombe (![john%20biddiscombe](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/john%20biddiscombe.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
 
 ### Implement Your Favorite Parcelport Backend
 * **Abstract:** The HPX runtime system uses a module called Parcelport to deliver packages over the network. An efficient implementation of this layer is indispensable and we are searching for new backend implementations based on [CCI](https://github.com/CCI/cci), [ucx](https://github.com/openucx/ucx "Unified Communication X") or [libfabric](https://github.com/ofiwg/libfabric "Open Fabric Interfaces"). These mentioned abstractions over various network transport layers offer the ability to do fast, one-sided RDMA transfers. The purpose of
