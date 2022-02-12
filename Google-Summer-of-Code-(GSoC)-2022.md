@@ -143,7 +143,6 @@ These are project ideas from previous Summer of Code years that we are still int
  * [Distributed Component Placement](#distributed-component-placement)
  * [Port Graph500 to HPX](#port-graph500-to-hpx)
  * [Port Mantevo MiniApps to HPX](#port-mantevo-miniapps-to-hpx)
- * [Add More Iterative Solvers in Phylanx](#add-more-iterative-solvers-in-Phylanx)
  * [Bug Hunter](#bug-hunter)
  * [Project Template](#project-template)
 
@@ -151,14 +150,6 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * Extensions to existing library features,
 * New distributed data structures and algorithms
 * Multiple competing proposals for the same project
-
-### Implement Iterative Solvers
-* **Abstract:** In Phylanx, we have implemented a set of iterative linear system solvers intended for use,  including conjugate gradient (CG), preconditioned CG, BiCGSTAB, preconditioned BiCGSTAB, Arnoldi, Lanczos, and GMRES with the blaze library, a high-performance C++ linear algebra library. For this project, a student can implement more iterative solvers. See [BlazeIterative](https://github.com/STEllAR-GROUP/BlazeIterative) for more information on the existing solvers.
-* **Difficulty:** Easy-Medium
-* **Expected result:** Implement at least one solver 
-* **Knowledge Prerequisite:** C++ 
-* **Mentor:**  Nanmiao Wu (![nanmiao%20wu](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/nanmiao%20wu.jpg))
- and Patrick Diehl (![patrick%20diehl](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/patrick%20diehl.png))
 
 ### Task Bench A Parameterized Benchmark for Evaluating Parallel Runtime Performance
 * **Abstract:** This project aims to add HPX to the suite of runtimes examined in the [Task Bench: A Parameterized Benchmark for Evaluating Parallel Runtime Performance](paper https://arxiv.org/abs/1908.05790). A comparison of HPX with other runtimes is useful for our own benchmarking to see how well we compare to other runtimes, and it is also useful for publicity and attracting users if the numbers show that HPX performs well. This project has an [issue](https://github.com/STEllAR-GROUP/hpx/issues/4274) on GitHub. The student should integrate HPX into the benchmarking suite and ideally create a "Superproject" capable of downloading, building, running, testing, benchmarking all (or as many as possible/reasonable) of the runtimes in one go. This might involve using a CMake super-project capable of fetching versions of each runtime from the web, performing the build, etc. The student will need to optimize the benchmark for HPX by choosing/testing the right executors, parallel algorithms, and the like to get the best performance possible.
