@@ -39,8 +39,8 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Pythonize HPX!](#pythonize-hpx)
  * [Coroutine-like Interface](#coroutine-like-interface)
  * [Improve Build System usability by adding fetching options on HPX dependencies](#improve-build-system-usability-by-adding-fetching-options-on-hpx-dependencies)
- * [UI Improvements for Performance Visualization]#ui-improvements-for-performance-visualization
- * [Large File Support for HPX OTF2 Trace Visualization]#large-file-support-for-hpx-otf2-trace-visualization
+ * [UI Improvements for Performance Visualization](#ui-improvements-for-performance-visualization)
+ * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
 
 
 ### Port HPX to iOS and Mac (M1 architecture)
