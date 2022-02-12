@@ -105,8 +105,7 @@ An extensive [list of use-case examples](https://github.com/STEllAR-GROUP/hpx/tr
 * **Difficulty:** Medium
 * **Expected result:** Boost the performance of at least one C++ standard algorithm in HPX. 
 * **Knowledge Prerequisite:** C++
-* **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
- and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
+* **Mentor:** Giannis Gonidelis (gonidelis *[at]* hotmail.com) and Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 
  
 ## Legacy Project Ideas 
