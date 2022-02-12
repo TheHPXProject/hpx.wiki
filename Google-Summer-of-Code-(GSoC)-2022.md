@@ -37,6 +37,7 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Conflict (range-based) Locks](#conflict-range-based-locks)
  * [Port HPX to iOS and Mac (M1 architecture)](#port-hpx-to-ios-and-mac-m1-architecture)
  * [Pythonize HPX!](#pythonize-hpx)
+ * [(Re-)Implement executor API on top of sender/receiver infrastructure](#re-implement-executor-api-on-top-of-senderreceiver-infrastructure)
  * [Coroutine-like Interface](#coroutine-like-interface)
  * [Improve Build System usability by adding fetching options on HPX dependencies](#improve-build-system-usability-by-adding-fetching-options-on-hpx-dependencies)
  * [UI Improvements for Performance Visualization](#ui-improvements-for-performance-visualization)
@@ -76,6 +77,14 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Expected result:** A test application that creates arrays of items and randomly assigns tasks to operate on regions of those items with locking and schedules the tasks to operate in a non-conflicting way.
 * **Knowledge Prerequisite:** Thread-safe programming. Futures.
 * **Mentor:** John Biddiscombe (![john%20biddiscombe](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/john%20biddiscombe.png))
+
+### (Re-)Implement executor API on top of sender/receiver infrastructure
+* **Abstract:** [P0443](https://wg21.link/p0443) will most likely be accepted for C++23. Our executor API (customization points) currently dispatch to an executor interface defined by wg21.link/p0443R3. All HPX facilities related to scheduling tasks (algorithms, future, dataflow, async, etc.) rely on the executor customization points to perform their operations. Although [major steps](https://github.com/STEllAR-GROUP/hpx/pull/5758) have been taken for the integration of the executors proposal to HPX there is still many facilities that need to be implemented. The project can be correlated with the [Coroutine-like interface project](#coroutine-like-interface) project and the P2300 proposed [awaitables](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/p2300r4.html#design-awaitables-are-senders).
+* **Difficulty:** Medium
+* **Expected result:** The result should be functioning executor customization points built upon senders/receivers.
+* **Knowledge Prerequisite:** Parallel algorithms.
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
+* See [issue #5219 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/5219) and the correspodning [Pull Request](https://github.com/STEllAR-GROUP/hpx/pull/5758) that's on the works already.
 
 ### Coroutine-like Interface
 * **Abstract:** HPX is an excellent runtime system for doing task-based parallelism. In its current form, however, the results of tasks can only be expressed in terms of returning from a function. However, there are scenarios where this is not sufficient. One example would be lazy ranges of integers (for example, Fibonacci, 0 to n, etc.). For those, a generator/yield construct would be perfect (more on [coroutines](https://en.cppreference.com/w/cpp/language/coroutines))! Addiotionaly, an option would be to rely on top of the <b>senders/receivers</b> [proposed](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/p2300r4.html) facilities, a completely new interface for execution in standad C++ that may (or not) revolutionize the way we implement concurrency.
