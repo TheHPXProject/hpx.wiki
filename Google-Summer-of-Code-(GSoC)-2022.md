@@ -40,9 +40,9 @@ These are projects that involve making changes/improvements/extensions to the co
  * [(Re-)Implement executor API on top of sender/receiver infrastructure](#re-implement-executor-api-on-top-of-senderreceiver-infrastructure)
  * [Coroutine-like Interface](#coroutine-like-interface)
  * [Improve Build System usability by adding fetching options on HPX dependencies](#improve-build-system-usability-by-adding-fetching-options-on-hpx-dependencies)
+ * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [UI Improvements for Performance Visualization](#ui-improvements-for-performance-visualization)
  * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
-
 
 ### Port HPX to iOS and Mac (M1 architecture)
 * **Abstract:** HPX has already proven to run efficiently on ARM-based systems. This has been demonstrated with an [application written for Android tablet devices](https://www.youtube.com/watch?v=IwCJpzMi1jc "VanDouken Demo: Using Supercomputer Tech to Animate Paintings"). A port to handheld devices running with iOS would be the next logical step! On top of that since the new Apple M1 ARM-based processors have proven to be very efficient the student should consider providing an HPX version for this architecture as well. To run HPX efficiently on there, we need to adapt our build system to be able to cross-compile for iOS and Mac and add a code to interface with the iOS GUI and other system services. A preexisting Mac support infrastructure exists but the student will need to adapt and update it to current releases.
@@ -99,6 +99,17 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Expected result:** Provide a renewed user-friendly build system environment.
 * **Knowledge Prerequisite:** CMake
 * **Mentor:** Nikunj Gupta (nikunj *[at]* illinois.edu), Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
+
+### Add Vectorization to `par_unseq` Implementations of Parallel Algorithms
+* **Abstract:** Our parallel algorithms currently don't support the [`par_unseq` execution policy](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.parallel.execution.par_unseq).
+  This project is centered around the idea to implement this execution policy for at least some of the existing algorithms (such as `for_each` and similar).
+* **Difficulty:** Medium/Hard
+* **Expected result:** The result should be functioning parallel algorithms when used with the
+  `par_unseq` execution policy. The loop body should end up being vectorized.
+* **Knowledge Prerequisite:** Vectorization, parallel algorithms.
+* **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Nikunj Gupta (nikunj *[at]* illinois.edu), Giannis Gonidelis (gonidelis *[at]* hotmail.com)
+* See [issue #2271 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2271)
+
 
 ### UI Improvements for Performance Visualization
 * **Abstract:** [Traveler-Integrated](https://github.com/hdc-arizona/traveler-integrated) is a platform for visualization of parallel runtimes performance, such as HPX. The interface allows accessing multiple datasets from different executions. However, several improvements can be made to the interface in managing large numbers of files (e.g., from historical regression runs) and organizing windows to handle the comparison of runs. In this project, you will work on the Javascript front end to implement this interface, refining the design through user feedback.
