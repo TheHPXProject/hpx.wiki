@@ -107,7 +107,7 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Expected result:** The result should be functioning parallel algorithms when used with the
   `par_unseq` execution policy. The loop body should end up being vectorized.
 * **Knowledge Prerequisite:** Vectorization, parallel algorithms.
-* **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Nikunj Gupta (nikunj *[at]* illinois.edu), Giannis Gonidelis (gonidelis *[at]* hotmail.com)
+* **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Srinivas Yadav (vasu.srinivasvasu.14 *[at]* gmail.com), Nikunj Gupta (nikunj *[at]* illinois.edu), Giannis Gonidelis (gonidelis *[at]* hotmail.com)
 * See [issue #2271 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2271)
 
 
