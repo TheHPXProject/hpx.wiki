@@ -238,6 +238,7 @@ Peridynamics is a reformulation of classical continuum mechanics (e.g., linear e
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Patrick Diehl (![patrick%20diehl](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/patrick%20diehl.png)) and Prashant K. Jha (![prashantk%jha](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/Prashant.png))
 * **Project Size:** 350 hour (large project)
+
 [1] [https://github.com/nonlocalmodels/NLMech](https://github.com/nonlocalmodels/NLMech)
 
 [2] [https://arxiv.org/abs/2102.03819](https://arxiv.org/abs/2102.03819)
