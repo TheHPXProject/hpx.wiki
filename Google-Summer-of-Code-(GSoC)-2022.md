@@ -33,13 +33,13 @@ There are new projects this year, and also ones revamped from previous years (le
 
 ## Core HPX Projects
 These are projects that involve making changes/improvements/extensions to the core HPX library.
- * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
- * [Conflict (range-based) Locks](#conflict-range-based-locks)
  * [Port HPX to iOS and Mac (M1 architecture)](#port-hpx-to-ios-and-mac-m1-architecture)
  * [Pythonize HPX!](#pythonize-hpx)
+ * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
+ * [Conflict (range-based) Locks](#conflict-range-based-locks)
  * [(Re-)Implement executor API on top of sender/receiver infrastructure](#re-implement-executor-api-on-top-of-senderreceiver-infrastructure)
  * [Coroutine-like Interface](#coroutine-like-interface)
- * [Improve Build System usability by adding fetching options on HPX dependencies](#improve-build-system-usability-by-adding-fetching-options-on-hpx-dependencies)
+ * [Update Build System to automatically fetch HPX dependencies when not available](#update-build-system-to-automatically-fetch-hpx-dependencies-when-not-available)
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [UI Improvements for Performance Visualization](#ui-improvements-for-performance-visualization)
  * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
