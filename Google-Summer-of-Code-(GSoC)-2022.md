@@ -230,6 +230,19 @@ this project is to explore one of these and implement a parcelport using it.
 * **Mentor:** Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
 * **Project Size:** 350 hour (large project)
 
+#### Distributed solver and load balancing for Peridynamics using asynchronous parallelism
+* **Abstract:**
+Peridynamics is a reformulation of classical continuum mechanics (e.g., linear elastodynamics). The internal force at any point in the solid results from the interaction of that point with neighboring points within some distance ϵ. Typically, ϵ is much larger than the mesh size. As a result, the computation is more intensive and introduces more substantial data dependencies when partitioning the domain for parallel implementation. This project aims to develop and implement a distributed solver for Peridynamics in an existing codebase [1]. This project will benefit from the last year's GSoC student's effort on a similar goal but for a simplified nonlocal model [2]. In [2], several challenges associated with the parallelization of nonlocal models are highlighted, and algorithms are developed to address the challenges. In this project, we will apply techniques in [2] to the Peridynamics problem; first, we will implement the distributed solver; second, we will optimize the code so that compute node does the information exchange and calculation on the free degree of freedoms (DoFs) simultaneously to minimize the wait time. Finally, if possible, we will add the load balancing algorithm [2]. Here for the given compute node, free DoFs are those DoFs that do not depend on the data owned by other compute nodes. After GSoC, we intend to write a workshop paper based on this project's efforts and possibly present it at a computer science conference.
+* **Difficulty:** Medium-Hard
+* **Expected result:** Extend the existing shared memory code to a distributd code
+* **Knowledge Prerequisite:** C++
+* **Mentor:** Patrick Diehl (![patrick%20diehl](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/patrick%20diehl.png)) and Prashant K. Jha (![prashantk%jha](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/Prashant.png))
+* **Project Size:** 350 hour (large project)
+[1] [https://github.com/nonlocalmodels/NLMech](https://github.com/nonlocalmodels/NLMech)
+
+[2] [https://arxiv.org/abs/2102.03819](https://arxiv.org/abs/2102.03819)
+
+
 ### Bug Hunter
 * **Abstract:** In addition to our extensive ideas list, several active tickets are listed in our [issue tracker](https://github.com/STEllAR-GROUP/hpx/issues) which are worth tackling as a separate project. Feel free to talk to us if you find something interesting. A prospective student should pick at least one ticket with medium to hard difficulty and discuss how to resolve it.
 * **Difficulty:** Medium-Hard
@@ -237,26 +250,6 @@ this project is to explore one of these and implement a parcelport using it.
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
 * **Project Size:** 175 hour (medium sized)
-
-#### Distributed solver and load balancing for Peridynamics using asynchronous parallelism
-* **Abstract:**
-Peridynamics is a reformulation of classical continuum mechanics (e.g., linear elastodynamics). The internal force at any point in the solid results from the interaction of that point with neighboring points within some distance ϵ. Typically, ϵ is much larger than the mesh size. As a result, the computation is more intensive and introduces more substantial data dependencies when partitioning the domain for parallel implementation. This project aims to develop and implement a distributed solver for Peridynamics in an existing codebase [1]. This project will benefit from the last year's GSoC student's effort on a similar goal but for a simplified nonlocal model [2]. In [2], several challenges associated with the parallelization of nonlocal models are highlighted, and algorithms are developed to address the challenges. In this project, we will apply techniques in [2] to the Peridynamics problem; first, we will implement the distributed solver; second, we will optimize the code so that compute node does the information exchange and calculation on the free degree of freedoms (DoFs) simultaneously to minimize the wait time. Finally, if possible, we will add the load balancing algorithm [2]. Here for the given compute node, free DoFs are those DoFs that do not depend on the data owned by other compute nodes. After GSoC, we intend to write a workshop paper based on this project's efforts and possibly present it at a computer science conference.
-* **Difficulty:** Medium
-* **Expected result:** Provide a standalone performant peridynamics solver based on top of HPX.
-* **Knowledge Prerequisite:** C++
-* **Mentor:** Patrick Diehl(![patrick%20diehl](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/patrick%20diehl.png))
-* **Project Size:** 350 hour (large project)
-
-
-[1] [https://github.com/nonlocalmodels/NLMech](https://github.com/nonlocalmodels/NLMech)
-
-[2] [https://arxiv.org/abs/2102.03819](https://arxiv.org/abs/2102.03819)
-
-* **Difficulty:** Medium-Hard
-* **Expected result:** Extend the existing shared memory code to a distributd code
-* **Knowledge Prerequisite:** C++
-* **Mentor:** Patrick Diehl (![patrick%20diehl](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/patrick%20diehl.png)) and Prashant K. Jha (![prashantk%jha](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/Prashant.png))
-
 * * *
 
 ### Project: Template
