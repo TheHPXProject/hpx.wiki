@@ -1,8 +1,8 @@
-Students who will have the best chances to get awarded engage the community - participate on [the mailing list](https://mail.cct.lsu.edu/mailman/listinfo/hpx-users), or the [STE||AR IRC channel (#ste||ar on freenode.net)](irc://chat.freenode.net:6697/#ste||ar) - prior to submitting an application, and write good proposals.
+Students who will have the best chances to get awarded engage the community - participate on [the mailing list](https://mail.cct.lsu.edu/mailman/listinfo/hpx-users), or the [STE||AR IRC channel (#ste||ar on Libera)](https://web.libera.chat/) - prior to submitting an application, and write good proposals.
  
 ## Engage the Community
  
-[Join the mailing list](https://mail.cct.lsu.edu/mailman/listinfo/hpx-users), and [the IRC channel](irc://chat.freenode.net:6697/#ste||ar). Talk about what you want to do. If we know you're willing to get involved, then we'll review your proposal more favorably. Also, if you're active on the mailing list, it might lead us to believe that you are willing to participate beyond the end of your summer project.
+[Join the mailing list](https://mail.cct.lsu.edu/mailman/listinfo/hpx-users), and [the IRC channel](https://web.libera.chat/). Talk about what you want to do. If we know you're willing to get involved, then we'll review your proposal more favorably. Also, if you're active on the mailing list, it might lead us to believe that you are willing to participate beyond the end of your summer project.
  
 ## What Makes a Good Proposal?
  
