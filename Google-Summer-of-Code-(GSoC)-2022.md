@@ -165,6 +165,7 @@ These are project ideas from previous Summer of Code years that we are still int
  * [Distributed Component Placement](#distributed-component-placement)
  * [Port Graph500 to HPX](#port-graph500-to-hpx)
  * [Port Mantevo MiniApps to HPX](#port-mantevo-miniapps-to-hpx)
+ * [Distributed solver and load balancing for Peridynamics using asynchronous parallelism](#distributed-solver-and-load-balancing-for-peridynamics-using-asynchronous-parallelism)
  * [Bug Hunter](#bug-hunter)
  * [Project Template](#project-template)
 
@@ -172,6 +173,23 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * Extensions to existing library features,
 * New distributed data structures and algorithms
 * Multiple competing proposals for the same project
+
+### Implement Your Favorite Parcelport Backend
+* **Abstract:** The HPX runtime system uses a module called Parcelport to deliver packages over the network. An efficient implementation of this layer is indispensable and we are searching for new backend implementations based on [CCI](https://github.com/CCI/cci), [ucx](https://github.com/openucx/ucx "Unified Communication X") or [libfabric](https://github.com/ofiwg/libfabric "Open Fabric Interfaces"). These mentioned abstractions over various network transport layers offer the ability to do fast, one-sided RDMA transfers. The purpose of
+this project is to explore one of these and implement a parcelport using it.
+* **Difficulty:** Medium-Hard
+* **Expected result:** A proof of concept for a chosen backend implementation with performance results
+* **Knowledge Prerequisite:** C++, Basic understanding of Network transports
+* **Mentor:** Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
+* **Project Size:** 350 hour (large project)
+
+### Implement a Faster Associative Container for GIDs
+* **Abstract:** The HPX runtime system uses Active Global Address Space (AGAS) to address global objects. Objects in HPX are identified by a 128-bit unique global identifier, abbreviated as a GID. The performance of HPX relies on fast lookups of GIDs in associative containers. We have experimented with binary search trees (`std::map`) and hash maps (`std::unordered_map`). However, we believe that we can implement a search data structure based on n-ary trees, tries, or radix trees that exploit the structure of GIDs such that it allows us to have faster lookup and insertion.
+* **Difficulty:** Medium-Hard
+* **Expected result:** Various container approaches to choose from together with realistic benchmarks to show the performance properties
+* **Knowledge Prerequisite:** C++, Algorithms
+* **Mentor:** Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
+* **Project Size:** 350 hour (large project)
 
 ### Create A Parcelport Based on WebSockets
 * **Abstract:** Create a new parcelport that is based on WebSockets. The [WebSockets++](http://www.zaphoyd.com/websocketpp "C++ WebSocket Client/Server Library") library seems to be a perfect starting point to avoid having to dig into the WebSocket protocol too deeply.
@@ -212,23 +230,6 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * **Knowledge Prerequisite:** C, C++
 * **Mentor:** Patricia Grubel (![patricia%20grubel](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/patricia%20grubel.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
 * **Project Size:** 175 hour (medium sized)
-
-### Implement Your Favorite Parcelport Backend
-* **Abstract:** The HPX runtime system uses a module called Parcelport to deliver packages over the network. An efficient implementation of this layer is indispensable and we are searching for new backend implementations based on [CCI](https://github.com/CCI/cci), [ucx](https://github.com/openucx/ucx "Unified Communication X") or [libfabric](https://github.com/ofiwg/libfabric "Open Fabric Interfaces"). These mentioned abstractions over various network transport layers offer the ability to do fast, one-sided RDMA transfers. The purpose of
-this project is to explore one of these and implement a parcelport using it.
-* **Difficulty:** Medium-Hard
-* **Expected result:** A proof of concept for a chosen backend implementation with performance results
-* **Knowledge Prerequisite:** C++, Basic understanding of Network transports
-* **Mentor:** Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
-* **Project Size:** 350 hour (large project)
-
-### Implement a Faster Associative Container for GIDs
-* **Abstract:** The HPX runtime system uses Active Global Address Space (AGAS) to address global objects. Objects in HPX are identified by a 128-bit unique global identifier, abbreviated as a GID. The performance of HPX relies on fast lookups of GIDs in associative containers. We have experimented with binary search trees (`std::map`) and hash maps (`std::unordered_map`). However, we believe that we can implement a search data structure based on n-ary trees, tries, or radix trees that exploit the structure of GIDs such that it allows us to have faster lookup and insertion.
-* **Difficulty:** Medium-Hard
-* **Expected result:** Various container approaches to choose from together with realistic benchmarks to show the performance properties
-* **Knowledge Prerequisite:** C++, Algorithms
-* **Mentor:** Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
-* **Project Size:** 350 hour (large project)
 
 #### Distributed solver and load balancing for Peridynamics using asynchronous parallelism
 * **Abstract:**
