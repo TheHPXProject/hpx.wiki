@@ -1,4 +1,4 @@
-# Improve discoverability of content
+# Further improve discoverability of content
 
 Technical writers interested in this project see [contact](#contact).
 
@@ -28,34 +28,35 @@ on helping users directly with more difficult topics.
 
 The [HPX
 documentation](https://hpx-docs.stellar-group.org/latest/html/index.html) has
-evolved over the life of the project to be extensive, but hard to navigate. It
-contains information about many parts of the project, but users regularly
+evolved over the life of the project to be extensive, but hard to navigate. 
+Although we experienced a successful GSoD 2021 run there is still plenty of room
+for improvement. Our main focus this year is on the API restructuring and how
+users will be able to access it and navigate through it. Since our documentation
+contains information about many parts of the project users regularly
 struggle to find relevant information, as evidenced by the questions and
-requests we see on our IRC channel. In addition to content being hard to find,
-some information, especially build instructions, is also outdated.
+requests we see on our IRC channel.
 
 ### Project scope
 
 The aim of the project is to:
+- Write from scratch new example use cases of HPX and provide code snippets for two cases:
+  1. Full representative examples that utilize major HPX functionalities and users
+will be able to trace and compose in order to use HPX. Last year we developed
+a matric multiplication example. This can be extended to beginner, intermediate and
+advanced usage examples for the users to be able to access a narrow tutorial-like
+series of examples. 
+  2. Minimal use cases (5-10 liners) that showcase the usage of core API utilities.
+These are different kind of examples since they will utilize isolated parts of HPX
+without composing them into a greater script that would do complicated work. It would
+rather demonstrate essential usage of simple functionality. 
 
-- Collect feedback from the core developers, former GSoC students (of which
-  there are several who are still active within the project), and users on
-  difficult to discover or navigate parts of the documentation. As an example,
-  build instructions are either [very
-  basic](https://hpx-docs.stellar-group.org/latest/html/quickstart.html#building-hpx)
-  [very
-  detailed](https://hpx-docs.stellar-group.org/latest/html/manual/building_hpx.html#building-hpx),
-  but they are found in different parts of the documentation and the
-  relationship between the two sections is not obvious (previous feedback from a
-  GSoC student). From our experience users often struggle already at the first
-  step of building/getting HPX. We would recommend focusing on 2-3
-  sections/chapters of the documentation that users find most important or
-  confusing.
-- Based on the feedback from the previous step evaluate if the top-level
-  structure of the documentation would benefit from changes, and if yes,
-  appropriately rearrange the chapters of the documentation. If not, focus on
-  restructuring individual sections to make sure that they can be followed
-  easily by new users.
+  Various examples already do exist throughout our documentation. The writer will have 
+the option to collect them and provide a uniform web interface for the users to access them. 
+ 
+- Expand on the API documentation and work towards ephasizing and unifying the C++ 
+Standard conformance of HPX. Beyond decoupling and improving the aesthetics of
+our API, we would like to provide further linkage on corresponding C++ Standard facilities
+that are implemented in HPX.
 - Create a "design document" containing guidelines for how to add new content to the documentation: tips on how to structure new sections, general guidelines on what sort of content should be presented in what chapters, etc.
 
 The scope of the project is flexible as it can easily be divided into
@@ -63,12 +64,6 @@ sub-projects, each focusing on a particular chapter or section. However,
 considering the time to get started and acquainted with the project, and leaving
 enough time for the project to have a significant impact we estimate 3 months of
 work.
-
-Out of scope:
-
-- Create new content. We welcome new content but it needs to be thought of in
-  the context of the full documentation before being added, to avoid making the
-  problem this project is trying to solve worse.
 
 ### Measuring your project’s success
 
@@ -100,7 +95,16 @@ The HPX documentation is written using [reStructuredText](http://docutils.source
 
 ## Additional information
 
-We participated in Google Season of Docs 2019 where the technical writer worked
+Our last Google Season of Docs run was the previous year (2021) and resulted in 
+a fruitful collaboration with [Dimitra Karatza](https://github.com/dimitraka)
+that was even extended beyond the program. Our technical writer did a tremendous job on
+providing a brand new Sphinx interface for our documentation and improved navigation.
+Dimitra also fixed our [How to build HPX](https://hpx-docs.stellar-group.org/branches/master/html/manual/building_hpx.html?highlight=build)
+guide and made it more user-friendly for newcommers. A [matrix-multiplication](https://hpx-docs.stellar-group.org/branches/master/html/examples/matrix_multiplication.html?highlight=matrix) use case scenario
+example was provided that exposed the HPX parallel algorithms functionality
+and improvements also took place on the grouping of our API into specific sections.
+
+We also participated in Google Season of Docs 2019 where the technical writer worked
 on the project [Edit and streamline the content of the existing HPX
 documentation](https://github.com/STEllAR-GROUP/hpx/wiki/GSoD-2019-Project-Ideas#edit-and-streamline-the-content-of-the-existing-hpx-documentation).
 She was supposed to work on only a few of sections of the documentation, but was
