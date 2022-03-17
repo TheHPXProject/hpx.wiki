@@ -42,7 +42,7 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Update Build System to automatically fetch HPX dependencies when not available](#update-build-system-to-automatically-fetch-hpx-dependencies-when-not-available)
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [New Views and Interactivity for HPX OTF2 Trace Visualization](#new-views-and-interactivity-for-HPX-OTF2-Trace-Visualization)
- * [Multiple Dataset Performance Visualization](#multiple-dataset-performance-information)
+ * [Multiple Dataset Performance Visualization](#multiple-dataset-performance-visualization)
  * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
 
 ### Port HPX to iOS and Mac (M1 architecture)
