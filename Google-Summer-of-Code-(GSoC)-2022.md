@@ -41,7 +41,8 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Coroutine-like Interface](#coroutine-like-interface)
  * [Update Build System to automatically fetch HPX dependencies when not available](#update-build-system-to-automatically-fetch-hpx-dependencies-when-not-available)
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
- * [UI Improvements for Performance Visualization](#ui-improvements-for-performance-visualization)
+ * [New Views and Interactivity for HPX OTF2 Trace Visualization](#new-views-and-interactivity-for-HPX-OTF2-Trace-Visualization)
+ * [Multiple Dataset Performance Visualization](#multiple-dataset-performance-information)
  * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
 
 ### Port HPX to iOS and Mac (M1 architecture)
@@ -118,12 +119,19 @@ These are projects that involve making changes/improvements/extensions to the co
 * See [issue #2271 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2271)
 * **Project Size:** 350 hour (large project)
 
+### New Views and Interactivity for HPX OTF2 Trace Visualization
+* **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. The present implementation includes a variety of related views to further help summarize or navigate the trace. We would like to add to these capabilities with more views and further kinds of linked highlighting between them. In particular, we would like to add views that summarize area selections in the Gantt chart and extend the kinds of selections (e.g., multi-select, area select, code linking) available. This functionality will require data processing in a Python backend with visualization/interactivity in a Javascript front end. See the Traveler project here: [https://github.com/hdc-arizona/traveler-integrated](https://github.com/hdc-arizona/traveler-integrated)
+* **Difficulty:** Medium
+* **Expected result:** A new view will be available through Traveler to show selection summaries. More types of selection and linking will be available in Traveler.
+* **Knowledge Prerequisite:** Javascript, Python.
+* **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
+* **Project Size:** 175 hour (medium sized)
 
-### UI Improvements for Performance Visualization
-* **Abstract:** [Traveler-Integrated](https://github.com/hdc-arizona/traveler-integrated) is a platform for visualization of parallel runtimes performance, such as HPX. The interface allows accessing multiple datasets from different executions. However, several improvements can be made to the interface in managing large numbers of files (e.g., from historical regression runs) and organizing windows to handle the comparison of runs. In this project, you will work on the Javascript front end to implement this interface, refining the design through user feedback.
+### Multiple Dataset Performance Visualization
+* **Abstract:** [Traveler-Integrated](https://github.com/hdc-arizona/traveler-integrated) is a platform for visualization of parallel runtimes performance, such as HPX. The interface allows accessing multiple datasets from different executions. However, several improvements can be made to the interface in managing large numbers of files (e.g., from historical regression runs) and organizing windows to handle the comparison of runs. In this project, you will work on the Javascript front end and Python backend to implement this interface, refining the design through user feedback.
 * **Difficulty:** Easy-Medium
 * **Expected result:** Traveler-Integrated will have a newly designed interface for managing data of multiple runs.
-* **Knowledge Prerequisite:** Javascript.
+* **Knowledge Prerequisite:** Python, Javascript.
 * **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png))
 * **Project Size:** 350 hour (large project)
 
@@ -134,6 +142,8 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Knowledge Prerequisite:** C++, Javascript.
 * **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
 * **Project Size:** 175 hour (medium sized)
+
+
 
 ## HPX User Projects
 These are projects that improve code that uses HPX. In general, the primary goal with these projects is to improve user uptake of HPX by demonstrating its use in other projects, and only minor fixes/changes/extensions should be necessary for the main HPX library itself.
