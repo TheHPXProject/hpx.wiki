@@ -2,6 +2,36 @@ HPX's existing documentation can be found [here](https://stellar-group.github.io
 
 The HPX documentation is written using [reStructuredText](http://docutils.sourceforge.net/rst.html) and rendered using [Sphinx](http://www.sphinx-doc.org/en/master/). Familiarity with these is helpful but not required as reStructuredText is easy to pick up. In addition, since HPX is mostly implemented in C++, at least a basic level of familiarity with C++ will be helpful in understanding code examples and concepts explained in the documentation.
 
+### Project scope
+
+The aim of the project is to:
+- Write from scratch new example use cases of HPX and provide code snippets for two cases:
+  1. Full representative examples that utilize major HPX functionalities and users
+will be able to trace and compose in order to use HPX. Last year we developed
+a matric multiplication example. This can be extended to beginner, intermediate and
+advanced usage examples for the users to be able to access a narrow tutorial-like
+series of examples. 
+  2. Minimal use cases (5-10 liners) that showcase the usage of core API utilities.
+These are different kind of examples since they will utilize isolated parts of HPX
+without composing them into a greater script that would do complicated work. It would
+rather demonstrate essential usage of simple functionality. 
+
+  Various examples already do exist throughout our documentation. The writer will have 
+the option to collect them and provide a uniform web interface for the users to access them. 
+ 
+- Expand on the API documentation and work towards ephasizing and unifying the C++ 
+Standard conformance of HPX. Beyond decoupling and improving the aesthetics of
+our API, we would like to provide further linkage on corresponding C++ Standard facilities
+that are implemented in HPX.
+- Create a "design document" containing guidelines for how to add new content to the documentation: tips on how to structure new sections, general guidelines on what sort of content should be presented in what chapters, etc.
+
+The scope of the project is flexible as it can easily be divided into
+sub-projects, each focusing on a particular chapter or section. However,
+considering the time to get started and acquainted with the project, and leaving
+enough time for the project to have a significant impact we estimate 3 months of
+work.
+
+
 # Projects
 
 ## Document standard facilities
