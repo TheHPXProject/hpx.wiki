@@ -23,8 +23,9 @@
   * [[Hints for Successful Proposals]]
   * [[GSoC Archive]]
 * Google Season of Documentation
-  * [[GSoD 2021 Project Ideas]]
-  * [[GSoD 2021 Organization Application]]
+  * [[GSoD 2022 Application Form]]
+  * [[GSoD 2022 Project Ideas]]
+  * [[GSoD 2022 Organization Application]]
   * [[GSoD Archive]]
 * Documentation Projects
   * [[Numa Awareness in Performance Test]]
