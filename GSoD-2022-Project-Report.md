@@ -43,8 +43,41 @@ We hired our technical writer at the beginning of the project. We set up weekly 
 
 The writer was supported by two core HPX developers: Hartmut Kaiser and Ioannis Gonidelis. Dimitra Karatza is a member of our team since GSoD 2021 (she has decided to keep working on our documentation beyond last year's project) has helped with issues and ideas related to this year's documentation work as well.
 
+## Timeline
 
+The project had the following timeline:
 
+ - June: Debugging and repairing broken Public API links and partially documenting parallel algorithms.
+ - July: Continuing to document parallel algorithms, fixing function signature discrepancies with the C++ standard, updating meta documentation and CI system.
+ - August: Continuing to document parallel algorithms.
+ - September: Documenting various headers like `condition_variable`, `mutex` and adding missing links to the public API page.
+ - October: Adding [CPPReference named requirements](https://en.cppreference.com/w/cpp/named_req) support, fixing documentation build system and removing leftover section of build script, updating Doxygen config to make the documentation cleaner, documenting remaining headers like `semaphore`.
 
+## Results
 
+It should be noted that we were able to significantly improve the build system, find documentation as well as implementation related discrepancies between the C++ standard API and HPX even though it wasn’t planned or included in the proposal.
 
+The changes made during the project are listed below with links to the corresponding pull requests.
+
+### Documenting parallel algorithms
+
+| Pull request(s) | Documentation pages (if any) |
+| --------------- | ---------------------------- |
+| https://github.com/STEllAR-GROUP/hpx/pull/5939 | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html#hpx-algorithm-hpp |
+| https://github.com/STEllAR-GROUP/hpx/pull/5931 | |
+| https://github.com/STEllAR-GROUP/hpx/pull/5952 | |
+| https://github.com/STEllAR-GROUP/hpx/pull/5966 | |
+| https://github.com/STEllAR-GROUP/hpx/pull/5975 | |
+
+### Fixing broken public API page links
+
+| Pull request(s) | Documentation pages (if any) |
+| --------------- | ---------------------------- |
+| https://github.com/STEllAR-GROUP/hpx/pull/5915 | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html |
+
+### Finding and fixing implementation discrepancies between C++ standard and HPX
+
+| Pull request(s) | Documentation pages (if any) |
+| --------------- | ---------------------------- |
+| https://github.com/STEllAR-GROUP/hpx/pull/5954 | |
+| https://github.com/STEllAR-GROUP/hpx/issues/6008 | |
