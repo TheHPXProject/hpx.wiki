@@ -27,7 +27,6 @@
   * [[GSoD 2022 Project Proposal]]
   * [[GSoD 2022 Application Form]]
   * [[GSoD 2022 Project Ideas]]
-  * [[GSoD 2021 Organization Application]]
   * [[GSoD Archive]]
 * Documentation Projects
   * [[Numa Awareness in Performance Test]]
