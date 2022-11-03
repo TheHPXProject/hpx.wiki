@@ -1,5 +1,3 @@
-# GSoD 2022 Project Report
-
 ## Organization or Project: HPX (STE||AR Group)
 
 _Organization Description: The goal of the STE||AR Group is to promote the development of scalable parallel applications by providing a community for ideas, a framework for collaboration, and a platform for communicating these concepts to the broader community._
