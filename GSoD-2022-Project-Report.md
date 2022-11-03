@@ -93,7 +93,11 @@ The changes made during the project are listed below with links to the correspon
 
 | Pull request(s) | Documentation pages (if any) |
 | --------------- | ---------------------------- |
-| https://github.com/STEllAR-GROUP/hpx/pull/6007 | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html#hpx-condition-variable-hpp
- | 
+| https://github.com/STEllAR-GROUP/hpx/pull/6007 | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html#hpx-condition-variable-hpp | 
 | https://github.com/STEllAR-GROUP/hpx/pull/6012 | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html#hpx-mutex-hpp |
+| https://github.com/STEllAR-GROUP/hpx/pull/6041 | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html#hpx-semaphore-hpp |
 
+### Adding missing links to public API page
+
+| Pull request(s) | Documentation pages (if any) |
+| --------------- | ---------------------------- |
