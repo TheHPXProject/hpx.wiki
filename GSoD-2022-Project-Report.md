@@ -81,3 +81,19 @@ The changes made during the project are listed below with links to the correspon
 | --------------- | ---------------------------- |
 | https://github.com/STEllAR-GROUP/hpx/pull/5954 | |
 | https://github.com/STEllAR-GROUP/hpx/issues/6008 | |
+
+### Updating meta documentation
+
+| Pull request(s) | Documentation pages (if any) |
+| --------------- | ---------------------------- |
+| https://github.com/STEllAR-GROUP/hpx/pull/5959 | https://hpx-docs.stellar-group.org/branches/master/html/about_hpx/people.html |
+| https://github.com/STEllAR-GROUP/hpx/pull/5960 | |
+
+### Documenting various HPX C++ facilities
+
+| Pull request(s) | Documentation pages (if any) |
+| --------------- | ---------------------------- |
+| https://github.com/STEllAR-GROUP/hpx/pull/6007 | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html#hpx-condition-variable-hpp
+ | 
+| https://github.com/STEllAR-GROUP/hpx/pull/6012 | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html#hpx-mutex-hpp |
+
