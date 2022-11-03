@@ -57,7 +57,7 @@ The project had the following timeline:
 
 It should be noted that we were able to significantly improve the build system, find documentation as well as implementation related discrepancies between the C++ standard API and HPX even though it wasn’t planned or included in the proposal.
 
-The changes made during the project are listed below with links to the corresponding pull requests.
+The changes made during the project are listed below with links to the corresponding pull requests. Overall, our technical writer created 18 pull requests, amounting to essentially one pull request every week of the project. All of those pull requests were accepted and merged to the master branch of our code base.
 
 ### Documenting parallel algorithms
 
@@ -101,3 +101,46 @@ The changes made during the project are listed below with links to the correspon
 
 | Pull request(s) | Documentation pages (if any) |
 | --------------- | ---------------------------- |
+| https://github.com/STEllAR-GROUP/hpx/pull/6012 | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html |
+
+### Adding CPPReference named requirements support
+
+| Pull request(s) | Documentation pages (if any) |
+| --------------- | ---------------------------- |
+| https://github.com/STEllAR-GROUP/hpx/pull/6020 | Example: https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html#hpx-mutex-hpp |
+
+### Changing Doxygen configuration to reduce boilerplate doc comments
+
+| Pull request(s) | Documentation pages (if any) |
+| --------------- | ---------------------------- |
+| https://github.com/STEllAR-GROUP/hpx/pull/6022 | |
+
+### Improving documentation build system and removing non-functional, leftover build scripts
+
+| Pull request(s) | Documentation pages (if any) |
+| --------------- | ---------------------------- |
+| https://github.com/STEllAR-GROUP/hpx/pull/6025 | |
+| https://github.com/STEllAR-GROUP/hpx/pull/5915 | |
+
+## Metrics
+
+We had previously made a survey in general about the usage of HPX and received a fair number of responses. Thus we decided to do a survey at the beginning of the documentation project to collect feedback on what parts of the documentation needed the most attention. We posted the survey on our mailing list and IRC channels. We received zero responses. We had planned to use the survey to make focused changes, and then do a follow-up survey to ask users if they felt that the changes had improved the documentation. This would have been our metric. However, given that we had no "official" responses we instead turned to talking directly to the users that we knew. We received concrete feedback from Summer of Code students, who commented that getting started with HPX can be difficult and that the API documentation is difficult to navigate. Hence we decided to focus on these things during the project. We also asked for feedback directly from an external user who commented that more examples are always helpful.
+
+To follow up on these changes, we will see how many related issues we will receive on GitHub over the next year.
+
+One obvious metric is the amount of pull requests created and merged over the course of the project. Overall, our technical writer created 18 pull requests, all of which were reviewed, accepted, and merged to the master branch of our code base.
+
+## Analysis
+
+We received a significant number of changes to our documentation aimed at newcomers to HPX: the quickstart guide, examples, and the build instructions. We made progress on the structure, the content, and the overall quality of the documentation. We have resolved many of the discrepancies between our API documentation and the C++ standard. The work on the API documentation has revealed a number of code related issues as well (see for instance: https://github.com/STEllAR-GROUP/hpx/issues/6028). All of these changes make this year's Season of Docs a success from our perspective.
+
+Our technical writer had only some previous technical writing experience prior to the project but he still showed great enthusiasm for the project which helped us get to work quickly. We hope that he will be interested in continuing to help with our project. Given the time he has invested into learning about our documentation, we believe this will be very valuable as he'd be able to continue focusing on improving the content instead of dealing with the inevitable technical difficulties that come up at the beginning of a project.
+
+## Summary
+
+In terms of plain project management, we think our prior experience with Summer of Code and Season of Docs has been valuable. The lessons we have learned in the past about setting short term goals, requiring weekly meetings, and encouraging students to interact with others in the community on IRC has paid off previously and did so this time as well.
+
+Finding experienced technical writers has been difficult and if we decided to participate in the future we would definitely have to consider searching and advertising far outside the regular HPX communication channels. We took a chance on a writer that we believed may work well for us and we were lucky to find a person willing to invest sufficient time and effort to get up to speed quickly. 
+
+Overall, we think the documentation changes themselves have been a success. A lot of work remains to be done given the size of the HPX project itself and the amount of existing documentation we have. However, we hope that by focusing on the beginners and the conformance to the C++ standard in this project we'll be able to motivate more people to try HPX out and hopefully expand both the user and developer community of HPX. We highly recommend projects just starting out with their documentation to invest time in thinking about their documentation from the perspective of newcomers to the project. Best is to talk to people who have just gone through the process of using your project. We've found that people tend to be quite open to talking about these things if you ask them.
+
