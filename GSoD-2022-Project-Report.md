@@ -55,7 +55,7 @@ The project had the following timeline:
 
 It should be noted that we were able to significantly improve the build system, find documentation as well as implementation related discrepancies between the C++ standard API and HPX even though it wasn’t planned or included in the proposal.
 
-The changes made during the project are listed below with links to the corresponding pull requests. Overall, our technical writer created 18 pull requests, amounting to essentially one pull request every week of the project. All of those pull requests were accepted and merged to the master branch of our code base.
+The changes made during the project are listed below with links to the corresponding pull requests. Overall, our technical writer created 16 pull requests, amounting to essentially one pull request every week of the project. All of those pull requests were accepted and merged to the master branch of our code base.
 
 As a result of the work related to the build system and contiguous integration, we now publish the [current state of the documentation here](https://hpx-docs.stellar-group.org/branches/master/html/index.html). This is automatically generated and uploaded for each commit to master. 
 
@@ -130,7 +130,7 @@ We had previously made a survey in general about the usage of HPX and received a
 
 To follow up on these changes, we will see how many related issues we will receive on GitHub over the next year.
 
-One obvious metric is the amount of pull requests created and merged over the course of the project. Overall, our technical writer created 18 pull requests, all of which were reviewed, accepted, and merged to the master branch of our code base.
+One obvious metric is the amount of pull requests created and merged over the course of the project. Overall, our technical writer created 16 pull requests, all of which were reviewed, accepted, and merged to the master branch of our code base.
 
 ## Analysis
 
