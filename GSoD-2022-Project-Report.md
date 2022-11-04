@@ -57,6 +57,10 @@ It should be noted that we were able to significantly improve the build system, 
 
 The changes made during the project are listed below with links to the corresponding pull requests. Overall, our technical writer created 18 pull requests, amounting to essentially one pull request every week of the project. All of those pull requests were accepted and merged to the master branch of our code base.
 
+As a result of the work related to the build system and contiguous integration, we now publish the [current state of the documentation here](https://hpx-docs.stellar-group.org/branches/master/html/index.html). This is automatically generated and uploaded for each commit to master. 
+
+The documentation for the [latest released version of HPX is now available here](https://hpx-docs.stellar-group.org/latest/html/index.html).
+
 ### Documenting parallel algorithms
 
 | Pull request(s) | Documentation pages (if any) |
