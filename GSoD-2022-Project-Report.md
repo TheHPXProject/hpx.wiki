@@ -65,64 +65,64 @@ The documentation for the [latest released version of HPX is now available here]
 
 | Pull request(s) | Documentation pages (if any) |
 | --------------- | ---------------------------- |
-| https://github.com/STEllAR-GROUP/hpx/pull/5939 | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html#hpx-algorithm-hpp |
-| https://github.com/STEllAR-GROUP/hpx/pull/5931 | |
-| https://github.com/STEllAR-GROUP/hpx/pull/5952 | |
-| https://github.com/STEllAR-GROUP/hpx/pull/5966 | |
-| https://github.com/STEllAR-GROUP/hpx/pull/5975 | |
+| [PR 5939](https://github.com/STEllAR-GROUP/hpx/pull/5939) | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html#hpx-algorithm-hpp |
+| [PR 5931](https://github.com/STEllAR-GROUP/hpx/pull/5931) | |
+| [PR 5952](https://github.com/STEllAR-GROUP/hpx/pull/5952) | |
+| [PR 5966](https://github.com/STEllAR-GROUP/hpx/pull/5966) | |
+| [PR 5975](https://github.com/STEllAR-GROUP/hpx/pull/5975) | |
 
 ### Fixing broken public API page links
 
 | Pull request(s) | Documentation pages (if any) |
 | --------------- | ---------------------------- |
-| https://github.com/STEllAR-GROUP/hpx/pull/5915 | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html |
+| [PR 5915](https://github.com/STEllAR-GROUP/hpx/pull/5915) | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html |
 
 ### Finding and fixing implementation discrepancies between C++ standard and HPX
 
 | Pull request(s) | Documentation pages (if any) |
 | --------------- | ---------------------------- |
-| https://github.com/STEllAR-GROUP/hpx/pull/5954 | |
-| https://github.com/STEllAR-GROUP/hpx/issues/6008 | |
+| [PR 5954](https://github.com/STEllAR-GROUP/hpx/pull/5954) | |
+| [Issue 6008](https://github.com/STEllAR-GROUP/hpx/issues/6008) | |
 
 ### Updating meta documentation
 
 | Pull request(s) | Documentation pages (if any) |
 | --------------- | ---------------------------- |
-| https://github.com/STEllAR-GROUP/hpx/pull/5959 | https://hpx-docs.stellar-group.org/branches/master/html/about_hpx/people.html |
-| https://github.com/STEllAR-GROUP/hpx/pull/5960 | |
+| [PR 5959](https://github.com/STEllAR-GROUP/hpx/pull/5959) | https://hpx-docs.stellar-group.org/branches/master/html/about_hpx/people.html |
+| [PR 5960](https://github.com/STEllAR-GROUP/hpx/pull/5960) | |
 
 ### Documenting various HPX C++ facilities
 
 | Pull request(s) | Documentation pages (if any) |
 | --------------- | ---------------------------- |
-| https://github.com/STEllAR-GROUP/hpx/pull/6007 | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html#hpx-condition-variable-hpp | 
-| https://github.com/STEllAR-GROUP/hpx/pull/6012 | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html#hpx-mutex-hpp |
-| https://github.com/STEllAR-GROUP/hpx/pull/6041 | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html#hpx-semaphore-hpp |
+| [PR 6007](https://github.com/STEllAR-GROUP/hpx/pull/6007) | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html#hpx-condition-variable-hpp | 
+| [PR 6012](https://github.com/STEllAR-GROUP/hpx/pull/6012) | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html#hpx-mutex-hpp |
+| [PR 6041](https://github.com/STEllAR-GROUP/hpx/pull/6041) | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html#hpx-semaphore-hpp |
 
 ### Adding missing links to public API page
 
 | Pull request(s) | Documentation pages (if any) |
 | --------------- | ---------------------------- |
-| https://github.com/STEllAR-GROUP/hpx/pull/6012 | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html |
+| [PR 6012](https://github.com/STEllAR-GROUP/hpx/pull/6012) | https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html |
 
 ### Adding CPPReference named requirements support
 
 | Pull request(s) | Documentation pages (if any) |
 | --------------- | ---------------------------- |
-| https://github.com/STEllAR-GROUP/hpx/pull/6020 | Example: https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html#hpx-mutex-hpp |
+| [PR 6020](https://github.com/STEllAR-GROUP/hpx/pull/6020) | Example: https://hpx-docs.stellar-group.org/branches/master/html/api/public_api.html#hpx-mutex-hpp |
 
 ### Changing Doxygen configuration to reduce boilerplate doc comments
 
 | Pull request(s) | Documentation pages (if any) |
 | --------------- | ---------------------------- |
-| https://github.com/STEllAR-GROUP/hpx/pull/6022 | |
+| [PR 6022](https://github.com/STEllAR-GROUP/hpx/pull/6022) | |
 
 ### Improving documentation build system and removing non-functional, leftover build scripts
 
 | Pull request(s) | Documentation pages (if any) |
 | --------------- | ---------------------------- |
-| https://github.com/STEllAR-GROUP/hpx/pull/6025 | |
-| https://github.com/STEllAR-GROUP/hpx/pull/5915 | |
+| [PR 6025](https://github.com/STEllAR-GROUP/hpx/pull/6025) | |
+| [PR 5915](https://github.com/STEllAR-GROUP/hpx/pull/5915) | |
 
 ## Metrics
 
