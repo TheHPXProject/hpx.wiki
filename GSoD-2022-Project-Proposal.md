@@ -4,23 +4,24 @@ Technical writers interested in this project see [contact](#contact).
 
 ## About STE||AR Group and HPX
 
-The goal of the STE||AR Group is to promote the development of scalable parallel
+The STE||AR Group aims to promote the development of scalable parallel
 applications by providing a community for ideas, a framework for collaboration,
 and a platform for communicating these concepts to the broader community.
 
 HPX, developed by the STE||AR Group, is a C++ library for concurrency and
 parallelism. It implements APIs defined in the C++ Standard Library and extends
 them to work in a distributed memory space. In this way HPX exposes a unified
-programming model which transparently utilizes available resources. Our work is
-closely aligned with the C++ Standard and the ongoing C++ standardization
-process. HPX receives contributions from a diverse range of academic and
+programming model which transparently utilizes available resources. Our work
+aligns closely with the C++ Standard and the ongoing standardization process.
+HPX receives contributions from a diverse range of academic and
 volunteer developers. The project was started over 10 years ago and is used in
-[many open-source projects](https://hpx.stellar-group.org/hpx-users/). New users
-often require significant help in getting started, in part due to the difficulty
-of the concepts, but in part also due to lack of discoverability of content that
-already exists. Presenting our documentation in a more approachable and easily
-discoverable way would help the project expand its user base and allow focusing
-on helping users directly with more difficult topics.
+[many open-source projects](https://hpx.stellar-group.org/hpx-users/). New
+users often struggle to get started with HPX due to the complexity of the
+concepts and the lack of discoverability of existing documentation. To make our
+project more accessible and user-friendly, we need to improve the
+discoverability and approachability of our documentation. This will help us
+expand our user base and allow us to provide more focused assistance to users
+on advanced topics.
 
 ## About the project
 
