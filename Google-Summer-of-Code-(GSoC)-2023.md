@@ -37,9 +37,9 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Bring the HPX distributed algorithms up to date](#bring-the-hpx-distributed-algorithms-up-to-date)
  * [Pythonize HPX!](#pythonize-hpx)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
+ * [Fix libCDS broken dependency]
  * [Conflict (range-based) Locks](#conflict-range-based-locks)
  * [(Re-)Implement executor API on top of sender/receiver infrastructure](#re-implement-executor-api-on-top-of-senderreceiver-infrastructure)
- * [Coroutine-like Interface](#coroutine-like-interface)
  * [Update Build System to automatically fetch HPX dependencies when not available](#update-build-system-to-automatically-fetch-hpx-dependencies-when-not-available)
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [New Views and Interactivity for HPX OTF2 Trace Visualization](#new-views-and-interactivity-for-HPX-OTF2-Trace-Visualization)
@@ -82,6 +82,14 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Knowledge Prerequisite:** Minimal knowledge of statistical analysis is required.
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Mikael Simberg (![mikael%20simberg](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael%20simberg.png))
 * See [issue #2237 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2327)
+* **Project Size:** 350 hour (large project)
+
+### Fix libCDS broken dependency
+* **Abstract:** [libCDS](https://github.com/khizmax/libcds) is a Concurrent Data Structures library which provides containers that alleviate the user from taking care of synchronization. HPX provides an integration with libCDS which is currently borken. We are looking for a prospective developer that will bring that libCDS up to date with the current version of HPX and provide testing and benchmarking with the contemporary results.
+* **Difficulty:** Easy
+* **Expected result:** libCDS current version full integration with the latest HPX.
+* **Knowledge Prerequisite:** CMake, Data Parallelism, C++.
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
 * **Project Size:** 350 hour (large project)
 
 ### Conflict (Range-Based) Locks
