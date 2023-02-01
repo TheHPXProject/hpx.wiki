@@ -37,7 +37,7 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Bring the HPX distributed algorithms up to date](#bring-the-hpx-distributed-algorithms-up-to-date)
  * [Pythonize HPX!](#pythonize-hpx)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
- * [Fix libCDS broken dependency]
+ * [Fix libCDS broken dependency](#fix-libcds-broken-dependency)
  * [Conflict (range-based) Locks](#conflict-range-based-locks)
  * [(Re-)Implement executor API on top of sender/receiver infrastructure](#re-implement-executor-api-on-top-of-senderreceiver-infrastructure)
  * [Update Build System to automatically fetch HPX dependencies when not available](#update-build-system-to-automatically-fetch-hpx-dependencies-when-not-available)
