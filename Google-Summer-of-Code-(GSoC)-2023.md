@@ -35,6 +35,7 @@ There are new projects this year, and also ones revamped from previous years (le
 These are projects that involve making changes/improvements/extensions to the core HPX library.
  * [Add HPX to Compiler Explorer (godbolt.org)](#add-hpx-to-compiler-explorer-godboltorg)
  * [Port HPX to iOS and Mac (M1 architecture)](#port-hpx-to-ios-and-mac-m1-architecture)
+ * [Use Halide with HPX backend to write a stencil application and compare performance with the native runtime]()
  * [Bring the HPX distributed algorithms up to date](#bring-the-hpx-distributed-algorithms-up-to-date)
  * [Pythonize HPX!](#pythonize-hpx)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
@@ -46,6 +47,14 @@ These are projects that involve making changes/improvements/extensions to the co
  * [New Views and Interactivity for HPX OTF2 Trace Visualization](#new-views-and-interactivity-for-HPX-OTF2-Trace-Visualization)
  * [Multiple Dataset Performance Visualization](#multiple-dataset-performance-visualization)
  * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
+
+### Use Halide and Blaze with HPX backend to write a stencil application and compare performance with the native runtime
+* **Abstract:** [Halide](https://halide-lang.org/) is a programming language designed to make it easier to write high-performance image and array processing code on modern machines. HPX can be provided as a backend to Halide and use its runtime to configure a Halide applications. It has also been observed that Halide performs optimally in stencil-like applications. The prospective developer will identify an application that can benefit from a HPX/Halide combination and implement it using this toolchain while comparing the results with a native Halide implementation. Performance comparison of the native Halide and the HPX/Halide implementation will be presented. The experiment can be extended by using [Blaze](https://bitbucket.org/blaze-lib/blaze/src/master/) as a preliminary step to further improve performance.
+* **Difficulty:** Medium
+* **Expected result:** Develop a stencil-like benchmark example that will utilize Blaze and Halide along with HPX to showcase the performance gain against a native Halide implementation.
+* **Knowledge Prerequisite:** C++ 
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Rod Tohid (tohid.rod [at] gmail.com)
+* **Project Size:** 350 hour (large project)
 
 ### Add HPX to Compiler Explorer (godbolt.org)
 * **Abstract:** Compiler Explorer [https://godbolt.org/](https://godbolt.org/) is a widely popular web based application which provides easy access to multiple C++ compilers and environments allowing their users to write, test and share anything from small C++ scripts to large CMake-based projects quickly. Given its versatility we thought that it would be a convenient for HPX to have an integration with Compiler Explorer in some way. A preliminary idea is that we will maintain our own fork of Compiler Explorer (which is open source) and experiment with the HPX integration locally before making the integration public through a Pull Request to Compiler Explorer. The result could even be constrained to an environment somewhat similar to Compiler Explorer just for HPX where prospective users would experiment with quick HPX scripts before downloading, building and running the whole library.
