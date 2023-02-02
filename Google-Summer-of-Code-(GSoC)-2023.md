@@ -35,6 +35,7 @@ There are new projects this year, and also ones revamped from previous years (le
 These are projects that involve making changes/improvements/extensions to the core HPX library.
  * [Add HPX to Compiler Explorer (godbolt.org)](#add-hpx-to-compiler-explorer-godboltorg)
  * [Port HPX to iOS and Mac (M1 architecture)](#port-hpx-to-ios-and-mac-m1-architecture)
+ * [hpxMP: Integrate HPX threading system into LLVM OpenMP]()
  * [Use Halide with HPX backend to write a stencil application and compare performance with the native runtime](#use-halide-and-blaze-with-hpx-backend-to-write-a-stencil-application-and-compare-performance-with-the-native-runtime)
  * [Bring the HPX distributed algorithms up to date](#bring-the-hpx-distributed-algorithms-up-to-date)
  * [Pythonize HPX!](#pythonize-hpx)
@@ -64,12 +65,21 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
 * **Project Size:** 350 hour (large project)
 
+### hpxMP: Integrate HPX threading system into LLVM OpenMP
+* **Abstract:** [hpxMP](https://github.com/STEllAR-GROUP/hpxMP) is an effort to integrate OpenMP interface but initiate the HPX backend in the end in order to expand our portability. For that we are trying to replace OpenMP's threading system with [HPXC](https://github.com/STEllAR-GROUP/hpxc), which is a C interface to a subset of HPX. Although there is some progress we are far from achieving this goal and a successful effort will be characterized by a deep understanding of system calls, multi-threading semantics along with the HPX interface. 
+* **Difficulty:** Medium/Hard
+* **Expected result:** Deliver hpxMP as a standalone solution for users to be able to port HPX to their OpenMP code easily.
+* **Knowledge Prerequisite:** C++, multi-thread programming
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Rod Tohid (rtohid [at] cct.lsu.edu)
+* **Project Size:** 350 hour (large project)
+
+
 ### Use Halide and Blaze with HPX backend to write a stencil application and compare performance with the native runtime
 * **Abstract:** [Halide](https://halide-lang.org/) is a programming language designed to make it easier to write high-performance image and array processing code on modern machines. HPX can be provided as a backend to Halide and use its runtime to configure a Halide applications. It has also been observed that Halide performs optimally in stencil-like applications. The prospective developer will identify an application that can benefit from a HPX/Halide combination and implement it using this toolchain while comparing the results with a native Halide implementation. Performance comparison of the native Halide and the HPX/Halide implementation will be presented. The experiment can be extended by using [Blaze](https://bitbucket.org/blaze-lib/blaze/src/master/) as a preliminary step to further improve performance.
 * **Difficulty:** Medium
 * **Expected result:** Develop a stencil-like benchmark example that will utilize Blaze and Halide along with HPX to showcase the performance gain against a native Halide implementation.
 * **Knowledge Prerequisite:** C++ 
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Rod Tohid (tohid.rod [at] gmail.com)
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Rod Tohid (rtohid [at] cct.lsu.edu)
 * **Project Size:** 350 hour (large project)
 
 ### Bring the HPX distributed algorithms up to date 
