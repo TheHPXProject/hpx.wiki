@@ -46,7 +46,6 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Update Build System to automatically fetch HPX dependencies when not available](#update-build-system-to-automatically-fetch-hpx-dependencies-when-not-available)
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [New Views and Interactivity for HPX OTF2 Trace Visualization](#new-views-and-interactivity-for-HPX-OTF2-Trace-Visualization)
- * [Multiple Dataset Performance Visualization](#multiple-dataset-performance-visualization)
  * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
 
 ### Add HPX to Compiler Explorer (godbolt.org)
@@ -171,14 +170,6 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Knowledge Prerequisite:** Javascript, Python.
 * **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
 * **Project Size:** 175 hour (medium sized)
-
-### Multiple Dataset Performance Visualization
-* **Abstract:** [Traveler-Integrated](https://github.com/hdc-arizona/traveler-integrated) is a platform for visualization of parallel runtimes performance, such as HPX. The interface allows accessing multiple datasets from different executions. However, several improvements can be made to the interface in managing large numbers of files (e.g., from historical regression runs) and organizing windows to handle the comparison of runs. In this project, you will work on the Javascript front end and Python backend to implement this interface, refining the design through user feedback.
-* **Difficulty:** Easy-Medium
-* **Expected result:** Traveler-Integrated will have a newly designed interface for managing data of multiple runs.
-* **Knowledge Prerequisite:** Python, Javascript.
-* **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png))
-* **Project Size:** 350 hour (large project)
 
 ### Large File Support for HPX OTF2 Trace Visualization
 * **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. The present implementation reads the entirety of the trace file before generating the visualization. However, the OTF2 interface has support for partial reading of the file and a parallel backend. This project would modify the Gantt chart backend (C++) to utilize these features, thus supporting larger files. The project could also modify the front end to use WebGL (Javascript) when the number of data items is large.
