@@ -65,7 +65,7 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Project Size:** 350 hour (large project)
 
 ### hpxMP: Integrate HPX threading system into LLVM OpenMP
-* **Abstract:** [hpxMP](https://github.com/STEllAR-GROUP/hpxMP) is an effort to integrate OpenMP interface but initiate the HPX backend in the end in order to expand our portability. For that we are trying to replace OpenMP's threading system with [HPXC](https://github.com/STEllAR-GROUP/hpxc), which is a C interface to a subset of HPX. Although there is some progress we are far from achieving this goal and a successful effort will be characterized by a deep understanding of system calls, multi-threading semantics along with the HPX interface. 
+* **Abstract:** hpxMP is an effort to integrate [LLVM OpenMP](https://github.com/llvm/llvm-project/tree/main/openmp) interface but initiate the HPX backend in the end in order to expand our portability. For that we are trying to replace OpenMP's threading system with [HPXC](https://github.com/STEllAR-GROUP/hpxc), which is a C interface to a subset of HPX. Although there is some progress we are far from achieving this goal and a successful effort will be characterized by a deep understanding of system calls, multi-threading semantics along with the HPX interface. 
 * **Difficulty:** Medium/Hard
 * **Expected result:** Deliver hpxMP as a standalone solution for users to be able to port HPX to their OpenMP code easily.
 * **Knowledge Prerequisite:** C++, multi-thread programming
