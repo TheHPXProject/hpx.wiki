@@ -28,7 +28,7 @@ Some of our former GSoC students that still contribute to our projects have put 
  7. Dig into our currently active [GSoC issues](https://github.com/STEllAR-GROUP/hpx/issues?q=is%3Aissue+is%3Aopen+label%3A%22project%3A+GSoC%22) and Pull Requests relevant to them. Furthermore, leave comments and discuss with the corresponding authors.
  8. We **highly recommended** joining our IRC channel, #ste||ar, on [Libera](https://web.libera.chat/), where you can ask questions, discuss issues, pull requests, and your potential GSoC project. Remember, questions are the key to start contributing!
 
-## 2022 HPX Project Ideas 
+## 2023 HPX Project Ideas 
 There are new projects this year, and also ones revamped from previous years (legacy) that are still of interest. These projects have mentors ready and waiting to help students.
 
 ## Core HPX Projects
@@ -128,16 +128,16 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Project Size:** 350 hour (large project)
 
 ### (Re-)Implement executor API on top of sender/receiver infrastructure
-* **Abstract:** [P0443](https://wg21.link/p0443) will most likely be accepted for C++23. Our executor API (customization points) currently dispatch to an executor interface defined by wg21.link/p0443R3. All HPX facilities related to scheduling tasks (algorithms, future, dataflow, async, etc.) rely on the executor customization points to perform their operations. Although [major steps](https://github.com/STEllAR-GROUP/hpx/pull/5758) have been taken for the integration of the executors proposal to HPX there is still many facilities that need to be implemented. The project can be correlated with the [Coroutine-like interface project](#coroutine-like-interface) project and the P2300 proposed [awaitables](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/p2300r4.html#design-awaitables-are-senders).
+* **Abstract:** [P2300](https://wg21.link/p2300) will most likely be accepted for C++26. Our executor API (customization points) currently dispatch to an executor interface defined by wg21.link/p0443R3. All HPX facilities related to scheduling tasks (algorithms, future, dataflow, async, etc.) rely on the executor customization points to perform their operations. Although [major steps](https://github.com/STEllAR-GROUP/hpx/pull/5758) have been taken for the integration of the executors proposal to HPX there is still many facilities that need to be implemented. The project can be correlated with the [Coroutine-like interface project](#coroutine-like-interface) project and the P2300 proposed [awaitables](wg21.link/p2300).
 * **Difficulty:** Medium
 * **Expected result:** The result should be functioning executor customization points built upon senders/receivers.
 * **Knowledge Prerequisite:** Parallel algorithms.
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
-* See [issue #5219 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/5219) and the correspodning [Pull Request](https://github.com/STEllAR-GROUP/hpx/pull/5758) that's on the works already.
+* See [issue #5219 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/5219) and the corresponding [Pull Request](https://github.com/STEllAR-GROUP/hpx/pull/5758) that's on the works already.
 * **Project Size:** 350 hour (large project)
 
 ### Coroutine-like Interface
-* **Abstract:** HPX is an excellent runtime system for doing task-based parallelism. In its current form, however, the results of tasks can only be expressed in terms of returning from a function. However, there are scenarios where this is not sufficient. One example would be lazy ranges of integers (for example, Fibonacci, 0 to n, etc.). For those, a generator/yield construct would be perfect (more on [coroutines](https://en.cppreference.com/w/cpp/language/coroutines))! Addiotionaly, an option would be to rely on top of the <b>senders/receivers</b> [proposed](http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2022/p2300r4.html) facilities, a completely new interface for execution in standad C++ that may (or not) revolutionize the way we implement concurrency.
+* **Abstract:** HPX is an excellent runtime system for doing task-based parallelism. In its current form, however, the results of tasks can only be expressed in terms of returning from a function. However, there are scenarios where this is not sufficient. One example would be lazy ranges of integers (for example, Fibonacci, 0 to n, etc.). For those, a generator/yield construct would be perfect (more on [coroutines](https://en.cppreference.com/w/cpp/language/coroutines))! Additionally, an option would be to rely on top of the <b>senders/receivers</b> [proposed](http://wg21.link/p2300) facilities, a completely new interface for execution in standard C++ that may (or not) revolutionize the way we implement concurrency.
 * **Difficulty:** Medium
 * **Expected result:** Implement yield and demonstrate on at least one example
 * **Knowledge Prerequisite:** C++
