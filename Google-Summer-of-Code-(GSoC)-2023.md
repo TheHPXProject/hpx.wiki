@@ -35,8 +35,8 @@ There are new projects this year, and also ones revamped from previous years (le
 These are projects that involve making changes/improvements/extensions to the core HPX library.
  * [Add HPX to Compiler Explorer (godbolt.org)](#add-hpx-to-compiler-explorer-godboltorg)
  * [Port HPX to iOS and Mac (M1 architecture)](#port-hpx-to-ios-and-mac-m1-architecture)
- * [hpxMP: Integrate HPX threading system into LLVM OpenMP](#hpxmp-integrate-hpx-threading-system-into-llvm-openmp)
- * [Use Halide with HPX backend to write a stencil application and compare performance with the native runtime](#use-halide-and-blaze-with-hpx-backend-to-write-a-stencil-application-and-compare-performance-with-the-native-runtime)
+ * [hpxMP: HPX threading system for LLVM OpenMP](#hpxmp-hpx-threading-system-for-llvm-openmpp)
+ * [Study the performance of Halide applications running on HPX threads](#study-the-performance-of-halide-applications-running-on-hpx-threads)
  * [Bring the HPX distributed algorithms up to date](#bring-the-hpx-distributed-algorithms-up-to-date)
  * [Pythonize HPX!](#pythonize-hpx)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
