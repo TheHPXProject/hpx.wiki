@@ -35,7 +35,7 @@ There are new projects this year, and also ones revamped from previous years (le
 These are projects that involve making changes/improvements/extensions to the core HPX library.
  * [Add HPX to Compiler Explorer (godbolt.org)](#add-hpx-to-compiler-explorer-godboltorg)
  * [Port HPX to iOS and Mac (M1 architecture)](#port-hpx-to-ios-and-mac-m1-architecture)
- * [hpxMP: HPX threading system for LLVM OpenMP](#hpxmp-hpx-threading-system-for-llvm-openmpp)
+ * [hpxMP: HPX threading system for LLVM OpenMP](#hpxmp-hpx-threading-system-for-llvm-openmp)
  * [Study the performance of Halide applications running on HPX threads](#study-the-performance-of-halide-applications-running-on-hpx-threads)
  * [Bring the HPX distributed algorithms up to date](#bring-the-hpx-distributed-algorithms-up-to-date)
  * [Pythonize HPX!](#pythonize-hpx)
