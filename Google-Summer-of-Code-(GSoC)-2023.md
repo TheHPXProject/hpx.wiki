@@ -33,6 +33,7 @@ There are new projects this year, and also ones revamped from previous years (le
 
 ## Core HPX Projects
 These are projects that involve making changes/improvements/extensions to the core HPX library.
+ * [Async I/O using Coroutines and S/R](#async-io-using-coroutines-and-sr)
  * [Add HPX to Compiler Explorer (godbolt.org)](#add-hpx-to-compiler-explorer-godboltorg)
  * [Port HPX to iOS and Mac (M1 architecture)](#port-hpx-to-ios-and-mac-m1-architecture)
  * [hpxMP: HPX threading system for LLVM OpenMP](#hpxmp-hpx-threading-system-for-llvm-openmp)
@@ -47,6 +48,17 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [New Views and Interactivity for HPX OTF2 Trace Visualization](#new-views-and-interactivity-for-HPX-OTF2-Trace-Visualization)
  * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
+
+### Async I/O using Coroutines and S/R
+* **Abstract:** Coroutines along with S/R make a really good use case for async I/O [Ref 1](https://db.in.tum.de/~fent/papers/coroutines.pdf?lang=en). Using the recently added HPX S/R facilities to develop an interface for a relatively faster I/O example would be the goal of this project. Additionally for Linux based platforms with [`io_uring`](https://unixism.net/loti/what_is_io_uring.html) support can have even more performance benefits.
+* **Additional References:** 
+    * https://github.com/L-v-M/async 
+    * https://pabloariasal.github.io/2022/11/12/couring-1/
+* **Difficulty:** Easy/Medium
+* **Expected result:** Develop a non-trivial use case using the above described tools and HPX.
+* **Knowledge Prerequisite:** C++, CMake
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com) and [Shreyas Atre](https://github.com/SAtacker) (IRC: SAtacker)
+* **Project Size:** 175 hour (Easy/Medium project)
 
 ### Add HPX to Compiler Explorer (godbolt.org)
 * **Abstract:** Compiler Explorer [https://godbolt.org/](https://godbolt.org/) is a widely popular web based application which provides easy access to multiple C++ compilers and environments allowing their users to write, test and share anything from small C++ scripts to large CMake-based projects quickly. Given its versatility we thought that it would be a convenient for HPX to have an integration with Compiler Explorer in some way. A preliminary idea is that we will maintain our own fork of Compiler Explorer (which is open source) and experiment with the HPX integration locally before making the integration public through a Pull Request to Compiler Explorer. The result could even be constrained to an environment somewhat similar to Compiler Explorer just for HPX where prospective users would experiment with quick HPX scripts before downloading, building and running the whole library.
