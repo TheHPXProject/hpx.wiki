@@ -62,7 +62,7 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Project Size:** 175 hour (Easy/Medium project)
 
 ### "Green out" our Continuous Integration tests
-* **Abstract:** There are tests in our Continuous Integration (CI) that are currently failing. These are mainly under our tests.regressions, tests.segmented_algorithms targets, performance tests, certain new compilers tests (clang-13/14, gcc-12). One can see all the tests that are failing if they randomely select an open PR and scroll down to check the list items indicated with a red 'X'. Fixing those tests would include a wide range of bug hunting tasks and creativity from the student side in order to reproduce them locally until they figure the errors. 
+* **Abstract:** There are tests in our Continuous Integration (CI) that are currently failing. These are mainly under our tests.regressions, tests.segmented_algorithms targets, performance tests and certain new compilers tests (clang-13/14, gcc-12). One can see all the tests that are failing if they randomely select an open PR and scroll down to check the list items indicated with a red 'X'. Fixing those tests would include a wide range of bug hunting tasks and creativity from the student side in order to reproduce them locally until they figure out and fix the errors. 
 * **Difficulty:** Easy/Medium
 * **Expected result:** All tests in our CI pass (are green).
 * **Knowledge Prerequisite:** C++, CMake, slurm
