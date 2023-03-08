@@ -61,7 +61,7 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Expected result:** Add the implementations for `trivially_relocate`, `relocate`, `move_and_destroy` and `uninitialized_relocate_*` and unit tests (along with corresponding type trait).
 * **Knowledge Prerequisite:** C++, Git, parallel algorithms
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
-* **Project Size:** 175 hour (Easy/Medium project)
+* **Project Size:** 175 hour (Medium/Advanced project)
 
 ### Async I/O using Coroutines and S/R
 * **Abstract:** Coroutines along with S/R make a really good use case for async I/O [Ref 1](https://db.in.tum.de/~fent/papers/coroutines.pdf?lang=en). Using the recently added HPX S/R facilities to develop an interface for a relatively faster I/O example would be the goal of this project. Additionally for Linux based platforms with [`io_uring`](https://unixism.net/loti/what_is_io_uring.html) support can have even more performance benefits.
