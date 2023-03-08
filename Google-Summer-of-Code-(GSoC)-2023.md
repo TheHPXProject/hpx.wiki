@@ -33,6 +33,7 @@ There are new projects this year, and also ones revamped from previous years (le
 
 ## Core HPX Projects
 These are projects that involve making changes/improvements/extensions to the core HPX library.
+ * [Implement the `relocate` algorithms](#implement-the-relocate-algorithms)
  * [Async I/O using Coroutines and S/R](#async-io-using-coroutines-and-sr)
  * ["Green out" our Continuous Integration tests](#green-out-our-continuous-integration-tests)
  * [Add HPX to Compiler Explorer (godbolt.org)](#add-hpx-to-compiler-explorer-godboltorg)
@@ -50,7 +51,7 @@ These are projects that involve making changes/improvements/extensions to the co
  * [New Views and Interactivity for HPX OTF2 Trace Visualization](#new-views-and-interactivity-for-HPX-OTF2-Trace-Visualization)
  * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
 
-### Add the `relocate` algorithms to our parallel algorithms
+### Implement the `relocate` algorithms
 * **Abstract:** HPX [implements](https://github.com/STEllAR-GROUP/hpx/tree/master/libs/core/algorithms/include/hpx/parallel/algorithms) the full set of the [C++ standard algorithms](https://en.cppreference.com/w/cpp/algorithm). This includes the C++17 algorithms along with their ranges counterparts. This includes algorithms that copy data (e.g. `hpx::copy` copies the elements from a source range to a destination range) without invalidating their source position and are explicitly associated with memory management. Recent proposals (additional references) have been surfaced where they suggest the addition of a new type trait (`std::is_trivially_relocatable`) which defines a new group of types that can be **relocated**, which falls back to **move and destroy**. Relocated types are accompanied by the corresponding relocation algorithms which invalidate the source after *moving* the data to the destination (*this is not the case with neither `memcpy` and `memmove`, nor with* `std::copy`). In that way, relocation is expected to improve performance and increase safety. The main relocation algorithms are `trivially_relocate`, `relocate`, `move_and_destroy` along with the `uninitialized_relocate_*` ones. The contributor is expected to implement the relocation algorithms along with any associated facilities (traits) needed in order for HPX to support relocation by the end of the project. 
 * **Additional References:** 
     * https://wg21.link/p2786
