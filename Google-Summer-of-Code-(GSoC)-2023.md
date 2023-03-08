@@ -50,6 +50,18 @@ These are projects that involve making changes/improvements/extensions to the co
  * [New Views and Interactivity for HPX OTF2 Trace Visualization](#new-views-and-interactivity-for-HPX-OTF2-Trace-Visualization)
  * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
 
+### Add the `relocate` algorithms to our parallel algorithms
+* **Abstract:** HPX [implements](https://github.com/STEllAR-GROUP/hpx/tree/master/libs/core/algorithms/include/hpx/parallel/algorithms) the full set of the [C++ standard algorithms](https://en.cppreference.com/w/cpp/algorithm). This includes the C++17 algorithms along with their ranges counterparts. This includes algorithms that copy data (e.g. `hpx::copy` copies the elements from a source range to a destination range) without invalidating their source position and are explicitly associated with memory management. Recent proposals (additional references) have been surfaced where they suggest the addition of a new type trait (`std::is_trivially_relocatable`) which defines a new group of types that can be **relocated**, which falls back to **move and destroy**. Relocated types are accompanied by the corresponding relocation algorithms which invalidate the source after *moving* the data to the destination (*this is not the case with neither `memcpy` and `memmove`, nor with* `std::copy`). In that way, relocation is expected to improve performance and increase safety. The main relocation algorithms are `trivially_relocate`, `relocate`, `move_and_destroy` along with the `uninitialized_relocate_*` ones. The contributor is expected to implement the relocation algorithms along with any associated facilities (traits) needed in order for HPX to support relocation by the end of the project. 
+* **Additional References:** 
+    * https://wg21.link/p2786
+    * https://wg21.link/p1144
+    * https://quuxplusone.github.io/blog/2023/03/03/relocate-algorithm-design/
+* **Difficulty:** Medium
+* **Expected result:** Add the implementations for `trivially_relocate`, `relocate`, `move_and_destroy` and `uninitialized_relocate_*` and unit tests (along with corresponding type trait).
+* **Knowledge Prerequisite:** C++, Git, parallel algorithms
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
+* **Project Size:** 175 hour (Easy/Medium project)
+
 ### Async I/O using Coroutines and S/R
 * **Abstract:** Coroutines along with S/R make a really good use case for async I/O [Ref 1](https://db.in.tum.de/~fent/papers/coroutines.pdf?lang=en). Using the recently added HPX S/R facilities to develop an interface for a relatively faster I/O example would be the goal of this project. Additionally for Linux based platforms with [`io_uring`](https://unixism.net/loti/what_is_io_uring.html) support can have even more performance benefits.
 * **Additional References:** 
