@@ -5,17 +5,19 @@
 * [[How to Get Involved in Developing HPX]]
 * [[How to Report Bugs in HPX]]
 * [[Known issues in HPX V1.0.0]]
+* [[HPX continuous integration build configurations]]
 * How to run HPX on various Cluster environments
   * [[Running HPX on Rostam]]
+  * [[Running HPX on Rostam's Raspberry PIs]]
   * [[Running HPX on Hermione]]
   * [[Running HPX on SuperMIC]]
   * [[Running HPX on an MPI Cluster]]
+  * [[Moving to Rostam]]
   * [[Building HPX on Lonestar 5]]
   * [[Building HPX on Stampede]]
   * [[Building HPX on Windows]]
 * Google Summer of Code
   * [[Google Summer of Code (GSoC) 2023]]
-  * [[GSoC 2022 Organization Application]]
   * [[GSoC Submission Template]]
   * [[Hints for Successful Proposals]]
   * [[GSoC Archive]]
@@ -29,6 +31,7 @@
 * Documentation Projects
   * [[Numa Awareness in Performance Test]]
   * [[HPX Messaging Document]]
+  * [[HPX Procedures]]
   * [[Publication Opportunities]]
 * Planning and coordination
   * [[Coordination meeting notes]]
