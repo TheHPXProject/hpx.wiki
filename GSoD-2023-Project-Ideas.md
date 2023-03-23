@@ -27,36 +27,6 @@ The aim of the project is to:
 
 As this is a comprehensive list that requires substantial changes to the documentation's content, we do not expect our technical writer to complete all of the aforementioned tasks. We strongly believe that people are more productive when they work on projects that interest them. Therefore, we leave it open to our applicants to select one or two projects they are particularly passionate about and would like to focus on.
 
-### Measuring our project’s success
-Last year HPX received an average of 27 pull requests per month to add or update code or documentation. The majority of these pull requests are from previous contributors. We believe that this improved documentation will result in more pull requests from new contributors. Since many of our active contributors began either by GSoD or GSoC, we appreciate the initiative of GSoD to support Open Source projects and we believe this is a great opportunity for our project to get bigger.
-
-We will use a survey method (Q&A) to ask users and contributors how they feel about the updates of the documentation. Since the GSoC period is overlapping with the anticipated GSoD project time, we believe this is a great opportunity to evaluate how fast people will familiarise themselves with HPX before and after the documentation changes.
-
-We would consider the project successful if after publication of the new documentation:
-* More than 80% of the people participating in the survey declared to be happy with the updates.
-* We see a slight increase in the Pull Requests, which will mean that people understand faster how to use and develop features of HPX.
-* We see newcomers being able to familiarize themselves with HPX without explicit guidance from a previous member.
-* Members of the group find it easier to use new features or/and have a clear guideline on how to structure new content of and where to place it. 
-Of course, we hope to be able to keep the technical writer involved in the project past the end of the project as well.
-
-### Timeline
-The project itself will take approximately six months to complete. Once the tech writer is hired, we'll spend a month on tech writer orientation, then move onto the development of documentation depending on the projects chosen by the technical writer. An example-timeline is provided below.
-
-| Dates               | Action Items              |
-|---------------------|---------------------------|
-| May                 | Orientation               |
-| June - August       | Write examples/Update API |
-| September - October | Create documentation      |
-| November            | Project completion        |
-
-## Project budget
-
-| Item                                        | Amount | Running Total | Notes                           |
-|---------------------------------------------|--------|---------------|---------------------------------|
-| Technical writer restructures documentation | 5000   | 5000          |                                 | 
-| Swag for volunteer proof-reading            | 500    | 6000          | 2 volunteer stipends x 500 each |
-| TOTAL                                       |        | 6000          |                                 |
-
 ## Additional information
 ### Previous experience with technical writers or documentation 
 Our mentors have extensive experience working with technical writers, as one of them is technical writers themselves. Our current technical writer joined us during GSoD 2020 and has continued to make significant contributions to our documentation. Over the years, we have made substantial improvements to the documentation, including updating the theme and layout to make it more user-friendly and readable, enhancing the API reference, and updating many pages of the Manual, Examples, and Quickstart guide.
