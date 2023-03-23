@@ -19,6 +19,13 @@
   * [[GSoC Submission Template]]
   * [[Hints for Successful Proposals]]
   * [[GSoC Archive]]
+* Google Season of Documentation
+  * [[GSoD 2023 Project Ideas]]
+  * [[GSoD 2022 Project Report]]
+  * [[GSoD 2022 Project Proposal]]
+  * [[GSoD 2022 Application Form]]
+  * [[GSoD 2022 Project Ideas]]
+  * [[GSoD Archive]]
 * Documentation Projects
   * [[Numa Awareness in Performance Test]]
   * [[HPX Messaging Document]]
