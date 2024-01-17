@@ -22,3 +22,7 @@
 * Google Summer of Code 2021
   * [[GSoC 2021 Organization Application]]
   * [[Google Summer of Code (GSoC) 2021]]
+* Google Summer of Code 2022
+  * [[Google Summer of Code (GSoC) 2022]]
+* Google Summer of Code 2023
+  * [[Google Summer of Code (GSoC) 2023]]
