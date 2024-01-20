@@ -33,6 +33,7 @@ There are new projects this year, and also ones revamped from previous years (le
 
 ## Core HPX Projects
 These are projects that involve making changes/improvements/extensions to the core HPX library.
+ * [Integrate HPX with the Tracy profiler](#integrate-hpx-with-the-tracy-profiler)
  * [Implement the `relocate` algorithms](#implement-the-relocate-algorithms)
  * [Async I/O using Coroutines and S/R](#async-io-using-coroutines-and-sr)
  * ["Green out" our Continuous Integration tests](#green-out-our-continuous-integration-tests)
@@ -50,6 +51,16 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [New Views and Interactivity for HPX OTF2 Trace Visualization](#new-views-and-interactivity-for-HPX-OTF2-Trace-Visualization)
  * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
+
+### Integrate HPX with the Tracy profiler
+* **Abstract:** HPX is already integrated with the [Intel VTune](https://www.intel.com/content/www/us/en/developer/tools/oneapi/vtune-profiler-download.html) and [APEX](https://uo-oaciss.github.io/apex/) profilers. Adding support for using Tracy to HPX will extend the available set of introspective and embedded profiling tools for HPX applications. The integration would include annotating key functions, mutexes, thread scheduling, etc. The work would also require implementing a CMake based build system integration to simplify using Tracy with HPX and its applications.
+* **Additional References:** 
+    * [Tracy](https://github.com/wolfpld/tracy)
+* **Difficulty:** Medium/Advanced
+* **Expected result:** Integrate the Tracy profiler with HPX.
+* **Knowledge Prerequisite:** C++, Git, CMake
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
+* **Project Size:** 350 hour (large project)
 
 ### Implement the `relocate` algorithms
 * **Abstract:** HPX [implements](https://github.com/STEllAR-GROUP/hpx/tree/master/libs/core/algorithms/include/hpx/parallel/algorithms) the full set of the [C++ standard algorithms](https://en.cppreference.com/w/cpp/algorithm). This includes the C++17 algorithms along with their ranges counterparts. This includes algorithms that copy data (e.g. `hpx::copy` copies the elements from a source range to a destination range) without invalidating their source position and are explicitly associated with memory management. Recent proposals (see additional references below) have been surfaced where they suggest the addition of a new type trait (`std::is_trivially_relocatable`) that defines a new group of types that can be **relocated**. This operation -- if not avaibale -- falls back to **move and destroy**. Relocated types are accompanied by the corresponding relocation algorithms that invalidate the source after *moving* the data to the destination (*this is not the case with neither `memcpy` and `memmove`, nor with* `std::copy`). In that way, relocation is expected to improve performance and increase safety. The main relocation algorithms are `trivially_relocate`, `relocate`, `move_and_destroy` along with the `uninitialized_relocate_*` ones. The contributor is expected to implement the relocation algorithms along with any associated facilities (traits) needed in order for HPX to support relocation by the end of the project. As a bonus, our static_vector implementation can be changed to take advantage of the new algorithms. Creating parallel versions of those could be another challenge to be taken on.
@@ -71,7 +82,7 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Difficulty:** Easy/Medium
 * **Expected result:** Develop a non-trivial use case using the above described tools and HPX.
 * **Knowledge Prerequisite:** C++, CMake
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com) and [Shreyas Atre](https://github.com/SAtacker) (IRC: SAtacker)
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com) and [Shreyas Atre](https://github.com/SAtacker) (Discord: Shreyas)
 * **Project Size:** 175 hour (Easy/Medium project)
 
 ### "Green out" our Continuous Integration tests
