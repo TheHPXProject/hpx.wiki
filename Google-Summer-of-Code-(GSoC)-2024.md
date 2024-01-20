@@ -34,7 +34,7 @@ There are new projects this year, and also ones revamped from previous years (le
 ## Core HPX Projects
 These are projects that involve making changes/improvements/extensions to the core HPX library.
  * [Integrate HPX with the Tracy profiler](#integrate-hpx-with-the-tracy-profiler)
- * [Implement the `relocate` algorithms](#implement-the-relocate-algorithms)
+ * [Implement parallel `hpx::uninitialized_relocate_*` algorithms for overlapping ranges](#implement-parallel-hpxuninitialized_relocate_-algorithms-for-overlapping-ranges)
  * [Async I/O using Coroutines and S/R](#async-io-using-coroutines-and-sr)
  * ["Green out" our Continuous Integration tests](#green-out-our-continuous-integration-tests)
  * [Add HPX to Compiler Explorer (godbolt.org)](#add-hpx-to-compiler-explorer-godboltorg)
@@ -62,16 +62,17 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 * **Project Size:** 350 hour (large project)
 
-### Implement the `relocate` algorithms
-* **Abstract:** HPX [implements](https://github.com/STEllAR-GROUP/hpx/tree/master/libs/core/algorithms/include/hpx/parallel/algorithms) the full set of the [C++ standard algorithms](https://en.cppreference.com/w/cpp/algorithm). This includes the C++17 algorithms along with their ranges counterparts. This includes algorithms that copy data (e.g. `hpx::copy` copies the elements from a source range to a destination range) without invalidating their source position and are explicitly associated with memory management. Recent proposals (see additional references below) have been surfaced where they suggest the addition of a new type trait (`std::is_trivially_relocatable`) that defines a new group of types that can be **relocated**. This operation -- if not avaibale -- falls back to **move and destroy**. Relocated types are accompanied by the corresponding relocation algorithms that invalidate the source after *moving* the data to the destination (*this is not the case with neither `memcpy` and `memmove`, nor with* `std::copy`). In that way, relocation is expected to improve performance and increase safety. The main relocation algorithms are `trivially_relocate`, `relocate`, `move_and_destroy` along with the `uninitialized_relocate_*` ones. The contributor is expected to implement the relocation algorithms along with any associated facilities (traits) needed in order for HPX to support relocation by the end of the project. As a bonus, our static_vector implementation can be changed to take advantage of the new algorithms. Creating parallel versions of those could be another challenge to be taken on.
+### Implement parallel `hpx::uninitialized_relocate_*` algorithms for overlapping ranges
+* **Abstract:** HPX [implements](https://github.com/STEllAR-GROUP/hpx/tree/master/libs/core/algorithms/include/hpx/parallel/algorithms) the full set of the [C++ standard algorithms](https://en.cppreference.com/w/cpp/algorithm). This includes the C++17 algorithms along with their ranges counterparts. This includes algorithms that copy data (e.g. `hpx::copy` copies the elements from a source range to a destination range). Recent proposals (see additional references below) suggest the addition of a new type trait (`std::is_trivially_relocatable`) that defines a new group of types that can benefit from **trivial relocation**. When relocating an object, the **relocation** algorithms will determine if it is valid to reduce the *move-constructor* and *destructor* call to a single `memcpy()`. In that way, relocation improves performance and increases safety. The relocation algorithms are: A) `relocate`, `relocate_at`, to operate on single objects and B) `uninitialized_relocate`, `uninitialized_relocate_backward` to operate on ranges of elements. These were added to HPX in a GSoC 2023 Contribution. However, the parallel versions of `hpx::uninitialized_relocate` and `hpx::uninitialized_relocate_backward` cannot handle overlapping ranges properly, as the forward and backward order of the algorithms is not preserved when running in parallel. The contributor is expected to correct the parallelization of these algorithms for overlapping ranges, as well as benchmark, write tests, and evaluate their solution.
 * **Additional References:** 
-    * [P2786 Trivial relocatability options](http://wg21.link/p2786)
     * [P1144 Object relocation in terms of move plus destroy](http://wg21.link/p1144)
-    * [STL algorithms for trivial relocation](https://quuxplusone.github.io/blog/2023/03/03/relocate-algorithm-design/)
+    * [C++Now 2019: "Trivially Relocatable"](https://www.youtube.com/watch?v=SGdfPextuAU)
+    * [GSoC 2023: Relocation Semantics in HPX](https://isidorostsa.github.io/gsoc2023/)
+    * [Possible choice for a parallelization method](https://github.com/STEllAR-GROUP/hpx/pull/6364#discussion_r1414485678)
 * **Difficulty:** Medium/Advanced
-* **Expected result:** Add the implementations for `trivially_relocate`, `relocate`, `move_and_destroy` and `uninitialized_relocate_*` and unit tests (along with corresponding type trait).
+* **Expected result:** Parallel implementations of `uninitialized_relocate` and `uninitialized_relocate_backward` that work on overlapping ranges, as well as written tests and benchmarks.
 * **Knowledge Prerequisite:** C++, Git, parallel algorithms
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Isidoros Tsaousis-Seiras (tsa.isidoros *[at]* gmail.com)
 * **Project Size:** 175 hour (Medium/Advanced project)
 
 ### Async I/O using Coroutines and S/R
