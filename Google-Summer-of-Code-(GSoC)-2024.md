@@ -49,8 +49,7 @@ These are projects that involve making changes/improvements/extensions to the co
  * [(Re-)Implement executor API on top of sender/receiver infrastructure](#re-implement-executor-api-on-top-of-senderreceiver-infrastructure)
  * [Update Build System to automatically fetch HPX dependencies when not available](#update-build-system-to-automatically-fetch-hpx-dependencies-when-not-available)
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
- * [New Views and Interactivity for HPX OTF2 Trace Visualization](#new-views-and-interactivity-for-HPX-OTF2-Trace-Visualization)
- * [Large File Support for HPX OTF2 Trace Visualization](#large-file-support-for-hpx-otf2-trace-visualization)
+ * [Improved Scalability for HPX OTF2 Trace Visualization](#improved-scalability-for-hpx-otf2-trace-visualization)
 
 ### Integrate HPX with the Tracy profiler
 * **Abstract:** HPX is already integrated with the [Intel VTune](https://www.intel.com/content/www/us/en/developer/tools/oneapi/vtune-profiler-download.html) and [APEX](https://uo-oaciss.github.io/apex/) profilers. Adding support for using Tracy to HPX will extend the available set of introspective and embedded profiling tools for HPX applications. The integration would include annotating key functions, mutexes, thread scheduling, etc. The work would also require implementing a CMake based build system integration to simplify using Tracy with HPX and its applications.
@@ -210,19 +209,11 @@ These are projects that involve making changes/improvements/extensions to the co
 * See [issue #2271 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2271)
 * **Project Size:** 350 hour (large project)
 
-### New Views and Interactivity for HPX OTF2 Trace Visualization
-* **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. The present implementation includes a variety of related views to further help summarize or navigate the trace. We would like to add to these capabilities with more views and further kinds of linked highlighting between them. In particular, we would like to add views that summarize area selections in the Gantt chart and extend the kinds of selections (e.g., multi-select, area select, code linking) available. This functionality will require data processing in a Python backend with visualization/interactivity in a Javascript front end. See the Traveler project here: [https://github.com/hdc-arizona/traveler-integrated](https://github.com/hdc-arizona/traveler-integrated)
-* **Difficulty:** Medium
-* **Expected result:** A new view will be available through Traveler to show selection summaries. More types of selection and linking will be available in Traveler.
-* **Knowledge Prerequisite:** Javascript, Python.
-* **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
-* **Project Size:** 175 hour (medium sized)
-
-### Large File Support for HPX OTF2 Trace Visualization
-* **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. The present implementation reads the entirety of the trace file before generating the visualization. However, the OTF2 interface has support for partial reading of the file and a parallel backend. This project would modify the Gantt chart backend (C++) to utilize these features, thus supporting larger files. The project could also modify the front end to use WebGL (Javascript) when the number of data items is large.
+### Improved Scalability for HPX OTF2 Trace Visualization
+* **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. The present implementation reads the entirety of the trace file before generating the visualization using one of the older APIs to do so. However, the OTF2 interface has support for partial reading of the file and a parallel backend. This project would modify the Gantt chart backend (C++/Python) to utilize these features, thus supporting larger files. The project could also modify the front end to use WebGL (Javascript) when the number of data items is large.
 * **Difficulty:** Medium-Hard
 * **Expected result:** Files that require more memory than on a single machine can be run from that machine. The time from program-start to visualization is decreased due to the use of large file features.
-* **Knowledge Prerequisite:** C++, Javascript.
+* **Knowledge Prerequisite:** C++, Python, Javascript.
 * **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
 * **Project Size:** 175 hour (medium sized)
 
