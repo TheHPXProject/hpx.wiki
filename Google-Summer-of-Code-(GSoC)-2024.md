@@ -228,7 +228,7 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Project Size:** 175 hour (medium sized)
 
 ### Multiple File Load in HPX Trace Visualization
-**Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. We want to load multiple of these files at the same time and align the views between the like-charts for comparison in [Traveler](https://github.com/hdc-arizona/traveler-integrated). Traveler alterations will also require Python (backend) and Javascript (frontend).  
+* **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. We want to load multiple of these files at the same time and align the views between the like-charts for comparison in [Traveler](https://github.com/hdc-arizona/traveler-integrated). Traveler alterations will also require Python (backend) and Javascript (frontend).  
 * **Difficulty:** Medium-Hard
 * **Expected result:** Traveler trace visualization can open multiple files and arranges views so performance can be compared across files.
 * **Knowledge Prerequisite:** Python, Javascript.
