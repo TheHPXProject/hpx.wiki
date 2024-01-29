@@ -51,6 +51,7 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [Explicit Visualization of Accelerators for HPX Trace Visualization](#explicit-visualization-of-accelerators-for-hpx-trace-visualization)
  * [Improved Scalability for HPX OTF2 Trace Visualization](#improved-scalability-for-hpx-otf2-trace-visualization)
+ * [Multiple File Load in HPX Trace Visualization](#multiple-file-load-in-hpx-trace-visualization)
 
 ### Integrate HPX with the Tracy profiler
 * **Abstract:** HPX is already integrated with the [Intel VTune](https://www.intel.com/content/www/us/en/developer/tools/oneapi/vtune-profiler-download.html) and [APEX](https://uo-oaciss.github.io/apex/) profilers. Adding support for using Tracy to HPX will extend the available set of introspective and embedded profiling tools for HPX applications. The integration would include annotating key functions, mutexes, thread scheduling, etc. The work would also require implementing a CMake based build system integration to simplify using Tracy with HPX and its applications.
@@ -225,6 +226,15 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Knowledge Prerequisite:** C++, Python, Javascript.
 * **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
 * **Project Size:** 175 hour (medium sized)
+
+### Multiple File Load in HPX Trace Visualization
+**Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. We want to load multiple of these files at the same time and align the views between the like-charts for comparison in [Traveler](https://github.com/hdc-arizona/traveler-integrated). Traveler alterations will also require Python (backend) and Javascript (frontend).  
+* **Difficulty:** Medium-Hard
+* **Expected result:** Traveler trace visualization can open multiple files and arranges views so performance can be compared across files.
+* **Knowledge Prerequisite:** Python, Javascript.
+* **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
+* **Project Size:** Could be 175 hour (medium sized)
+
 
 
 ## HPX User Projects
