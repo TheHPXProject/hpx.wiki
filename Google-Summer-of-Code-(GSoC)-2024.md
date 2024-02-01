@@ -33,6 +33,7 @@ There are new projects this year, and also ones revamped from previous years (le
 
 ## Core HPX Projects
 These are projects that involve making changes/improvements/extensions to the core HPX library.
+ * [Enhancing BLAS for AI with hpxMP Acceleration](#enhancing-blas-for-ai-with-hpxmp-acceleration)
  * [Integrate HPX with the Tracy profiler](#integrate-hpx-with-the-tracy-profiler)
  * [Implement parallel `hpx::uninitialized_relocate_*` algorithms for overlapping ranges](#implement-parallel-hpxuninitialized_relocate_-algorithms-for-overlapping-ranges)
  * [Standardize and Visualize HPX Benchmarks](#standardize-and-visualize-hpx-benchmarks)
@@ -54,6 +55,19 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Improved Scalability for HPX OTF2 Trace Visualization](#improved-scalability-for-hpx-otf2-trace-visualization)
  * [Multiple File Load in HPX Trace Visualization](#multiple-file-load-in-hpx-trace-visualization)
 
+### Enhancing BLAS for AI with hpxMP Acceleration
+* **Abstract:** hpxMP, an hpx-based OpenMP backend, leverages HPX to accelerate parallel computing through efficient task scheduling and lightweight threading. OpenMP's widespread use accross computing application means that enhancing its efficiency can significantly impact the broader computing ecosystem. This project is dedicated to using hpxMP for the acceleration of Basic Linear Algebra Subprograms (BLAS), which are integral to the performance of countless computational libraries such as Python's NumPy and SciPy. By optimizing BLAS we aim to directly benefit applications that rely on these foundational libraries for complex data analysis and scientific computations. This enhancement is particularly crucial for AI applications, where optimized linear algebra operations can lead to significant improvements in model training and inference speed on CPU based architectures
+* **Additional References:** 
+    * [HPXC](https://github.com/STEllAR-GROUP/hpxc)
+    * [Modified OpenMP (hpxMP)]( https://github.com/STEllAR-GROUP/llvm-project)
+    * [OpenBLAS](https://github.com/OpenMathLib/OpenBLAS)
+* **Difficulty:** Medium
+* **Expected result:** A git fork of an existing BLAS library (suggested OpenBLAS) modified to link against hpxMP instead of OpenMP and properly initialize the HPX runtime. The contributor is also expected to benchmark and evaluate the correctness of their solution.
+* **Knowledge Prerequisite:** C++, Git, CMake
+* **Mentor:** Isidoros Tsaousis-Seiras (tsa.isidoros *[at]* gmail.com) and Panagiotis Syskakis (pansysk75 *[at]* gmail.com)
+* **Project Size:** 175 hour (medium project)
+
+
 ### Integrate HPX with the Tracy profiler
 * **Abstract:** HPX is already integrated with the [Intel VTune](https://www.intel.com/content/www/us/en/developer/tools/oneapi/vtune-profiler-download.html) and [APEX](https://uo-oaciss.github.io/apex/) profilers. Adding support for using Tracy to HPX will extend the available set of introspective and embedded profiling tools for HPX applications. The integration would include annotating key functions, mutexes, thread scheduling, etc. The work would also require implementing a CMake based build system integration to simplify using Tracy with HPX and its applications.
 * **Additional References:** 
@@ -65,7 +79,7 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Project Size:** 350 hour (large project)
 
 ### Implement parallel `hpx::uninitialized_relocate_*` algorithms for overlapping ranges
-* **Abstract:** HPX [implements](https://github.com/STEllAR-GROUP/hpx/tree/master/libs/core/algorithms/include/hpx/parallel/algorithms) the full set of the [C++ standard algorithms](https://en.cppreference.com/w/cpp/algorithm). This includes the C++17 algorithms along with their ranges counterparts. This includes algorithms that copy data (e.g. `hpx::copy` copies the elements from a source range to a destination range). Recent proposals (see additional references below) suggest the addition of a new type trait (`std::is_trivially_relocatable`) that defines a new group of types that can benefit from **trivial relocation**. When relocating an object, the **relocation** algorithms will determine if it is valid to reduce the *move-constructor* and *destructor* call to a single `memcpy()`. In that way, relocation improves performance and increases safety. The relocation algorithms are: A) `relocate`, `relocate_at`, to operate on single objects and B) `uninitialized_relocate`, `uninitialized_relocate_backward` to operate on ranges of elements. These were added to HPX in a GSoC 2023 Contribution. However, the parallel versions of `hpx::uninitialized_relocate` and `hpx::uninitialized_relocate_backward` cannot handle overlapping ranges properly, as the forward and backward order of the algorithms is not preserved when running in parallel. The contributor is expected to correct the parallelization of these algorithms for overlapping ranges, as well as benchmark, write tests, and evaluate their solution.
+* **Abstract:** HPX [implements](https://github.com/STEllAR-GROUP/hpx/tree/master/libs/core/algorithms/include/hpx/parallel/algorithms) the full set of the [C++ standard algorithms](https://en.cppreference.com/w/cpp/algorithm). This includes algorithms that copy data (e.g. `hpx::copy` copies the elements from a source range to a destination range). Recent proposals (see additional references below) suggest the addition of a new type trait (`std::is_trivially_relocatable`) that defines a new group of types that can benefit from **trivial relocation**. When relocating an object, the **relocation** algorithms will determine if it is valid to reduce the *move-constructor* and *destructor* call to a single `memcpy()`. In that way, relocation improves performance and increases safety. The relocation algorithms are: A) `relocate`, `relocate_at`, to operate on single objects and B) `uninitialized_relocate`, `uninitialized_relocate_backward` to operate on ranges of elements. These were added to HPX in a GSoC 2023 Contribution. However, the parallel versions of `hpx::uninitialized_relocate` and `hpx::uninitialized_relocate_backward` cannot handle overlapping ranges properly, as the forward and backward order of the algorithms is not preserved when running in parallel. The contributor is expected to correct the parallelization of these algorithms for overlapping ranges, as well as benchmark, write tests, and evaluate their solution.
 * **Additional References:** 
     * [P1144 Object relocation in terms of move plus destroy](http://wg21.link/p1144)
     * [C++Now 2019: "Trivially Relocatable"](https://www.youtube.com/watch?v=SGdfPextuAU)
