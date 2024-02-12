@@ -391,8 +391,16 @@ Peridynamics is a reformulation of classical continuum mechanics (e.g., linear e
 * **Mentor:** Noujoud Nader (noujoude.nader *[at]* gmail.com) and Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 * **Project Size:** 350 hour (large project)
 
-[1] NOAA National Centers for Environmental Information (NCEI) (2023) U.S. billion-dollar weather and cli-
-mate disasters. https://www.ncdc.noaa.gov/billions/
+
+### Transformer-based Image-to-Graph Conversion
+* **Abstract:** The process of reconstructing graph representations from medical images, known as Image-to-Graph conversion, is a common task, particularly evident in biomedical imaging for extracting vessel graphs. Here, we propose a novel Machine Learning (ML)-based Image-to-Graph pipeline that emphasizes edge features, which are critical for applications such as blood flow simulation. This pipeline incorporates advanced ML algorithms, including the use of the **Transformer** model, to serve dual purposes: firstly, to objectively extract vascular features from medical images without relying on subjective judgment or requiring extensive user skill; and secondly, to facilitate rigorous model validation. For our model training and validation, we will utilize 3D image datasets of healthy and diseased subjects, including those of the brain and lungs.
+
+* **Difficulty:Medium-Hard
+* **Expected result:Implementation of transformer model for image to graph conversion. 
+* **Knowledge Prerequisite: python, Machine learning basics, tranformers  
+* **Mentor:** Noujoud Nader (noujoude.nader *[at]* gmail.com) and Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
+* **Project Size:** 350 hour (large project)
+
 * * *
 
 ### Project: Template
