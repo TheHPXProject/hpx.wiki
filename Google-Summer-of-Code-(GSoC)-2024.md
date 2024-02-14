@@ -384,7 +384,7 @@ Peridynamics is a reformulation of classical continuum mechanics (e.g., linear e
 
 ## AI Project Ideas 
 These are project ideas that involve AI methodologies in different applications.
- * [Spatio-Temporal Extrapolation with Generative AI: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas](#spatio-temporal-extrapolation-with-generative-AI-Advancing-Storm-Surge-Forecast-Accuracy-through-Bias Correction-in-Unmonitored-Areas)
+ * [Spatio-Temporal Extrapolation with Generative AI: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas](#spatio-temporal-extrapolation-with-generative-aI-advancing-storm-surge-forecast-accuracy-through-bias-correction-in-unmonitored-areas)
  * [Spatio-Temporal Extrapolation with GNN: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas
 ](#spatio-temporal-extrapolation-with-GNN-advancing-storm-surge-forecast-accuracy-through-bias-correction-in-unmonitored-areas)
  * [Transformer-based Image-to-Graph Conversion](#Transformer-based-Image-to-Graph-Conversion)
