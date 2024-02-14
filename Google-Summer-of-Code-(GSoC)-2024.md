@@ -387,7 +387,7 @@ These are project ideas that involve AI methodologies in different applications.
  * [Spatio-Temporal Extrapolation with Generative AI: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas
 ]()
  * [Spatio-Temporal Extrapolation with GNN: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas
-](spatio-temporal-extrapolation-with-GNN:-advancing-storm-surge-forecast-accuracy-through-bias-correction-in-unmonitored-areas)
+](#spatio-temporal-extrapolation-with-GNN-advancing-storm-surge-forecast-accuracy-through-bias-correction-in-unmonitored-areas)
  * [Transformer-based Image-to-Graph Conversion]()
 
 ### Spatio-Temporal Extrapolation with Generative AI: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas
