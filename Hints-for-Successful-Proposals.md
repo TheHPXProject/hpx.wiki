@@ -1,4 +1,4 @@
-Students who will have the best chances to get awarded engage the community - participate on [the mailing list](https://mail.cct.lsu.edu/mailman/listinfo/hpx-users), or the [STE||AR IRC channel (#ste||ar on Libera)](https://web.libera.chat/) - prior to submitting an application, and write good proposals.
+Students who will have the best chances to get awarded engage the community - participate on [the mailing list](https://mail.cct.lsu.edu/mailman/listinfo/hpx-users), or the [STE||AR Discord Server](https://discord.gg/Tn9QuzVjvy) - prior to submitting an application, and write good proposals.
  
 ## Engage the Community
  
