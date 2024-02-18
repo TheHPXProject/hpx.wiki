@@ -10,9 +10,9 @@ This document contains information about the resources available to the develope
 
 ## Communications
 
-HPX is a fast-growing library that is supported by an active development community. Our group relies heavily on three forms of communication: IRC, mailing lists, and tools provided through GitHub.
+HPX is a fast-growing library that is supported by an active development community. Our group relies heavily on three forms of communication: Discord, mailing lists, and tools provided through GitHub.
 
-The fastest and most commonly used method to gain assistance with HPX is to join the [#ste||ar](irc://irc.freenode.net:6667/#ste||ar) IRC channel on Freenode. The group maintains an almost constant presence on the channel (In part due to the global makeup of our collaborators), where you can reach us for questions and discussion about the library. Also, many of our tools are integrated with the channel and can be used from the platform. You can access the conversation logs at [our Discord Server](https://discord.gg/Tn9QuzVjvy).
+The fastest and most commonly used method to gain assistance with HPX is to join the [Discord  Server](https://discord.gg/Tn9QuzVjvy). The group maintains an almost constant presence on the channel (In part due to the global makeup of our collaborators), where you can reach us for questions and discussion about the library. Also, many of our tools are integrated with the channel and can be used from the platform.
 
 To send out announcements, discuss more complex problems, and field general questions, we have set up several mailing lists around HPX 
 development. HPX-Users (hpx-users@stellar-group.org) is a mailing list set up to disseminate announcements, updates, breaking changes to the HPX user community. This list is most commonly used and most useful to new users. Our developer's mailing list, HPX-Devel (hpx-devel@stellar-group.org), focuses on technical discussions about issues, changes, and decisions internal to HPX. The list, however, is open to all of those interested in joining. Finally, our last mailing list is the HPX-Commits (hpx-commits@stellar-group.org) list. This listserv provides an email for all commits to the HPX master branch.
