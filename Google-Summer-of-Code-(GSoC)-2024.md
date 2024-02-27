@@ -44,6 +44,7 @@ These are projects that involve making changes/improvements/extensions to the co
  * [hpxMP: HPX threading system for LLVM OpenMP](#hpxmp-hpx-threading-system-for-llvm-openmp)
  * [Study the performance of Halide applications running on HPX threads](#study-the-performance-of-halide-applications-running-on-hpx-threads)
  * [Bring the HPX distributed algorithms up to date](#bring-the-hpx-distributed-algorithms-up-to-date)
+ * [Rustize HPX!](#rustize-hpx)
  * [Pythonize HPX!](#pythonize-hpx)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
  * [Fix libCDS broken dependency](#fix-libcds-broken-dependency)
@@ -163,6 +164,14 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Knowledge Prerequisite:** C++, CMake, CircleCI, Jenkins
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
 * **Project Size:** 175 hour (medium sized)
+
+### Rustize HPX!
+* **Abstract:** Rust is an increasingly widely adopted language used because of it's performance and apparent safety. Providing performant HPX functionality written in C++ with Rust APIs would facilitate both safety and ease of learning HPX. The student shall design and implement Rust bindings for HPX, exposing all or parts of the HPX functionality with a Rust API. 
+* **Difficulty:** Medium
+* **Expected result:** Demonstrate functioning bindings by implementing small example scripts for different simple use cases
+* **Knowledge Prerequisite:** C++, Rust
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
+* **Project Size:** 350 hour (large project)
 
 ### Pythonize HPX!
 * **Abstract:** Python is a widely adopted language due to its simplicity. Providing performant HPX functionality written in C++ with Pythonic APIs would facilitate both usage and ease of learning HPX. The student shall design and implement Python bindings for HPX, exposing all or parts of the HPX functionality with a 'Pythonic' API. This should be possible as Python has a much more dynamic type system than C++. Using [Boost.Python](http://www.boost.org/doc/libs/1_55_0/libs/python/doc/) and/or [Pybind11](https://pybind11.readthedocs.io/en/stable/) seem to be good choices for this.
