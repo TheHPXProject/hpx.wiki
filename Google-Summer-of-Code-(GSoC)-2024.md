@@ -33,7 +33,6 @@ There are new projects this year, and also ones revamped from previous years (le
 
 ## Core HPX Projects
 These are projects that involve making changes/improvements/extensions to the core HPX library.
- * [Enhancing BLAS for AI with hpxMP Acceleration](#enhancing-blas-for-ai-with-hpxmp-acceleration)
  * [Integrate HPX with the Tracy profiler](#integrate-hpx-with-the-tracy-profiler)
  * [Implement parallel `hpx::uninitialized_relocate_*` algorithms for overlapping ranges](#implement-parallel-hpxuninitialized_relocate_-algorithms-for-overlapping-ranges)
  * [Standardize and Visualize HPX Benchmarks](#standardize-and-visualize-hpx-benchmarks)
@@ -41,7 +40,6 @@ These are projects that involve making changes/improvements/extensions to the co
  * ["Green out" our Continuous Integration tests](#green-out-our-continuous-integration-tests)
  * [Add HPX to Compiler Explorer (godbolt.org)](#add-hpx-to-compiler-explorer-godboltorg)
  * [Port HPX to iOS and Mac (M1 architecture)](#port-hpx-to-ios-and-mac-m1-architecture)
- * [hpxMP: HPX threading system for LLVM OpenMP](#hpxmp-hpx-threading-system-for-llvm-openmp)
  * [Study the performance of Halide applications running on HPX threads](#study-the-performance-of-halide-applications-running-on-hpx-threads)
  * [Bring the HPX distributed algorithms up to date](#bring-the-hpx-distributed-algorithms-up-to-date)
  * [Rustize HPX!](#rustize-hpx)
@@ -55,18 +53,6 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Explicit Visualization of Accelerators for HPX Trace Visualization](#explicit-visualization-of-accelerators-for-hpx-trace-visualization)
  * [Improved Scalability for HPX OTF2 Trace Visualization](#improved-scalability-for-hpx-otf2-trace-visualization)
  * [Multiple File Load in HPX Trace Visualization](#multiple-file-load-in-hpx-trace-visualization)
-
-### Enhancing BLAS for AI with hpxMP Acceleration
-* **Abstract:** hpxMP, an hpx-based OpenMP backend, leverages HPX to accelerate parallel computing through efficient task scheduling and lightweight threading. OpenMP's widespread use accross computing application means that enhancing its efficiency can significantly impact the broader computing ecosystem. This project is dedicated to using hpxMP for the acceleration of Basic Linear Algebra Subprograms (BLAS), which are integral to the performance of countless computational libraries such as Python's NumPy and SciPy. By optimizing BLAS we aim to directly benefit applications that rely on these foundational libraries for complex data analysis and scientific computations. This enhancement is particularly crucial for AI applications, where optimized linear algebra operations can lead to significant improvements in model training and inference speed on CPU based architectures
-* **Additional References:** 
-    * [HPXC](https://github.com/STEllAR-GROUP/hpxc)
-    * [Modified OpenMP (hpxMP)]( https://github.com/STEllAR-GROUP/llvm-project)
-    * [OpenBLAS](https://github.com/OpenMathLib/OpenBLAS)
-* **Difficulty:** Medium
-* **Expected result:** A git fork of an existing BLAS library (suggested OpenBLAS) modified to link against hpxMP instead of OpenMP and properly initialize the HPX runtime. The contributor is also expected to benchmark and evaluate the correctness of their solution.
-* **Knowledge Prerequisite:** C++, Git, CMake
-* **Mentor:** Isidoros Tsaousis-Seiras (tsa.isidoros *[at]* gmail.com) and Panagiotis Syskakis (pansysk75 *[at]* gmail.com)
-* **Project Size:** 175 hour (medium project)
 
 
 ### Integrate HPX with the Tracy profiler
@@ -139,17 +125,10 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
 * **Project Size:** 350 hour (large project)
 
-### hpxMP: HPX threading system for LLVM OpenMP
-* **Abstract:** One of the challenges in adoption of HPX is the performance degradation observed in applications that use OpenMP. This occurs because of the contention between HPX threads and OpenMP's native threading system (i.e., pthread) over available resources. hpxMP aims at resolving this issue by adding support for HPX threads as an alternative to `pthreads` in  [LLVM OpenMP](https://github.com/llvm/llvm-project/tree/main/openmp). This work relies on the [HPXC](https://github.com/STEllAR-GROUP/hpxc), which replicates pthread's API. The initial work on this project is found [here](https://github.com/rtohid/llvm-project/tree/hpxmp). 
-* **Difficulty:** Medium/Hard
-* **Expected result:** Deliver working backend for LLVM 14 or 15.
-* **Knowledge Prerequisite:** C/C++, knowledge on multi-thread programming is a plus
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Rod Tohid (rtohid [at] cct.lsu.edu)
-* **Project Size:** 350 hour (large project)
-
 
 ### Study the performance of Halide applications running on HPX threads. 
 * **Abstract:** [Halide](https://halide-lang.org/) is a programming language designed to facilitate developing high-performance array-based code with regular access to memory on a wide range of modern architectures. Halide also makes it possible to use custom runtimes, such as HPX, in situ of the native runtime. A preliminary [work](https://github.com/STEllAR-GROUP/phylanx_halide/) has shown promising results for the HPX runtime in code generated by Halide. The goal of this project is to investigate the effectiveness of code generated by Halide in libraries that use HPX as a backend. We are notably interested in improving the performance of level 2, and 3 BLAS operations in the [Blaze](https://bitbucket.org/blaze-lib/blaze/src/master/) math library.
+
 
 * **Difficulty:** Medium
 * **Expected result:** Comprehensive performance analysis of Halide code in Blaze and other stencil-like applications.
