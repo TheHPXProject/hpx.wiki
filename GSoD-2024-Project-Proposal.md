@@ -9,7 +9,7 @@ The API exposed by HPX is not only modelled after the interfaces defined by the 
 
 ## About HPX Documentation
 ### Project’s current issues
-HPX is a highly popular project that garners the attention of professionals as well as researchers and students. However, lack of Educational Resources in coordination with the complexity of HPX Library pose several challenges for our users. HPX is a sophisticated library with advanced features, and newcomers may find it challenging to grasp its concepts and best practices. By offering structured educational content, the initiative can simplify the learning curve for utilizing HPX effectively.
+HPX is a highly popular project that garners the attention of professionals as well as researchers and students. However, lack of Educational Resources coupled with the complexity of HPX Library pose several challenges for our users. HPX is a sophisticated library with advanced features, and newcomers may find it challenging to grasp its concepts and best practices. By offering structured educational content, the initiative can simplify the learning curve for utilizing HPX effectively.
 
 We plan to create a pilot open-source educational program offering an array of learning materials, including video tutorials, documentation, and blog posts, to advocate modern and safe programming practices, especially in high-performance computing (HPC) settings. Utilizing HPX library's APIs, the program aims to educate and empower users and developers with safe and modern programming models and practices.
 
