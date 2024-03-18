@@ -37,6 +37,8 @@ As part of out mission at the STE||AR Group (https://stellar-group.org/mission) 
 
 10. HPX in Practice: In this module, we will review open-source libraries and applications that use HPX to familiarize users with the HPX ecosystem.
 
+As this is an extensive list of project ideas, we will consider hiring two technical writers for performing the work. Depending on their expertise and interests, we'll assign tasks accordingly. Our primary focus will be on the first five ideas, prioritizing their execution. The remaining five ideas will serve as stretch goals, offering additional opportunities for exploration and development as resources permit.
+
 We believe the proposed work will benefit both HPX users and the HPC community in general. We will cover core ideas in high-performance computing and use the HPX API to demonstrate these concepts. By presenting the materials in video and blog post formats, we plan to accommodate different learning styles and preferences, ensuring that users can engage with the content in the most effective way for them. In short, we aim to empower developers, researchers, and students with the knowledge and skills necessary to leverage HPX in their HPC applications.
 
 ### Measuring our project’s success
@@ -64,9 +66,12 @@ The project itself will take approximately six months to complete. Once the tech
 
 | Item                                        | Amount | Running Total | Notes                           |
 |---------------------------------------------|--------|---------------|---------------------------------|
-| Technical writer restructures documentation | 5000   | 5000          |                                 | 
-| Swag for volunteer proof-reading            | 500    | 6000          | 2 volunteer stipends x 500 each |
-| TOTAL                                       |        | 6000          |                                 |
+| Technical writer restructures documentation | 10000  | 10000         | 2 writers x 5000 each or        |
+|                                             |        |               | 1 writer x 10000                |
+|                                             |        |               |                                 |
+| Swag for volunteer proof-reading            | 500    | 11000         | 2 volunteer stipends x 500 each |
+|                                             |        |               |                                 |
+| TOTAL                                       |        | 11000         |                                 |
 
 ## Additional information
 ### Previous experience with technical writers or documentation 
