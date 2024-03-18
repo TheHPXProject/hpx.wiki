@@ -64,14 +64,11 @@ The project itself will take approximately six months to complete. Once the tech
 
 ## Project budget
 
-| Item                                        | Amount | Running Total | Notes                           |
-|---------------------------------------------|--------|---------------|---------------------------------|
-| Technical writer restructures documentation | 10000  | 10000         | 2 writers x 5000 each or        |
-|                                             |        |               | 1 writer x 10000                |
-|                                             |        |               |                                 |
-| Swag for volunteer proof-reading            | 500    | 11000         | 2 volunteer stipends x 500 each |
-|                                             |        |               |                                 |
-| TOTAL                                       |        | 11000         |                                 |
+| Item                                        | Amount | Running Total | Notes                                        |
+|---------------------------------------------|--------|---------------|----------------------------------------------|
+| Technical writer restructures documentation | 10000  | 10000         | 2 writers x 5000 each or 1 writer x 10000    |
+| Swag for volunteer proof-reading            | 500    | 11000         | 2 volunteer stipends x 500 each              |
+| TOTAL                                       |        | 11000         |                                              |
 
 ## Additional information
 ### Previous experience with technical writers or documentation 
