@@ -40,24 +40,3 @@ As part of out mission at the STE||AR Group (https://stellar-group.org/mission) 
 As this is an extensive list of project ideas, we will consider hiring two technical writers for performing the work. Depending on their expertise and interests, we'll assign tasks accordingly. Our primary focus will be on the first five ideas, prioritizing their execution. The remaining five ideas will serve as stretch goals, offering additional opportunities for exploration and development as resources permit.
 
 We believe the proposed work will benefit both HPX users and the HPC community in general. We will cover core ideas in high-performance computing and use the HPX API to demonstrate these concepts. By presenting the materials in video and blog post formats, we plan to accommodate different learning styles and preferences, ensuring that users can engage with the content in the most effective way for them. In short, we aim to empower developers, researchers, and students with the knowledge and skills necessary to leverage HPX in their HPC applications.
-
-### Measuring our project’s success
-Last year HPX received an average of 15 pull requests per month to add or update code or documentation. The majority of these pull requests are from previous contributors. We believe that this education initiative will result in more pull requests from new contributors. Since many of our active contributors began either by GSoD or GSoC, we appreciate the initiative of GSoD to support Open Source projects and we believe this is a great opportunity for our project to get bigger. 
-
-We will use a survey method (Q&A) to ask users and contributors how they feel about the updates of the documentation. Since the GSoC period is overlapping with the anticipated GSoD project time, we believe this is a great opportunity to evaluate how fast people will familiarize themselves with HPX before and after the documentation changes.
-
-We would consider the project successful if after publication of the new documentation:
-* More than 80% of the people participating in the survey declared to be happy with the updates.
-* We see a slight increase in the Pull Requests, which will mean that people understand faster how to use and develop features of HPX.
-* We see newcomers being able to familiarize themselves with HPX without explicit guidance from a previous member.
-* Members of the group find it easier to use new features or/and have a clear guideline on how to structure new content of and where to place it. 
-
-### Timeline
-The project itself will take approximately six months to complete. Once the tech writer is hired, we'll spend a month on tech writer orientation, then move onto the development of documentation depending on the projects chosen by the technical writer. An example-timeline is provided below.
-
-| Dates               | Action Items              |
-|---------------------|---------------------------|
-| May                 | Orientation               |
-| June - August       | Create video tutorials    |
-| September - October | Create documentation      |
-| November            | Project completion        |
