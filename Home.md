@@ -4,6 +4,7 @@
 * [[Improvement of the HPX core runtime]]
 * [[How to Get Involved in Developing HPX]]
 * [[How to Report Bugs in HPX]]
+* [[Application to join HPFS]]
 * [[Known issues in HPX V1.0.0]]
 * [[HPX continuous integration build configurations]]
 * How to run HPX on various Cluster environments
