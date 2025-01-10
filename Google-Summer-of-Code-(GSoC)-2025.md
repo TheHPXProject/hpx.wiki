@@ -292,7 +292,7 @@ We are looking to fund work on a number of different kinds of proposals (for mor
 * Multiple competing proposals for the same project
 
 ### Implement Your Favorite Parcelport Backend
-* **Abstract:** The HPX runtime system uses a module called Parcelport to deliver packages over the network. An efficient implementation of this layer is indispensable and we are searching for new backend implementations based on [CCI](https://github.com/CCI/cci), [ucx](https://github.com/openucx/ucx "Unified Communication X") or [libfabric](https://github.com/ofiwg/libfabric "Open Fabric Interfaces"). These mentioned abstractions over various network transport layers offer the ability to do fast, one-sided RDMA transfers. The purpose of
+* **Abstract:** The HPX runtime system uses a module called Parcelport to deliver packages over the network. An efficient implementation of this layer is indispensable and we are searching for new backend implementations based on [CCI](https://github.com/CCI/cci), [ucx](https://github.com/openucx/ucx "Unified Communication X"), [libfabric](https://github.com/ofiwg/libfabric "Open Fabric Interfaces"), or [GASNet](https://gasnet.lbl.gov). These mentioned abstractions over various network transport layers offer the ability to do fast, one-sided RDMA transfers. The purpose of
 this project is to explore one of these and implement a parcelport using it.
 * **Difficulty:** Medium-Hard
 * **Expected result:** A proof of concept for a chosen backend implementation with performance results
