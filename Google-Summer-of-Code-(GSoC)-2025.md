@@ -361,6 +361,40 @@ Peridynamics is a reformulation of classical continuum mechanics (e.g., linear e
 
 [2] [https://arxiv.org/abs/2102.03819](https://arxiv.org/abs/2102.03819)
 
+### Port the GAP Benchmark Suite to HPX
+
+* **Abstract:**
+
+GAP [1] provides a benchmark suite for the following graph algorithms:
+
+* **Breadth-First Search (BFS)** - direction optimizing
+* **Single-Source Shortest Paths (SSSP)** - delta stepping
+* **PageRank (PR)** - iterative method in pull direction, Gauss-Seidel & Jacobi
+* **Connected Components (CC)** - Afforest & Shiloach-Vishkin
+* **Betweenness Centrality (BC)** - Brandes
+* **Triangle Counting (TC)** - order invariant with possible degree relabelling
+
+This project requires modifying the existing benchmark suite to use HPX's data parallelism and asynchrony capabilities. This project serves as a stepping stone to a distributed implementation. After GSoC, we intend to write a workshop paper based on this project's efforts and possibly present it at a computer science conference.
+
+* **Difficulty:** Easy-Medium
+* **Expected result:** Provide an HPX implementation of the existing shared memory code
+* **Knowledge Prerequisite:** C++
+* **Mentor:** Chris Taylor
+
+[1] [http://gap.cs.berkeley.edu/benchmark.html](http://gap.cs.berkeley.edu/benchmark.html)
+
+[2] [https://github.com/sbeamer/gapbs](https://github.com/sbeamer/gapbs)
+
+### HPX backend for OpenMPI
+
+* **Abstract:**
+
+This project requires modifying the existing OpenMPI implementation to include HPX support. This project will improve distributed HPX application performance. After GSoC, we intend to write a workshop paper based on this project's efforts and possibly present it at a computer science conference.
+
+* **Difficulty:** Medium
+* **Expected result:** HPX integration with OpenMPI
+* **Knowledge Prerequisite:** C/C++
+* **Mentor:** Chris Taylor
 
 ### Bug Hunter
 * **Abstract:** In addition to our extensive ideas list, several active tickets are listed in our [issue tracker](https://github.com/STEllAR-GROUP/hpx/issues) which are worth tackling as a separate project. Feel free to talk to us if you find something interesting. A prospective student should pick at least one ticket with medium to hard difficulty and discuss how to resolve it.
