@@ -34,6 +34,7 @@ There are new projects this year, and also ones revamped from previous years (le
 
 ## Core HPX Projects
 These are projects that involve making changes/improvements/extensions to the core HPX library.
+ * [Implement `hpx::system_scheduler` as described in P2079 (System Execution Context)](#implement-hpxsystem_scheduler-as-described-in-p2079-system-execution-context)
  * [Integrate HPX with the Tracy profiler](#integrate-hpx-with-the-tracy-profiler)
  * [Implement parallel `hpx::uninitialized_relocate_*` algorithms for overlapping ranges](#implement-parallel-hpxuninitialized_relocate_-algorithms-for-overlapping-ranges)
  * [Standardize and Visualize HPX Benchmarks](#standardize-and-visualize-hpx-benchmarks)
@@ -55,6 +56,18 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Improved Scalability for HPX OTF2 Trace Visualization](#improved-scalability-for-hpx-otf2-trace-visualization)
  * [Multiple File Load in HPX Trace Visualization](#multiple-file-load-in-hpx-trace-visualization)
 
+
+### Implement `hpx::system_scheduler` as described in P2079 (System Execution Context)
+* **Abstract:** C++26 Has evolved to include a modern API for parallelism and task scheduling ([P2300](wg21.link/p2300)). HPX implements the proposed interface, as well as multiple schedulers. Proposal ([P2079](wg21.link/p2079)) proposes a generic scheduler to OS-provided threads. `hpx::system_scheduler` is the HPX analogue that maps to `hpx::threads` instead, and an excellent way to expose an HPX scheduler with a Sender/Receiver interface.
+
+* **Additional References:** 
+	- [Proposal P2300](wg21.link/p2300)
+	- [Proposal P2079](wg21.link/p2079)
+* **Difficulty:** Medium/Advanced
+* **Expected result:** Implement `system_scheduler` as described in [P2079](wg21.link/p2079).
+* **Knowledge Prerequisite:** C++, Git, Concurrency
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Isidoros Tsaousis-Seiras (tsa.isidoros [at]  gmail.com)
+* **Project Size:** 350 hour (large project)
 
 ### Integrate HPX with the Tracy profiler
 * **Abstract:** HPX is already integrated with the [Intel VTune](https://www.intel.com/content/www/us/en/developer/tools/oneapi/vtune-profiler-download.html) and [APEX](https://uo-oaciss.github.io/apex/) profilers. Adding support for using Tracy to HPX will extend the available set of introspective and embedded profiling tools for HPX applications. The integration would include annotating key functions, mutexes, thread scheduling, etc. The work would also require implementing a CMake based build system integration to simplify using Tracy with HPX and its applications.
