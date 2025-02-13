@@ -36,6 +36,7 @@ There are new projects this year, and also ones revamped from previous years (le
 These are projects that involve making changes/improvements/extensions to the core HPX library.
  * [Implement `hpx::system_scheduler` as described in P2079 (System Execution Context)](#implement-hpxsystem_scheduler-as-described-in-p2079-system-execution-context)
  * [Integrate HPX with the Tracy profiler](#integrate-hpx-with-the-tracy-profiler)
+ * [Use C++26 reflection for HPX serialization](#use-c26-reflection-for-hpx-serialization)
  * [Implement parallel `hpx::uninitialized_relocate_*` algorithms for overlapping ranges](#implement-parallel-hpxuninitialized_relocate_-algorithms-for-overlapping-ranges)
  * [Standardize and Visualize HPX Benchmarks](#standardize-and-visualize-hpx-benchmarks)
  * [Async I/O using Coroutines and S/R](#async-io-using-coroutines-and-sr)
@@ -75,6 +76,16 @@ These are projects that involve making changes/improvements/extensions to the co
     * [Tracy](https://github.com/wolfpld/tracy)
 * **Difficulty:** Medium/Advanced
 * **Expected result:** Integrate the Tracy profiler with HPX.
+* **Knowledge Prerequisite:** C++, Git, CMake
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
+* **Project Size:** 350 hour (large project)
+
+### Use C++26 reflection for HPX serialization
+* **Abstract:** HPX has already a serialization framework that allows to turn any C++ object into a byte stream for transmission over the network. Obviously this framework can turn a byte stream back into the correspnding C++ object instance. The current implementation of serialization n the general case relies on the user providing intrusive serialization functionality to the types that have to be sent over the wire. With C++26 reflection becoming available, we should add support for serializing arbitrary type (including lambdas with captures) that relies on using these new language facilities.
+* **Additional References:** 
+    * [C++ 26 Reflecton](http://wg21.link/P2996)
+* **Difficulty:** Medium/Advanced
+* **Expected result:** Arbitrary C++ types can be serialized.
 * **Knowledge Prerequisite:** C++, Git, CMake
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 * **Project Size:** 350 hour (large project)
