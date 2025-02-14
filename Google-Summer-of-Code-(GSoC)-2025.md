@@ -34,6 +34,7 @@ There are new projects this year, and also ones revamped from previous years (le
 
 ## Core HPX Projects
 These are projects that involve making changes/improvements/extensions to the core HPX library.
+ * [Implement the `make_receiver_for` optimization for HPX Senders](#implement-the-make_receiver_for-optimization-for-hpx-senders)
  * [Implement `hpx::system_scheduler` as described in P2079 (System Execution Context)](#implement-hpxsystem_scheduler-as-described-in-p2079-system-execution-context)
  * [Integrate HPX with the Tracy profiler](#integrate-hpx-with-the-tracy-profiler)
  * [Use C++26 reflection for HPX serialization](#use-c26-reflection-for-hpx-serialization)
@@ -57,6 +58,17 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Improved Scalability for HPX OTF2 Trace Visualization](#improved-scalability-for-hpx-otf2-trace-visualization)
  * [Multiple File Load in HPX Trace Visualization](#multiple-file-load-in-hpx-trace-visualization)
 
+### Implement the `make_receiver_for` optimization for HPX Senders
+* **Abstract:** The Senders/Receivers ([P2300](wg21.link/P2300)) framework is constantly evolving to become more optimized and user-friendly. One of the papers accelerating this evolution is [P3425](wg21.link/p3425) It proposes that since chained operations have a known byte-size and are stacked contiguously in memory, we can avoid holding pointers to each of them, and we can calculate their addresses on the fly based on the offsets. This presents a massive object size reduction and also aids the compiler in optimizing the code. HPX's senders would greatly benefit from implementing the proposed interface to support this feature.
+
+* **Additional References:** 
+	- [Proposal P2300](wg21.link/p2300)
+	- [Proposal P3425](wg21.link/p3425)
+* **Difficulty:** Medium/Advanced
+* **Expected result:** Implement the `make_receiver_for` interface for `hpx::bulk` as described in [P3425](wg21.link/p3425).
+* **Knowledge Prerequisite:** C++, Git, Concurrency
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Isidoros Tsaousis-Seiras (tsa.isidoros [at]  gmail.com)
+* **Project Size:** 175 hour (medium project)
 
 ### Implement `hpx::system_scheduler` as described in P2079 (System Execution Context)
 * **Abstract:** C++26 Has evolved to include a modern API for parallelism and task scheduling ([P2300](wg21.link/p2300)). HPX implements the proposed interface, as well as multiple schedulers. Proposal ([P2079](wg21.link/p2079)) proposes a generic scheduler to OS-provided threads. `hpx::system_scheduler` is the HPX analogue that maps to `hpx::threads` instead, and an excellent way to expose an HPX scheduler with a Sender/Receiver interface.
