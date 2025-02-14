@@ -34,6 +34,7 @@ There are new projects this year, and also ones revamped from previous years (le
 
 ## Core HPX Projects
 These are projects that involve making changes/improvements/extensions to the core HPX library.
+ * [Integrate HPX algorithms with Nvidia CCCL (Thrust)](#integrate-hpx-algorithms-with-nvidia-cccl-thrust)
  * [Expose HPX using C++ Modules](#expose-hpx-using-c-modules)
  * [Implement the `make_receiver_for` optimization for HPX Senders](#implement-the-make_receiver_for-optimization-for-hpx-senders)
  * [Implement `hpx::system_scheduler` as described in P2079 (System Execution Context)](#implement-hpxsystem_scheduler-as-described-in-p2079-system-execution-context)
@@ -52,6 +53,16 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Improved Scalability for HPX OTF2 Trace Visualization](#improved-scalability-for-hpx-otf2-trace-visualization)
  * [Multiple File Load in HPX Trace Visualization](#multiple-file-load-in-hpx-trace-visualization)
 
+
+### Integrate HPX algorithms with Nvidia CCCL (Thrust)
+* **Abstract:** Nvidia provides C++ abstractions for CUDA developers in their [CUDA Core Compute Libraries (CCCL)](https://github.com/NVIDIA/cccl). Specifically, Thrust implements C++ parallel algorithms that match those in the C++ Standard. Integrating Thrust with HPX would allow calling GPU Thrust algorithms through HPX parallel algorithms API, perhaps even taking advantage of HPX facilities for asynchronous execution (e.g. futures).
+* **Difficulty:** Medium/Advanced
+* **Expected result:** Integrate Thrust with the HPX algorithms API
+* **Knowledge Prerequisite:** C++, Git
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Panagiotis Syskakis (pansysk75 [at] gmail.com)
+* **Project Size:** 350 hour (large project)
+
+
 ### Expose HPX using C++ Modules
 * **Abstract:** [Modules](https://en.cppreference.com/w/cpp/language/modules) were introduced in C++20 as an alternative to header files for sharing declarations and definitions across translation units. C++ Modules can improve compilation times and code isolation. There are several differences when using C++ Modules, mainly they cannot export macros, and declarations have to be explicitly exported using the `export` keyword. We are interested in exposing HPX using C++ Modules (in addition to header files). 
 * **Additional References:** 
@@ -59,7 +70,8 @@ Rubén Pérez on bringing C++ Modules to the Boost library: [Part 1](https://ana
 * **Difficulty:** Medium/Advanced
 * **Expected result:** Make HPX available to users through C++ Modules
 * **Knowledge Prerequisite:** C++, Git
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Panagiotis Syskakis (pansysk75 [at] gmail.com)
+* **Project Size:** 350 hour (large project)
 
 ### Implement the `make_receiver_for` optimization for HPX Senders
 * **Abstract:** The Senders/Receivers ([P2300](wg21.link/P2300)) framework is constantly evolving to become more optimized and user-friendly. One of the papers accelerating this evolution is [P3425](wg21.link/p3425) It proposes that since chained operations have a known byte-size and are stacked contiguously in memory, we can avoid holding pointers to each of them, and we can calculate their addresses on the fly based on the offsets. This presents a massive object size reduction and also aids the compiler in optimizing the code. HPX's senders would greatly benefit from implementing the proposed interface to support this feature.
