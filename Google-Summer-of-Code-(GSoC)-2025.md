@@ -39,21 +39,14 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Integrate HPX with the Tracy profiler](#integrate-hpx-with-the-tracy-profiler)
  * [Use C++26 reflection for HPX serialization](#use-c26-reflection-for-hpx-serialization)
  * [Implement parallel `hpx::uninitialized_relocate_*` algorithms for overlapping ranges](#implement-parallel-hpxuninitialized_relocate_-algorithms-for-overlapping-ranges)
- * [Standardize and Visualize HPX Benchmarks](#standardize-and-visualize-hpx-benchmarks)
  * [Async I/O using Coroutines and S/R](#async-io-using-coroutines-and-sr)
  * ["Green out" our Continuous Integration tests](#green-out-our-continuous-integration-tests)
- * [Add HPX to Compiler Explorer (godbolt.org)](#add-hpx-to-compiler-explorer-godboltorg)
  * [Port HPX to iOS and Mac (M1 architecture)](#port-hpx-to-ios-and-mac-m1-architecture)
  * [Study the performance of Halide applications running on HPX threads](#study-the-performance-of-halide-applications-running-on-hpx-threads)
  * [Bring the HPX distributed algorithms up to date](#bring-the-hpx-distributed-algorithms-up-to-date)
- * [Rustize HPX!](#rustize-hpx)
- * [Pythonize HPX!](#pythonize-hpx)
- * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
  * [Fix libCDS broken dependency](#fix-libcds-broken-dependency)
- * [Conflict (range-based) Locks](#conflict-range-based-locks)
  * [(Re-)Implement executor API on top of sender/receiver infrastructure](#re-implement-executor-api-on-top-of-senderreceiver-infrastructure)
  * [Update Build System to automatically fetch HPX dependencies when not available](#update-build-system-to-automatically-fetch-hpx-dependencies-when-not-available)
- * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [Explicit Visualization of Accelerators for HPX Trace Visualization](#explicit-visualization-of-accelerators-for-hpx-trace-visualization)
  * [Improved Scalability for HPX OTF2 Trace Visualization](#improved-scalability-for-hpx-otf2-trace-visualization)
  * [Multiple File Load in HPX Trace Visualization](#multiple-file-load-in-hpx-trace-visualization)
@@ -93,7 +86,7 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Project Size:** 350 hour (large project)
 
 ### Use C++26 reflection for HPX serialization
-* **Abstract:** HPX has already a serialization framework that allows to turn any C++ object into a byte stream for transmission over the network. Obviously this framework can turn a byte stream back into the correspnding C++ object instance. The current implementation of serialization n the general case relies on the user providing intrusive serialization functionality to the types that have to be sent over the wire. With C++26 reflection becoming available, we should add support for serializing arbitrary type (including lambdas with captures) that relies on using these new language facilities.
+* **Abstract:** HPX has already a serialization framework that allows to turn any C++ object into a byte stream for transmission over the network. Obviously this framework can turn a byte stream back into the corresponding C++ object instance. The current implementation of serialization n the general case relies on the user providing intrusive serialization functionality to the types that have to be sent over the wire. With C++26 reflection becoming available, we should add support for serializing arbitrary type (including lambdas with captures) that relies on using these new language facilities.
 * **Additional References:** 
     * [C++ 26 Reflecton](http://wg21.link/P2996)
 * **Difficulty:** Medium/Advanced
@@ -115,18 +108,6 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Isidoros Tsaousis-Seiras (tsa.isidoros *[at]* gmail.com)
 * **Project Size:** 175 hour (Medium/Advanced project)
 
-### Standardize and Visualize HPX Benchmarks
-* **Abstract:** HPX, as a high-performance computing framework, includes various benchmarks to measure the performance of its algorithms and runtime system. However, these benchmarks lack a standardized format and a comprehensive visualization tool that can help in analyzing performance trends over time and across different computing environments. This project aims to standardize the benchmark formats within HPX using third party benchmarking tools (recommendations below) and develop a visualization tool that can display benchmark results in an intuitive manner. The tool will used in conjunction with CI/CD to track and display performance regressions or improvements, and provide insights into the scalability and efficiency of new components.
-* **Additional References:** 
-    * Recommended Benchmarking Frameworks: [Google Benchmark](https://github.com/google/benchmark), [Nanobench](https://nanobench.ankerl.com/)
-    * [Nanobench in HPX](https://github.com/STEllAR-GROUP/hpx/pull/6357)
-    * [Google Benchmark in HPX](https://github.com/SAtacker/hpx-template)
-* **Difficulty:** Medium/Advanced
-* **Expected result:** 1) A unified format for HPX benchmarking using chosen benchmarking framework. 2) Automating the installation of the chosen benchmarking framework in the HPX build system. 3) A visualization tool (suggestion: a python script) to display the results.
-* **Knowledge Prerequisite:** C++, Git, Python or plotting framework of your choice
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Isidoros Tsaousis-Seiras (tsa.isidoros *[at]* gmail.com).
-* **Project Size:** 350 hour (Advanced project)
-
 ### Async I/O using Coroutines and S/R
 * **Abstract:** Coroutines along with S/R make a really good use case for async I/O [Ref 1](https://db.in.tum.de/~fent/papers/coroutines.pdf?lang=en). Using the recently added HPX S/R facilities to develop an interface for a relatively faster I/O example would be the goal of this project. Additionally for Linux based platforms with [`io_uring`](https://unixism.net/loti/what_is_io_uring.html) support can have even more performance benefits.
 * **Additional References:** 
@@ -139,20 +120,12 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Project Size:** 175 hour (Easy/Medium project)
 
 ### "Green out" our Continuous Integration tests
-* **Abstract:** There are tests in our Continuous Integration (CI) that are currently failing. These are mainly under our tests.regressions, tests.segmented_algorithms targets, performance tests and certain new compilers tests (clang-13/14, gcc-12). One can see all the tests that are failing if they randomely select an open PR and scroll down to check the list items indicated with a red 'X'. Fixing those tests would include a wide range of bug hunting tasks and creativity from the student side in order to reproduce them locally until they figure out and fix the errors. 
+* **Abstract:** There are tests in our Continuous Integration (CI) that are currently failing. These are mainly under our tests.regressions, tests.segmented_algorithms targets, performance tests and certain new compilers tests (clang-13/14, gcc-12). One can see all the tests that are failing if they randomly select an open PR and scroll down to check the list items indicated with a red 'X'. Fixing those tests would include a wide range of bug hunting tasks and creativity from the student side in order to reproduce them locally until they figure out and fix the errors. 
 * **Difficulty:** Easy/Medium
 * **Expected result:** All tests in our CI pass (are green).
 * **Knowledge Prerequisite:** C++, CMake, slurm
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
 * **Project Size:** 175 hour (Easy/Medium project)
-
-### Add HPX to Compiler Explorer (godbolt.org)
-* **Abstract:** Compiler Explorer [https://godbolt.org/](https://godbolt.org/) is a widely popular web based application which provides easy access to multiple C++ compilers and environments allowing their users to write, test and share anything from small C++ scripts to large CMake-based projects quickly. Given its versatility we thought that it would be a convenient for HPX to have an integration with Compiler Explorer in some way. A preliminary idea is that we will maintain our own fork of Compiler Explorer (which is open source) and experiment with the HPX integration locally before making the integration public through a Pull Request to Compiler Explorer. The result could even be constrained to an environment somewhat similar to Compiler Explorer just for HPX where prospective users would experiment with quick HPX scripts before downloading, building and running the whole library.
-* **Difficulty:** Medium/Hard
-* **Expected result:** Develop a fork of Compiler Explorer (or application with similar basis) where HPX is integrated and available for quick testing and scripting.
-* **Knowledge Prerequisite:** C++, CMake, Compilers, Node.js
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
-* **Project Size:** 175 (Medium project)
 
 ### Port HPX to iOS and Mac (M1 architecture)
 * **Abstract:** HPX has already proven to run efficiently on ARM-based systems. This has been demonstrated with an [application written for Android tablet devices](https://www.youtube.com/watch?v=IwCJpzMi1jc "VanDouken Demo: Using Supercomputer Tech to Animate Paintings"). A port to handheld devices running with iOS would be the next logical step! On top of that since the new Apple M1 ARM-based processors have proven to be very efficient the student should consider providing an HPX version for this architecture as well. To run HPX efficiently on there, we need to adapt our build system to be able to cross-compile for iOS and Mac and add a code to interface with the iOS GUI and other system services. A preexisting Mac support infrastructure exists but the student will need to adapt and update it to current releases.
@@ -180,6 +153,112 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Knowledge Prerequisite:** C++, CMake, CircleCI, Jenkins
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
 * **Project Size:** 175 hour (medium sized)
+
+### Fix libCDS broken dependency
+* **Abstract:** [libCDS](https://github.com/khizmax/libcds) is a Concurrent Data Structures library which provides containers that alleviate the user from taking care of synchronization. HPX provides an [integration](https://github.com/STEllAR-GROUP/hpx/blob/99a4b007f49b60809203cac9555a960cde440ef8/CMakeLists.txt#L940-L964) with libCDS which is currently broken. We are looking for a prospective developer that will bring that libCDS up to date with the current version of HPX and provide testing and benchmarking with the contemporary results.
+* **Difficulty:** Easy
+* **Expected result:** libCDS current version full integration with the latest HPX.
+* **Knowledge Prerequisite:** CMake, Data Parallelism, C++.
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
+* **Project Size:** 350 hour (large project)
+
+### (Re-)Implement executor API on top of sender/receiver infrastructure
+* **Abstract:** [P2300](https://wg21.link/p2300) will most likely be accepted for C++26. Our executor API (customization points) currently dispatch to an executor interface defined by wg21.link/p0443R3. All HPX facilities related to scheduling tasks (algorithms, future, dataflow, async, etc.) rely on the executor customization points to perform their operations. Although [major steps](https://github.com/STEllAR-GROUP/hpx/pull/5758) have been taken for the integration of the executors proposal to HPX there is still many facilities that need to be implemented. The project can be correlated with the [Coroutine-like interface project](#coroutine-like-interface) project and the P2300 proposed [awaitables](wg21.link/p2300).
+* **Difficulty:** Medium
+* **Expected result:** The result should be functioning executor customization points built upon senders/receivers.
+* **Knowledge Prerequisite:** Parallel algorithms.
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
+* See [issue #5219 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/5219) and the corresponding [Pull Request](https://github.com/STEllAR-GROUP/hpx/pull/5758) that's on the works already.
+* **Project Size:** 350 hour (large project)
+
+### Coroutine-like Interface
+* **Abstract:** HPX is an excellent runtime system for doing task-based parallelism. In its current form, however, the results of tasks can only be expressed in terms of returning from a function. However, there are scenarios where this is not sufficient. One example would be lazy ranges of integers (for example, Fibonacci, 0 to n, etc.). For those, a generator/yield construct would be perfect (more on [coroutines](https://en.cppreference.com/w/cpp/language/coroutines))! Additionally, an option would be to rely on top of the <b>senders/receivers</b> [proposed](http://wg21.link/p2300) facilities, a completely new interface for execution in standard C++ that may (or not) revolutionize the way we implement concurrency.
+* **Difficulty:** Medium
+* **Expected result:** Implement yield and demonstrate on at least one example
+* **Knowledge Prerequisite:** C++
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
+* **Project Size:** 350 hour (large project)
+
+### Update Build System to automatically fetch HPX dependencies when not available
+* **Abstract:** HPX currently [depends on three libraries](https://hpx-docs.stellar-group.org/branches/master/html/manual/building_hpx.html#software-and-libraries). Although our build system supports a CMake [flag](https://hpx-docs.stellar-group.org/branches/master/html/manual/building_hpx.html#cmdoption-arg-HPX_WITH_FETCH_ASIO-BOOL) to fetch and use a default Asio version, there are no analogous options for Boost and HWLOC. Adding these options would make building HPX easier and would attract more prospective users. The idea is to fetch and install these dependencies with HPX if the user does not have them installed. Further improvements and automation on the build system may be proposed. Updates to the HPX documentation wrt build changes are expected. Feel free to check on the related issues  [#3440](https://github.com/STEllAR-GROUP/hpx/issues/3440), [#5728](https://github.com/STEllAR-GROUP/hpx/issues/5728).
+* **Difficulty:** Medium
+* **Expected result:** Provide a renewed user-friendly build system environment.
+* **Knowledge Prerequisite:** CMake
+* **Mentor:** Nikunj Gupta (nikunj *[at]* illinois.edu), Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
+* **Project Size:**  175 hour (medium sized)
+
+### Explicit Visualization of Accelerators for HPX Trace Visualization
+* **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. Presently, there is no differentiation between tasks executed on an accelerator versus other hardware. This project requires (1) investigation regarding what data can be collected about accelerators through HPX and APEX, and (2) design and implementation of how accelerator data is implemented in [Traveler](https://github.com/hdc-arizona/traveler-integrated). Collection will require C++, while the Traveler alterations will also require Python (backend) and Javascript (frontend).  
+* **Difficulty:** Medium-Hard
+* **Expected result:** Traveler trace visualization includes query support and visual indicators of data regarding accelerators.
+* **Knowledge Prerequisite:** C++, Python, Javascript.
+* **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
+* **Project Size:** Could be 175 hour (medium sized) or 350 hour (large sized) depending on proposal
+
+### Improved Scalability for HPX OTF2 Trace Visualization
+* **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines in [Traveler](https://github.com/hdc-arizona/traveler-integrated). The present implementation reads the entirety of the trace file before generating the visualization using one of the older APIs to do so. However, the OTF2 interface has support for partial reading of the file and a parallel backend. This project would modify the Gantt chart backend (C++/Python) to utilize these features, thus supporting larger files. The project could also modify the front end to use WebGL (Javascript) when the number of data items is large.
+* **Difficulty:** Medium-Hard
+* **Expected result:** Files that require more memory than on a single machine can be run from that machine. The time from program-start to visualization is decreased due to the use of large file features.
+* **Knowledge Prerequisite:** C++, Python, Javascript.
+* **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
+* **Project Size:** 175 hour (medium sized)
+
+### Multiple File Load in HPX Trace Visualization
+* **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. We want to load multiple of these files at the same time and align the views between the like-charts for comparison in [Traveler](https://github.com/hdc-arizona/traveler-integrated). Traveler alterations will also require Python (backend) and Javascript (frontend).  
+* **Difficulty:** Medium-Hard
+* **Expected result:** Traveler trace visualization can open multiple files and arranges views so performance can be compared across files.
+* **Knowledge Prerequisite:** Python, Javascript.
+* **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
+* **Project Size:** Could be 175 hour (medium sized)
+
+## Past Year Projects
+These are projects that were worked on in previous years of Google Summer of Code, but still have not been fully resolved. Contributors interested in learning more are encouraged to reach out for further details on these projects.
+ * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
+ * [Add HPX to Compiler Explorer (godbolt.org)](#add-hpx-to-compiler-explorer-godboltorg)
+ * [Conflict (range-based) Locks](#conflict-range-based-locks)
+ * [Standardize and Visualize HPX Benchmarks](#standardize-and-visualize-hpx-benchmarks)
+ * [Rustize HPX!](#rustize-hpx)
+ * [Pythonize HPX!](#pythonize-hpx)
+ * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
+
+### Add Vectorization to `par_unseq` Implementations of Parallel Algorithms
+* **Abstract:** Our parallel algorithms currently don't support the [`par_unseq` execution policy](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.parallel.execution.par_unseq).
+  This project is centered around the idea to implement this execution policy for at least some of the existing algorithms (such as `for_each` and similar).
+* **Difficulty:** Medium/Hard
+* **Expected result:** The result should be functioning parallel algorithms when used with the
+  `par_unseq` execution policy. The loop body should end up being vectorized.
+* **Knowledge Prerequisite:** Vectorization, parallel algorithms.
+* **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Srinivas Yadav (vasu.srinivasvasu.14 *[at]* gmail.com), Nikunj Gupta (nikunj *[at]* illinois.edu), Giannis Gonidelis (gonidelis *[at]* hotmail.com)
+* See [issue #2271 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2271)
+* **Project Size:** 350 hour (large project)
+
+### Add HPX to Compiler Explorer (godbolt.org)
+* **Abstract:** Compiler Explorer [https://godbolt.org/](https://godbolt.org/) is a widely popular web based application which provides easy access to multiple C++ compilers and environments allowing their users to write, test and share anything from small C++ scripts to large CMake-based projects quickly. Given its versatility we thought that it would be a convenient for HPX to have an integration with Compiler Explorer in some way. A preliminary idea is that we will maintain our own fork of Compiler Explorer (which is open source) and experiment with the HPX integration locally before making the integration public through a Pull Request to Compiler Explorer. The result could even be constrained to an environment somewhat similar to Compiler Explorer just for HPX where prospective users would experiment with quick HPX scripts before downloading, building and running the whole library.
+* **Difficulty:** Medium/Hard
+* **Expected result:** Develop a fork of Compiler Explorer (or application with similar basis) where HPX is integrated and available for quick testing and scripting.
+* **Knowledge Prerequisite:** C++, CMake, Compilers, Node.js
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
+* **Project Size:** 175 (Medium project)
+
+### Conflict (Range-Based) Locks
+* **Abstract:** Some multi-threaded algorithms may require resources that must be held using a lock, but the locking mechanism may be range-based rather than absolute. Consider a large array of `N` items where a task requires some small subset of the items to be locked while a second task requires a second range. If these tasks are placed into a DAG so that `task2` can only run once `task1` has been completed, it will be inefficient when the range of items used by task2 does not overlap the range from `task1`. When many tasks operate on the range, with randomly overlapping or non-overlapping regions, DAG-based task scheduling leads to a highly inefficient strategy. We need a range based lock that can be templated over `<items>`, and that can then be locked/unlocked on ranges (of those items) and interact with our `future<>` based scheduling so that items will become _ready_ when the range they need has no locks outstanding, and so that when a task releases a lock, any other tasks that overlap the range are in turn signaled as possibly ready. (For an example of how this is used in conventional HPC programming, look up Byte Range locks in MPI for Parallel IO to a single file). A successful implementation can be extended to multi-dimensional locking *2D/3D etc., ideally templated over dimensions and types).
+* **Difficulty:** Medium/Hard
+* **Expected result:** A test application that creates arrays of items and randomly assigns tasks to operate on regions of those items with locking and schedules the tasks to operate in a non-conflicting way.
+* **Knowledge Prerequisite:** Thread-safe programming. Futures.
+* **Mentor:** John Biddiscombe (![john%20biddiscombe](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/john%20biddiscombe.png))
+* **Project Size:** 350 hour (large project)
+
+### Standardize and Visualize HPX Benchmarks
+* **Abstract:** HPX, as a high-performance computing framework, includes various benchmarks to measure the performance of its algorithms and runtime system. However, these benchmarks lack a standardized format and a comprehensive visualization tool that can help in analyzing performance trends over time and across different computing environments. This project aims to standardize the benchmark formats within HPX using third party benchmarking tools (recommendations below) and develop a visualization tool that can display benchmark results in an intuitive manner. The tool will used in conjunction with CI/CD to track and display performance regressions or improvements, and provide insights into the scalability and efficiency of new components.
+* **Additional References:** 
+    * Recommended Benchmarking Frameworks: [Google Benchmark](https://github.com/google/benchmark), [Nanobench](https://nanobench.ankerl.com/)
+    * [Nanobench in HPX](https://github.com/STEllAR-GROUP/hpx/pull/6357)
+    * [Google Benchmark in HPX](https://github.com/SAtacker/hpx-template)
+* **Difficulty:** Medium/Advanced
+* **Expected result:** 1) A unified format for HPX benchmarking using chosen benchmarking framework. 2) Automating the installation of the chosen benchmarking framework in the HPX build system. 3) A visualization tool (suggestion: a python script) to display the results.
+* **Knowledge Prerequisite:** C++, Git, Python or plotting framework of your choice
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Isidoros Tsaousis-Seiras (tsa.isidoros *[at]* gmail.com).
+* **Project Size:** 350 hour (Advanced project)
 
 ### Rustize HPX!
 * **Abstract:** Rust is an increasingly widely adopted language used because of it's performance and apparent safety. Providing performant HPX functionality written in C++ with Rust APIs would facilitate both safety and ease of learning HPX. The student shall design and implement Rust bindings for HPX, exposing all or parts of the HPX functionality with a Rust API. 
@@ -210,82 +289,6 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Mikael Simberg (![mikael%20simberg](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael%20simberg.png))
 * See [issue #2237 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2327)
 * **Project Size:** 350 hour (large project)
-
-### Fix libCDS broken dependency
-* **Abstract:** [libCDS](https://github.com/khizmax/libcds) is a Concurrent Data Structures library which provides containers that alleviate the user from taking care of synchronization. HPX provides an [integration](https://github.com/STEllAR-GROUP/hpx/blob/99a4b007f49b60809203cac9555a960cde440ef8/CMakeLists.txt#L940-L964) with libCDS which is currently broken. We are looking for a prospective developer that will bring that libCDS up to date with the current version of HPX and provide testing and benchmarking with the contemporary results.
-* **Difficulty:** Easy
-* **Expected result:** libCDS current version full integration with the latest HPX.
-* **Knowledge Prerequisite:** CMake, Data Parallelism, C++.
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
-* **Project Size:** 350 hour (large project)
-
-### Conflict (Range-Based) Locks
-* **Abstract:** Some multi-threaded algorithms may require resources that must be held using a lock, but the locking mechanism may be range-based rather than absolute. Consider a large array of `N` items where a task requires some small subset of the items to be locked while a second task requires a second range. If these tasks are placed into a DAG so that `task2` can only run once `task1` has been completed, it will be inefficient when the range of items used by task2 does not overlap the range from `task1`. When many tasks operate on the range, with randomly overlapping or non-overlapping regions, DAG-based task scheduling leads to a highly inefficient strategy. We need a range based lock that can be templated over `<items>`, and that can then be locked/unlocked on ranges (of those items) and interact with our `future<>` based scheduling so that items will become _ready_ when the range they need has no locks outstanding, and so that when a task releases a lock, any other tasks that overlap the range are in turn signaled as possibly ready. (For an example of how this is used in conventional HPC programming, look up Byte Range locks in MPI for Parallel IO to a single file). A successful implementation can be extended to multi-dimensional locking *2D/3D etc., ideally templated over dimensions and types).
-* **Difficulty:** Medium/Hard
-* **Expected result:** A test application that creates arrays of items and randomly assigns tasks to operate on regions of those items with locking and schedules the tasks to operate in a non-conflicting way.
-* **Knowledge Prerequisite:** Thread-safe programming. Futures.
-* **Mentor:** John Biddiscombe (![john%20biddiscombe](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/john%20biddiscombe.png))
-* **Project Size:** 350 hour (large project)
-
-### (Re-)Implement executor API on top of sender/receiver infrastructure
-* **Abstract:** [P2300](https://wg21.link/p2300) will most likely be accepted for C++26. Our executor API (customization points) currently dispatch to an executor interface defined by wg21.link/p0443R3. All HPX facilities related to scheduling tasks (algorithms, future, dataflow, async, etc.) rely on the executor customization points to perform their operations. Although [major steps](https://github.com/STEllAR-GROUP/hpx/pull/5758) have been taken for the integration of the executors proposal to HPX there is still many facilities that need to be implemented. The project can be correlated with the [Coroutine-like interface project](#coroutine-like-interface) project and the P2300 proposed [awaitables](wg21.link/p2300).
-* **Difficulty:** Medium
-* **Expected result:** The result should be functioning executor customization points built upon senders/receivers.
-* **Knowledge Prerequisite:** Parallel algorithms.
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
-* See [issue #5219 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/5219) and the corresponding [Pull Request](https://github.com/STEllAR-GROUP/hpx/pull/5758) that's on the works already.
-* **Project Size:** 350 hour (large project)
-
-### Coroutine-like Interface
-* **Abstract:** HPX is an excellent runtime system for doing task-based parallelism. In its current form, however, the results of tasks can only be expressed in terms of returning from a function. However, there are scenarios where this is not sufficient. One example would be lazy ranges of integers (for example, Fibonacci, 0 to n, etc.). For those, a generator/yield construct would be perfect (more on [coroutines](https://en.cppreference.com/w/cpp/language/coroutines))! Additionally, an option would be to rely on top of the <b>senders/receivers</b> [proposed](http://wg21.link/p2300) facilities, a completely new interface for execution in standard C++ that may (or not) revolutionize the way we implement concurrency.
-* **Difficulty:** Medium
-* **Expected result:** Implement yield and demonstrate on at least one example
-* **Knowledge Prerequisite:** C++
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
-* **Project Size:** 350 hour (large project)
-
-### Update Build System to automatically fetch HPX dependencies when not available
-* **Abstract:** HPX currently [depends on three libraries](https://hpx-docs.stellar-group.org/branches/master/html/manual/building_hpx.html#software-and-libraries). Although our build system supports a CMake [flag](https://hpx-docs.stellar-group.org/branches/master/html/manual/building_hpx.html#cmdoption-arg-HPX_WITH_FETCH_ASIO-BOOL) to fetch and use a default Asio version, there are no analogous options for Boost and HWLOC. Adding these options would make building HPX easier and would attract more prospective users. The idea is to fetch and install these dependencies with HPX if the user does not have them installed. Further improvements and automation on the build system may be proposed. Updates to the HPX documentation wrt build changes are expected. Feel free to check on the related issues  [#3440](https://github.com/STEllAR-GROUP/hpx/issues/3440), [#5728](https://github.com/STEllAR-GROUP/hpx/issues/5728).
-* **Difficulty:** Medium
-* **Expected result:** Provide a renewed user-friendly build system environment.
-* **Knowledge Prerequisite:** CMake
-* **Mentor:** Nikunj Gupta (nikunj *[at]* illinois.edu), Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
-* **Project Size:**  175 hour (medium sized)
-
-### Add Vectorization to `par_unseq` Implementations of Parallel Algorithms
-* **Abstract:** Our parallel algorithms currently don't support the [`par_unseq` execution policy](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.parallel.execution.par_unseq).
-  This project is centered around the idea to implement this execution policy for at least some of the existing algorithms (such as `for_each` and similar).
-* **Difficulty:** Medium/Hard
-* **Expected result:** The result should be functioning parallel algorithms when used with the
-  `par_unseq` execution policy. The loop body should end up being vectorized.
-* **Knowledge Prerequisite:** Vectorization, parallel algorithms.
-* **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Srinivas Yadav (vasu.srinivasvasu.14 *[at]* gmail.com), Nikunj Gupta (nikunj *[at]* illinois.edu), Giannis Gonidelis (gonidelis *[at]* hotmail.com)
-* See [issue #2271 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2271)
-* **Project Size:** 350 hour (large project)
-
-### Explicit Visualization of Accelerators for HPX Trace Visualization
-* **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. Presently, there is no differentiation between tasks executed on an accelerator versus other hardware. This project requires (1) investigation regarding what data can be collected about accelerators through HPX and APEX, and (2) design and implementation of how accelerator data is implemented in [Traveler](https://github.com/hdc-arizona/traveler-integrated). Collection will require C++, while the Traveler alterations will also require Python (backend) and Javascript (frontend).  
-* **Difficulty:** Medium-Hard
-* **Expected result:** Traveler trace visualization includes query support and visual indicators of data regarding accelerators.
-* **Knowledge Prerequisite:** C++, Python, Javascript.
-* **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
-* **Project Size:** Could be 175 hour (medium sized) or 350 hour (large sized) depending on proposal
-
-### Improved Scalability for HPX OTF2 Trace Visualization
-* **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines in [Traveler](https://github.com/hdc-arizona/traveler-integrated). The present implementation reads the entirety of the trace file before generating the visualization using one of the older APIs to do so. However, the OTF2 interface has support for partial reading of the file and a parallel backend. This project would modify the Gantt chart backend (C++/Python) to utilize these features, thus supporting larger files. The project could also modify the front end to use WebGL (Javascript) when the number of data items is large.
-* **Difficulty:** Medium-Hard
-* **Expected result:** Files that require more memory than on a single machine can be run from that machine. The time from program-start to visualization is decreased due to the use of large file features.
-* **Knowledge Prerequisite:** C++, Python, Javascript.
-* **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
-* **Project Size:** 175 hour (medium sized)
-
-### Multiple File Load in HPX Trace Visualization
-* **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. We want to load multiple of these files at the same time and align the views between the like-charts for comparison in [Traveler](https://github.com/hdc-arizona/traveler-integrated). Traveler alterations will also require Python (backend) and Javascript (frontend).  
-* **Difficulty:** Medium-Hard
-* **Expected result:** Traveler trace visualization can open multiple files and arranges views so performance can be compared across files.
-* **Knowledge Prerequisite:** Python, Javascript.
-* **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
-* **Project Size:** Could be 175 hour (medium sized)
 
 
 
