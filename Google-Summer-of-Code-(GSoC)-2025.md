@@ -34,6 +34,7 @@ There are new projects this year, and also ones revamped from previous years (le
 
 ## Core HPX Projects
 These are projects that involve making changes/improvements/extensions to the core HPX library.
+ * [Annotate HPX with Contracts](#annotate-hpx-with-contracts)
  * [Integrate HPX algorithms with Nvidia CCCL (Thrust)](#integrate-hpx-algorithms-with-nvidia-cccl-thrust)
  * [Expose HPX using C++ Modules](#expose-hpx-using-c-modules)
  * [Implement the `make_receiver_for` optimization for HPX Senders](#implement-the-make_receiver_for-optimization-for-hpx-senders)
@@ -53,6 +54,16 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Improved Scalability for HPX OTF2 Trace Visualization](#improved-scalability-for-hpx-otf2-trace-visualization)
  * [Multiple File Load in HPX Trace Visualization](#multiple-file-load-in-hpx-trace-visualization)
 
+### Annotate HPX with Contracts
+- **Abstract:** Recent standardization developments indicate that C++26 will introduce contracts [P2900](wg21.link/p2900). Their primary use is to increase language safety by providing developers with ergonomic tools to handle false assertions. They can be used to give defined behavior to pre-condition and post-condition violations of functions. The companion proposal to contracts: [wg21.link/p3471] introduces the notion of a hardened STL, which implements the expected conditions to standard library functions (e.g. vector.front() has a precondition that vector.empty() is false). HPX provides multiple debugging mechanisms, and a rich test suite. Annotating the HPX library functions would further safety and debugging ability.
+* **Additional References:** 
+	- [Proposal P2900 (Contracts)](wg21.link/p2900)
+	- [Proposal P3471 (Hardened STL)](wg21.link/p3471)
+* **Difficulty:** Medium/Advanced
+* **Expected result:** Annotate a significant portion of HPX's public facing API with contracts.
+* **Knowledge Prerequisite:** C++, Git
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Isidoros Tsaousis-Seiras (tsa.isidoros [at]  gmail.com)
+* **Project Size:** 350 hour (medium project)
 
 ### Integrate HPX algorithms with Nvidia CCCL (Thrust)
 * **Abstract:** Nvidia provides C++ abstractions for CUDA developers in their [CUDA Core Compute Libraries (CCCL)](https://github.com/NVIDIA/cccl). Specifically, Thrust implements C++ parallel algorithms that match those in the C++ Standard. Integrating Thrust with HPX would allow calling GPU Thrust algorithms through HPX parallel algorithms API, perhaps even taking advantage of HPX facilities for asynchronous execution (e.g. futures).
