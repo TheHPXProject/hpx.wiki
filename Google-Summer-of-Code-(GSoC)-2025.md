@@ -55,10 +55,10 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Multiple File Load in HPX Trace Visualization](#multiple-file-load-in-hpx-trace-visualization)
 
 ### Annotate HPX with Contracts
-- **Abstract:** Recent standardization developments indicate that C++26 will introduce contracts [P2900](wg21.link/p2900). Their primary use is to increase language safety by providing developers with ergonomic tools to handle false assertions. They can be used to give defined behavior to pre-condition and post-condition violations of functions. The companion proposal to contracts: [P3471](wg21.link/p3471) introduces the notion of a hardened STL, which implements the expected conditions to standard library functions (e.g. vector.front() has a precondition that vector.empty() is false). HPX provides multiple debugging mechanisms, and a rich test suite. Annotating the HPX library functions would further safety and debugging ability.
+- **Abstract:** Recent standardization developments indicate that C++26 will introduce contracts [P2900](https://wg21.link/p2900). Their primary use is to increase language safety by providing developers with ergonomic tools to handle false assertions. They can be used to give defined behavior to pre-condition and post-condition violations of functions. The companion proposal to contracts: [P3471](https://wg21.link/p3471) introduces the notion of a hardened STL, which implements the expected conditions to standard library functions (e.g. vector.front() has a precondition that vector.empty() is false). HPX provides multiple debugging mechanisms, and a rich test suite. Annotating the HPX library functions would further safety and debugging ability.
 * **Additional References:** 
-	- [Proposal P2900 (Contracts)](wg21.link/p2900)
-	- [Proposal P3471 (Hardened STL)](wg21.link/p3471)
+	- [Proposal P2900 (Contracts)](https://wg21.link/p2900)
+	- [Proposal P3471 (Hardened STL)](https://wg21.link/p3471)
 * **Difficulty:** Medium/Advanced
 * **Expected result:** Annotate a significant portion of HPX's public facing API with contracts.
 * **Knowledge Prerequisite:** C++, Git
@@ -85,11 +85,11 @@ Rubén Pérez on bringing C++ Modules to the Boost library: [Part 1](https://ana
 * **Project Size:** 350 hour (large project)
 
 ### Implement the `make_receiver_for` optimization for HPX Senders
-* **Abstract:** The Senders/Receivers ([P2300](wg21.link/P2300)) framework is constantly evolving to become more optimized and user-friendly. One of the papers accelerating this evolution is [P3425](wg21.link/p3425) It proposes that since chained operations have a known byte-size and are stacked contiguously in memory, we can avoid holding pointers to each of them, and we can calculate their addresses on the fly based on the offsets. This presents a massive object size reduction and also aids the compiler in optimizing the code. HPX's senders would greatly benefit from implementing the proposed interface to support this feature.
+* **Abstract:** The Senders/Receivers ([P2300](https://wg21.link/P2300)) framework is constantly evolving to become more optimized and user-friendly. One of the papers accelerating this evolution is [P3425](https://wg21.link/p3425) It proposes that since chained operations have a known byte-size and are stacked contiguously in memory, we can avoid holding pointers to each of them, and we can calculate their addresses on the fly based on the offsets. This presents a massive object size reduction and also aids the compiler in optimizing the code. HPX's senders would greatly benefit from implementing the proposed interface to support this feature.
 
 * **Additional References:** 
-	- [Proposal P2300](wg21.link/p2300)
-	- [Proposal P3425](wg21.link/p3425)
+	- [Proposal P2300](https://wg21.link/p2300)
+	- [Proposal P3425](https://wg21.link/p3425)
 * **Difficulty:** Medium/Advanced
 * **Expected result:** Implement the `make_receiver_for` interface for `hpx::bulk` as described in [P3425](wg21.link/p3425).
 * **Knowledge Prerequisite:** C++, Git, Concurrency
@@ -97,13 +97,13 @@ Rubén Pérez on bringing C++ Modules to the Boost library: [Part 1](https://ana
 * **Project Size:** 175 hour (medium project)
 
 ### Implement `hpx::system_scheduler` as described in P2079 (System Execution Context)
-* **Abstract:** C++26 Has evolved to include a modern API for parallelism and task scheduling ([P2300](wg21.link/p2300)). HPX implements the proposed interface, as well as multiple schedulers. Proposal ([P2079](wg21.link/p2079)) proposes a generic scheduler to OS-provided threads. `hpx::system_scheduler` is the HPX analogue that maps to `hpx::threads` instead, and an excellent way to expose an HPX scheduler with a Sender/Receiver interface.
+* **Abstract:** C++26 Has evolved to include a modern API for parallelism and task scheduling ([P2300](https://wg21.link/p2300)). HPX implements the proposed interface, as well as multiple schedulers. Proposal ([P2079](https://wg21.link/p2079)) proposes a generic scheduler to OS-provided threads. `hpx::system_scheduler` is the HPX analogue that maps to `hpx::threads` instead, and an excellent way to expose an HPX scheduler with a Sender/Receiver interface.
 
 * **Additional References:** 
-	- [Proposal P2300](wg21.link/p2300)
-	- [Proposal P2079](wg21.link/p2079)
+	- [Proposal P2300](https://wg21.link/p2300)
+	- [Proposal P2079](https://wg21.link/p2079)
 * **Difficulty:** Medium/Advanced
-* **Expected result:** Implement `system_scheduler` as described in [P2079](wg21.link/p2079).
+* **Expected result:** Implement `system_scheduler` as described in [P2079](https://wg21.link/p2079).
 * **Knowledge Prerequisite:** C++, Git, Concurrency
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Isidoros Tsaousis-Seiras (tsa.isidoros [at]  gmail.com)
 * **Project Size:** 350 hour (large project)
