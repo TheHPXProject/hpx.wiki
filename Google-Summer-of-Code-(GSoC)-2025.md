@@ -91,7 +91,7 @@ Rubén Pérez on bringing C++ Modules to the Boost library: [Part 1](https://ana
 	- [Proposal P2300](https://wg21.link/p2300)
 	- [Proposal P3425](https://wg21.link/p3425)
 * **Difficulty:** Medium/Advanced
-* **Expected result:** Implement the `make_receiver_for` interface for `hpx::bulk` as described in [P3425](wg21.link/p3425).
+* **Expected result:** Implement the `make_receiver_for` interface for `hpx::bulk` as described in [P3425](https://wg21.link/p3425).
 * **Knowledge Prerequisite:** C++, Git, Concurrency
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Isidoros Tsaousis-Seiras (tsa.isidoros [at]  gmail.com)
 * **Project Size:** 175 hour (medium project)
@@ -196,7 +196,7 @@ Rubén Pérez on bringing C++ Modules to the Boost library: [Part 1](https://ana
 * **Project Size:** 350 hour (large project)
 
 ### (Re-)Implement executor API on top of sender/receiver infrastructure
-* **Abstract:** [P2300](https://wg21.link/p2300) will most likely be accepted for C++26. Our executor API (customization points) currently dispatch to an executor interface defined by wg21.link/p0443R3. All HPX facilities related to scheduling tasks (algorithms, future, dataflow, async, etc.) rely on the executor customization points to perform their operations. Although [major steps](https://github.com/STEllAR-GROUP/hpx/pull/5758) have been taken for the integration of the executors proposal to HPX there is still many facilities that need to be implemented. The project can be correlated with the [Coroutine-like interface project](#coroutine-like-interface) project and the P2300 proposed [awaitables](wg21.link/p2300).
+* **Abstract:** [P2300](https://wg21.link/p2300) will most likely be accepted for C++26. Our executor API (customization points) currently dispatch to an executor interface defined by wg21.link/p0443R3. All HPX facilities related to scheduling tasks (algorithms, future, dataflow, async, etc.) rely on the executor customization points to perform their operations. Although [major steps](https://github.com/STEllAR-GROUP/hpx/pull/5758) have been taken for the integration of the executors proposal to HPX there is still many facilities that need to be implemented. The project can be correlated with the [Coroutine-like interface project](#coroutine-like-interface) project and the P2300 proposed [awaitables](https://wg21.link/p2300).
 * **Difficulty:** Medium
 * **Expected result:** The result should be functioning executor customization points built upon senders/receivers.
 * **Knowledge Prerequisite:** Parallel algorithms.
