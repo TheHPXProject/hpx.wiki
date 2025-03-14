@@ -145,19 +145,20 @@ Rubén Pérez on bringing C++ Modules to the Boost library: [Part 1](https://ana
 ### Improve ChplX - Source to Source Transformer for chapel to C++ using HPX
 * **Abstract:** HPX is an excellent runtime system for doing task-based parallelism. Chapel is one of the most easy to use languages for HPC which are readily scalable. [ChplX](https://github.com/ct-clmsn/chplx) is an attempt to make things interoperable. Chapel gets access to existing C++ tooling in HPX and other toolchain integrations that supports C++. We also have traveler visualization and APEX performance counters which are helpful to determine several statistics. This project has a huge interest from Chapel and other communities. 
 * **Difficulty:** Medium
-* **Expected result:** Propose one of the following for more improvements to chapel's individual components:
-                       1. Library - 
-                         a. Add constructs from Chapel language which are not added yet.
-                         b. Suggest improvements to the existing constructs which are incorrect or miss important semantics.
-                         c. Add distributed support. Currently we do not support multiple localities. GPU is not expected for now.
-                       2. Compiler - 
-                         a. Fix compiler code generation for certain cases when it might fail (this is vague and needs a lot of work to delve into and figure out wrongs and correct those, totally non-trivial - HARD/LARGE project)
-                         b. Add more constructs for the compiler end which already exist in the library.
-                       3. General Tooling - 
-                         a. Currently there's inconsistency between compilation flags and we need a single command solution i.e. it can build everywhere. Some efforts are on the way https://github.com/SAtacker/chplx/tree/make_integrated_build.
-                         b. Add benchmark measurements tooling. It needs to compile the chapel code using chapel and c++ compilers and give out various statistics available (peak memory usage, timing characteristics, possibly- cache utilization, etc.). We also need non-trivial benchmarks apart from the few we already have.
+* **Expected result:** 
+Propose one of the following or it's sub idea to improve chapel's individual components:
+    1. Library - 
+        - Add constructs from Chapel language which are not added yet.
+        - Suggest improvements to the existing constructs which are incorrect or miss important semantics.
+        - Add distributed support. Currently we do not support multiple localities. GPU is not expected for now.
+    2. Compiler - 
+        - Fix compiler code generation for certain cases when it might fail (this is vague and needs a lot of work to delve into and figure out wrongs and correct those, totally non-trivial - HARD/LARGE project)
+        - Add more constructs for the compiler end which already exist in the library.
+    3. General Tooling - 
+        - Currently there's inconsistency between compilation flags and we need a single command solution i.e. it can build everywhere. Some efforts are on the way https://github.com/SAtacker/chplx/tree/make_integrated_build.
+        - Add benchmark measurements tooling. It needs to compile the chapel code using chapel and c++ compilers and give out various statistics available (peak memory usage, timing characteristics, possibly- cache utilization, etc.). We also need non-trivial benchmarks apart from the few we already have.                               
 * **Knowledge Prerequisite:** C++, Review [codebase1](https://github.com/ct-clmsn/chplx) [codebase2](https://github.com/SAtacker/chplx/tree/make_integrated_build) so you know what's going on. Codebase1 refers to the basic idea, codebase2 has some efforts to make things bit more integrable rather than having to do it the hard way.
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Shreyas Atre (@SAtacker) and Chris Taylor (please ping us on STEllAR Group's Discord)
+* **Mentor:** Hartmut Kaiser and Shreyas Atre (@SAtacker) and Chris Taylor (please ping us on STEllAR Group's Discord)
 * **Project Size:** 350 hour (large project)
 
 ### "Green out" our Continuous Integration tests
