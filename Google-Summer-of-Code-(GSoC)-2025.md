@@ -158,6 +158,7 @@ Propose one of the following or it's sub idea to improve chplx's individual comp
         - Currently there's inconsistency between compilation flags and we need a single command solution i.e. it can build everywhere. Some efforts are on the way https://github.com/SAtacker/chplx/tree/make_integrated_build.
         - Add benchmark measurements tooling. It needs to compile the chapel code using chapel and c++ compilers and give out various statistics available (peak memory usage, timing characteristics, possibly- cache utilization, etc.). We also need non-trivial benchmarks apart from the few we already have.                               
 * **Knowledge Prerequisite:** C++, Review [codebase1](https://github.com/ct-clmsn/chplx) [codebase2](https://github.com/SAtacker/chplx/tree/make_integrated_build) so you know what's going on. Codebase1 refers to the basic idea, codebase2 has some efforts to make things bit more integrable rather than having to do it the hard way.
+* **Related Talks:** https://youtu.be/JwpQVBcNB7E?si=luZyDNcbD11lVehr https://www.youtube.com/watch?v=aOKqyt00xd8&t=36s
 * **Mentor:** Hartmut Kaiser and Shreyas Atre (@SAtacker) and Chris Taylor (please ping us on STEllAR Group's Discord)
 * **Project Size:** 350 hour (large project)
 
