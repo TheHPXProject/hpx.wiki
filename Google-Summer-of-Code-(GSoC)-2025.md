@@ -146,7 +146,7 @@ Rubén Pérez on bringing C++ Modules to the Boost library: [Part 1](https://ana
 * **Abstract:** HPX is an excellent runtime system for doing task-based parallelism. Chapel is one of the most easy to use languages for HPC which are readily scalable. [ChplX](https://github.com/ct-clmsn/chplx) is an attempt to make things interoperable. Chapel gets access to existing C++ tooling in HPX and other toolchain integrations that supports C++. We also have traveler visualization and APEX performance counters which are helpful to determine several statistics. This project has a huge interest from Chapel and other communities. 
 * **Difficulty:** Medium
 * **Expected result:** 
-Propose one of the following or it's sub idea to improve chapel's individual components:
+Propose one of the following or it's sub idea to improve chplx's individual components:
     1. Library - 
         - Add constructs from Chapel language which are not added yet.
         - Suggest improvements to the existing constructs which are incorrect or miss important semantics.
