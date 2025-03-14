@@ -42,7 +42,7 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Integrate HPX with the Tracy profiler](#integrate-hpx-with-the-tracy-profiler)
  * [Use C++26 reflection for HPX serialization](#use-c26-reflection-for-hpx-serialization)
  * [Implement parallel `hpx::uninitialized_relocate_*` algorithms for overlapping ranges](#implement-parallel-hpxuninitialized_relocate_-algorithms-for-overlapping-ranges)
- * [Improve ChplX - Source to Source Transformer for chapel to C++ using HPX](#improve-chplx---source-to-source-transformer-for-chapel-to-c++-using-hpx)
+ * [Improve ChplX - Source to Source Transformer for chapel to C++ using HPX](#improve-chplx---source-to-source-transformer-for-chapel-to-c-using-hpx)
  * [Async I/O using Coroutines and S/R](#async-io-using-coroutines-and-sr)
  * ["Green out" our Continuous Integration tests](#green-out-our-continuous-integration-tests)
  * [Port HPX to iOS and Mac (M1 architecture)](#port-hpx-to-ios-and-mac-m1-architecture)
