@@ -54,6 +54,7 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Explicit Visualization of Accelerators for HPX Trace Visualization](#explicit-visualization-of-accelerators-for-hpx-trace-visualization)
  * [Improved Scalability for HPX OTF2 Trace Visualization](#improved-scalability-for-hpx-otf2-trace-visualization)
  * [Multiple File Load in HPX Trace Visualization](#multiple-file-load-in-hpx-trace-visualization)
+ * [Hierachical Collectives in HPX](#hierachical-collective-in-hpx)
 
 ### Annotate HPX with Contracts
 - **Abstract:** Recent standardization developments indicate that C++26 will introduce contracts [P2900](https://wg21.link/p2900). Their primary use is to increase language safety by providing developers with ergonomic tools to handle false assertions. They can be used to give defined behavior to pre-condition and post-condition violations of functions. The companion proposal to contracts: [P3471](https://wg21.link/p3471) introduces the notion of a hardened STL, which implements the expected conditions to standard library functions (e.g. vector.front() has a precondition that vector.empty() is false). HPX provides multiple debugging mechanisms, and a rich test suite. Annotating the HPX library functions would further safety and debugging ability.
