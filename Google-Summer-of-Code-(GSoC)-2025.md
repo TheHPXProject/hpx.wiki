@@ -246,6 +246,14 @@ Propose one of the following or it's sub idea to improve chplx's individual comp
 * **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
 * **Project Size:** Could be 175 hour (medium sized)
 
+### Hierarchical Collectives for HPX
+* **Abstract:** The standard collective operations in HPX follow a rather naive approach based on point-to-point communication with one host locality. Recently, hierachical collectives using tree-based communication pattern we developed for the basic one-to-one and one-to-all collective operations. On large scale these collective show significant performance improvements compared to their naive counterpart. The goal of this project is to add the remaining all-to-all based collective operations to HPX using a similar tree-based approach.
+* **Difficulty:** Medium
+* **Expected result:** Complementing the hierachcial collectives in HPX with all-to-all, all-reduce, all-gather.  
+* **Knowledge Prerequisite:** C++, Git
+* **Mentor:** Alexander Strack (alexander.strack *[at]* ipvs.uni-stuttgart.com)
+* **Project Size:** 175 hour (medium project)
+
 ## Past Year Projects
 These are projects that were worked on in previous years of Google Summer of Code, but still have not been fully resolved. Contributors interested in learning more are encouraged to reach out for further details on these projects.
  * [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
@@ -343,14 +351,6 @@ These are projects that were worked on in previous years of Google Summer of Cod
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Mikael Simberg (![mikael%20simberg](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/mikael%20simberg.png))
 * See [issue #2237 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2327)
 * **Project Size:** 350 hour (large project)
-
-### Hierarchical Collectives for HPX
-* **Abstract:** The standard collective operations in HPX follow a rather naive approach based on point-to-point communication with one host locality. Recently, hierachical collectives using tree-based communication pattern we developed for the basic one-to-one and one-to-all collective operations. On large scale these collective show significant performance improvements compared to their naive counterpart. The goal of this project is to add the remaining all-to-all based collective operations to HPX using a similar tree-based approach.
-* **Difficulty:** Medium
-* **Expected result:** Complementing the hierachcial collectives in HPX with all-to-all, all-reduce, all-gather.  
-* **Knowledge Prerequisite:** C++, Git
-* **Mentor:** Alexander Strack (alexander.strack *[at]* ipvs.uni-stuttgart.com)
-* **Project Size:** 175 hour (medium project)
 
 ## HPX User Projects
 These are projects that improve code that uses HPX. In general, the primary goal with these projects is to improve user uptake of HPX by demonstrating its use in other projects, and only minor fixes/changes/extensions should be necessary for the main HPX library itself.
