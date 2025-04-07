@@ -65,7 +65,7 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Expected result:** Annotate a significant portion of HPX's public facing API with contracts.
 * **Knowledge Prerequisite:** C++, Git
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Isidoros Tsaousis-Seiras (tsa.isidoros [at]  gmail.com)
-* **Project Size:** 350 hour (medium project)
+* **Project Size:** 350 hour (large project)
 
 ### Integrate HPX algorithms with Nvidia CCCL (Thrust)
 * **Abstract:** Nvidia provides C++ abstractions for CUDA developers in their [CUDA Core Compute Libraries (CCCL)](https://github.com/NVIDIA/cccl). Specifically, Thrust implements C++ parallel algorithms that match those in the C++ Standard. Integrating Thrust with HPX would allow calling GPU Thrust algorithms through HPX parallel algorithms API, perhaps even taking advantage of HPX facilities for asynchronous execution (e.g. futures).
