@@ -40,7 +40,8 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Implement the `make_receiver_for` optimization for HPX Senders](#implement-the-make_receiver_for-optimization-for-hpx-senders)
  * [Implement `hpx::system_scheduler` as described in P2079 (System Execution Context)](#implement-hpxsystem_scheduler-as-described-in-p2079-system-execution-context)
  * [Integrate HPX with the Tracy profiler](#integrate-hpx-with-the-tracy-profiler)
- * [Use C++26 reflection for HPX remote operation](#use-c26-reflection-for-remote-operation)
+ * [Use C++26 reflection for HPX remote operation](#use-c26-reflection-for-hpx-remote-operation)
+ * [Hierachical Collectives in HPX](#hierachical-collective-in-hpx)
  * [Implement parallel `hpx::uninitialized_relocate_*` algorithms for overlapping ranges](#implement-parallel-hpxuninitialized_relocate_-algorithms-for-overlapping-ranges)
  * [Improve ChplX - Source to Source Transformer for chapel to C++ using HPX](#improve-chplx---source-to-source-transformer-for-chapel-to-c-using-hpx)
  * ["Green out" our Continuous Integration tests](#green-out-our-continuous-integration-tests)
@@ -52,7 +53,6 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Explicit Visualization of Accelerators for HPX Trace Visualization](#explicit-visualization-of-accelerators-for-hpx-trace-visualization)
  * [Improved Scalability for HPX OTF2 Trace Visualization](#improved-scalability-for-hpx-otf2-trace-visualization)
  * [Multiple File Load in HPX Trace Visualization](#multiple-file-load-in-hpx-trace-visualization)
- * [Hierachical Collectives in HPX](#hierachical-collective-in-hpx)
 
 ### Annotate HPX with Contracts
 - **Abstract:** Recent standardization developments indicate that C++26 will introduce contracts [P2900](https://wg21.link/p2900). Their primary use is to increase language safety by providing developers with ergonomic tools to handle false assertions. They can be used to give defined behavior to pre-condition and post-condition violations of functions. The companion proposal to contracts: [P3471](https://wg21.link/p3471) introduces the notion of a hardened STL, which implements the expected conditions to standard library functions (e.g. vector.front() has a precondition that vector.empty() is false). HPX provides multiple debugging mechanisms, and a rich test suite. Annotating the HPX library functions would further safety and debugging ability.
@@ -75,11 +75,11 @@ These are projects that involve making changes/improvements/extensions to the co
 
 
 ### Expose HPX using C++ Modules
-* **Abstract:** [Modules](https://en.cppreference.com/w/cpp/language/modules) were introduced in C++20 as an alternative to header files for sharing declarations and definitions across translation units. C++ Modules can improve compilation times and code isolation. There are several differences when using C++ Modules, mainly they cannot export macros, and declarations have to be explicitly exported using the `export` keyword. We are interested in exposing HPX using C++ Modules (in addition to header files). 
+* **Abstract:** [Modules](https://en.cppreference.com/w/cpp/language/modules) were introduced in C++20 as an alternative to header files for sharing declarations and definitions across translation units. C++ Modules can improve compilation times and code isolation. There are several differences when using C++ Modules, mainly they cannot export macros, and declarations have to be explicitly exported using the `export` keyword. We are interested in exposing HPX using C++ Modules (in addition to header files). A lot of work has already been done for this, howver there is quite a bit of work left to expose all of HPX in a convenient way through the C++20 module system.
 * **Additional References:** 
 Rubén Pérez on bringing C++ Modules to the Boost library: [Part 1](https://anarthal.github.io/cppblog/modules), [Part 2](https://anarthal.github.io/cppblog/modules2), [Part 3](https://anarthal.github.io/cppblog/modules3)
 * **Difficulty:** Medium/Advanced
-* **Expected result:** Make HPX available to users through C++ Modules
+* **Expected result:** Make all of HPX available to users through C++ Modules
 * **Knowledge Prerequisite:** C++, Git
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Panagiotis Syskakis (pansysk75 [at] gmail.com)
 * **Project Size:** 350 hour (large project)
@@ -109,7 +109,7 @@ Rubén Pérez on bringing C++ Modules to the Boost library: [Part 1](https://ana
 * **Project Size:** 350 hour (large project)
 
 ### Integrate HPX with the Tracy profiler
-* **Abstract:** HPX is already integrated with the [Intel VTune](https://www.intel.com/content/www/us/en/developer/tools/oneapi/vtune-profiler-download.html) and [APEX](https://uo-oaciss.github.io/apex/) profilers. Adding support for using Tracy to HPX will extend the available set of introspective and embedded profiling tools for HPX applications. The integration would include annotating key functions, mutexes, thread scheduling, etc. The work would also require implementing a CMake based build system integration to simplify using Tracy with HPX and its applications.
+* **Abstract:** HPX is already integrated with the [Intel VTune](https://www.intel.com/content/www/us/en/developer/tools/oneapi/vtune-profiler-download.html) and [APEX](https://uo-oaciss.github.io/apex/) profilers. HPX has also partial support for integrating with Tracy. Extending and improving support for binding Tracy to HPX will extend the capabilities of introspective and embedded profiling tools for HPX applications. The integration would include annotating key functions, mutexes, thread scheduling, distributed operation, etc. The work would also require extending the CMake based build system integration simplifying using Tracy with HPX and its applications. Part of the project could also be setting up a web-serivice that can be used to visualize collected Tracy data.
 * **Additional References:** 
     * [Tracy](https://github.com/wolfpld/tracy)
 * **Difficulty:** Medium/Advanced
@@ -127,6 +127,16 @@ Rubén Pérez on bringing C++ Modules to the Boost library: [Part 1](https://ana
 * **Knowledge Prerequisite:** C++, Git, CMake
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 * **Project Size:** 350 hour (large project)
+
+
+### Hierarchical Collectives for HPX
+* **Abstract:** The standard collective operations in HPX follow a rather naive approach based on point-to-point communication with one host locality. Recently, hierachical collectives using tree-based communication pattern we developed for the basic one-to-one and one-to-all collective operations. On large scale these collective show significant performance improvements compared to their naive counterpart. The goal of this project is to add the remaining all-to-all based collective operations to HPX using a similar tree-based approach.
+* **Difficulty:** Medium
+* **Expected result:** Complementing the hierachcial collectives in HPX with all-to-all, all-reduce, all-gather.  
+* **Knowledge Prerequisite:** C++, Git
+* **Mentor:** Alexander Strack (alexander.strack *[at]* ipvs.uni-stuttgart.com)
+* **Project Size:** 350hour (large project)
+
 
 ### Implement parallel `hpx::uninitialized_relocate_*` algorithms for overlapping ranges
 * **Abstract:** HPX [implements](https://github.com/STEllAR-GROUP/hpx/tree/master/libs/core/algorithms/include/hpx/parallel/algorithms) the full set of the [C++ standard algorithms](https://en.cppreference.com/w/cpp/algorithm). This includes algorithms that copy data (e.g. `hpx::copy` copies the elements from a source range to a destination range). Recent proposals (see additional references below) suggest the addition of a new type trait (`std::is_trivially_relocatable`) that defines a new group of types that can benefit from **trivial relocation**. When relocating an object, the **relocation** algorithms will determine if it is valid to reduce the *move-constructor* and *destructor* call to a single `memcpy()`. In that way, relocation improves performance and increases safety. The relocation algorithms are: A) `relocate`, `relocate_at`, to operate on single objects and B) `uninitialized_relocate`, `uninitialized_relocate_backward` to operate on ranges of elements. These were added to HPX in a GSoC 2023 Contribution. However, the parallel versions of `hpx::uninitialized_relocate` and `hpx::uninitialized_relocate_backward` cannot handle overlapping ranges properly, as the forward and backward order of the algorithms is not preserved when running in parallel. The contributor is expected to correct the parallelization of these algorithms for overlapping ranges, as well as benchmark, write tests, and evaluate their solution.
@@ -180,8 +190,6 @@ Propose one of the following or it's sub idea to improve chplx's individual comp
 
 ### Study the performance of Halide applications running on HPX threads. 
 * **Abstract:** [Halide](https://halide-lang.org/) is a programming language designed to facilitate developing high-performance array-based code with regular access to memory on a wide range of modern architectures. Halide also makes it possible to use custom runtimes, such as HPX, in situ of the native runtime. A preliminary [work](https://github.com/STEllAR-GROUP/phylanx_halide/) has shown promising results for the HPX runtime in code generated by Halide. The goal of this project is to investigate the effectiveness of code generated by Halide in libraries that use HPX as a backend. We are notably interested in improving the performance of level 2, and 3 BLAS operations in the [Blaze](https://bitbucket.org/blaze-lib/blaze/src/master/) math library.
-
-
 * **Difficulty:** Medium
 * **Expected result:** Comprehensive performance analysis of Halide code in Blaze and other stencil-like applications.
 * **Knowledge Prerequisite:** C++ 
@@ -214,6 +222,7 @@ Propose one of the following or it's sub idea to improve chplx's individual comp
 * **Mentor:** Nikunj Gupta (nikunj *[at]* illinois.edu), Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
 * **Project Size:**  175 hour (medium sized)
 
+
 ### Explicit Visualization of Accelerators for HPX Trace Visualization
 * **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. Presently, there is no differentiation between tasks executed on an accelerator versus other hardware. This project requires (1) investigation regarding what data can be collected about accelerators through HPX and APEX, and (2) design and implementation of how accelerator data is implemented in [Traveler](https://github.com/hdc-arizona/traveler-integrated). Collection will require C++, while the Traveler alterations will also require Python (backend) and Javascript (frontend).  
 * **Difficulty:** Medium-Hard
@@ -221,6 +230,7 @@ Propose one of the following or it's sub idea to improve chplx's individual comp
 * **Knowledge Prerequisite:** C++, Python, Javascript.
 * **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
 * **Project Size:** Could be 175 hour (medium sized) or 350 hour (large sized) depending on proposal
+
 
 ### Improved Scalability for HPX OTF2 Trace Visualization
 * **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines in [Traveler](https://github.com/hdc-arizona/traveler-integrated). The present implementation reads the entirety of the trace file before generating the visualization using one of the older APIs to do so. However, the OTF2 interface has support for partial reading of the file and a parallel backend. This project would modify the Gantt chart backend (C++/Python) to utilize these features, thus supporting larger files. The project could also modify the front end to use WebGL (Javascript) when the number of data items is large.
@@ -230,6 +240,7 @@ Propose one of the following or it's sub idea to improve chplx's individual comp
 * **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
 * **Project Size:** 175 hour (medium sized)
 
+
 ### Multiple File Load in HPX Trace Visualization
 * **Abstract:** HPX traces are collected with APEX and written in as OTF2 files with extensions. These trace files are typically visualized using a Gantt chart or collection of timelines. We want to load multiple of these files at the same time and align the views between the like-charts for comparison in [Traveler](https://github.com/hdc-arizona/traveler-integrated). Traveler alterations will also require Python (backend) and Javascript (frontend).  
 * **Difficulty:** Medium-Hard
@@ -237,14 +248,6 @@ Propose one of the following or it's sub idea to improve chplx's individual comp
 * **Knowledge Prerequisite:** Python, Javascript.
 * **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
 * **Project Size:** Could be 175 hour (medium sized)
-
-### Hierarchical Collectives for HPX
-* **Abstract:** The standard collective operations in HPX follow a rather naive approach based on point-to-point communication with one host locality. Recently, hierachical collectives using tree-based communication pattern we developed for the basic one-to-one and one-to-all collective operations. On large scale these collective show significant performance improvements compared to their naive counterpart. The goal of this project is to add the remaining all-to-all based collective operations to HPX using a similar tree-based approach.
-* **Difficulty:** Medium
-* **Expected result:** Complementing the hierachcial collectives in HPX with all-to-all, all-reduce, all-gather.  
-* **Knowledge Prerequisite:** C++, Git
-* **Mentor:** Alexander Strack (alexander.strack *[at]* ipvs.uni-stuttgart.com)
-* **Project Size:** 175 hour (medium project)
 
 ## Past Year Projects
 These are projects that were worked on in previous years of Google Summer of Code, but still have not been fully resolved. Others in this list might have been partially implemented. If you are interested in any of the following project ideas, please reach out to learn more.
