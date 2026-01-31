@@ -156,13 +156,15 @@ Rubén Pérez on bringing C++ Modules to the Boost library: [Part 1](https://ana
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Isidoros Tsaousis-Seiras (tsa.isidoros *[at]* gmail.com)
 * **Project Size:** 175 hour (Medium/Advanced project)
 
+
 ### Add HPX to Compiler Explorer (godbolt.org)
-* ** Abstract: Compiler Explorer https://godbolt.org/ is a widely popular web based application which provides easy access to multiple C++ compilers and environments allowing their users to write, test and share anything from small C++ scripts to large CMake-based projects quickly. Given its versatility we thought that it would be a convenient for HPX to have an integration with Compiler Explorer in some way. A preliminary idea is that we will maintain our own fork of Compiler Explorer (which is open source) and experiment with the HPX integration locally before making the integration public through a Pull Request to Compiler Explorer. The result could even be constrained to an environment somewhat similar to Compiler Explorer just for HPX where prospective users would experiment with quick HPX scripts before downloading, building and running the whole library.
+* **Abstract:** Compiler Explorer https://godbolt.org/ is a widely popular web based application which provides easy access to multiple C++ compilers and environments allowing their users to write, test and share anything from small C++ scripts to large CMake-based projects quickly. Given its versatility we thought that it would be a convenient for HPX to have an integration with Compiler Explorer in some way. A preliminary idea is that we will maintain our own fork of Compiler Explorer (which is open source) and experiment with the HPX integration locally before making the integration public through a Pull Request to Compiler Explorer. The result could even be constrained to an environment somewhat similar to Compiler Explorer just for HPX where prospective users would experiment with quick HPX scripts before downloading, building and running the whole library.
 * **Difficulty:** Medium/Hard
 * **Expected result:** Develop a fork of Compiler Explorer (or application with similar basis) where HPX is integrated and available for quick testing and scripting.
-* **Knowledge Prerequisite:* C++, CMake, Compilers, Node.js
-* **Mentor:* Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis [at] hotmail.com)
-* **Project Size:* 175 (Medium project)
+* **Knowledge Prerequisite:** C++, CMake, Compilers, Node.js
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis [at] hotmail.com)
+* **Project Size:** 175 (Medium project)
+
 
 ### Improve ChplX - Source to Source Transformer for chapel to C++ using HPX
 * **Abstract:** HPX is an excellent runtime system for doing task-based parallelism. Chapel is one of the most easy to use languages for HPC which are readily scalable. [ChplX](https://github.com/ct-clmsn/chplx) is an attempt to make things interoperable. Chapel gets access to existing C++ tooling in HPX and other toolchain integrations that supports C++. We also have traveler visualization and APEX performance counters which are helpful to determine several statistics. This project has a huge interest from Chapel and other communities. 
