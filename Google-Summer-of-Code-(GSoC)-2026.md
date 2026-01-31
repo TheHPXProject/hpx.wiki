@@ -34,26 +34,62 @@ There are new projects this year, and also ones revamped from previous years (le
 
 ## Core HPX Projects
 These are projects that involve making changes/improvements/extensions to the core HPX library.
- * [Annotate HPX with Contracts](#annotate-hpx-with-contracts)
- * [Integrate HPX algorithms with Nvidia CCCL (Thrust)](#integrate-hpx-algorithms-with-nvidia-cccl-thrust)
- * [Expose HPX using C++ Modules](#expose-hpx-using-c-modules)
- * [Implement the `make_receiver_for` optimization for HPX Senders](#implement-the-make_receiver_for-optimization-for-hpx-senders)
- * [Implement `hpx::system_scheduler` as described in P2079 (System Execution Context)](#implement-hpxsystem_scheduler-as-described-in-p2079-system-execution-context)
- * [Integrate HPX with the Tracy profiler](#integrate-hpx-with-the-tracy-profiler)
- * [Use C++26 reflection for HPX remote operation](#use-c26-reflection-for-hpx-remote-operation)
- * [Hierachical Collectives in HPX](#hierachical-collective-in-hpx)
- * [Implement parallel `hpx::uninitialized_relocate_*` algorithms for overlapping ranges](#implement-parallel-hpxuninitialized_relocate_-algorithms-for-overlapping-ranges)
- * [Add HPX to Compiler Explorer (godbolt.org)](#add-hpx-to-compiler-explorer-godboltorg)
- * [Improve ChplX - Source to Source Transformer for chapel to C++ using HPX](#improve-chplx---source-to-source-transformer-for-chapel-to-c-using-hpx)
- * ["Green out" our Continuous Integration tests](#green-out-our-continuous-integration-tests)
- * [Port HPX to iOS and Mac (M1 architecture)](#port-hpx-to-ios-and-mac-m1-architecture)
- * [Study the performance of Halide applications running on HPX threads](#study-the-performance-of-halide-applications-running-on-hpx-threads)
- * [Bring the HPX distributed algorithms up to date](#bring-the-hpx-distributed-algorithms-up-to-date)
- * [(Re-)Implement executor API on top of sender/receiver infrastructure](#re-implement-executor-api-on-top-of-senderreceiver-infrastructure)
- * [Update Build System to automatically fetch HPX dependencies when not available](#update-build-system-to-automatically-fetch-hpx-dependencies-when-not-available)
- * [Explicit Visualization of Accelerators for HPX Trace Visualization](#explicit-visualization-of-accelerators-for-hpx-trace-visualization)
- * [Improved Scalability for HPX OTF2 Trace Visualization](#improved-scalability-for-hpx-otf2-trace-visualization)
- * [Multiple File Load in HPX Trace Visualization](#multiple-file-load-in-hpx-trace-visualization)
+- [Introduction](#introduction)
+- [Requirements](#requirements)
+- [Potential Additional Funding](#potential-additional-funding)
+- [Tips for Prospective Students](#tips-for-prospective-students)
+- [2026 HPX Project Ideas](#2026-hpx-project-ideas)
+- [Core HPX Projects](#core-hpx-projects)
+  - [Annotate HPX with Contracts](#annotate-hpx-with-contracts)
+  - [Integrate HPX algorithms with Nvidia CCCL (Thrust)](#integrate-hpx-algorithms-with-nvidia-cccl-thrust)
+  - [Expose HPX using C++ Modules](#expose-hpx-using-c-modules)
+  - [Implement the `make_receiver_for` optimization for HPX Senders](#implement-the-make_receiver_for-optimization-for-hpx-senders)
+  - [Implement `hpx::system_scheduler` as described in P2079 (System Execution Context)](#implement-hpxsystem_scheduler-as-described-in-p2079-system-execution-context)
+  - [Integrate HPX with the Tracy profiler](#integrate-hpx-with-the-tracy-profiler)
+  - [Use C++26 reflection for HPX remote operation](#use-c26-reflection-for-hpx-remote-operation)
+  - [Hierarchical Collectives for HPX](#hierarchical-collectives-for-hpx)
+  - [Implement parallel `hpx::uninitialized_relocate_*` algorithms for overlapping ranges](#implement-parallel-hpxuninitialized_relocate_-algorithms-for-overlapping-ranges)
+  - [Add HPX to Compiler Explorer (godbolt.org)](#add-hpx-to-compiler-explorer-godboltorg)
+  - [Improve ChplX - Source to Source Transformer for chapel to C++ using HPX](#improve-chplx---source-to-source-transformer-for-chapel-to-c-using-hpx)
+  - ["Green out" our Continuous Integration tests](#green-out-our-continuous-integration-tests)
+  - [Port HPX to iOS and Mac (M1 architecture)](#port-hpx-to-ios-and-mac-m1-architecture)
+  - [Study the performance of Halide applications running on HPX threads.](#study-the-performance-of-halide-applications-running-on-hpx-threads)
+  - [Bring the HPX distributed algorithms up to date](#bring-the-hpx-distributed-algorithms-up-to-date)
+  - [(Re-)Implement executor API on top of sender/receiver infrastructure](#re-implement-executor-api-on-top-of-senderreceiver-infrastructure)
+  - [Update Build System to automatically fetch HPX dependencies when not available](#update-build-system-to-automatically-fetch-hpx-dependencies-when-not-available)
+  - [Explicit Visualization of Accelerators for HPX Trace Visualization](#explicit-visualization-of-accelerators-for-hpx-trace-visualization)
+  - [Improved Scalability for HPX OTF2 Trace Visualization](#improved-scalability-for-hpx-otf2-trace-visualization)
+  - [Multiple File Load in HPX Trace Visualization](#multiple-file-load-in-hpx-trace-visualization)
+- [AI Project Ideas](#ai-project-ideas)
+  - [Spatio-Temporal Extrapolation with Generative AI: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas](#spatio-temporal-extrapolation-with-generative-ai-advancing-storm-surge-forecast-accuracy-through-bias-correction-in-unmonitored-areas)
+  - [Spatio-Temporal Extrapolation with GNN: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas](#spatio-temporal-extrapolation-with-gnn-advancing-storm-surge-forecast-accuracy-through-bias-correction-in-unmonitored-areas)
+  - [Transformer-based Image-to-Graph Conversion](#transformer-based-image-to-graph-conversion)
+- [Past Year Projects](#past-year-projects)
+  - [Coroutine-like Interface](#coroutine-like-interface)
+  - [Async I/O using Coroutines and S/R](#async-io-using-coroutines-and-sr)
+  - [Add Vectorization to `par_unseq` Implementations of Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
+  - [Conflict (Range-Based) Locks](#conflict-range-based-locks)
+  - [Standardize and Visualize HPX Benchmarks](#standardize-and-visualize-hpx-benchmarks)
+  - [Rustize HPX!](#rustize-hpx)
+  - [Pythonize HPX!](#pythonize-hpx)
+  - [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
+  - [Fix libCDS broken dependency](#fix-libcds-broken-dependency)
+- [HPX User Projects](#hpx-user-projects)
+  - [Implement your favorite Computational Algorithm in HPX](#implement-your-favorite-computational-algorithm-in-hpx)
+  - [Conduct a thorough Performance Analysis on HPX Parallel Algorithms (and optimize)](#conduct-a-thorough-performance-analysis-on-hpx-parallel-algorithms-and-optimize)
+- [Legacy Project Ideas](#legacy-project-ideas)
+  - [Implement Your Favorite Parcelport Backend](#implement-your-favorite-parcelport-backend)
+  - [Implement a Faster Associative Container for GIDs](#implement-a-faster-associative-container-for-gids)
+  - [Create A Parcelport Based on WebSockets](#create-a-parcelport-based-on-websockets)
+  - [All to All Communications](#all-to-all-communications)
+  - [Distributed Component Placement](#distributed-component-placement)
+  - [Port Graph500 to HPX](#port-graph500-to-hpx)
+  - [Port Mantevo MiniApps to HPX](#port-mantevo-miniapps-to-hpx)
+  - [Distributed solver and load balancing for Peridynamics using asynchronous parallelism](#distributed-solver-and-load-balancing-for-peridynamics-using-asynchronous-parallelism)
+  - [Port the GAP Benchmark Suite to HPX](#port-the-gap-benchmark-suite-to-hpx)
+  - [HPX backend for OpenMPI](#hpx-backend-for-openmpi)
+  - [Bug Hunter](#bug-hunter)
+  - [Project: Template](#project-template)
 
 ### Annotate HPX with Contracts
 - **Abstract:** Recent standardization developments indicate that C++26 will introduce contracts [P2900](https://wg21.link/p2900). Their primary use is to increase language safety by providing developers with ergonomic tools to handle false assertions. They can be used to give defined behavior to pre-condition and post-condition violations of functions. The companion proposal to contracts: [P3471](https://wg21.link/p3471) introduces the notion of a hardened STL, which implements the expected conditions to standard library functions (e.g. vector.front() has a precondition that vector.empty() is false). HPX provides multiple debugging mechanisms, and a rich test suite. Annotating the HPX library functions would further safety and debugging ability.
@@ -263,6 +299,42 @@ Propose one of the following or it's sub idea to improve chplx's individual comp
 * **Knowledge Prerequisite:** Python, Javascript.
 * **Mentor:** Kate Isaacs (![kate%20isaacs](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/kate%20isaacs.png)) 
 * **Project Size:** Could be 175 hour (medium sized)
+
+## AI Project Ideas 
+These are project ideas that involve AI methodologies in different applications.
+ * [Spatio-Temporal Extrapolation with Generative AI: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas](#spatio-temporal-extrapolation-with-generative-aI-advancing-storm-surge-forecast-accuracy-through-bias-correction-in-unmonitored-areas)
+ * [Spatio-Temporal Extrapolation with GNN: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas
+](#spatio-temporal-extrapolation-with-GNN-advancing-storm-surge-forecast-accuracy-through-bias-correction-in-unmonitored-areas)
+ * [Transformer-based Image-to-Graph Conversion](#Transformer-based-Image-to-Graph-Conversion)
+
+### Spatio-Temporal Extrapolation with Generative AI: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas
+* **Abstract:** In 2022, severe storms and tropical cyclones represented 14 out of the 18 documented weather and/or climate related disasters reported in the U.S., leading to a dreadful cost in human lives, but also to an overall financial cost exceeding 135 billion dollars [1]. The pronounced frequency and severity of such events demonstrates the critical importance of improving storm surge forecast tools in terms of both accuracy and efficiency. In this context, recent work aims to predict the systemic error between physics-based storm surge forecast model and observed water level data were obtained from gauge stations and use it to correct the simulation results on gauge stations. However, ensuring the accuracy of water level simulations across extensive and unevenly monitored locations remains a critical challenge. Given the limitations of traditional interpolation methods and the sparse distribution of gauge stations, we propose the innovative use of Generative Artificial Intelligence (AI) to address the challenge of extrapolating bias correction values to unmonitored areas. Generative AI, through its capacity to learn and mimic the distribution of complex datasets, offers a groundbreaking approach to understanding and predicting environmental variables across spatial and temporal scales. By training on available data from gauge stations, Generative AI models can generate accurate bias correction predictions for regions beyond the gauge stations. The proposed methodology leverages the latest advancements in Generative AI, including techniques like Generative Adversarial Networks (GANs) and Variational Autoencoders (VAEs), to model the complex interdependencies within the offsets data. By incorporating spatial correlations and environmental covariates, the Generative AI framework aims to produce spatially coherent and temporally consistent bias corrections across the simulation area. A case study implementing this Generative AI approach will be conducted to validate its effectiveness in enhancing model accuracy.
+
+* **Difficulty:** Medium-Hard
+* **Expected result:** Implementation of generative AI AI model for Spatio-Temporal Extrapolation of offsets. 
+* **Knowledge Prerequisite:** Python, Machine learning basics  
+* **Mentor:** Noujoud Nader (noujoude.nader *[at]* gmail.com) and Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
+* **Project Size:** 350 hour (large project)
+
+
+### Spatio-Temporal Extrapolation with GNN: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas
+* **Abstract:** In 2022, severe storms and tropical cyclones represented 14 out of the 18 documented weather and/or climate related disasters reported in the U.S., leading to a dreadful cost in human lives, but also to an overall financial cost exceeding 135 billion dollars [1]. The pronounced frequency and severity of such events demonstrates the critical importance of improving storm surge forecast tools in terms of both accuracy and efficiency. In this context, recent work aims to predict the systemic error between physics-based storm surge forecast model and observed water level data were obtained from gauge stations and use it to correct the simulation results on gauge stations. However, ensuring the accuracy of water level simulations across extensive and unevenly monitored locations remains a critical challenge. Given the limitations of traditional interpolation methods and the sparse distribution of gauge stations, we propose the innovative use of Graph Neural Network (GNN) to address the challenge of extrapolating bias correction values to unmonitored areas. GNNs are inherently good at capturing spatial relationships and dependencies between nodes in a graph. This can be particularly useful for modeling the influence of nearby gauge stations on unmonitored areas. In addition, GNNs can integrate various types of information, including physical properties and geographical context, which can be critical for accurate extrapolation in environmental sciences. They can easily integrate heterogeneous data, making them suitable for our complex environmental systems where offset data is affected by the presence of natural barriers and geographical features, like a lake between two gauge stations.
+
+* **Difficulty:** Medium-Hard
+* **Expected result:** Implementation of GNN AI model for Spatio-Temporal Extrapolation of offsets. 
+* **Knowledge Prerequisite:** Python, Machine learning basics  
+* **Mentor:** Noujoud Nader (noujoude.nader *[at]* gmail.com) and Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
+* **Project Size:** 350 hour (large project)
+
+
+### Transformer-based Image-to-Graph Conversion
+* **Abstract:** The process of reconstructing graph representations from medical images, known as Image-to-Graph conversion, is a common task, particularly evident in biomedical imaging for extracting vessel graphs. Here, we propose a novel Machine Learning (ML)-based Image-to-Graph pipeline that emphasizes edge features, which are critical for applications such as blood flow simulation. This pipeline incorporates advanced ML algorithms, including the use of the **Transformer** model, to serve dual purposes: firstly, to objectively extract vascular features from medical images without relying on subjective judgment or requiring extensive user skill; and secondly, to facilitate rigorous model validation. For our model training and validation, we will utilize 3D image datasets of healthy and diseased subjects, including those of the brain and lungs.
+
+* **Difficulty:** Medium-Hard
+* **Expected result:** Implementation of transformer model for image to graph conversion. 
+* **Knowledge Prerequisite:** Python, Machine learning basics, tranformers  
+* **Mentor:** Noujoud Nader (noujoude.nader *[at]* gmail.com) and Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
+* **Project Size:** 350 hour (large project)
 
 ## Past Year Projects
 These are projects that were worked on in previous years of Google Summer of Code, but still have not been fully resolved. Others in this list might have been partially implemented. If you are interested in any of the following project ideas, please reach out to learn more.
@@ -516,43 +588,6 @@ This project requires modifying the existing OpenMPI implementation to include H
 * **Knowledge Prerequisite:** C++
 * **Mentor:** Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
 * **Project Size:** 175 hour (medium sized)
-
-## AI Project Ideas 
-These are project ideas that involve AI methodologies in different applications.
- * [Spatio-Temporal Extrapolation with Generative AI: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas](#spatio-temporal-extrapolation-with-generative-aI-advancing-storm-surge-forecast-accuracy-through-bias-correction-in-unmonitored-areas)
- * [Spatio-Temporal Extrapolation with GNN: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas
-](#spatio-temporal-extrapolation-with-GNN-advancing-storm-surge-forecast-accuracy-through-bias-correction-in-unmonitored-areas)
- * [Transformer-based Image-to-Graph Conversion](#Transformer-based-Image-to-Graph-Conversion)
-
-### Spatio-Temporal Extrapolation with Generative AI: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas
-* **Abstract:** In 2022, severe storms and tropical cyclones represented 14 out of the 18 documented weather and/or climate related disasters reported in the U.S., leading to a dreadful cost in human lives, but also to an overall financial cost exceeding 135 billion dollars [1]. The pronounced frequency and severity of such events demonstrates the critical importance of improving storm surge forecast tools in terms of both accuracy and efficiency. In this context, recent work aims to predict the systemic error between physics-based storm surge forecast model and observed water level data were obtained from gauge stations and use it to correct the simulation results on gauge stations. However, ensuring the accuracy of water level simulations across extensive and unevenly monitored locations remains a critical challenge. Given the limitations of traditional interpolation methods and the sparse distribution of gauge stations, we propose the innovative use of Generative Artificial Intelligence (AI) to address the challenge of extrapolating bias correction values to unmonitored areas. Generative AI, through its capacity to learn and mimic the distribution of complex datasets, offers a groundbreaking approach to understanding and predicting environmental variables across spatial and temporal scales. By training on available data from gauge stations, Generative AI models can generate accurate bias correction predictions for regions beyond the gauge stations. The proposed methodology leverages the latest advancements in Generative AI, including techniques like Generative Adversarial Networks (GANs) and Variational Autoencoders (VAEs), to model the complex interdependencies within the offsets data. By incorporating spatial correlations and environmental covariates, the Generative AI framework aims to produce spatially coherent and temporally consistent bias corrections across the simulation area. A case study implementing this Generative AI approach will be conducted to validate its effectiveness in enhancing model accuracy.
-
-* **Difficulty:** Medium-Hard
-* **Expected result:** Implementation of generative AI AI model for Spatio-Temporal Extrapolation of offsets. 
-* **Knowledge Prerequisite:** Python, Machine learning basics  
-* **Mentor:** Noujoud Nader (noujoude.nader *[at]* gmail.com) and Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
-* **Project Size:** 350 hour (large project)
-
-
-### Spatio-Temporal Extrapolation with GNN: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas
-* **Abstract:** In 2022, severe storms and tropical cyclones represented 14 out of the 18 documented weather and/or climate related disasters reported in the U.S., leading to a dreadful cost in human lives, but also to an overall financial cost exceeding 135 billion dollars [1]. The pronounced frequency and severity of such events demonstrates the critical importance of improving storm surge forecast tools in terms of both accuracy and efficiency. In this context, recent work aims to predict the systemic error between physics-based storm surge forecast model and observed water level data were obtained from gauge stations and use it to correct the simulation results on gauge stations. However, ensuring the accuracy of water level simulations across extensive and unevenly monitored locations remains a critical challenge. Given the limitations of traditional interpolation methods and the sparse distribution of gauge stations, we propose the innovative use of Graph Neural Network (GNN) to address the challenge of extrapolating bias correction values to unmonitored areas. GNNs are inherently good at capturing spatial relationships and dependencies between nodes in a graph. This can be particularly useful for modeling the influence of nearby gauge stations on unmonitored areas. In addition, GNNs can integrate various types of information, including physical properties and geographical context, which can be critical for accurate extrapolation in environmental sciences. They can easily integrate heterogeneous data, making them suitable for our complex environmental systems where offset data is affected by the presence of natural barriers and geographical features, like a lake between two gauge stations.
-
-* **Difficulty:** Medium-Hard
-* **Expected result:** Implementation of GNN AI model for Spatio-Temporal Extrapolation of offsets. 
-* **Knowledge Prerequisite:** Python, Machine learning basics  
-* **Mentor:** Noujoud Nader (noujoude.nader *[at]* gmail.com) and Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
-* **Project Size:** 350 hour (large project)
-
-
-
-### Transformer-based Image-to-Graph Conversion
-* **Abstract:** The process of reconstructing graph representations from medical images, known as Image-to-Graph conversion, is a common task, particularly evident in biomedical imaging for extracting vessel graphs. Here, we propose a novel Machine Learning (ML)-based Image-to-Graph pipeline that emphasizes edge features, which are critical for applications such as blood flow simulation. This pipeline incorporates advanced ML algorithms, including the use of the **Transformer** model, to serve dual purposes: firstly, to objectively extract vascular features from medical images without relying on subjective judgment or requiring extensive user skill; and secondly, to facilitate rigorous model validation. For our model training and validation, we will utilize 3D image datasets of healthy and diseased subjects, including those of the brain and lungs.
-
-* **Difficulty:** Medium-Hard
-* **Expected result:** Implementation of transformer model for image to graph conversion. 
-* **Knowledge Prerequisite:** Python, Machine learning basics, tranformers  
-* **Mentor:** Noujoud Nader (noujoude.nader *[at]* gmail.com) and Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
-* **Project Size:** 350 hour (large project)
 
 * * *
 
