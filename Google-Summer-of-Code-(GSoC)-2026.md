@@ -40,7 +40,7 @@ These are projects that involve making changes/improvements/extensions to the co
  * [Implement the `make_receiver_for` optimization for HPX Senders](#implement-the-make_receiver_for-optimization-for-hpx-senders)
  * [Implement `hpx::system_scheduler` as described in P2079 (System Execution Context)](#implement-hpxsystem_scheduler-as-described-in-p2079-system-execution-context)
  * [Integrate HPX with the Tracy profiler](#integrate-hpx-with-the-tracy-profiler)
- * [Use C++26 reflection for HPX serialization](#use-c26-reflection-for-hpx-serialization)
+ * [Use C++26 reflection for HPX remote operation](#use-c26-reflection-for-remote-operation)
  * [Implement parallel `hpx::uninitialized_relocate_*` algorithms for overlapping ranges](#implement-parallel-hpxuninitialized_relocate_-algorithms-for-overlapping-ranges)
  * [Improve ChplX - Source to Source Transformer for chapel to C++ using HPX](#improve-chplx---source-to-source-transformer-for-chapel-to-c-using-hpx)
  * ["Green out" our Continuous Integration tests](#green-out-our-continuous-integration-tests)
@@ -118,12 +118,12 @@ Rubén Pérez on bringing C++ Modules to the Boost library: [Part 1](https://ana
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 * **Project Size:** 350 hour (large project)
 
-### Use C++26 reflection for HPX serialization
-* **Abstract:** HPX has already a serialization framework that allows to turn any C++ object into a byte stream for transmission over the network. Obviously this framework can turn a byte stream back into the corresponding C++ object instance. The current implementation of serialization n the general case relies on the user providing intrusive serialization functionality to the types that have to be sent over the wire. With C++26 reflection becoming available, we should add support for serializing arbitrary type (including lambdas with captures) that relies on using these new language facilities.
+### Use C++26 reflection for HPX remote operation
+* **Abstract:** HPX has already a remote function invocation (RPC) framework that allows to invoke C++ functions on a different locality. The current implementation of the  RPC mechanisms in the general case relies on the user providing explicit macros that expand to the necessary code blocks that enable the remote invocation of an function. With C++26 reflection becoming available, we should add support for automatically generating this code that relies on using these new language facilities.
 * **Additional References:** 
     * [C++ 26 Reflecton](http://wg21.link/P2996)
 * **Difficulty:** Medium/Advanced
-* **Expected result:** Arbitrary C++ types can be serialized.
+* **Expected result:** Arbitrary C++ functions can be invoked remotely.
 * **Knowledge Prerequisite:** C++, Git, CMake
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
 * **Project Size:** 350 hour (large project)
