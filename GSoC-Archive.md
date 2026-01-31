@@ -28,3 +28,5 @@
   * [[Google Summer of Code (GSoC) 2023]]
 * Google Summer of Code 2024
   * [[Google Summer of Code (GSoC) 2024]]
+* Google Summer of Code 2025
+  * [[Google Summer of Code (GSoC) 2025]]
