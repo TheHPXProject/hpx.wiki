@@ -44,7 +44,6 @@ These are projects that involve making changes/improvements/extensions to the co
 - [2026 HPX Project Ideas](#2026-hpx-project-ideas)
 - [Core HPX Projects](#core-hpx-projects)
   - [Annotate HPX with Contracts](#annotate-hpx-with-contracts)
-  - [Integrate HPX algorithms with Nvidia CCCL (Thrust)](#integrate-hpx-algorithms-with-nvidia-cccl-thrust)
   - [Expose HPX using C++ Modules](#expose-hpx-using-c-modules)
   - [Implement the `make_receiver_for` optimization for HPX Senders](#implement-the-make_receiver_for-optimization-for-hpx-senders)
   - [Implement `hpx::system_scheduler` as described in P2079 (System Execution Context)](#implement-hpxsystem_scheduler-as-described-in-p2079-system-execution-context)
@@ -59,7 +58,6 @@ These are projects that involve making changes/improvements/extensions to the co
   - [Study the performance of Halide applications running on HPX threads.](#study-the-performance-of-halide-applications-running-on-hpx-threads)
   - [Bring the HPX distributed algorithms up to date](#bring-the-hpx-distributed-algorithms-up-to-date)
   - [(Re-)Implement executor API on top of sender/receiver infrastructure](#re-implement-executor-api-on-top-of-senderreceiver-infrastructure)
-  - [Update Build System to automatically fetch HPX dependencies when not available](#update-build-system-to-automatically-fetch-hpx-dependencies-when-not-available)
   - [Explicit Visualization of Accelerators for HPX Trace Visualization](#explicit-visualization-of-accelerators-for-hpx-trace-visualization)
   - [Improved Scalability for HPX OTF2 Trace Visualization](#improved-scalability-for-hpx-otf2-trace-visualization)
   - [Multiple File Load in HPX Trace Visualization](#multiple-file-load-in-hpx-trace-visualization)
@@ -103,14 +101,6 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Expected result:** Annotate a significant portion of HPX's public facing API with contracts.
 * **Knowledge Prerequisite:** C++, Git
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Isidoros Tsaousis-Seiras (tsa.isidoros [at]  gmail.com)
-* **Project Size:** 350 hour (large project)
-
-### Integrate HPX algorithms with Nvidia CCCL (Thrust)
-* **Abstract:** Nvidia provides C++ abstractions for CUDA developers in their [CUDA Core Compute Libraries (CCCL)](https://github.com/NVIDIA/cccl). Specifically, Thrust implements C++ parallel algorithms that match those in the C++ Standard. Integrating Thrust with HPX would allow calling GPU Thrust algorithms through HPX parallel algorithms API, perhaps even taking advantage of HPX facilities for asynchronous execution (e.g. futures).
-* **Difficulty:** Medium/Advanced
-* **Expected result:** Integrate Thrust with the HPX algorithms API
-* **Knowledge Prerequisite:** C++, Git
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Panagiotis Syskakis (pansysk75 [at] gmail.com)
 * **Project Size:** 350 hour (large project)
 
 
@@ -267,14 +257,6 @@ Propose one of the following or it's sub idea to improve chplx's individual comp
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
 * See [issue #5219 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/5219) and the corresponding [Pull Request](https://github.com/STEllAR-GROUP/hpx/pull/5758) that's on the works already.
 * **Project Size:** 350 hour (large project)
-
-### Update Build System to automatically fetch HPX dependencies when not available
-* **Abstract:** HPX currently [depends on three libraries](https://hpx-docs.stellar-group.org/branches/master/html/manual/building_hpx.html#software-and-libraries). Although our build system supports a CMake [flag](https://hpx-docs.stellar-group.org/branches/master/html/manual/building_hpx.html#cmdoption-arg-HPX_WITH_FETCH_ASIO-BOOL) to fetch and use a default Asio version, there are no analogous options for Boost and HWLOC. Adding these options would make building HPX easier and would attract more prospective users. The idea is to fetch and install these dependencies with HPX if the user does not have them installed. Further improvements and automation on the build system may be proposed. Updates to the HPX documentation wrt build changes are expected. Feel free to check on the related issues  [#3440](https://github.com/STEllAR-GROUP/hpx/issues/3440), [#5728](https://github.com/STEllAR-GROUP/hpx/issues/5728).
-* **Difficulty:** Medium
-* **Expected result:** Provide a renewed user-friendly build system environment.
-* **Knowledge Prerequisite:** CMake
-* **Mentor:** Nikunj Gupta (nikunj *[at]* illinois.edu), Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
-* **Project Size:**  175 hour (medium sized)
 
 
 ### Explicit Visualization of Accelerators for HPX Trace Visualization
