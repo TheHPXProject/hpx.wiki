@@ -29,6 +29,9 @@ Some of our former GSoC students that still contribute to our projects have put 
  8. Dig into our currently active [GSoC issues](https://github.com/STEllAR-GROUP/hpx/issues?q=is%3Aissue+is%3Aopen+label%3A%22project%3A+GSoC%22) and Pull Requests relevant to them. Furthermore, leave comments and discuss with the corresponding authors.
  9. We **highly recommend** joining our channel, on [Discord](https://discord.gg/eh4HTXVuWg), where you can ask questions, discuss issues, pull requests, and your potential GSoC project. Remember, questions are the key to start contributing!
 
+## Usage of AI tooling
+The goal of GSoC is to learn and grow through engagement with mentors and the broader community. AI tools can be helpful for brainstorming, providing suggestions, and assisting in learning new concepts. That said, we expect contributors to use AI tools responsibly. Raw AI output that you cannot understand and explain will not be accepted.
+
 ## 2026 HPX Project Ideas 
 There are new projects this year, and also ones revamped from previous years (legacy) that are still of interest. These projects have mentors ready and waiting to help students.
 
