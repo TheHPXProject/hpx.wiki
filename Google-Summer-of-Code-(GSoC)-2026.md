@@ -148,7 +148,7 @@ Rubén Pérez on bringing C++ Modules to the Boost library: [Part 1](https://ana
 * **Difficulty:** Medium/Advanced
 * **Expected result:** Integrate the Tracy profiler with HPX.
 * **Knowledge Prerequisite:** C++, Git, CMake
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
+* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png), Panagiotis Syskakis (pansysk75 [at] gmail.com))
 * **Project Size:** 350 hour (large project)
 
 
