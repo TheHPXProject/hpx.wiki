@@ -164,7 +164,7 @@ Rubén Pérez on bringing C++ Modules to the Boost library: [Part 1](https://ana
 
 
 ### Hierarchical Collectives for HPX
-* **Abstract:** The standard collective operations in HPX follow a rather naive approach based on point-to-point communication with one host locality. Recently, hierachical collectives using tree-based communication pattern we developed for the basic one-to-one and one-to-all collective operations. On large scale these collective show significant performance improvements compared to their naive counterpart. The goal of this project is to add the remaining all-to-all based collective operations to HPX using a similar tree-based approach.
+* **Abstract:** The standard collective operations in HPX follow a rather naive approach based on point-to-point communication with one host locality. Recently, hierarchical collectives using tree-based communication patterns were developed for the basic one-to-one and one-to-all collective operations. On large scale, these collective show significant performance improvements compared to their naive counterpart. The goal of this project is to add the remaining all-to-all-based collective operations to HPX using a similar tree-based approach.
 * **Difficulty:** Medium
 * **Expected result:** Complementing the hierachcial collectives in HPX with all-to-all, all-reduce, all-gather.  
 * **Knowledge Prerequisite:** C++, Git
