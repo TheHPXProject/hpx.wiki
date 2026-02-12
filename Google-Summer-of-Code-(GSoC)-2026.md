@@ -41,6 +41,7 @@ These are projects that involve making changes/improvements/extensions to the co
 - [Requirements](#requirements)
 - [Potential Additional Funding](#potential-additional-funding)
 - [Tips for Prospective Students](#tips-for-prospective-students)
+- [Usage of AI tooling](#usage-of-ai-tooling)
 - [2026 HPX Project Ideas](#2026-hpx-project-ideas)
 - [Core HPX Projects](#core-hpx-projects)
   - [Annotate HPX with Contracts](#annotate-hpx-with-contracts)
@@ -56,7 +57,7 @@ These are projects that involve making changes/improvements/extensions to the co
   - ["Green out" our Continuous Integration tests](#green-out-our-continuous-integration-tests)
   - [Port HPX to iOS and Mac (M1 architecture)](#port-hpx-to-ios-and-mac-m1-architecture)
   - [Study the performance of Halide applications running on HPX threads.](#study-the-performance-of-halide-applications-running-on-hpx-threads)
-  - [Bring the HPX distributed algorithms up to date](#bring-the-hpx-distributed-algorithms-up-to-date)
+  - [HPX distributed algorithms](#hpx-distributed-algorithms)
   - [(Re-)Implement executor API on top of sender/receiver infrastructure](#re-implement-executor-api-on-top-of-senderreceiver-infrastructure)
   - [Explicit Visualization of Accelerators for HPX Trace Visualization](#explicit-visualization-of-accelerators-for-hpx-trace-visualization)
   - [Improved Scalability for HPX OTF2 Trace Visualization](#improved-scalability-for-hpx-otf2-trace-visualization)
@@ -240,13 +241,14 @@ Propose one of the following or it's sub idea to improve chplx's individual comp
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Rod Tohid (rtohid [at] cct.lsu.edu)
 * **Project Size:** 175 hour (medium project)
 
-### Bring the HPX distributed algorithms up to date 
-* **Abstract:** Along with the [standard parallel algorithms](https://en.cppreference.com/w/cpp/algorithm) provided by the C++ standard, HPX extends its infrastructure by providing (some of) the corresponding distributed versions of those algorithms that run on multiple nodes and on top of that they take care of communication. The set of the implemented algorithms can be found [here](https://github.com/STEllAR-GROUP/hpx/tree/master/libs/full/segmented_algorithms/include/hpx/parallel/segmented_algorithms). Due to lack of maintainance these algorithms do not compile properly to some systems according to our latest continuous integration tests and they are considered the last missing piece for HPX to be a fully integrated and portable library. Part of this project is to investigate the reasons that the tests of these algorithms fail (either on the algorithm source code side or on the integration tests side) and "repair" them. Providing further implementations of the remaining algorithms could facilitate as an extension of the project for the prospective students that are interested in a long-term project. [Here](https://github.com/STEllAR-GROUP/hpx/issues/1338) you can find the corresponding ticket.
-* **Difficulty:** Easy
-* **Expected result:** Repair the segmented algorithms so continuous integration does not fail on them and implement the remaining segmented algorithms.
-* **Knowledge Prerequisite:** C++, CMake, CircleCI, Jenkins
+### HPX distributed algorithms 
+* **Abstract:** Along with the [standard parallel algorithms](https://en.cppreference.com/w/cpp/algorithm) provided by the C++ standard, HPX extends its infrastructure by providing (some of) the corresponding distributed versions of those algorithms that run on multiple nodes and on top of that they take care of communication. We currently miss distributed versions of some of the algorithms, notably distributed sorting should be implemented. This project is about working on implementing one or more of the missing algorithms.
+The set of the implemented algorithms can be found [here](https://github.com/STEllAR-GROUP/hpx/tree/master/libs/full/segmented_algorithms/include/hpx/parallel/segmented_algorithms). [Here](https://github.com/STEllAR-GROUP/hpx/issues/1338) you can find the corresponding ticket.
+* **Difficulty:** Medium/hard
+* **Expected result:** Implement segmented (distributed) sorting and/or additional algorithms.
+* **Knowledge Prerequisite:** C++, CMake
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
-* **Project Size:** 175 hour (medium sized)
+* **Project Size:** 350 hour (large project)
 
 
 ### (Re-)Implement executor API on top of sender/receiver infrastructure
