@@ -1,4 +1,6 @@
 ## Content
+* [[HPX Strategic Development Goals]]
+* [[HPX Roadmap]]
 * [[HPX Resource Guide]]
 * [[HPX Source Code Structure and Coding Standards]]
 * [[Improvement of the HPX core runtime]]
