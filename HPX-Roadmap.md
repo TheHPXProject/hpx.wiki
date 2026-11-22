@@ -1,4 +1,4 @@
-_Last updated: 2026-11-12. See also: [[HPX Strategic Development Goals]]._
+_Last updated: 2026-11-22. See also: [[HPX Strategic Development Goals]]._
 
 HPX reaches its development goals in three phases. First, 2.1.0 consolidates correctness, performance and platforms. Next, later releases open the runtime to compiler and AI/ML input. Finally, the long-term phase delivers the unified control plane, agentic AI orchestration, and safety and security by default. Each phase ends at a gate with measurable exit criteria. Dates and owners are still open (see Open questions).
 
@@ -117,6 +117,8 @@ The gaps it closes: existing agent frameworks ignore hardware topology, cluster 
 | Native execution | HPX schedules actions across CPU cores and accelerators with topology and affinity awareness; Ray handles multi-node placement and supervision, one Ray actor plus one HPX locality per chip, linked through an HPX parcelport bridge |
 
 First analysis: [RayX](https://github.com/byekrang/RayX), an early-stage bridge in which Ray actors launch HPX executables that communicate through an HPX parcelport, shows that the Ray and HPX integration is feasible. The milestone 2 bridge builds on it.
+
+Second analysis: [langX](https://github.com/RohanOnKeys/langX) runs LangGraph graph nodes as HPX actions on worker localities, with HPX supervision fencing and a coordinator-side commit fence. In 760 failure runs on up to five Rostam nodes (killed, frozen and replaced workers, and a coordinator crash resumed from a checkpoint), every run kept the stock LangGraph final state with no lost step and no outbox effect applied twice, the "survive a node failure without losing work" property of milestone 2, measured on CPUs.
 
 | Capability | Deliverables | Phase |
 | --- | --- | --- |
