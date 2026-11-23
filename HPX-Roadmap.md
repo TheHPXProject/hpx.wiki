@@ -1,4 +1,4 @@
-_Last updated: 2026-11-23. See also: [[HPX Strategic Development Goals]]._
+_Last updated: 2026-11-12. See also: [[HPX Strategic Development Goals]]._
 
 HPX reaches its development goals in three phases. First, 2.1.0 consolidates correctness, performance and platforms. Next, later releases open the runtime to compiler and AI/ML input. Finally, the long-term phase delivers the unified control plane, agentic AI orchestration, and safety and security by default. Each phase ends at a gate with measurable exit criteria. Dates and owners are still open (see Open questions).
 
@@ -14,11 +14,11 @@ Phase 1 makes the 2.0 foundations correct, measurable and stable, and lays the h
 
 | Workstream | Deliverables |
 | --- | --- |
-| Standards | Fix open ranges and algorithm bugs (`search_n`, set operations, `make_heap` with `par`, sentinels); P2300 `task_group` |
+| Standards | Fix open ranges and algorithm bugs (`search_n`, set operations, `make_heap` with `par`, sentinels); sender policies for the legacy future algorithms; P2300 `task_group`; start P3552 `task<T>` |
 | Performance | Task sizes for all parallel algorithms and actions; stack size annotations; local-priority-tuned-fifo scheduler; idle-worker spinning policy |
-| Distribution | Action annotations for component actions in reflection builds; correct segmented traversal at partition boundaries; non-blocking collectives; supervision evicts fenced peers |
+| Distribution | Action annotations for component actions in reflection builds; correct segmented traversal at partition boundaries; distributed final merge for segmented `sort`; non-blocking collectives |
 | Platforms | Clang and MSVC modules builds green; CUDA builds on Windows in CI; vcpkg, EasyBuild and Spack ports for 2.x |
-| Quality and security | Fix the known races and deadlocks (timed waits, `condition_variable`, child threads run directly); sharded CI on all platforms; REUSE compliance; hardened workflows |
+| Quality and security | Fix the known races and deadlocks (run loop, `concurrent_vector`, timed waits, `stop_token`); sharded CI on all platforms; REUSE compliance; hardened workflows |
 | Observability | Tracy as the default tracing back end, with optional call stacks |
 
 ### Phase 1 work items
@@ -31,28 +31,31 @@ Every 2.1.0 deliverable above, with its GitHub issues and pull requests. Status 
 | Standards | Correct results from parallel set operations | [#7932](https://github.com/TheHPXProject/hpx/issues/7932), [#7933](https://github.com/TheHPXProject/hpx/issues/7933), [#8065](https://github.com/TheHPXProject/hpx/issues/8065) | In review |
 | Standards | Valid heaps from `make_heap` with `par` | [#7905](https://github.com/TheHPXProject/hpx/issues/7905), [#7910](https://github.com/TheHPXProject/hpx/issues/7910) | In review |
 | Standards | Ranges algorithms accept sentinels of a different type | [#8003](https://github.com/TheHPXProject/hpx/issues/8003), [#8004](https://github.com/TheHPXProject/hpx/issues/8004) | In review |
+| Standards | Sender policies for the legacy future algorithms | [#7983](https://github.com/TheHPXProject/hpx/issues/7983) | In review |
+| Standards | P3552 environments, allocators and `task<T>`, part 1 | [#8043](https://github.com/TheHPXProject/hpx/issues/8043) | In review |
 | Performance | Task sizes for all parallel algorithms | [#7837](https://github.com/TheHPXProject/hpx/issues/7837), [#7947](https://github.com/TheHPXProject/hpx/issues/7947), [#7966](https://github.com/TheHPXProject/hpx/issues/7966), [#7967](https://github.com/TheHPXProject/hpx/issues/7967), [#7968](https://github.com/TheHPXProject/hpx/issues/7968) | In review |
 | Performance | Stack size annotations; task size facilities in thread_support | [#8020](https://github.com/TheHPXProject/hpx/issues/8020), [#8028](https://github.com/TheHPXProject/hpx/issues/8028), [#8029](https://github.com/TheHPXProject/hpx/issues/8029) | In review |
 | Performance | local-priority-tuned-fifo scheduler | [#8035](https://github.com/TheHPXProject/hpx/issues/8035) | In review |
 | Performance | One idle worker keeps spinning instead of sleeping | [#8036](https://github.com/TheHPXProject/hpx/issues/8036) | In review |
 | Performance | False-sharing padding in the moodycamel queue | [#8034](https://github.com/TheHPXProject/hpx/issues/8034) | In review |
 | Performance | Work-requesting scheduler fixes and optimization | [#7921](https://github.com/TheHPXProject/hpx/issues/7921), [#7957](https://github.com/TheHPXProject/hpx/issues/7957) | In review |
-| Performance | Work-requesting scheduler runs child threads directly | [#7789](https://github.com/TheHPXProject/hpx/issues/7789), [#7803](https://github.com/TheHPXProject/hpx/issues/7803) | Merged |
 | Distribution | Action macros apply to component actions in reflection builds | [#8019](https://github.com/TheHPXProject/hpx/issues/8019), [#8048](https://github.com/TheHPXProject/hpx/issues/8048) | In review |
 | Distribution | Segmented algorithms correct at partition boundaries | [#7999](https://github.com/TheHPXProject/hpx/issues/7999), [#8000](https://github.com/TheHPXProject/hpx/issues/8000), [#7881](https://github.com/TheHPXProject/hpx/issues/7881) | In review |
+| Distribution | Distributed final merge for segmented `sort` | [#8032](https://github.com/TheHPXProject/hpx/issues/8032), [#8033](https://github.com/TheHPXProject/hpx/issues/8033) | In review |
 | Distribution | Collectives keep requests for a later generation | [#8055](https://github.com/TheHPXProject/hpx/issues/8055) | In review |
-| Distribution | Supervision evicts fenced peers safely | [#7922](https://github.com/TheHPXProject/hpx/issues/7922), [#8027](https://github.com/TheHPXProject/hpx/issues/8027), [#8111](https://github.com/TheHPXProject/hpx/issues/8111) | Merged |
 | Platforms | C++20 modules CI on Clang 22 (issue [#7671](https://github.com/TheHPXProject/hpx/issues/7671) still open) | [#7671](https://github.com/TheHPXProject/hpx/issues/7671), [#8047](https://github.com/TheHPXProject/hpx/issues/8047) | Merged |
 | Platforms | Module builds on MSVC 19.44 and newer; component names | [#8059](https://github.com/TheHPXProject/hpx/issues/8059), [#8061](https://github.com/TheHPXProject/hpx/issues/8061) | Merged |
 | Platforms | CUDA builds on Windows | [#7974](https://github.com/TheHPXProject/hpx/issues/7974) | Merged |
+| Quality and security | Race and deadlock in `run_loop::push_back` | [#7890](https://github.com/TheHPXProject/hpx/issues/7890) | Open |
+| Quality and security | Data race in `concurrent_vector` move assignment | [#7853](https://github.com/TheHPXProject/hpx/issues/7853) | Open |
 | Quality and security | Timed waits on futures from non-HPX threads | [#7915](https://github.com/TheHPXProject/hpx/issues/7915), [#7952](https://github.com/TheHPXProject/hpx/issues/7952) | In review |
 | Quality and security | Late wakeups after a `condition_variable` timed wait | [#7916](https://github.com/TheHPXProject/hpx/issues/7916) | Open |
+| Quality and security | Self-deadlock and use-after-free in `stop_token` callbacks | [#8046](https://github.com/TheHPXProject/hpx/issues/8046) | In review |
 | Quality and security | Use after free when checking a child thread run directly | [#8062](https://github.com/TheHPXProject/hpx/issues/8062) | In review |
 | Quality and security | `shared_future` coroutines return the right type | [#8063](https://github.com/TheHPXProject/hpx/issues/8063) | In review |
 | Quality and security | Flaky `count_direct_children_7830` test | [#7943](https://github.com/TheHPXProject/hpx/issues/7943) | Open |
 | Quality and security | REUSE compliance and workflow hardening | [#7991](https://github.com/TheHPXProject/hpx/issues/7991), [#7992](https://github.com/TheHPXProject/hpx/issues/7992) | Merged |
 | Quality and security | Sharded CI portable to macOS and Windows | [#8051](https://github.com/TheHPXProject/hpx/issues/8051) | Merged |
-| Quality and security | Contracts warn about an ignored `HPX_WITH_CONTRACTS_MODE` only when it isn't the default | [#7716](https://github.com/TheHPXProject/hpx/issues/7716) | Merged |
 | Observability | Optional call stacks for Tracy messages | [#8005](https://github.com/TheHPXProject/hpx/issues/8005) | In review |
 
 **Exit criteria (gate G1):** 2.1.0 released with no open correctness issues in its milestone, performance tests at or above the 2.0.0 baseline on the reference Linux cluster, and green CI on Linux, Windows and macOS.
@@ -66,7 +69,7 @@ Phase 2 turns the runtime into a platform others can steer: the information the 
 | Control plane | Clang/MLIR metadata for HPX constructs and `get_compiler_metadata()` on executors; a VariantRegistry with predicate-based selection; telemetry exported in one stable schema; a JIT service prototype; fast ML models for chunking and variants (see Unified control plane track) |
 | Agentic AI | Single-chip agent runtime with a Python lifecycle API and a LangGraph adapter; heterogeneous CPU and accelerator scheduling; checkpoint and recovery of agent state; Ray and HPX bridge for multi-chip runs (see Agentic AI runtime track) |
 | Safety and security | Tiered security CI with sanitizers, fuzzing and merge gates; C++26 contracts on internal and public APIs; signed, reproducible releases with an SBOM; formal incident response; IACE design and prototype (see Safety and security track) |
-| Standards | P3552 `task<T>`; public API and namespace policy formalized (HEP 2); deprecations scheduled |
+| Standards | P3552 `task<T>` complete; public API and namespace policy formalized (HEP 2); deprecations scheduled |
 | Performance | NUMA hints honoured by every scheduler; work-requesting schedulers on the tuning policy; no regressions on the performance history graphs |
 | Distribution | Zero-copy serialization of action arguments; MPI interoperation in multithreaded and funneled modes |
 
@@ -115,8 +118,6 @@ The gaps it closes: existing agent frameworks ignore hardware topology, cluster 
 
 First analysis: [RayX](https://github.com/byekrang/RayX), an early-stage bridge in which Ray actors launch HPX executables that communicate through an HPX parcelport, shows that the Ray and HPX integration is feasible. The milestone 2 bridge builds on it.
 
-Second analysis: [langX](https://github.com/RohanOnKeys/langX) runs LangGraph graph nodes as HPX actions on worker localities, with HPX supervision fencing and a coordinator-side commit fence. In 760 failure runs on up to five Rostam nodes (killed, frozen and replaced workers, and a coordinator crash resumed from a checkpoint), every run kept the stock LangGraph final state with no lost step and no outbox effect applied twice, the "survive a node failure without losing work" property of milestone 2, measured on CPUs.
-
 | Capability | Deliverables | Phase |
 | --- | --- | --- |
 | Heterogeneous scheduling | Profile agent phases (CPU-bound reasoning vs compute-bound tools) and route work automatically; model on-chip and inter-chip interconnects in a parcelport | 2 |
@@ -142,3 +143,53 @@ The safety and security goal is carried by a two-year program that makes safety,
 | Hardened builds and SBOM | Hardened standard library builds; reproducible, signed release artifacts with provenance; a software bill of materials published with every release | 2 |
 | API hardening | C++26 contract specifiers and assertions on internal and user-facing APIs, active in debug and CI builds and off in release builds; bounds checks, safe integer arithmetic and stricter type safety following the standard library hardening proposals; a hardened HPX API build | 2 |
 | API call sequencing | Finite-automaton runtime monitors that detect calls in the wrong order or on objects in invalid states | 2 to 3 |
+| Intent-Aware Capability Enforcement (IACE) | Security-sensitive parcels carry an intent; the runtime admits a request only if capability, intent, target policy and runtime context all allow it, and authority never widens along asynchronous delegation chains | 2 (design, prototype) to 3 |
+| Runtime sandboxing | Landlock-based containment that turns IACE capabilities and intents into OS restrictions on files, network, processes and IPC, adapts as tasks spawn and delegate, runs without root and under Slurm | 3 |
+| AI-driven vulnerability detection | A pluggable CI analyzer with domain-adapted open-weight models that finds both conventional vulnerabilities and IACE policy violations, tuned for cost through quantization and staged analysis | 3 |
+| Memory-safe language bindings | Python bindings for the most important HPX APIs; Rust bindings as a stretch goal | 3 |
+| Community and incident response | Formal vulnerability reporting and triage with a permanent responder; security champions; train-the-trainer program reaching about 240 people; secure coding guidance in the developer and user docs | 2 to 3 |
+
+Runtime sandboxing and AI-driven detection depend on the hardened CI/CD and the IACE prototype, so they start once both are in place. Each milestone ships as an HPX security release for early user feedback.
+
+Risks specific to this track: fuzzing and sanitizer runs are compute-intensive (mitigated by sampling, scheduled runs and donated compute), stricter checks can slow contributors (fast pre-merge tier, clear guidance, mentoring), and tool noise (tuned rule sets, triage by security champions).
+
+## Success metrics
+
+| Area | Metric | Target | Phase |
+| --- | --- | --- | --- |
+| Performance | Performance test results vs the 2.0.0 baseline on the reference Linux cluster | No regression | 1 |
+| Control plane | Speedup vs MPI+OpenMP+CUDA and Kokkos baselines, or equal speed with less developer effort | Statistically significant | 3 |
+| Control plane | Decision quality vs an oracle best-of-variants | Gains traced to specific metadata and knobs | 3 |
+| Control plane | Overhead budgets: metadata query, tree inference, JIT latency | < 100 ns, < 1 µs, 10 to 50 ms off the critical path | 2 |
+| Control plane | Portability | Two CPU and two GPU generations | 3 |
+| Safety and security | CWEs and CVEs found with SARD and Juliet | 50% reduction | 3 |
+| Safety and security | ASan, TSan and UBSan failures per release | 60% reduction | 3 |
+| Safety and security | Mean time from vulnerability report to confirmed fix | 14 days | 2 |
+| Safety and security | Test coverage of scheduler, parcel and AGAS modules | 80% | 3 |
+| Safety and security | Parsers and RPC interfaces under continuous fuzzing | 5 interfaces | 2 |
+| Safety and security | IACE violations caught per release | Operational | 3 |
+| Safety and security | Security releases with an SBOM and published security posture | 4 releases | 2 to 3 |
+| Agentic AI | Agents on one chip scheduled across CPU cores and accelerators, without manual pinning | LangGraph agent running end to end | 2 |
+| Agentic AI | Multi-agent system that survives a node failure | 5+ agents on 2+ chips, no lost work | 2 |
+| Agentic AI | Hardware utilization under agent workloads | Above 85% | 3 |
+| Agentic AI | Framework adapters in active use | 3 or more | 3 |
+| Community | People trained through the train-the-trainer program | 240 | 2 to 3 |
+
+## Dependencies and risks
+
+| Risk | Affects | Mitigation |
+| --- | --- | --- |
+| Compiler support for modules and reflection lags (Clang crashes, MSVC regressions) | Phases 1 and 2 | Keep non-module builds first-class; narrow, version-guarded workarounds; report upstream |
+| Upstream stdexec and P2300 APIs keep moving | Phases 1 and 2 | Track stdexec closely, keep the re-export layer thin |
+| Compiler extensions need partners outside the project | Phase 2 control plane | Define the metadata interface first, so any compiler can target it |
+| Learned decisions cost more than they save | Phases 2 and 3 | Measure against the hand-tuned baseline; keep decisions off the hot path; fall back to the tuner |
+| Agentic workloads differ from HPC tasks (I/O-bound, long waits) | Phase 2 agentic AI | Prototype with real agent workflows early and adjust the scheduler from measurements |
+| Contributor time is limited | All phases | Small, reviewable slices; GSoC and mentoring; phases ordered so each one ships value on its own |
+
+## Open questions
+
+- [ ] Target dates for 2.1.0 and for gates G2 and G3
+- [ ] Release cadence: a fixed number of feature releases a year, or release when ready
+- [ ] Owners for each workstream, in particular the control plane and agentic AI prototypes
+- [ ] Which compiler extension and which agent framework to partner with first
+- [ ] Whether Phase 3 warrants a 3.0 version with API breaks
