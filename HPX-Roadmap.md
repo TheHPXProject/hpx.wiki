@@ -1,4 +1,4 @@
-_Last updated: 2026-11-12. See also: [[HPX Strategic Development Goals]]._
+_Last updated: 2026-11-23. See also: [[HPX Strategic Development Goals]]._
 
 HPX reaches its development goals in three phases. First, 2.1.0 consolidates correctness, performance and platforms. Next, later releases open the runtime to compiler and AI/ML input. Finally, the long-term phase delivers the unified control plane, agentic AI orchestration, and safety and security by default. Each phase ends at a gate with measurable exit criteria. Dates and owners are still open (see Open questions).
 
@@ -16,9 +16,9 @@ Phase 1 makes the 2.0 foundations correct, measurable and stable, and lays the h
 | --- | --- |
 | Standards | Fix open ranges and algorithm bugs (`search_n`, set operations, `make_heap` with `par`, sentinels); sender policies for the legacy future algorithms; P2300 `task_group`; start P3552 `task<T>` |
 | Performance | Task sizes for all parallel algorithms and actions; stack size annotations; local-priority-tuned-fifo scheduler; idle-worker spinning policy |
-| Distribution | Action annotations for component actions in reflection builds; correct segmented traversal at partition boundaries; distributed final merge for segmented `sort`; non-blocking collectives |
+| Distribution | Action annotations for component actions in reflection builds; correct segmented traversal at partition boundaries; distributed final merge for segmented `sort`; non-blocking collectives; supervision evicts fenced peers |
 | Platforms | Clang and MSVC modules builds green; CUDA builds on Windows in CI; vcpkg, EasyBuild and Spack ports for 2.x |
-| Quality and security | Fix the known races and deadlocks (run loop, `concurrent_vector`, timed waits, `stop_token`); sharded CI on all platforms; REUSE compliance; hardened workflows |
+| Quality and security | Fix the known races and deadlocks (run loop, `concurrent_vector`, timed waits, `stop_token`, `condition_variable`, child threads run directly); sharded CI on all platforms; REUSE compliance; hardened workflows |
 | Observability | Tracy as the default tracing back end, with optional call stacks |
 
 ### Phase 1 work items
@@ -39,10 +39,12 @@ Every 2.1.0 deliverable above, with its GitHub issues and pull requests. Status 
 | Performance | One idle worker keeps spinning instead of sleeping | [#8036](https://github.com/TheHPXProject/hpx/issues/8036) | In review |
 | Performance | False-sharing padding in the moodycamel queue | [#8034](https://github.com/TheHPXProject/hpx/issues/8034) | In review |
 | Performance | Work-requesting scheduler fixes and optimization | [#7921](https://github.com/TheHPXProject/hpx/issues/7921), [#7957](https://github.com/TheHPXProject/hpx/issues/7957) | In review |
+| Performance | Work-requesting scheduler runs child threads directly | [#7789](https://github.com/TheHPXProject/hpx/issues/7789), [#7803](https://github.com/TheHPXProject/hpx/issues/7803) | Merged |
 | Distribution | Action macros apply to component actions in reflection builds | [#8019](https://github.com/TheHPXProject/hpx/issues/8019), [#8048](https://github.com/TheHPXProject/hpx/issues/8048) | In review |
 | Distribution | Segmented algorithms correct at partition boundaries | [#7999](https://github.com/TheHPXProject/hpx/issues/7999), [#8000](https://github.com/TheHPXProject/hpx/issues/8000), [#7881](https://github.com/TheHPXProject/hpx/issues/7881) | In review |
 | Distribution | Distributed final merge for segmented `sort` | [#8032](https://github.com/TheHPXProject/hpx/issues/8032), [#8033](https://github.com/TheHPXProject/hpx/issues/8033) | In review |
 | Distribution | Collectives keep requests for a later generation | [#8055](https://github.com/TheHPXProject/hpx/issues/8055) | In review |
+| Distribution | Supervision evicts fenced peers safely | [#7922](https://github.com/TheHPXProject/hpx/issues/7922), [#8027](https://github.com/TheHPXProject/hpx/issues/8027), [#8111](https://github.com/TheHPXProject/hpx/issues/8111) | Merged |
 | Platforms | C++20 modules CI on Clang 22 (issue [#7671](https://github.com/TheHPXProject/hpx/issues/7671) still open) | [#7671](https://github.com/TheHPXProject/hpx/issues/7671), [#8047](https://github.com/TheHPXProject/hpx/issues/8047) | Merged |
 | Platforms | Module builds on MSVC 19.44 and newer; component names | [#8059](https://github.com/TheHPXProject/hpx/issues/8059), [#8061](https://github.com/TheHPXProject/hpx/issues/8061) | Merged |
 | Platforms | CUDA builds on Windows | [#7974](https://github.com/TheHPXProject/hpx/issues/7974) | Merged |
@@ -56,6 +58,7 @@ Every 2.1.0 deliverable above, with its GitHub issues and pull requests. Status 
 | Quality and security | Flaky `count_direct_children_7830` test | [#7943](https://github.com/TheHPXProject/hpx/issues/7943) | Open |
 | Quality and security | REUSE compliance and workflow hardening | [#7991](https://github.com/TheHPXProject/hpx/issues/7991), [#7992](https://github.com/TheHPXProject/hpx/issues/7992) | Merged |
 | Quality and security | Sharded CI portable to macOS and Windows | [#8051](https://github.com/TheHPXProject/hpx/issues/8051) | Merged |
+| Quality and security | Contracts warn about an ignored `HPX_WITH_CONTRACTS_MODE` only when it isn't the default | [#7716](https://github.com/TheHPXProject/hpx/issues/7716) | Merged |
 | Observability | Optional call stacks for Tracy messages | [#8005](https://github.com/TheHPXProject/hpx/issues/8005) | In review |
 
 **Exit criteria (gate G1):** 2.1.0 released with no open correctness issues in its milestone, performance tests at or above the 2.0.0 baseline on the reference Linux cluster, and green CI on Linux, Windows and macOS.
@@ -117,6 +120,8 @@ The gaps it closes: existing agent frameworks ignore hardware topology, cluster 
 | Native execution | HPX schedules actions across CPU cores and accelerators with topology and affinity awareness; Ray handles multi-node placement and supervision, one Ray actor plus one HPX locality per chip, linked through an HPX parcelport bridge |
 
 First analysis: [RayX](https://github.com/byekrang/RayX), an early-stage bridge in which Ray actors launch HPX executables that communicate through an HPX parcelport, shows that the Ray and HPX integration is feasible. The milestone 2 bridge builds on it.
+
+Second analysis: [langX](https://github.com/RohanOnKeys/langX) runs LangGraph graph nodes as HPX actions on worker localities, with HPX supervision fencing and a coordinator-side commit fence. In 760 failure runs on up to five Rostam nodes (killed, frozen and replaced workers, and a coordinator crash resumed from a checkpoint), every run kept the stock LangGraph final state with no lost step and no outbox effect applied twice, the "survive a node failure without losing work" property of milestone 2, measured on CPUs.
 
 | Capability | Deliverables | Phase |
 | --- | --- | --- |
@@ -188,8 +193,8 @@ Risks specific to this track: fuzzing and sanitizer runs are compute-intensive (
 
 ## Open questions
 
-- [ ] Target dates for 2.1.0 and for gates G2 and G3
-- [ ] Release cadence: a fixed number of feature releases a year, or release when ready
-- [ ] Owners for each workstream, in particular the control plane and agentic AI prototypes
-- [ ] Which compiler extension and which agent framework to partner with first
-- [ ] Whether Phase 3 warrants a 3.0 version with API breaks
+* [ ] Target dates for 2.1.0 and for gates G2 and G3
+* [ ] Release cadence: a fixed number of feature releases a year, or release when ready
+* [ ] Owners for each workstream, in particular the control plane and agentic AI prototypes
+* [ ] Which compiler extension and which agent framework to partner with first
+* [ ] Whether Phase 3 warrants a 3.0 version with API breaks
