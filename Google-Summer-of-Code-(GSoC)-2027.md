@@ -63,6 +63,15 @@ These are projects that involve making changes/improvements/extensions to the co
   - [Extend Kokkos Remote Spaces support for AGAS and `partitioned_vector`](#extend-kokkos-remote-spaces-support-for-agas-and-partitioned_vector)
   - [Continuous fuzzing of HPX serialization and parcel decoding](#continuous-fuzzing-of-hpx-serialization-and-parcel-decoding)
   - [Fix the tests the macOS CI leaves out](#fix-the-tests-the-macos-ci-leaves-out)
+- [Roadmap Project Ideas](#roadmap-project-ideas)
+  - [Encrypted and authenticated communication between localities](#encrypted-and-authenticated-communication-between-localities)
+  - [Signed, reproducible HPX releases with a software bill of materials](#signed-reproducible-hpx-releases-with-a-software-bill-of-materials)
+  - [Runtime checks for invalid sequences of HPX API calls](#runtime-checks-for-invalid-sequences-of-hpx-api-calls)
+  - [Export HPX telemetry in one stable format](#export-hpx-telemetry-in-one-stable-format)
+  - [Learned chunk-size selection for the parallel algorithms](#learned-chunk-size-selection-for-the-parallel-algorithms)
+  - [A Clang plugin that makes HPX calls visible to the compiler](#a-clang-plugin-that-makes-hpx-calls-visible-to-the-compiler)
+  - [Checkpointing and recovery of Python agent state](#checkpointing-and-recovery-of-python-agent-state)
+  - [A PydanticAI adapter for the HPX agent runtime](#a-pydanticai-adapter-for-the-hpx-agent-runtime)
 - [AI Project Ideas](#ai-project-ideas)
   - [Spatio-Temporal Extrapolation with Generative AI: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas](#spatio-temporal-extrapolation-with-generative-ai-advancing-storm-surge-forecast-accuracy-through-bias-correction-in-unmonitored-areas)
   - [Spatio-Temporal Extrapolation with GNN: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas](#spatio-temporal-extrapolation-with-gnn-advancing-storm-surge-forecast-accuracy-through-bias-correction-in-unmonitored-areas)
@@ -243,6 +252,81 @@ The set of the implemented algorithms can be found [here](https://github.com/STE
 * **Difficulty:** Easy/Medium
 * **Expected result:** As many tests as possible removed from the macOS exclusion list, each with the fix that makes it pass reliably in CI.
 * **Knowledge Prerequisite:** C++, CMake, CTest, debugging multithreaded code; access to a Mac is helpful but not required
+* **Mentor:** TBD
+* **Project Size:** 175 hour (medium sized)
+
+## Roadmap Project Ideas
+These projects carry work items from the [[HPX Roadmap]] into a form that fits a GSoC summer. Each one names the roadmap track it belongs to; please read that part of the roadmap before writing your proposal. They are new this year, so expect to shape the details together with the mentors.
+
+### Encrypted and authenticated communication between localities
+* **Roadmap:** [Safety and security track](HPX-Roadmap#safety-and-security-track), hardened communication (Phase 2)
+* **Abstract:** HPX localities exchange parcels in plain text, and a parcelport accepts any parcel that arrives on its socket. This is fine on a closed cluster, but not when HPX runs across untrusted networks, in the cloud, or as the runtime underneath agentic AI workflows. The goal of this project is to add optional authenticated encryption to the TCP parcelport: localities agree on keys when they connect, every parcel is encrypted and carries an authentication tag, and a parcel that fails the check is rejected before it is decoded. The project should start with a short design document (threat model, choice of library such as OpenSSL or libsodium, key distribution at startup, behavior on failure), then implement the scheme behind a CMake option and a runtime setting, and measure its cost in latency and bandwidth against the unencrypted parcelport. It complements the fuzzing project, which hardens the decoding of parcels that do get through.
+* **Difficulty:** Medium/Hard
+* **Expected result:** An opt-in encrypted mode for the TCP parcelport that rejects tampered or unauthenticated parcels, with tests, documentation and benchmark results.
+* **Knowledge Prerequisite:** C++, networking, basic applied cryptography, CMake
+* **Mentor:** TBD
+* **Project Size:** 350 hour (large project)
+
+### Signed, reproducible HPX releases with a software bill of materials
+* **Roadmap:** [Safety and security track](HPX-Roadmap#safety-and-security-track), hardened builds and SBOM (Phase 2)
+* **Abstract:** Users who build on HPX increasingly need to know exactly what they are running: which dependencies went into a release, and that the release files they downloaded are the ones the project built. HPX currently publishes neither a software bill of materials (SBOM) nor signed release artifacts. The goal of this project is to add both to the release workflow on GitHub Actions: generate an SBOM (SPDX or CycloneDX) from the CMake configuration and the bundled and fetched dependencies (Asio, stdexec, hwloc, Boost and others), sign the release archives and record build provenance (for example with Sigstore and SLSA), and check that two builds of the same release produce identical files, fixing the sources of non-determinism that turn up. The project can also add an OpenSSF Scorecard check and work toward the OpenSSF best practices badge.
+* **Difficulty:** Easy/Medium
+* **Expected result:** A release workflow that publishes an SBOM, signatures and provenance with every release, a documented way for users to verify them, and a report on build reproducibility.
+* **Knowledge Prerequisite:** CMake, GitHub Actions, Git, some C++
+* **Mentor:** TBD
+* **Project Size:** 175 hour (medium sized)
+
+### Runtime checks for invalid sequences of HPX API calls
+* **Roadmap:** [Safety and security track](HPX-Roadmap#safety-and-security-track), API call sequencing (Phases 2 to 3)
+* **Abstract:** Many HPX objects follow a protocol: a `future` may be waited on, then read once with `get()`; a `promise` may be satisfied once; a `latch` counts down to zero and no further; a component must be created before actions are invoked on it. Some violations already raise errors, others lead to undefined behavior that is hard to debug. The roadmap calls for small finite-automaton monitors that track the state of such objects and report a call made in the wrong order or on an object in an invalid state. The goal of this project is to design a lightweight way to express these protocols, apply it to a first set of HPX types (futures and shared futures, promises, latches and barriers, channels), enable the monitors in debug and CI builds and compile them away in release builds, and add tests that show each class of misuse being caught. The design should fit together with the contracts work, which checks preconditions of individual calls.
+* **Difficulty:** Medium
+* **Expected result:** A monitoring facility enabled in debug builds, applied to at least four HPX types, with tests for each protocol violation and a measurement of its overhead.
+* **Knowledge Prerequisite:** C++20, templates, concurrency
+* **Mentor:** TBD
+* **Project Size:** 175 hour (medium sized)
+
+### Export HPX telemetry in one stable format
+* **Roadmap:** [Unified control plane track (HeliX)](HPX-Roadmap#unified-control-plane-track-helix), telemetry loop (Phase 2)
+* **Abstract:** HPX already measures a great deal about itself: performance counters cover thread queues, task durations, parcels, AGAS and memory, and the tuning tools (`hpx_tune`, `tools/tuners`) measure the machine and derive scheduler and executor settings. Each of these has its own output format, which makes it hard for external tools, dashboards and the learned models of the control plane to consume them. The goal of this project is to define one documented, versioned schema for HPX telemetry and an exporter that writes it, either to files or to a standard collector such as OpenTelemetry. The exporter should cover a useful subset of the performance counters and the tuning measurements, be configurable from the command line, and keep its overhead low enough to stay on during production runs. A small example that reads the data back and plots it would complete the project.
+* **Difficulty:** Medium
+* **Expected result:** A published telemetry schema, an exporter for counters and tuning measurements with tests and documentation, and an example consumer.
+* **Knowledge Prerequisite:** C++, CMake, familiarity with HPX performance counters; OpenTelemetry is a plus
+* **Mentor:** TBD
+* **Project Size:** 175 hour (medium sized)
+
+### Learned chunk-size selection for the parallel algorithms
+* **Roadmap:** [Unified control plane track (HeliX)](HPX-Roadmap#unified-control-plane-track-helix), AI-driven optimization
+* **Abstract:** How a parallel algorithm splits its range into chunks has a large effect on its performance, and the best choice depends on the algorithm, the cost of each element, the input size and the machine. HPX chooses chunk sizes with fixed rules or by measuring the first iterations (`auto_chunk_size`, `persistent_auto_chunk_size`); earlier work that combined compile-time features with runtime measurements reported 12 to 35% speedups over fixed policies. The roadmap proposes small learned models that make such decisions in under a microsecond. The goal of this project is to collect a training set from the HPX performance tests and benchmarks on several machines, train a compact model (for example gradient-boosted trees) that predicts a good chunk size from features such as the input size, the measured cost per element and the number of cores, compile the model into a new chunk-size policy, and compare it with the existing policies. The policy must fall back to the current behavior when the model is unsure, and its own cost must stay off the critical path.
+* **Difficulty:** Medium/Hard
+* **Expected result:** A chunk-size policy backed by a learned model, the data and scripts used to train it, and benchmark results against the existing policies on at least two machines.
+* **Knowledge Prerequisite:** C++, Python, basic machine learning, performance measurement
+* **Mentor:** TBD
+* **Project Size:** 350 hour (large project)
+
+### A Clang plugin that makes HPX calls visible to the compiler
+* **Roadmap:** [Unified control plane track (HeliX)](HPX-Roadmap#unified-control-plane-track-helix), T1 compiler-visible constructs and metadata
+* **Abstract:** The control plane links what the compiler knows about a program with what the runtime measures. Its first step (thrust T1, and the Year 1 milestone of HeliX) is a compiler that recognizes HPX constructs such as `hpx::async`, `hpx::for_each` and executors, and records facts about them: operation counts, memory access strides, dependencies and cost estimates. The goal of this project is to build a Clang plugin that finds calls to a small set of HPX parallel algorithms, analyzes the function passed to them, and emits this metadata in a documented format (an ELF section or a sidecar file), together with a small runtime component that reads the metadata back and makes it available to an executor. A demonstration in which an executor uses the metadata to pick between two chunking strategies would complete the project. Keeping the metadata format independent of the compiler is part of the task.
+* **Difficulty:** Hard
+* **Expected result:** A Clang plugin that annotates calls to at least two HPX algorithms, a documented metadata format, and a working end-to-end demonstration.
+* **Knowledge Prerequisite:** C++, Clang/LLVM internals (AST matchers, LLVM IR), CMake
+* **Mentor:** TBD
+* **Project Size:** 350 hour (large project)
+
+### Checkpointing and recovery of Python agent state
+* **Roadmap:** [Agentic AI runtime track](HPX-Roadmap#agentic-ai-runtime-track), checkpointing and recovery (Phase 2)
+* **Abstract:** Agentic AI workflows run for a long time and keep a lot of state: the reasoning history, the results of tool calls and the model context. When a node fails, that state should not be lost. HPX already has a checkpointing facility for C++ objects (`hpx::util::checkpoint`), and the [langX](https://github.com/RohanOnKeys/langX) prototype runs LangGraph graph nodes as HPX actions and resumes a crashed coordinator from a checkpoint. The goal of this project is to turn this into a general facility: define how the state of a Python agent is captured and serialized, store it through the HPX checkpointing facility at well-defined points, and restore it after a crash, so that an agent resumes without repeating or losing steps. As a stretch goal, the same mechanism can pause an agent, move it to another locality and resume it there. The project should include failure tests in the style of the langX experiments.
+* **Difficulty:** Medium
+* **Expected result:** Checkpoint and restore of agent state from Python on top of HPX checkpointing, with tests that kill and restart workers and show no lost or repeated steps.
+* **Knowledge Prerequisite:** C++, Python, Python bindings (pybind11 or nanobind), basic distributed systems
+* **Mentor:** TBD
+* **Project Size:** 350 hour (large project)
+
+### A PydanticAI adapter for the HPX agent runtime
+* **Roadmap:** [Agentic AI runtime track](HPX-Roadmap#agentic-ai-runtime-track), framework adapters
+* **Abstract:** The agent runtime keeps agents in the frameworks people already use and runs them on HPX underneath. The [langX](https://github.com/RohanOnKeys/langX) prototype does this for LangGraph, turning graph nodes into HPX actions. PydanticAI describes the tools an agent can call with typed schemas, which map naturally onto a registry of HPX actions that can run on any locality. The goal of this project is to build an adapter that registers PydanticAI tools as HPX actions, runs tool calls through HPX with its scheduling and supervision, and returns the results to the agent unchanged, so that existing PydanticAI agents run on HPX without code changes. Along the way, the project should identify which parts of the adapter interface can be shared with the LangGraph adapter, since the roadmap asks for a small, versioned interface for other frameworks.
+* **Difficulty:** Medium
+* **Expected result:** A working PydanticAI adapter with examples and tests, and a short write-up of the adapter interface shared with LangGraph.
+* **Knowledge Prerequisite:** Python, some C++, familiarity with LLM agent frameworks
 * **Mentor:** TBD
 * **Project Size:** 175 hour (medium sized)
 
