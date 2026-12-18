@@ -63,6 +63,7 @@ These are projects that involve making changes/improvements/extensions to the co
   - [Improved Scalability for HPX OTF2 Trace Visualization](#improved-scalability-for-hpx-otf2-trace-visualization)
   - [Multiple File Load in HPX Trace Visualization](#multiple-file-load-in-hpx-trace-visualization)
   - [Extend Kokkos Remote Spaces support for AGAS and `partitioned_vector`](#extend-kokkos-remote-spaces-support-for-agas-and-partitioned_vector)
+  - [Continuous fuzzing of HPX serialization and parcel decoding](#continuous-fuzzing-of-hpx-serialization-and-parcel-decoding)
 - [AI Project Ideas](#ai-project-ideas)
   - [Spatio-Temporal Extrapolation with Generative AI: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas](#spatio-temporal-extrapolation-with-generative-ai-advancing-storm-surge-forecast-accuracy-through-bias-correction-in-unmonitored-areas)
   - [Spatio-Temporal Extrapolation with GNN: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas](#spatio-temporal-extrapolation-with-gnn-advancing-storm-surge-forecast-accuracy-through-bias-correction-in-unmonitored-areas)
@@ -295,6 +296,14 @@ The set of the implemented algorithms can be found [here](https://github.com/STE
 * **Knowledge Prerequisite:** C++, HPX, Kokkos
 * **Mentor:** Chris Taylor (please ping us on STEllAR Group's Discord)
 * **Project Size:** TBD
+
+### Continuous fuzzing of HPX serialization and parcel decoding
+* **Abstract:** HPX turns bytes received from other localities back into C++ objects in several places: the serialization archives (`input_archive`), the parcel decoding that every parcelport calls, action arguments and zero-copy chunks. A malformed or truncated message can make this code read or write out of bounds ([#8666](https://github.com/TheHPXProject/hpx/issues/8666) is an example), and there are currently no fuzz targets in HPX. The safety and security track of the roadmap calls for continuous fuzzing of these interfaces. The goal of this project is to add libFuzzer targets for them, and for the ini configuration parser, built with AddressSanitizer and UndefinedBehaviorSanitizer behind a CMake option. The targets would run briefly on pull requests and for longer in scheduled CI jobs, starting from seed corpora kept in the repository. Bugs they find would be fixed together with a regression test or the minimized input. The project builds on the existing sanitizer CI jobs and complements the [contracts work](#annotate-hpx-with-contracts).
+* **Difficulty:** Medium
+* **Expected result:** At least five interfaces under continuous fuzzing in CI, with the bugs found fixed.
+* **Knowledge Prerequisite:** C++, CMake, Git, sanitizers
+* **Mentor:** TBD
+* **Project Size:** 350 hour (large project)
 
 ## AI Project Ideas 
 These are project ideas that involve AI methodologies in different applications.
