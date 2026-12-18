@@ -1,6 +1,9 @@
 ## Introduction
 Welcome to the Google Summer of Code (GSoC) page for the HPX project. Here you can find information about student projects, proposal submission templates, advice on writing good proposals, and links to information on getting started with HPX. [The STE||AR Group](http://stellar-group.org "The STE||AR Group: Systems Technology, Emergent Parallelism, and Algorithm Research") will apply as an organization and our goal is to have at least five funded students working on HPX related projects.
 
+## Strategic Goals and Roadmap
+The project ideas on this page follow the direction set out in the [[HPX Strategic Development Goals]] and the [[HPX Roadmap]]. The goals describe where HPX is heading (standards conformance, performance, distribution, portability, quality, observability and community, plus the unified control plane, agentic AI and safety and security tracks), and the roadmap breaks them into phases and work items. We will give preference to proposals that clearly contribute to one of these goals, so please read both documents and say in your proposal which goal or roadmap item your project supports.
+
 ## Requirements
 
 Students must submit a proposal. A template for the proposal is available [[here|GSoC Submission Template]]. Find hints for writing a good proposal [[here|Hints for Successful Proposals]].
@@ -38,6 +41,7 @@ There are new projects this year, and also ones revamped from previous years (le
 ## Core HPX Projects
 These are projects that involve making changes/improvements/extensions to the core HPX library.
 - [Introduction](#introduction)
+- [Strategic Goals and Roadmap](#strategic-goals-and-roadmap)
 - [Requirements](#requirements)
 - [Potential Additional Funding](#potential-additional-funding)
 - [Tips for Prospective Students](#tips-for-prospective-students)
@@ -298,7 +302,7 @@ The set of the implemented algorithms can be found [here](https://github.com/STE
 * **Project Size:** TBD
 
 ### Continuous fuzzing of HPX serialization and parcel decoding
-* **Abstract:** HPX turns bytes received from other localities back into C++ objects in several places: the serialization archives (`input_archive`), the parcel decoding that every parcelport calls, action arguments and zero-copy chunks. A malformed or truncated message can make this code read or write out of bounds ([#8666](https://github.com/TheHPXProject/hpx/issues/8666) is an example), and there are currently no fuzz targets in HPX. The safety and security track of the roadmap calls for continuous fuzzing of these interfaces. The goal of this project is to add libFuzzer targets for them, and for the ini configuration parser, built with AddressSanitizer and UndefinedBehaviorSanitizer behind a CMake option. The targets would run briefly on pull requests and for longer in scheduled CI jobs, starting from seed corpora kept in the repository. Bugs they find would be fixed together with a regression test or the minimized input. The project builds on the existing sanitizer CI jobs and complements the [contracts work](#annotate-hpx-with-contracts).
+* **Abstract:** HPX turns bytes received from other localities back into C++ objects in several places: the serialization archives (`input_archive`), the parcel decoding that every parcelport calls, action arguments and zero-copy chunks. A malformed or truncated message can make this code read or write out of bounds ([#8666](https://github.com/TheHPXProject/hpx/issues/8666) is an example), and there are currently no fuzz targets in HPX. The [safety and security track](HPX-Roadmap#safety-and-security-track) of the roadmap calls for continuous fuzzing of these interfaces. The goal of this project is to add libFuzzer targets for them, and for the ini configuration parser, built with AddressSanitizer and UndefinedBehaviorSanitizer behind a CMake option. The targets would run briefly on pull requests and for longer in scheduled CI jobs, starting from seed corpora kept in the repository. Bugs they find would be fixed together with a regression test or the minimized input. The project builds on the existing sanitizer CI jobs and complements the [contracts work](#annotate-hpx-with-contracts).
 * **Difficulty:** Medium
 * **Expected result:** At least five interfaces under continuous fuzzing in CI, with the bugs found fixed.
 * **Knowledge Prerequisite:** C++, CMake, Git, sanitizers
