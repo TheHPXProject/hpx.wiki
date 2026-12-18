@@ -62,6 +62,7 @@ These are projects that involve making changes/improvements/extensions to the co
   - [Multiple File Load in HPX Trace Visualization](#multiple-file-load-in-hpx-trace-visualization)
   - [Extend Kokkos Remote Spaces support for AGAS and `partitioned_vector`](#extend-kokkos-remote-spaces-support-for-agas-and-partitioned_vector)
   - [Continuous fuzzing of HPX serialization and parcel decoding](#continuous-fuzzing-of-hpx-serialization-and-parcel-decoding)
+  - [Fix the tests the macOS CI leaves out](#fix-the-tests-the-macos-ci-leaves-out)
 - [AI Project Ideas](#ai-project-ideas)
   - [Spatio-Temporal Extrapolation with Generative AI: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas](#spatio-temporal-extrapolation-with-generative-ai-advancing-storm-surge-forecast-accuracy-through-bias-correction-in-unmonitored-areas)
   - [Spatio-Temporal Extrapolation with GNN: Advancing Storm Surge Forecast Accuracy through Bias Correction in Unmonitored Areas](#spatio-temporal-extrapolation-with-gnn-advancing-storm-surge-forecast-accuracy-through-bias-correction-in-unmonitored-areas)
@@ -236,6 +237,14 @@ The set of the implemented algorithms can be found [here](https://github.com/STE
 * **Knowledge Prerequisite:** C++, CMake, Git, sanitizers
 * **Mentor:** TBD
 * **Project Size:** 350 hour (large project)
+
+### Fix the tests the macOS CI leaves out
+* **Abstract:** The HPX continuous integration now runs on GitHub Actions on Linux, Windows and macOS. On macOS, however, 33 tests are still left out of every run (see [`.github/workflows/macos.exclude.regex`](https://github.com/TheHPXProject/hpx/blob/master/.github/workflows/macos.exclude.regex)). Most of them are unit tests of HPX modules; the rest are regression tests (several of them for hangs in `wait_all`), distributed collectives tests over the TCP parcelport, and a few examples and performance tests. The goal of this project is to find out why each of these tests fails or hangs on macOS, fix the underlying problem in HPX (or in the test, where the test is wrong), and remove the test from the exclusion list. Some of the failures are likely to be real bugs that only show up on macOS or on Apple Silicon, for example in synchronization, timing or topology detection.
+* **Difficulty:** Easy/Medium
+* **Expected result:** As many tests as possible removed from the macOS exclusion list, each with the fix that makes it pass reliably in CI.
+* **Knowledge Prerequisite:** C++, CMake, CTest, debugging multithreaded code; access to a Mac is helpful but not required
+* **Mentor:** TBD
+* **Project Size:** 175 hour (medium sized)
 
 ## AI Project Ideas 
 These are project ideas that involve AI methodologies in different applications.
