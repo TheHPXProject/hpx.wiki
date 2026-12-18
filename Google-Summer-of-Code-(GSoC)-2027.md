@@ -53,7 +53,6 @@ These are projects that involve making changes/improvements/extensions to the co
   - [Implement parallel `hpx::uninitialized_relocate_*` algorithms for overlapping ranges](#implement-parallel-hpxuninitialized_relocate_-algorithms-for-overlapping-ranges)
   - [Add HPX to Compiler Explorer (godbolt.org)](#add-hpx-to-compiler-explorer-godboltorg)
   - [Improve ChplX - Source to Source Transformer for chapel to C++ using HPX](#improve-chplx---source-to-source-transformer-for-chapel-to-c-using-hpx)
-  - ["Green out" our Continuous Integration tests](#green-out-our-continuous-integration-tests)
   - [Port HPX to iOS and Mac (M1 architecture)](#port-hpx-to-ios-and-mac-m1-architecture)
   - [Study the performance of Halide applications running on HPX threads.](#study-the-performance-of-halide-applications-running-on-hpx-threads)
   - [HPX distributed algorithms](#hpx-distributed-algorithms)
@@ -158,14 +157,6 @@ Propose one of the following or it's sub idea to improve chplx's individual comp
 * **Related Talks:** https://youtu.be/JwpQVBcNB7E?si=luZyDNcbD11lVehr https://www.youtube.com/watch?v=aOKqyt00xd8&t=36s
 * **Mentor:** Hartmut Kaiser and Shreyas Atre (@SAtacker) and Chris Taylor (please ping us on STEllAR Group's Discord)
 * **Project Size:** 350 hour (large project)
-
-### "Green out" our Continuous Integration tests
-* **Abstract:** There are tests in our Continuous Integration (CI) that are currently failing. These are mainly under our tests.regressions, tests.segmented_algorithms targets, performance tests and certain new compilers tests (clang-13/14, gcc-12). One can see all the tests that are failing if they randomly select an open PR and scroll down to check the list items indicated with a red 'X'. Fixing those tests would include a wide range of bug hunting tasks and creativity from the student side in order to reproduce them locally until they figure out and fix the errors. 
-* **Difficulty:** Easy/Medium
-* **Expected result:** All tests in our CI pass (are green).
-* **Knowledge Prerequisite:** C++, CMake, slurm
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com)
-* **Project Size:** 175 hour (Easy/Medium project)
 
 ### Port HPX to iOS and Mac (M1 architecture)
 * **Abstract:** HPX has already proven to run efficiently on ARM-based systems. This has been demonstrated with an [application written for Android tablet devices](https://www.youtube.com/watch?v=IwCJpzMi1jc "VanDouken Demo: Using Supercomputer Tech to Animate Paintings"). A port to handheld devices running with iOS would be the next logical step! On top of that since the new Apple M1 ARM-based processors have proven to be very efficient the student should consider providing an HPX version for this architecture as well. To run HPX efficiently on there, we need to adapt our build system to be able to cross-compile for iOS and Mac and add a code to interface with the iOS GUI and other system services. A preexisting Mac support infrastructure exists but the student will need to adapt and update it to current releases.
