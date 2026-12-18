@@ -49,12 +49,7 @@ These are projects that involve making changes/improvements/extensions to the co
 - [2027 HPX Project Ideas](#2027-hpx-project-ideas)
 - [Core HPX Projects](#core-hpx-projects)
   - [Annotate HPX with Contracts](#annotate-hpx-with-contracts)
-  - [Expose HPX using C++ Modules](#expose-hpx-using-c-modules)
   - [Implement the `make_receiver_for` optimization for HPX Senders](#implement-the-make_receiver_for-optimization-for-hpx-senders)
-  - [Implement `hpx::system_scheduler` as described in P2079 (System Execution Context)](#implement-hpxsystem_scheduler-as-described-in-p2079-system-execution-context)
-  - [Integrate HPX with the Tracy profiler](#integrate-hpx-with-the-tracy-profiler)
-  - [Use C++26 reflection for HPX remote operation](#use-c26-reflection-for-hpx-remote-operation)
-  - [Hierarchical Collectives for HPX](#hierarchical-collectives-for-hpx)
   - [Implement parallel `hpx::uninitialized_relocate_*` algorithms for overlapping ranges](#implement-parallel-hpxuninitialized_relocate_-algorithms-for-overlapping-ranges)
   - [Add HPX to Compiler Explorer (godbolt.org)](#add-hpx-to-compiler-explorer-godboltorg)
   - [Improve ChplX - Source to Source Transformer for chapel to C++ using HPX](#improve-chplx---source-to-source-transformer-for-chapel-to-c-using-hpx)
@@ -75,9 +70,7 @@ These are projects that involve making changes/improvements/extensions to the co
 - [Past Year Projects](#past-year-projects)
   - [Coroutine-like Interface](#coroutine-like-interface)
   - [Async I/O using Coroutines and S/R](#async-io-using-coroutines-and-sr)
-  - [Add Vectorization to `par_unseq` Implementations of Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
   - [Conflict (Range-Based) Locks](#conflict-range-based-locks)
-  - [Standardize and Visualize HPX Benchmarks](#standardize-and-visualize-hpx-benchmarks)
   - [Rustize HPX!](#rustize-hpx)
   - [Pythonize HPX!](#pythonize-hpx)
   - [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
@@ -89,7 +82,6 @@ These are projects that involve making changes/improvements/extensions to the co
   - [Implement Your Favorite Parcelport Backend](#implement-your-favorite-parcelport-backend)
   - [Implement a Faster Associative Container for GIDs](#implement-a-faster-associative-container-for-gids)
   - [Create A Parcelport Based on WebSockets](#create-a-parcelport-based-on-websockets)
-  - [All to All Communications](#all-to-all-communications)
   - [Distributed Component Placement](#distributed-component-placement)
   - [Port Graph500 to HPX](#port-graph500-to-hpx)
   - [Port Mantevo MiniApps to HPX](#port-mantevo-miniapps-to-hpx)
@@ -111,17 +103,6 @@ These are projects that involve making changes/improvements/extensions to the co
 * **Project Size:** 350 hour (large project)
 
 
-### Expose HPX using C++ Modules
-* **Abstract:** [Modules](https://en.cppreference.com/w/cpp/language/modules) were introduced in C++20 as an alternative to header files for sharing declarations and definitions across translation units. C++ Modules can improve compilation times and code isolation. There are several differences when using C++ Modules, mainly they cannot export macros, and declarations have to be explicitly exported using the `export` keyword. We are interested in exposing HPX using C++ Modules (in addition to header files). A lot of work has already been done for this, howver there is quite a bit of work left to expose all of HPX in a convenient way through the C++20 module system.
-* **Additional References:** 
-Rubén Pérez on bringing C++ Modules to the Boost library: [Part 1](https://anarthal.github.io/cppblog/modules), [Part 2](https://anarthal.github.io/cppblog/modules2), [Part 3](https://anarthal.github.io/cppblog/modules3)
-* **Difficulty:** Medium/Advanced
-* **Expected result:** Make all of HPX available to users through C++ Modules
-* **Knowledge Prerequisite:** C++, Git
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Panagiotis Syskakis (pansysk75 [at] gmail.com)
-* **Project Size:** 350 hour (large project)
-
-
 ### Implement the `make_receiver_for` optimization for HPX Senders
 * **Abstract:** The Senders/Receivers ([P2300](https://wg21.link/P2300)) framework is constantly evolving to become more optimized and user-friendly. One of the papers accelerating this evolution is [P3425](https://wg21.link/p3425) It proposes that since chained operations have a known byte-size and are stacked contiguously in memory, we can avoid holding pointers to each of them, and we can calculate their addresses on the fly based on the offsets. This presents a massive object size reduction and also aids the compiler in optimizing the code. HPX's senders would greatly benefit from implementing the proposed interface to support this feature.
 
@@ -133,50 +114,6 @@ Rubén Pérez on bringing C++ Modules to the Boost library: [Part 1](https://ana
 * **Knowledge Prerequisite:** C++, Git, Concurrency
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Isidoros Tsaousis-Seiras (tsa.isidoros [at]  gmail.com)
 * **Project Size:** 175 hour (medium project)
-
-
-### Implement `hpx::system_scheduler` as described in P2079 (System Execution Context)
-* **Abstract:** C++26 Has evolved to include a modern API for parallelism and task scheduling ([P2300](https://wg21.link/p2300)). HPX implements the proposed interface, as well as multiple schedulers. Proposal ([P2079](https://wg21.link/p2079)) proposes a generic scheduler to OS-provided threads. `hpx::system_scheduler` is the HPX analogue that maps to `hpx::threads` instead, and an excellent way to expose an HPX scheduler with a Sender/Receiver interface.
-
-* **Additional References:** 
-	- [Proposal P2300](https://wg21.link/p2300)
-	- [Proposal P2079](https://wg21.link/p2079)
-* **Difficulty:** Medium/Advanced
-* **Expected result:** Implement `system_scheduler` as described in [P2079](https://wg21.link/p2079).
-* **Knowledge Prerequisite:** C++, Git, Concurrency
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Isidoros Tsaousis-Seiras (tsa.isidoros [at]  gmail.com)
-* **Project Size:** 350 hour (large project)
-
-
-### Integrate HPX with the Tracy profiler
-* **Abstract:** HPX is already integrated with the [Intel VTune](https://www.intel.com/content/www/us/en/developer/tools/oneapi/vtune-profiler-download.html) and [APEX](https://uo-oaciss.github.io/apex/) profilers. HPX has also partial support for integrating with Tracy. Extending and improving support for binding Tracy to HPX will extend the capabilities of introspective and embedded profiling tools for HPX applications. The integration would include annotating key functions, mutexes, thread scheduling, distributed operation, etc. The work would also require extending the CMake based build system integration simplifying using Tracy with HPX and its applications. Part of the project could also be setting up a web-serivice that can be used to visualize collected Tracy data.
-* **Additional References:** 
-    * [Tracy](https://github.com/wolfpld/tracy)
-* **Difficulty:** Medium/Advanced
-* **Expected result:** Integrate the Tracy profiler with HPX.
-* **Knowledge Prerequisite:** C++, Git, CMake
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png), Panagiotis Syskakis (pansysk75 [at] gmail.com))
-* **Project Size:** 350 hour (large project)
-
-
-### Use C++26 reflection for HPX remote operation
-* **Abstract:** HPX has already a remote function invocation (RPC) framework that allows to invoke C++ functions on a different locality. The current implementation of the  RPC mechanisms in the general case relies on the user providing explicit macros that expand to the necessary code blocks that enable the remote invocation of an function. With C++26 reflection becoming available, we should add support for automatically generating this code that relies on using these new language facilities.
-* **Additional References:** 
-    * [C++ 26 Reflecton](http://wg21.link/P2996)
-* **Difficulty:** Medium/Advanced
-* **Expected result:** Arbitrary C++ functions can be invoked remotely.
-* **Knowledge Prerequisite:** C++, Git, CMake
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png))
-* **Project Size:** 350 hour (large project)
-
-
-### Hierarchical Collectives for HPX
-* **Abstract:** The standard collective operations in HPX follow a rather naive approach based on point-to-point communication with one host locality. Recently, hierarchical collectives using tree-based communication patterns were developed for the basic one-to-one and one-to-all collective operations. On large scale, these collective show significant performance improvements compared to their naive counterpart. The goal of this project is to add the remaining all-to-all-based collective operations to HPX using a similar tree-based approach.
-* **Difficulty:** Medium
-* **Expected result:** Complementing the hierachcial collectives in HPX with all-to-all, all-reduce, all-gather.  
-* **Knowledge Prerequisite:** C++, Git
-* **Mentor:** Alexander Strack (alexander.strack *[at]* ipvs.uni-stuttgart.com)
-* **Project Size:** 350hour (large project)
 
 
 ### Implement parallel `hpx::uninitialized_relocate_*` algorithms for overlapping ranges
@@ -349,9 +286,7 @@ These are project ideas that involve AI methodologies in different applications.
 These are projects that were worked on in previous years of Google Summer of Code, but still have not been fully resolved. Others in this list might have been partially implemented. If you are interested in any of the following project ideas, please reach out to learn more.
 * [Coroutine-like Interface](#coroutine-like-interface)
 * [Async I/O using Coroutines and S/R](#async-io-using-coroutines-and-sr) 
-* [Add Vectorization to the `par_unseq` Implementations of the Parallel Algorithms](#add-vectorization-to-par_unseq-implementations-of-parallel-algorithms)
  * [Conflict (range-based) Locks](#conflict-range-based-locks)
- * [Standardize and Visualize HPX Benchmarks](#standardize-and-visualize-hpx-benchmarks)
  * [Rustize HPX!](#rustize-hpx)
  * [Pythonize HPX!](#pythonize-hpx)
  * [Create Generic Histogram Performance Counter](#create-generic-histogram-performance-counter)
@@ -376,17 +311,6 @@ These are projects that were worked on in previous years of Google Summer of Cod
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Giannis Gonidelis (gonidelis *[at]* hotmail.com) and [Shreyas Atre](https://github.com/SAtacker) (Discord: Shreyas)
 * **Project Size:** 175 hour (Easy/Medium project)
 
-### Add Vectorization to `par_unseq` Implementations of Parallel Algorithms
-* **Abstract:** Our parallel algorithms currently don't support the [`par_unseq` execution policy](http://stellar-group.github.io/hpx/docs/html/hpx.html#hpx.parallel.execution.par_unseq).
-  This project is centered around the idea to implement this execution policy for at least some of the existing algorithms (such as `for_each` and similar).
-* **Difficulty:** Medium/Hard
-* **Expected result:** The result should be functioning parallel algorithms when used with the
-  `par_unseq` execution policy. The loop body should end up being vectorized.
-* **Knowledge Prerequisite:** Vectorization, parallel algorithms.
-* **Mentor:**  Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)), Srinivas Yadav (vasu.srinivasvasu.14 *[at]* gmail.com), Nikunj Gupta (nikunj *[at]* illinois.edu), Giannis Gonidelis (gonidelis *[at]* hotmail.com)
-* See [issue #2271 on HPX bug tracker](https://github.com/STEllAR-GROUP/hpx/issues/2271)
-* **Project Size:** 350 hour (large project)
-
 ### Conflict (Range-Based) Locks
 * **Abstract:** Some multi-threaded algorithms may require resources that must be held using a lock, but the locking mechanism may be range-based rather than absolute. Consider a large array of `N` items where a task requires some small subset of the items to be locked while a second task requires a second range. If these tasks are placed into a DAG so that `task2` can only run once `task1` has been completed, it will be inefficient when the range of items used by task2 does not overlap the range from `task1`. When many tasks operate on the range, with randomly overlapping or non-overlapping regions, DAG-based task scheduling leads to a highly inefficient strategy. We need a range based lock that can be templated over `<items>`, and that can then be locked/unlocked on ranges (of those items) and interact with our `future<>` based scheduling so that items will become _ready_ when the range they need has no locks outstanding, and so that when a task releases a lock, any other tasks that overlap the range are in turn signaled as possibly ready. (For an example of how this is used in conventional HPC programming, look up Byte Range locks in MPI for Parallel IO to a single file). A successful implementation can be extended to multi-dimensional locking *2D/3D etc., ideally templated over dimensions and types).
 * **Difficulty:** Medium/Hard
@@ -394,18 +318,6 @@ These are projects that were worked on in previous years of Google Summer of Cod
 * **Knowledge Prerequisite:** Thread-safe programming. Futures.
 * **Mentor:** John Biddiscombe (![john%20biddiscombe](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/john%20biddiscombe.png))
 * **Project Size:** 350 hour (large project)
-
-### Standardize and Visualize HPX Benchmarks
-* **Abstract:** HPX, as a high-performance computing framework, includes various benchmarks to measure the performance of its algorithms and runtime system. However, these benchmarks lack a standardized format and a comprehensive visualization tool that can help in analyzing performance trends over time and across different computing environments. This project aims to standardize the benchmark formats within HPX using third party benchmarking tools (recommendations below) and develop a visualization tool that can display benchmark results in an intuitive manner. The tool will used in conjunction with CI/CD to track and display performance regressions or improvements, and provide insights into the scalability and efficiency of new components.
-* **Additional References:** 
-    * Recommended Benchmarking Frameworks: [Google Benchmark](https://github.com/google/benchmark), [Nanobench](https://nanobench.ankerl.com/)
-    * [Nanobench in HPX](https://github.com/STEllAR-GROUP/hpx/pull/6357)
-    * [Google Benchmark in HPX](https://github.com/SAtacker/hpx-template)
-* **Difficulty:** Medium/Advanced
-* **Expected result:** 1) A unified format for HPX benchmarking using chosen benchmarking framework. 2) Automating the installation of the chosen benchmarking framework in the HPX build system. 3) A visualization tool (suggestion: a python script) to display the results.
-* **Knowledge Prerequisite:** C++, Git, Python or plotting framework of your choice
-* **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Isidoros Tsaousis-Seiras (tsa.isidoros *[at]* gmail.com).
-* **Project Size:** 350 hour (Advanced project)
 
 ### Rustize HPX!
 * **Abstract:** Rust is an increasingly widely adopted language used because of it's performance and apparent safety. Providing performant HPX functionality written in C++ with Rust APIs would facilitate both safety and ease of learning HPX. The student shall design and implement Rust bindings for HPX, exposing all or parts of the HPX functionality with a Rust API. 
@@ -472,7 +384,6 @@ These are project ideas from previous Summer of Code years that we are still int
  * [Implement Your Favorite Parcelport Backend](#implement-your-favorite-parcelport-backend)
  * [Implement A Faster Associative Container for GIDs](#implement-a-faster-associative-container-for-gids)
  * [Create A Parcelport Based on WebSockets](#create-a-parcelport-based-on-websockets)
- * [All to All Communications](#all-to-all-communications)
  * [Distributed Component Placement](#distributed-component-placement)
  * [Port Graph500 to HPX](#port-graph500-to-hpx)
  * [Port Mantevo MiniApps to HPX](#port-mantevo-miniapps-to-hpx)
@@ -509,14 +420,6 @@ this project is to explore one of these and implement a parcelport using it.
 * **Knowledge Prerequisite:** C++, knowing WebSockets is a plus
 * **Mentor:** Hartmut Kaiser (![hartmut%20kaiser](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/hartmut%20kaiser.png)) and Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png))
 * **Project Size:** 350 hour (large project)
-
-### All to All Communications
-* **Abstract:** Design and implement efficient all-to-all communication LCOs. While MPI provides mechanisms for [broadcasting](https://www.open-mpi.org/doc/v1.8/man3/MPI_Bcast.3.php), [scattering](http://www.open-mpi.org/doc/v1.5/man3/MPI_Scatter.3.php) and [gathering](https://www.open-mpi.org/doc/v1.8/man3/MPI_Gather.3.php) with all MPI processes inside a communicator, HPX currently misses this feature. It should be possible to exploit the Active Global Address Space to mimic global all-to-all communications without actually communicating with every participating locality. Different strategies should be implemented and tested. A first and very basic [implementation of broadcast](https://github.com/STEllAR-GROUP/hpx/blob/master/hpx/lcos/broadcast.hpp) already exists which tries to tackle the above-described problem. However, more strategies for granularity control and locality exploitation need to be investigated and implemented. We also have the first version of a [gather utility](https://github.com/STEllAR-GROUP/hpx/blob/master/hpx/lcos/gather.hpp) implemented.
-* **Difficulty:** Medium-Hard
-* **Expected result:** Implement benchmarks and provide performance results for the implemented algorithms
-* **Knowledge Prerequisite:** C++
-* **Mentor:** Thomas Heller (![thomas%20heller](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/thomas%20heller.png)) and Andreas Schaefer (![andreas%20schaefer](https://raw.githubusercontent.com/wiki/STEllAR-GROUP/hpx/pics/andreas%20schaefer.png))
-* **Project Size:** 175 hour (medium sized)
 
 ### Distributed Component Placement
 * **Abstract:** Implement an EDSL to specify the placement policies for components. This could be done similar to [Chapels Domain Maps] (http://chapel.cray.com/tutorials/SC12/SC12-6-DomainMaps.pdf). In Addition, allocators can be built on top of those domain maps to use with C++ standard library containers. This is one of the key features to allow users to efficiently write parallel algorithms without having them worried too much about the initial placement of their distributed objects in the Global Address space
