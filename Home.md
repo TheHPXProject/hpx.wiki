@@ -19,7 +19,7 @@
   * [[Building HPX on Stampede]]
   * [[Building HPX on Windows]]
 * Google Summer of Code
-  * [[Google Summer of Code (GSoC) 2026]]
+  * [[Google Summer of Code (GSoC) 2027]]
   * [[GSoC Submission Template]]
   * [[Hints for Successful Proposals]]
   * [[GSoC Archive]]
